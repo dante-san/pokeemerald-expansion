@@ -936,7 +936,35 @@ void process_layouts(string layouts_filepath, string output_asm, string output_c
     write_text_file(output_c + "layouts.h", layouts_constants_text);
 }
 
-int main(int argc, char *argv[]) {
+// Expands "@file" arguments into the whitespace-separated words in that file.
+// Lets the Makefile pass hundreds of map paths without hitting the Windows
+// command-line length limit (~32K chars).
+static vector<string> expand_response_files(int argc, char *argv[]) {
+    vector<string> args;
+    for (int i = 0; i < argc; i++) {
+        string arg(argv[i]);
+        if (i > 0 && arg.size() > 1 && arg[0] == '@') {
+            ifstream in(arg.substr(1));
+            if (!in.is_open())
+                FATAL_ERROR("Cannot open response file '%s'\n", arg.c_str() + 1);
+            string word;
+            while (in >> word)
+                args.push_back(word);
+        } else {
+            args.push_back(arg);
+        }
+    }
+    return args;
+}
+
+int main(int raw_argc, char *raw_argv[]) {
+    vector<string> arg_strings = expand_response_files(raw_argc, raw_argv);
+    vector<char *> arg_ptrs;
+    for (auto &s : arg_strings)
+        arg_ptrs.push_back(&s[0]);
+    int argc = (int)arg_ptrs.size();
+    char **argv = arg_ptrs.data();
+
     if (argc < 3)
         FATAL_ERROR("USAGE: mapjson <mode> <game-version> [options]\n");
 
