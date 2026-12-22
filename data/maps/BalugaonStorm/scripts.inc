@@ -54,20 +54,14 @@ BalugaonStorm_EventScript_Rescue::
 	closemessage
 	delay 30
 	playse SE_THUNDER
-	clearflag FLAG_TEMP_11
-	addobject LOCALID_STORM_KYOGRE
 	applymovement LOCALID_PLAYER, BalugaonStorm_Movement_CameraToSea
 	waitmovement 0
-	playmoncry SPECIES_KYOGRE, CRY_MODE_ROAR_1
 	shake 3, 0, 24, 3
-	waitmoncry
 	msgbox BalugaonStorm_Text_Kyogre, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_WHITE
-	playse SE_THUNDER2
-	delay 40
+	fadescreen FADE_TO_BLACK
 	setvar VAR_BALUGAON_STATE, 4
-	warpsilent MAP_BALUGAON_SHELTER, 9, 11
+	special ShowKyogreRising @ the picture, then on to the shelter
 	waitstate
 	releaseall
 	end
@@ -179,5 +173,5 @@ BalugaonStorm_Text_Prasanta2:
 	.string "Ten minutes and I'm at this door!$"
 
 BalugaonStorm_Text_Kyogre:
-	.string "Far out on the black water, the sea\n"
-	.string "stands up and opens its eyes.$"
+	.string "Far out on the black water,\n"
+	.string "the sea stands up.$"
