@@ -66,7 +66,7 @@ NeemSahiKitchen_Text_2:
 NeemSahiKitchen_Text_3:
 	.string "Rice, dalma, a fried thing, another fried\n"
 	.string "thing. Your Pokémon are fed too, and\l"
-	.string "called “thin”.$"
+	.string "given seconds without asking.$"
 
 NeemSahiKitchen_Text_4:
 	.string "Now. Here’s your ball. …No. That’s a\n"
@@ -78,12 +78,12 @@ NeemSahiKitchen_Text_5:
 	.string "Sunday.$"
 
 NeemSahiKitchen_Text_6:
-	.string "Sit, sit. You’ve gone thin since this\n"
-	.string "morning.$"
+	.string "Sit, sit. You haven’t eaten since you\n"
+	.string "left this morning. I can tell.$"
 
 NeemSahiKitchen_Text_7:
 	.string "The mixer-grinder is a Rotom. It came\n"
-	.string "with the flat. It grinds perfectly, and\l"
+	.string "with the house. It grinds perfectly, and\l"
 	.string "hums old film songs.$"
 
 NeemSahiKitchen_Text_8:
