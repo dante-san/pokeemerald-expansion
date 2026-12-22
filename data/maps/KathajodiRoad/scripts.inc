@@ -2,9 +2,9 @@
 KathajodiRoad_MapScripts::
 	.byte 0
 
-KathajodiRoad_EventScript_Lopa::
-	trainerbattle_single TRAINER_CH_LOPA, KathajodiRoad_Text_1, KathajodiRoad_Text_2
-	setspeaker Name_Lopa
+KathajodiRoad_EventScript_Rohit::
+	trainerbattle_single TRAINER_CH_ROHIT, KathajodiRoad_Text_1, KathajodiRoad_Text_2
+	setspeaker Name_Rohit
 	msgbox KathajodiRoad_Text_3, MSGBOX_DEFAULT
 	release
 	end
@@ -16,9 +16,9 @@ KathajodiRoad_EventScript_Bidu::
 	release
 	end
 
-KathajodiRoad_EventScript_Jitu::
-	trainerbattle_single TRAINER_CH_JITU, KathajodiRoad_Text_7, KathajodiRoad_Text_8
-	setspeaker Name_Jitu
+KathajodiRoad_EventScript_Juhi::
+	trainerbattle_single TRAINER_CH_JUHI, KathajodiRoad_Text_7, KathajodiRoad_Text_8
+	setspeaker Name_Juhi
 	msgbox KathajodiRoad_Text_9, MSGBOX_DEFAULT
 	release
 	end
@@ -160,7 +160,7 @@ KathajodiRoad_EventScript_Gull2::
 	end
 
 KathajodiRoad_Text_1:
-	.string "{SPEAKER SP_NAME_LOPA}I’m counting boats for school. That’s\n"
+	.string "{SPEAKER SP_NAME_ROHIT}I’m counting boats for school. That’s\n"
 	.string "forty-one. You’re not a boat. You’ve\l"
 	.string "made me lose count!$"
 
@@ -187,7 +187,7 @@ KathajodiRoad_Text_6:
 	.string "river takes the bank.$"
 
 KathajodiRoad_Text_7:
-	.string "{SPEAKER SP_NAME_JITU}You were in the film! Second row, blue\n"
+	.string "{SPEAKER SP_NAME_JUHI}You were in the film! Second row, blue\n"
 	.string "shirt! One question. Just one. Or a\l"
 	.string "battle. I’ll take a battle.$"
 

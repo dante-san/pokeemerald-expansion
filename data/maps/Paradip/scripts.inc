@@ -467,10 +467,10 @@ Paradip_EventScript_Sanjay::
 	release
 	end
 
-Paradip_EventScript_Jitu2::
+Paradip_EventScript_Juhi2::
 	lock
 	faceplayer
-	setspeaker Name_Jitu
+	setspeaker Name_Juhi
 	msgbox Paradip_Text_59, MSGBOX_DEFAULT
 	release
 	end
@@ -515,7 +515,7 @@ Paradip_EventScript_CrowdC::
 Paradip_EventScript_CrowdD::
 	lock
 	faceplayer
-	setspeaker Name_Jitu
+	setspeaker Name_Juhi
 	msgbox Paradip_Text_64, MSGBOX_DEFAULT
 	release
 	end
@@ -567,7 +567,7 @@ Paradip_EventScript_Speech::
 	applymovement LOCALID_PLAYER, Paradip_Movement_70
 	waitmovement 0
 	delay 40
-	setspeaker Name_Jitu
+	setspeaker Name_Juhi
 	msgbox Paradip_Text_71, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox Paradip_Text_72, MSGBOX_DEFAULT
@@ -712,10 +712,10 @@ Paradip_EventScript_Left::
 	release
 	end
 
-Paradip_EventScript_Jitu4::
+Paradip_EventScript_Juhi4::
 	lock
 	faceplayer
-	setspeaker Name_Jitu
+	setspeaker Name_Juhi
 	msgbox Paradip_Text_114, MSGBOX_DEFAULT
 	release
 	end

@@ -150,9 +150,9 @@ BhubaneswarGym_EventScript_Tapan::
 	release
 	end
 
-BhubaneswarGym_EventScript_Ipsita::
-	trainerbattle_single TRAINER_CH_IPSITA, BhubaneswarGym_Text_26, BhubaneswarGym_Text_27
-	setspeaker Name_Ipsita
+BhubaneswarGym_EventScript_Debasis::
+	trainerbattle_single TRAINER_CH_DEBASIS, BhubaneswarGym_Text_26, BhubaneswarGym_Text_27
+	setspeaker Name_Debasis
 	msgbox BhubaneswarGym_Text_28, MSGBOX_DEFAULT
 	release
 	end
@@ -341,7 +341,7 @@ BhubaneswarGym_Text_25:
 	.string "Only a drill. I still think about it.$"
 
 BhubaneswarGym_Text_26:
-	.string "{SPEAKER SP_NAME_IPSITA}Forty hours. That’s how early we saw\n"
+	.string "{SPEAKER SP_NAME_DEBASIS}Forty hours. That’s how early we saw\n"
 	.string "yours. Do you know what I’d give for\l"
 	.string "forty-one?$"
 

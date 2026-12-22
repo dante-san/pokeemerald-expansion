@@ -422,7 +422,7 @@
       "flag": "FLAG_TEMP_12"
     },
     {
-      "local_id": "LOCALID_PARADIP_JITU2",
+      "local_id": "LOCALID_PARADIP_JUHI2",
       "graphics_id": "OBJ_EVENT_GFX_CH_REPORTER",
       "x": 28,
       "y": 48,
@@ -432,7 +432,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_Jitu2",
+      "script": "Paradip_EventScript_Juhi2",
       "flag": "FLAG_TEMP_12"
     },
     {
@@ -576,7 +576,7 @@
       "flag": "FLAG_TEMP_15"
     },
     {
-      "local_id": "LOCALID_PARADIP_JITU4",
+      "local_id": "LOCALID_PARADIP_JUHI4",
       "graphics_id": "OBJ_EVENT_GFX_CH_REPORTER",
       "x": 28,
       "y": 48,
@@ -586,7 +586,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_Jitu4",
+      "script": "Paradip_EventScript_Juhi4",
       "flag": "FLAG_TEMP_15"
     },
     {

@@ -75,14 +75,14 @@ Name_Nirmala::
 	.string "Nirmala$"
 Name_Salim::
 	.string "Salim$"
-Name_Anjali::
-	.string "Anjali$"
+Name_Akash::
+	.string "Akash$"
 Name_Kartik::
 	.string "Kartik$"
 Name_Tapan::
 	.string "Tapan$"
-Name_Ipsita::
-	.string "Ipsita$"
+Name_Debasis::
+	.string "Debasis$"
 Name_Mini2::
 	.string "Mini$"
 Name_Tutu::
@@ -148,19 +148,19 @@ Name_Carrom::
 Name_Carrom2::
 	.string "Litu$"
 Name_Sulo::
-	.string "Sulochana$"
+	.string "Sudhansu$"
 Name_Sarita::
 	.string "Sarita$"
 Name_Gagan::
 	.string "Gagan$"
 Name_Haribandhu::
 	.string "Haribandhu$"
-Name_Lopa::
-	.string "Lopa$"
+Name_Rohit::
+	.string "Rohit$"
 Name_Kanhu::
 	.string "Kanhu$"
-Name_Jitu::
-	.string "Jitu$"
+Name_Juhi::
+	.string "Juhi$"
 Name_Bidu::
 	.string "Bidu$"
 Name_Meera::
@@ -173,8 +173,8 @@ Name_Dibakar::
 	.string "Dibakar$"
 Name_Bansidhar::
 	.string "Bansidhar$"
-Name_Tara::
-	.string "Tara$"
+Name_Tapas::
+	.string "Tapas$"
 Name_Makru::
 	.string "Makru$"
 Name_Ambika::
@@ -207,8 +207,8 @@ Name_Tuni::
 	.string "Tuni$"
 Name_Guide::
 	.string "Hemalata$"
-Name_Sabitri::
-	.string "Sabitri$"
+Name_Trilochan::
+	.string "Trilochan$"
 Name_Purna2::
 	.string "Purna$"
 Name_Kaka::
@@ -261,8 +261,8 @@ Name_NurseLili::
 	.string "Nurse Lili$"
 Name_Nitu::
 	.string "Nitu$"
-Name_Rupa::
-	.string "Rupa$"
+Name_Somu::
+	.string "Somu$"
 Name_Jagat::
 	.string "Jagat$"
 Name_Dipti::

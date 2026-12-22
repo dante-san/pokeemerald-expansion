@@ -36779,7 +36779,7 @@
             "mons": [
               {
                 "min_level": 13,
-                "max_level": 15,
+                "max_level": 14,
                 "species": "SPECIES_BELLSPROUT"
               },
               {
@@ -36813,7 +36813,7 @@
                 "species": "SPECIES_DUCKLETT"
               },
               {
-                "min_level": 14,
+                "min_level": 15,
                 "max_level": 15,
                 "species": "SPECIES_BUIZEL"
               },

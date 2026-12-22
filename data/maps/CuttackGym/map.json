@@ -58,7 +58,7 @@
       "flag": "FLAG_CH_BANK6"
     },
     {
-      "local_id": "LOCALID_CUTTACK_GYM_SABITRI",
+      "local_id": "LOCALID_CUTTACK_GYM_TRILOCHAN",
       "graphics_id": "OBJ_EVENT_GFX_CH_ENGINEER",
       "x": 13,
       "y": 14,
@@ -68,7 +68,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "5",
-      "script": "CuttackGym_EventScript_Sabitri",
+      "script": "CuttackGym_EventScript_Trilochan",
       "flag": "0"
     },
     {

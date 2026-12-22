@@ -86,16 +86,16 @@ CuttackSilver_EventScript_Bansidhar_makeC::
 	release
 	end
 
-CuttackSilver_EventScript_Tara::
+CuttackSilver_EventScript_Tapas::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_BELLS, CuttackSilver_EventScript_Tara_c0
-	setspeaker Name_Tara
+	goto_if_set FLAG_CH_BELLS, CuttackSilver_EventScript_Tapas_c0
+	setspeaker Name_Tapas
 	msgbox CuttackSilver_Text_10, MSGBOX_DEFAULT
 	release
 	end
-CuttackSilver_EventScript_Tara_c0::
-	setspeaker Name_Tara
+CuttackSilver_EventScript_Tapas_c0::
+	setspeaker Name_Tapas
 	msgbox CuttackSilver_Text_11, MSGBOX_DEFAULT
 	release
 	end

@@ -16,7 +16,7 @@
   "connections": null,
   "object_events": [
     {
-      "local_id": "LOCALID_KATHAJODI_ROAD_LOPA",
+      "local_id": "LOCALID_KATHAJODI_ROAD_ROHIT",
       "graphics_id": "OBJ_EVENT_GFX_CH_STUDENT",
       "x": 16,
       "y": 36,
@@ -26,7 +26,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
-      "script": "KathajodiRoad_EventScript_Lopa",
+      "script": "KathajodiRoad_EventScript_Rohit",
       "flag": "0"
     },
     {
@@ -44,7 +44,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_KATHAJODI_ROAD_JITU",
+      "local_id": "LOCALID_KATHAJODI_ROAD_JUHI",
       "graphics_id": "OBJ_EVENT_GFX_CH_REPORTER",
       "x": 38,
       "y": 30,
@@ -54,7 +54,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
-      "script": "KathajodiRoad_EventScript_Jitu",
+      "script": "KathajodiRoad_EventScript_Juhi",
       "flag": "0"
     },
     {

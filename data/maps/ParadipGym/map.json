@@ -30,7 +30,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_PARADIP_GYM_RUPA",
+      "local_id": "LOCALID_PARADIP_GYM_SOMU",
       "graphics_id": "OBJ_EVENT_GFX_CH_STUDENT",
       "x": 13,
       "y": 26,
@@ -40,7 +40,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
-      "script": "ParadipGym_EventScript_Rupa",
+      "script": "ParadipGym_EventScript_Somu",
       "flag": "0"
     },
     {

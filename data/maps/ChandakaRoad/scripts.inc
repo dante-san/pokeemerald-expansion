@@ -87,9 +87,9 @@ ChandakaRoad_EventScript_Salim::
 	release
 	end
 
-ChandakaRoad_EventScript_Anjali::
-	trainerbattle_single TRAINER_CH_ANJALI, ChandakaRoad_Text_20, ChandakaRoad_Text_21
-	setspeaker Name_Anjali
+ChandakaRoad_EventScript_Akash::
+	trainerbattle_single TRAINER_CH_AKASH, ChandakaRoad_Text_20, ChandakaRoad_Text_21
+	setspeaker Name_Akash
 	msgbox ChandakaRoad_Text_22, MSGBOX_DEFAULT
 	release
 	end
@@ -302,7 +302,7 @@ ChandakaRoad_Text_19:
 	.string "it somewhere to go.$"
 
 ChandakaRoad_Text_20:
-	.string "{SPEAKER SP_NAME_ANJALI}You climbed up! Nobody climbs up. Want\n"
+	.string "{SPEAKER SP_NAME_AKASH}You climbed up! Nobody climbs up. Want\n"
 	.string "to see a weather balloon? You have to\l"
 	.string "win first.$"
 

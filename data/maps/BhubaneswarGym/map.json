@@ -30,7 +30,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_BHUBANESWAR_GYM_IPSITA",
+      "local_id": "LOCALID_BHUBANESWAR_GYM_DEBASIS",
       "graphics_id": "OBJ_EVENT_GFX_CH_FORECASTER",
       "x": 8,
       "y": 13,
@@ -40,7 +40,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
-      "script": "BhubaneswarGym_EventScript_Ipsita",
+      "script": "BhubaneswarGym_EventScript_Debasis",
       "flag": "0"
     },
     {

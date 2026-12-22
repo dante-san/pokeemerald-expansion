@@ -16542,12 +16542,12 @@ Geodude
 Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_ANJALI ===
-Name: Anjali
+=== TRAINER_CH_AKASH ===
+Name: Akash
 Class: Forecaster
 Pic: Chakra Forecaster
-Gender: Female
-Music: Female
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 
@@ -16593,12 +16593,12 @@ Wingull
 Level: 12
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_IPSITA ===
-Name: Ipsita
+=== TRAINER_CH_DEBASIS ===
+Name: Debasis
 Class: Forecaster
 Pic: Chakra Forecaster
-Gender: Female
-Music: Female
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 
@@ -16679,12 +16679,12 @@ Wingull
 Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_LOPA ===
-Name: Lopa
+=== TRAINER_CH_ROHIT ===
+Name: Rohit
 Class: Student
 Pic: Chakra Student
-Gender: Female
-Music: Female
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 
@@ -16717,12 +16717,12 @@ Goldeen
 Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_JITU ===
-Name: Jitu
+=== TRAINER_CH_JUHI ===
+Name: Juhi
 Class: Reporter
 Pic: Chakra News
-Gender: Male
-Music: Male
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -16808,12 +16808,12 @@ Fletchling
 Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_SABITRI ===
-Name: Sabitri
+=== TRAINER_CH_TRILOCHAN ===
+Name: Trilochan
 Class: Dam Engineer
 Pic: Chakra Engineer
-Gender: Female
-Music: Female
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 
@@ -16981,12 +16981,12 @@ Crabrawler
 Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_RUPA ===
-Name: Rupa
+=== TRAINER_CH_SOMU ===
+Name: Somu
 Class: Student
 Pic: Chakra Student
-Gender: Female
-Music: Female
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Basic Trainer
 

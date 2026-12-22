@@ -169,7 +169,7 @@ static const u8 sSteps_Paradip_Brush[] = {14, 21, 8, 8, 18, 21, 4, 4, 22, 9, 21,
 static const u8 sSteps_Paradip_Painter[] = {16, 21, 12, 12, 14, 21, 10, 10, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_Paradip_Ambika2[] = {13, 21, 16, 16, 22, 1, 21, 12, 12, 0};
 static const u8 sSteps_Paradip_Sanjay[] = {13, 21, 14, 14, 16, 21, 10, 10, 0};
-static const u8 sSteps_Paradip_Jitu2[] = {15, 21, 10, 10, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_Paradip_Juhi2[] = {15, 21, 10, 10, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_Paradip_Left[] = {13, 21, 16, 16, 22, 5, 21, 12, 12, 0};
 static const u8 sSteps_ParadipHouse_Jhuna[] = {13, 21, 16, 16, 16, 21, 8, 8, 22, 1, 21, 10, 10, 0};
 static const u8 sSteps_ParadipHouse_Wick[] = {14, 21, 14, 14, 22, 0, 21, 10, 10, 13, 21, 14, 14, 0};
@@ -358,7 +358,7 @@ static const struct Life sLives[] =
     {MAP_PARADIP, LOCALID_PARADIP_PAINTER, 0, 0, 4, sSteps_Paradip_Painter},
     {MAP_PARADIP, LOCALID_PARADIP_AMBIKA2, 0, 0, 1, sSteps_Paradip_Ambika2},
     {MAP_PARADIP, LOCALID_PARADIP_SANJAY, 0, 0, 4, sSteps_Paradip_Sanjay},
-    {MAP_PARADIP, LOCALID_PARADIP_JITU2, 0, 0, 3, sSteps_Paradip_Jitu2},
+    {MAP_PARADIP, LOCALID_PARADIP_JUHI2, 0, 0, 3, sSteps_Paradip_Juhi2},
     {MAP_PARADIP, LOCALID_PARADIP_LEFT, 0, 0, 1, sSteps_Paradip_Left},
     {MAP_PARADIP_HOUSE, LOCALID_PARADIP_HOUSE_JHUNA, 0, 0, 1, sSteps_ParadipHouse_Jhuna},
     {MAP_PARADIP_HOUSE, LOCALID_PARADIP_HOUSE_WICK, 0, 0, 1, sSteps_ParadipHouse_Wick},

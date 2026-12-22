@@ -30,7 +30,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_CUTTACK_SILVER_TARA",
+      "local_id": "LOCALID_CUTTACK_SILVER_TAPAS",
       "graphics_id": "OBJ_EVENT_GFX_CH_STUDENT",
       "x": 8,
       "y": 6,
@@ -40,7 +40,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CuttackSilver_EventScript_Tara",
+      "script": "CuttackSilver_EventScript_Tapas",
       "flag": "0"
     },
     {

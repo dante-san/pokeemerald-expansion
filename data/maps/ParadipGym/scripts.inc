@@ -214,9 +214,9 @@ ParadipGym_EventScript_Jagat_dark::
 	release
 	end
 
-ParadipGym_EventScript_Rupa::
-	trainerbattle_single TRAINER_CH_RUPA, ParadipGym_Text_24, ParadipGym_Text_25
-	setspeaker Name_Rupa
+ParadipGym_EventScript_Somu::
+	trainerbattle_single TRAINER_CH_SOMU, ParadipGym_Text_24, ParadipGym_Text_25
+	setspeaker Name_Somu
 	msgbox ParadipGym_Text_26, MSGBOX_DEFAULT
 	release
 	end
@@ -478,7 +478,7 @@ ParadipGym_Text_23:
 	.string "of them, and stay there!$"
 
 ParadipGym_Text_24:
-	.string "{SPEAKER SP_NAME_RUPA}Ooh, somebody’s breathing. Is it you or\n"
+	.string "{SPEAKER SP_NAME_SOMU}Ooh, somebody’s breathing. Is it you or\n"
 	.string "me? If you’re not me, battle!$"
 
 ParadipGym_Text_25:

@@ -68,9 +68,9 @@ CuttackGym_EventScript_Sign3::
 	msgbox CuttackGym_Text_6, MSGBOX_SIGN
 	end
 
-CuttackGym_EventScript_Sabitri::
-	trainerbattle_single TRAINER_CH_SABITRI, CuttackGym_Text_7, CuttackGym_Text_8
-	setspeaker Name_Sabitri
+CuttackGym_EventScript_Trilochan::
+	trainerbattle_single TRAINER_CH_TRILOCHAN, CuttackGym_Text_7, CuttackGym_Text_8
+	setspeaker Name_Trilochan
 	msgbox CuttackGym_Text_9, MSGBOX_DEFAULT
 	release
 	end
@@ -216,7 +216,7 @@ CuttackGym_Text_6:
 	.string "theirs.$"
 
 CuttackGym_Text_7:
-	.string "{SPEAKER SP_NAME_SABITRI}Leave the stone, it isn’t going\n"
+	.string "{SPEAKER SP_NAME_TRILOCHAN}Leave the stone, it isn’t going\n"
 	.string "anywhere! That’s the whole point of it.\l"
 	.string "Battle first.$"
 

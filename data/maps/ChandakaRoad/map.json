@@ -86,7 +86,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_CHANDAKA_ROAD_ANJALI",
+      "local_id": "LOCALID_CHANDAKA_ROAD_AKASH",
       "graphics_id": "OBJ_EVENT_GFX_CH_FORECASTER",
       "x": 32,
       "y": 10,
@@ -96,7 +96,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
-      "script": "ChandakaRoad_EventScript_Anjali",
+      "script": "ChandakaRoad_EventScript_Akash",
       "flag": "0"
     },
     {
