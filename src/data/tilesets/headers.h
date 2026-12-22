@@ -1541,3 +1541,172 @@ const struct Tileset gTileset_HallOfFame =
 };
 
 #endif // IS_FRLG
+
+// Chakra
+const struct Tileset gTileset_BalugaonDay =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_Balugaon,
+    .palettes = gTilesetPalettes_BalugaonDay,
+    .metatiles = gMetatiles_Balugaon,
+    .metatileAttributes = gMetatileAttributes_Balugaon,
+    .callback = InitTilesetAnim_Balugaon,
+};
+
+const struct Tileset gTileset_BalugaonBDay =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonB,
+    .palettes = gTilesetPalettes_BalugaonDay,
+    .metatiles = gMetatiles_BalugaonB,
+    .metatileAttributes = gMetatileAttributes_BalugaonB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonStorm =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_Balugaon,
+    .palettes = gTilesetPalettes_BalugaonStorm,
+    .metatiles = gMetatiles_Balugaon,
+    .metatileAttributes = gMetatileAttributes_Balugaon,
+    .callback = InitTilesetAnim_Balugaon,
+};
+
+const struct Tileset gTileset_BalugaonBStorm =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonB,
+    .palettes = gTilesetPalettes_BalugaonStorm,
+    .metatiles = gMetatiles_BalugaonB,
+    .metatileAttributes = gMetatileAttributes_BalugaonB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonDawn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_Balugaon,
+    .palettes = gTilesetPalettes_BalugaonDawn,
+    .metatiles = gMetatiles_Balugaon,
+    .metatileAttributes = gMetatileAttributes_Balugaon,
+    .callback = InitTilesetAnim_Balugaon,
+};
+
+const struct Tileset gTileset_BalugaonBDawn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonB,
+    .palettes = gTilesetPalettes_BalugaonDawn,
+    .metatiles = gMetatiles_BalugaonB,
+    .metatileAttributes = gMetatileAttributes_BalugaonB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonInDay =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonIn,
+    .palettes = gTilesetPalettes_BalugaonInDay,
+    .metatiles = gMetatiles_BalugaonIn,
+    .metatileAttributes = gMetatileAttributes_BalugaonIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonInBDay =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonInB,
+    .palettes = gTilesetPalettes_BalugaonInDay,
+    .metatiles = gMetatiles_BalugaonInB,
+    .metatileAttributes = gMetatileAttributes_BalugaonInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonInNight =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonIn,
+    .palettes = gTilesetPalettes_BalugaonInNight,
+    .metatiles = gMetatiles_BalugaonIn,
+    .metatileAttributes = gMetatileAttributes_BalugaonIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonInBNight =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonInB,
+    .palettes = gTilesetPalettes_BalugaonInNight,
+    .metatiles = gMetatiles_BalugaonInB,
+    .metatileAttributes = gMetatileAttributes_BalugaonInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonInLamplit =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonIn,
+    .palettes = gTilesetPalettes_BalugaonInLamplit,
+    .metatiles = gMetatiles_BalugaonIn,
+    .metatileAttributes = gMetatileAttributes_BalugaonIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonInBLamplit =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BalugaonInB,
+    .palettes = gTilesetPalettes_BalugaonInLamplit,
+    .metatiles = gMetatiles_BalugaonInB,
+    .metatileAttributes = gMetatileAttributes_BalugaonInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChakraTitleDawn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_ChakraTitle,
+    .palettes = gTilesetPalettes_ChakraTitleDawn,
+    .metatiles = gMetatiles_ChakraTitle,
+    .metatileAttributes = gMetatileAttributes_ChakraTitle,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChakraTitleBDawn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_ChakraTitleB,
+    .palettes = gTilesetPalettes_ChakraTitleDawn,
+    .metatiles = gMetatiles_ChakraTitleB,
+    .metatileAttributes = gMetatileAttributes_ChakraTitleB,
+    .callback = NULL,
+};

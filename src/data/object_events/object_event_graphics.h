@@ -633,3 +633,20 @@ const u16 gObjectEventPic_PidgeyOld[] = INCGFX_U16("graphics/object_events/pics/
 const u16 gObjectEventPic_ClefairyOld[] = INCGFX_U16("graphics/object_events/pics/pokemon_old/clefairy.png", ".4bpp", "-mwidth 2 -mheight 2");
 
 #endif // IS_FRLG
+
+// Chakra
+const u16 gObjectEventPal_Odia1[] = INCGFX_U16("graphics/object_events/palettes/odia_1.pal", ".gbapal");
+const u16 gObjectEventPal_Odia2[] = INCGFX_U16("graphics/object_events/palettes/odia_2.pal", ".gbapal");
+const u32 gObjectEventPic_KuniApa[] = INCGFX_U32("graphics/object_events/pics/people/chakra/kuni_apa.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Prasanta[] = INCGFX_U32("graphics/object_events/pics/people/chakra/prasanta.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_PrasantaCarry[] = INCGFX_U32("graphics/object_events/pics/people/chakra/prasanta_carry.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Sujata[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sujata.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Mausi[] = INCGFX_U32("graphics/object_events/pics/people/chakra/mausi.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Bride[] = INCGFX_U32("graphics/object_events/pics/people/chakra/bride.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Aja[] = INCGFX_U32("graphics/object_events/pics/people/chakra/aja.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Mitu[] = INCGFX_U32("graphics/object_events/pics/people/chakra/mitu.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Babuli[] = INCGFX_U32("graphics/object_events/pics/people/chakra/babuli.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_LakeFisher[] = INCGFX_U32("graphics/object_events/pics/people/chakra/lake_fisher.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Driver[] = INCGFX_U32("graphics/object_events/pics/people/chakra/driver.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Weaver[] = INCGFX_U32("graphics/object_events/pics/people/chakra/weaver.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Farmer[] = INCGFX_U32("graphics/object_events/pics/people/chakra/farmer.png", ".4bpp", "-mwidth 2 -mheight 4");

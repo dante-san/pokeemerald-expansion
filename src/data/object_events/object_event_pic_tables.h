@@ -2494,3 +2494,56 @@ static const struct SpriteFrameImage sPicTable_MomFrlg[] = {
 };
 
 #endif // IS_FRLG
+
+// Chakra
+static const struct SpriteFrameImage sPicTable_KuniApa[] = {
+    overworld_ascending_frames(gObjectEventPic_KuniApa, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Prasanta[] = {
+    overworld_ascending_frames(gObjectEventPic_Prasanta, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_PrasantaCarry[] = {
+    overworld_ascending_frames(gObjectEventPic_PrasantaCarry, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Sujata[] = {
+    overworld_ascending_frames(gObjectEventPic_Sujata, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Mausi[] = {
+    overworld_ascending_frames(gObjectEventPic_Mausi, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Bride[] = {
+    overworld_ascending_frames(gObjectEventPic_Bride, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Aja[] = {
+    overworld_ascending_frames(gObjectEventPic_Aja, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Mitu[] = {
+    overworld_ascending_frames(gObjectEventPic_Mitu, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Babuli[] = {
+    overworld_ascending_frames(gObjectEventPic_Babuli, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_LakeFisher[] = {
+    overworld_ascending_frames(gObjectEventPic_LakeFisher, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Driver[] = {
+    overworld_ascending_frames(gObjectEventPic_Driver, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Weaver[] = {
+    overworld_ascending_frames(gObjectEventPic_Weaver, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Farmer[] = {
+    overworld_ascending_frames(gObjectEventPic_Farmer, 2, 4),
+};

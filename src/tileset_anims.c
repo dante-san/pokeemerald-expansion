@@ -1432,3 +1432,36 @@ void InitTilesetAnim_CeladonGym(void)
     sSecondaryTilesetAnimCallback = TilesetAnim_CeladonGym;
 }
 
+// Chakra
+const u16 gTilesetAnims_Balugaon_Water_Frame0[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_0.png", ".4bpp");
+const u16 gTilesetAnims_Balugaon_Water_Frame1[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_1.png", ".4bpp");
+const u16 gTilesetAnims_Balugaon_Water_Frame2[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_2.png", ".4bpp");
+const u16 gTilesetAnims_Balugaon_Water_Frame3[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_3.png", ".4bpp");
+const u16 gTilesetAnims_Balugaon_Water_Frame4[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_4.png", ".4bpp");
+const u16 gTilesetAnims_Balugaon_Water_Frame5[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_5.png", ".4bpp");
+const u16 gTilesetAnims_Balugaon_Water_Frame6[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_6.png", ".4bpp");
+const u16 gTilesetAnims_Balugaon_Water_Frame7[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_7.png", ".4bpp");
+
+static const u16 *const sTilesetAnims_Balugaon_Water[] = {
+    gTilesetAnims_Balugaon_Water_Frame0,
+    gTilesetAnims_Balugaon_Water_Frame1,
+    gTilesetAnims_Balugaon_Water_Frame2,
+    gTilesetAnims_Balugaon_Water_Frame3,
+    gTilesetAnims_Balugaon_Water_Frame4,
+    gTilesetAnims_Balugaon_Water_Frame5,
+    gTilesetAnims_Balugaon_Water_Frame6,
+    gTilesetAnims_Balugaon_Water_Frame7,
+};
+
+static void TilesetAnim_Balugaon(u16 timer)
+{
+    if (timer % 16 == 0)
+        AppendTilesetAnimToBuffer(sTilesetAnims_Balugaon_Water[(timer / 16) % ARRAY_COUNT(sTilesetAnims_Balugaon_Water)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(1)), 16 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_Balugaon(void)
+{
+    sPrimaryTilesetAnimCounter = 0;
+    sPrimaryTilesetAnimCounterMax = 256;
+    sPrimaryTilesetAnimCallback = TilesetAnim_Balugaon;
+}

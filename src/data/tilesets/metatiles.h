@@ -408,3 +408,17 @@ const u16 gMetatiles_HallOfFame[] = INCBIN_U16("data/tilesets/secondary/hall_of_
 const u16 gMetatileAttributes_HallOfFame[] = INCBIN_U16("data/tilesets/secondary/hall_of_fame_frlg/metatile_attributes.bin");
 
 #endif // IS_FRLG
+
+// Chakra
+const u16 gMetatiles_Balugaon[] = INCBIN_U16("data/tilesets/primary/balugaon/metatiles.bin");
+const u16 gMetatileAttributes_Balugaon[] = INCBIN_U16("data/tilesets/primary/balugaon/metatile_attributes.bin");
+const u16 gMetatiles_BalugaonB[] = INCBIN_U16("data/tilesets/secondary/balugaon_b/metatiles.bin");
+const u16 gMetatileAttributes_BalugaonB[] = INCBIN_U16("data/tilesets/secondary/balugaon_b/metatile_attributes.bin");
+const u16 gMetatiles_BalugaonIn[] = INCBIN_U16("data/tilesets/primary/balugaon_in/metatiles.bin");
+const u16 gMetatileAttributes_BalugaonIn[] = INCBIN_U16("data/tilesets/primary/balugaon_in/metatile_attributes.bin");
+const u16 gMetatiles_BalugaonInB[] = INCBIN_U16("data/tilesets/secondary/balugaon_in_b/metatiles.bin");
+const u16 gMetatileAttributes_BalugaonInB[] = INCBIN_U16("data/tilesets/secondary/balugaon_in_b/metatile_attributes.bin");
+const u16 gMetatiles_ChakraTitle[] = INCBIN_U16("data/tilesets/primary/chakra_title/metatiles.bin");
+const u16 gMetatileAttributes_ChakraTitle[] = INCBIN_U16("data/tilesets/primary/chakra_title/metatile_attributes.bin");
+const u16 gMetatiles_ChakraTitleB[] = INCBIN_U16("data/tilesets/secondary/chakra_title_b/metatiles.bin");
+const u16 gMetatileAttributes_ChakraTitleB[] = INCBIN_U16("data/tilesets/secondary/chakra_title_b/metatile_attributes.bin");

@@ -9323,6 +9323,83 @@
       "border_filepath": "data/layouts/OneIsland_KindleRoad_EmberSpa_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/OneIsland_KindleRoad_EmberSpa_Frlg/map.bin",
       "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_BALUGAON",
+      "name": "Balugaon_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_BalugaonDay",
+      "secondary_tileset": "gTileset_BalugaonBDay",
+      "border_filepath": "data/layouts/Balugaon/border.bin",
+      "blockdata_filepath": "data/layouts/Balugaon/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_STORM",
+      "name": "BalugaonStorm_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_BalugaonStorm",
+      "secondary_tileset": "gTileset_BalugaonBStorm",
+      "border_filepath": "data/layouts/BalugaonStorm/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonStorm/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_DAWN",
+      "name": "BalugaonDawn_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_BalugaonDawn",
+      "secondary_tileset": "gTileset_BalugaonBDawn",
+      "border_filepath": "data/layouts/BalugaonDawn/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonDawn/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_HOME",
+      "name": "BalugaonHome_Layout",
+      "width": 13,
+      "height": 11,
+      "primary_tileset": "gTileset_BalugaonInDay",
+      "secondary_tileset": "gTileset_BalugaonInBDay",
+      "border_filepath": "data/layouts/BalugaonHome/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonHome/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_HOME_NIGHT",
+      "name": "BalugaonHomeNight_Layout",
+      "width": 13,
+      "height": 11,
+      "primary_tileset": "gTileset_BalugaonInNight",
+      "secondary_tileset": "gTileset_BalugaonInBNight",
+      "border_filepath": "data/layouts/BalugaonHome/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonHome/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_SHELTER",
+      "name": "BalugaonShelter_Layout",
+      "width": 19,
+      "height": 14,
+      "primary_tileset": "gTileset_BalugaonInLamplit",
+      "secondary_tileset": "gTileset_BalugaonInBLamplit",
+      "border_filepath": "data/layouts/BalugaonShelter/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonShelter/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHAKRA_TITLE",
+      "name": "ChakraTitle_Layout",
+      "width": 15,
+      "height": 11,
+      "primary_tileset": "gTileset_ChakraTitleDawn",
+      "secondary_tileset": "gTileset_ChakraTitleBDawn",
+      "border_filepath": "data/layouts/ChakraTitle/border.bin",
+      "blockdata_filepath": "data/layouts/ChakraTitle/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

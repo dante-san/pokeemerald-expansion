@@ -1781,6 +1781,7 @@ void UpdateTimeOfDay(bool32 updateBlend)
 bool32 MapHasNaturalLight(enum MapType mapType)
 {
     return (OW_ENABLE_DNS
+         && !(gMapHeader.mapLayout != NULL && gMapHeader.mapLayout->primaryTileset->isHandLit)
          && (mapType == MAP_TYPE_TOWN
           || mapType == MAP_TYPE_CITY
           || mapType == MAP_TYPE_ROUTE
@@ -1941,10 +1942,7 @@ void CB2_NewGame(void)
     PlayTimeCounter_Start();
     ScriptContext_Init();
     UnlockPlayerFieldControls();
-    if (IS_FRLG)
-        gFieldCallback = FieldCB_WarpExitFadeFromBlack;
-    else
-        gFieldCallback = ExecuteTruckSequence;
+    gFieldCallback = FieldCB_WarpExitFadeFromBlack;
     gFieldCallback2 = NULL;
     DoMapLoadLoop(&gMain.state);
     SetFieldVBlankCallback();

@@ -49,6 +49,19 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lass;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gentleman;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sailor;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Fisherman;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KuniApa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Prasanta;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PrasantaCarry;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sujata;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mausi;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Bride;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Aja;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mitu;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Babuli;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LakeFisher;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Driver;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Weaver;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Farmer;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TuberF;
@@ -402,6 +415,19 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvi
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ApricornTree;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
+    [OBJ_EVENT_GFX_KUNI_APA] = &gObjectEventGraphicsInfo_KuniApa,
+    [OBJ_EVENT_GFX_PRASANTA] = &gObjectEventGraphicsInfo_Prasanta,
+    [OBJ_EVENT_GFX_PRASANTA_CARRY] = &gObjectEventGraphicsInfo_PrasantaCarry,
+    [OBJ_EVENT_GFX_SUJATA] = &gObjectEventGraphicsInfo_Sujata,
+    [OBJ_EVENT_GFX_MAUSI] = &gObjectEventGraphicsInfo_Mausi,
+    [OBJ_EVENT_GFX_BRIDE] = &gObjectEventGraphicsInfo_Bride,
+    [OBJ_EVENT_GFX_AJA] = &gObjectEventGraphicsInfo_Aja,
+    [OBJ_EVENT_GFX_MITU] = &gObjectEventGraphicsInfo_Mitu,
+    [OBJ_EVENT_GFX_BABULI] = &gObjectEventGraphicsInfo_Babuli,
+    [OBJ_EVENT_GFX_LAKE_FISHER] = &gObjectEventGraphicsInfo_LakeFisher,
+    [OBJ_EVENT_GFX_DRIVER] = &gObjectEventGraphicsInfo_Driver,
+    [OBJ_EVENT_GFX_WEAVER] = &gObjectEventGraphicsInfo_Weaver,
+    [OBJ_EVENT_GFX_FARMER] = &gObjectEventGraphicsInfo_Farmer,
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,
     [OBJ_EVENT_GFX_BRENDAN_SURFING] =          &gObjectEventGraphicsInfo_BrendanSurfing,
