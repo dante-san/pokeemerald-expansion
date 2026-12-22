@@ -36709,19 +36709,19 @@
             "encounter_rate": 18,
             "mons": [
               {
+                "min_level": 8,
+                "max_level": 10,
+                "species": "SPECIES_FLETCHLING"
+              },
+              {
                 "min_level": 9,
                 "max_level": 11,
                 "species": "SPECIES_PACHIRISU"
               },
               {
-                "min_level": 10,
-                "max_level": 12,
-                "species": "SPECIES_GEODUDE"
-              },
-              {
-                "min_level": 8,
+                "min_level": 9,
                 "max_level": 10,
-                "species": "SPECIES_FLETCHLING"
+                "species": "SPECIES_GEODUDE"
               },
               {
                 "min_level": 8,

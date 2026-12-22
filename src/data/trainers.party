@@ -16853,7 +16853,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Roggenrola
-Level: 17
+Level: 18
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Rock Smash
 - Sand Attack
@@ -16861,14 +16861,14 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Headbutt
 
 Dwebble
-Level: 18
+Level: 19
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Rock Blast
 - Bug Bite
 - Sand Attack
 
 Onix @ Oran Berry
-Level: 18
+Level: 20
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Rock Tomb
 - Bind
@@ -17026,9 +17026,8 @@ Double Battle: No
 AI: Basic Trainer
 
 Litwick
-Level: 22
+Level: 21
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-- Confuse Ray
 - Hex
 - Smog
 - Ember
