@@ -32,26 +32,26 @@ ParadipCentre_EventScript_WhiteOut::
 	releaseall
 	end
 
-ParadipCentre_EventScript_Bulu::
+ParadipCentre_EventScript_Nitu::
 	lock
 	faceplayer
-	setspeaker Name_Bulu
+	setspeaker Name_Nitu
 	msgbox ParadipCentre_Text_5, MSGBOX_DEFAULT
 	closemessage
 	setspeaker NULL
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, ParadipCentre_EventScript_Bulu_ShopSEAL4
-	pokemart ParadipCentre_EventScript_Bulu_Shelf
-	goto ParadipCentre_EventScript_Bulu_Bye
-ParadipCentre_EventScript_Bulu_ShopSEAL4::
-	pokemart ParadipCentre_EventScript_Bulu_ShelfSEAL4
-	goto ParadipCentre_EventScript_Bulu_Bye
-ParadipCentre_EventScript_Bulu_Bye::
-	setspeaker Name_Bulu
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, ParadipCentre_EventScript_Nitu_ShopSEAL4
+	pokemart ParadipCentre_EventScript_Nitu_Shelf
+	goto ParadipCentre_EventScript_Nitu_Bye
+ParadipCentre_EventScript_Nitu_ShopSEAL4::
+	pokemart ParadipCentre_EventScript_Nitu_ShelfSEAL4
+	goto ParadipCentre_EventScript_Nitu_Bye
+ParadipCentre_EventScript_Nitu_Bye::
+	setspeaker Name_Nitu
 	msgbox ParadipCentre_Text_6, MSGBOX_DEFAULT
 	release
 	end
 	.align 2
-ParadipCentre_EventScript_Bulu_Shelf::
+ParadipCentre_EventScript_Nitu_Shelf::
 	.2byte ITEM_GREAT_BALL
 	.2byte ITEM_NET_BALL
 	.2byte ITEM_DUSK_BALL
@@ -67,7 +67,7 @@ ParadipCentre_EventScript_Bulu_Shelf::
 	.2byte ITEM_X_DEFENSE
 	pokemartlistend
 	.align 2
-ParadipCentre_EventScript_Bulu_ShelfSEAL4::
+ParadipCentre_EventScript_Nitu_ShelfSEAL4::
 	.2byte ITEM_GREAT_BALL
 	.2byte ITEM_NET_BALL
 	.2byte ITEM_DUSK_BALL

@@ -65,16 +65,16 @@ Paradip_EventScript_Sign3::
 	msgbox Paradip_Text_3, MSGBOX_SIGN
 	end
 
-Paradip_EventScript_Rosy::
+Paradip_EventScript_Mohan::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Rosy_c0
-	setspeaker Name_Rosy
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Mohan_c0
+	setspeaker Name_Mohan
 	msgbox Paradip_Text_4, MSGBOX_DEFAULT
 	release
 	end
-Paradip_EventScript_Rosy_c0::
-	setspeaker Name_Rosy
+Paradip_EventScript_Mohan_c0::
+	setspeaker Name_Mohan
 	msgbox Paradip_Text_5, MSGBOX_DEFAULT
 	release
 	end
@@ -231,10 +231,10 @@ Paradip_EventScript_Pinki::
 	release
 	end
 
-Paradip_EventScript_Tuku::
+Paradip_EventScript_Chintu::
 	lock
 	faceplayer
-	setspeaker Name_Tuku
+	setspeaker Name_Chintu
 	msgbox Paradip_Text_27, MSGBOX_DEFAULT
 	release
 	end
@@ -459,10 +459,10 @@ Paradip_EventScript_Ambika2::
 	release
 	end
 
-Paradip_EventScript_Dhruba::
+Paradip_EventScript_Sanjay::
 	lock
 	faceplayer
-	setspeaker Name_Dhruba
+	setspeaker Name_Sanjay
 	msgbox Paradip_Text_58, MSGBOX_DEFAULT
 	release
 	end
@@ -499,7 +499,7 @@ Paradip_EventScript_CrowdA::
 Paradip_EventScript_CrowdB::
 	lock
 	faceplayer
-	setspeaker Name_Dhruba
+	setspeaker Name_Sanjay
 	msgbox Paradip_Text_62, MSGBOX_DEFAULT
 	release
 	end
@@ -596,7 +596,7 @@ Paradip_EventScript_Speech::
 	waitmovement 0
 	setspeaker Name_Ambika
 	msgbox Paradip_Text_80, MSGBOX_DEFAULT
-	setspeaker Name_Dhruba
+	setspeaker Name_Sanjay
 	msgbox Paradip_Text_81, MSGBOX_DEFAULT
 	goto_if_set FLAG_CH_LIGHT, Paradip_EventScript_Speech_saw
 	setspeaker Name_Jhuna
@@ -858,7 +858,7 @@ Paradip_Text_25:
 
 Paradip_Text_26:
 	.string "We’re ships! That’s the anchor. When you\n"
-	.string "touch it, you’re home. Tuku never\l"
+	.string "touch it, you’re home. Chintu never\l"
 	.string "touches it. He just goes round and\l"
 	.string "round. He says he’s at SEA.$"
 
@@ -1146,10 +1146,10 @@ Paradip_Text_81:
 	.string "them.$"
 
 Paradip_Text_82:
-	.string "Bapi.$"
+	.string "Biju.$"
 
 Paradip_Text_83:
-	.string "Bapi! He could see the light!$"
+	.string "Biju! He could see the light!$"
 
 Paradip_Text_84:
 	.string "After that it’s everybody. Some of them\n"

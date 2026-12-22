@@ -183,40 +183,40 @@ ParadipGym_EventScript_Lost_stay::
 	closemessage
 	animateflash 0
 	setflashlevel 0
-	applymovement LOCALID_PARADIP_GYM_GAGAN, ParadipGym_Movement_17
+	applymovement LOCALID_PARADIP_GYM_JAGAT, ParadipGym_Movement_17
 	waitmovement 0
-	setspeaker Name_Gagan
+	setspeaker Name_Jagat
 	msgbox ParadipGym_Text_18, MSGBOX_DEFAULT
-	setspeaker Name_Gagan
+	setspeaker Name_Jagat
 	msgbox ParadipGym_Text_19, MSGBOX_DEFAULT
 	closemessage
 	setspeaker NULL
-	setvar VAR_LAST_TALKED, LOCALID_PARADIP_GYM_GAGAN
-	trainerbattle_no_intro TRAINER_CH_GAGAN, ParadipGym_Text_20
+	setvar VAR_LAST_TALKED, LOCALID_PARADIP_GYM_JAGAT
+	trainerbattle_no_intro TRAINER_CH_JAGAT, ParadipGym_Text_20
 	setflag FLAG_CH_FOUND
-	setspeaker Name_Gagan
+	setspeaker Name_Jagat
 	msgbox ParadipGym_Text_21, MSGBOX_DEFAULT
 	release
 	end
 
-ParadipGym_EventScript_Gagan::
+ParadipGym_EventScript_Jagat::
 	lock
 	faceplayer
-	goto_if_unset FLAG_CH_LAMP2, ParadipGym_EventScript_Gagan_dark
-	goto_if_unset FLAG_CH_LAMP3, ParadipGym_EventScript_Gagan_dark
-	setspeaker Name_Gagan
+	goto_if_unset FLAG_CH_LAMP2, ParadipGym_EventScript_Jagat_dark
+	goto_if_unset FLAG_CH_LAMP3, ParadipGym_EventScript_Jagat_dark
+	setspeaker Name_Jagat
 	msgbox ParadipGym_Text_22, MSGBOX_DEFAULT
 	release
 	end
-ParadipGym_EventScript_Gagan_dark::
-	setspeaker Name_Gagan
+ParadipGym_EventScript_Jagat_dark::
+	setspeaker Name_Jagat
 	msgbox ParadipGym_Text_23, MSGBOX_DEFAULT
 	release
 	end
 
-ParadipGym_EventScript_Malati::
-	trainerbattle_single TRAINER_CH_MALATI, ParadipGym_Text_24, ParadipGym_Text_25
-	setspeaker Name_Malati
+ParadipGym_EventScript_Rupa::
+	trainerbattle_single TRAINER_CH_RUPA, ParadipGym_Text_24, ParadipGym_Text_25
+	setspeaker Name_Rupa
 	msgbox ParadipGym_Text_26, MSGBOX_DEFAULT
 	release
 	end
@@ -478,7 +478,7 @@ ParadipGym_Text_23:
 	.string "of them, and stay there!$"
 
 ParadipGym_Text_24:
-	.string "{SPEAKER SP_NAME_MALATI}Ooh, somebody’s breathing. Is it you or\n"
+	.string "{SPEAKER SP_NAME_RUPA}Ooh, somebody’s breathing. Is it you or\n"
 	.string "me? If you’re not me, battle!$"
 
 ParadipGym_Text_25:

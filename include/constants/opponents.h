@@ -902,13 +902,13 @@
 #define TRAINER_CH_BASUDEV                   TRAINER_WILTON_3
 #define TRAINER_CH_KUNA                      TRAINER_WILTON_4
 #define TRAINER_CH_MITALI                    TRAINER_WILTON_5
-#define TRAINER_CH_BABU                      TRAINER_BROOKE_2
-#define TRAINER_CH_SARITA                    TRAINER_BROOKE_3
 #define TRAINER_CH_LATA                      TRAINER_BROOKE_4
-#define TRAINER_CH_MALATI                    TRAINER_BROOKE_5
-#define TRAINER_CH_GAGAN                     TRAINER_VALERIE_2
 #define TRAINER_CH_DIPTI                     TRAINER_VALERIE_3
 #define TRAINER_CH_MINI4                     TRAINER_VALERIE_4
+#define TRAINER_CH_TAPU                      TRAINER_BROOKE_2
+#define TRAINER_CH_URMILA                    TRAINER_BROOKE_3
+#define TRAINER_CH_RUPA                      TRAINER_BROOKE_5
+#define TRAINER_CH_JAGAT                     TRAINER_VALERIE_2
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

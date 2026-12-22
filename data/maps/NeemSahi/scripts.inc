@@ -630,7 +630,7 @@ NeemSahi_EventScript_Sign1::
 	msgbox NeemSahi_Text_94, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign4::
+NeemSahi_EventScript_Sign3::
 	msgbox NeemSahi_Text_95, MSGBOX_SIGN
 	end
 
@@ -678,11 +678,11 @@ NeemSahi_EventScript_Sulo_c0::
 	release
 	end
 
-NeemSahi_EventScript_Sign8::
+NeemSahi_EventScript_Sign7::
 	msgbox NeemSahi_Text_106, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign10::
+NeemSahi_EventScript_Sign9::
 	msgbox NeemSahi_Text_107, MSGBOX_SIGN
 	end
 
@@ -710,71 +710,71 @@ NeemSahi_EventScript_Bird2::
 	release
 	end
 
-NeemSahi_EventScript_Sign12::
+NeemSahi_EventScript_Sign11::
 	msgbox NeemSahi_Text_110, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign13::
+NeemSahi_EventScript_Sign12::
 	msgbox NeemSahi_Text_111, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign14::
+NeemSahi_EventScript_Sign13::
 	msgbox NeemSahi_Text_112, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign15::
+NeemSahi_EventScript_Sign14::
 	msgbox NeemSahi_Text_113, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign16::
+NeemSahi_EventScript_Sign15::
 	msgbox NeemSahi_Text_114, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign17::
+NeemSahi_EventScript_Sign16::
 	msgbox NeemSahi_Text_115, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign18::
+NeemSahi_EventScript_Sign17::
 	msgbox NeemSahi_Text_116, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign19::
+NeemSahi_EventScript_Sign18::
 	msgbox NeemSahi_Text_117, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign20::
+NeemSahi_EventScript_Sign19::
 	msgbox NeemSahi_Text_118, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign21::
+NeemSahi_EventScript_Sign20::
 	msgbox NeemSahi_Text_119, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign22::
+NeemSahi_EventScript_Sign21::
 	msgbox NeemSahi_Text_120, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign23::
+NeemSahi_EventScript_Sign22::
 	msgbox NeemSahi_Text_121, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign24::
+NeemSahi_EventScript_Sign23::
 	msgbox NeemSahi_Text_122, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign25::
+NeemSahi_EventScript_Sign24::
 	msgbox NeemSahi_Text_123, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign26::
+NeemSahi_EventScript_Sign25::
 	msgbox NeemSahi_Text_124, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign27::
+NeemSahi_EventScript_Sign26::
 	msgbox NeemSahi_Text_125, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign28::
+NeemSahi_EventScript_Sign27::
 	msgbox NeemSahi_Text_126, MSGBOX_SIGN
 	end
 

@@ -104,7 +104,7 @@ ChandakaRoad_EventScript_Kartik::
 ChandakaRoad_EventScript_Tea::
 	lock
 	faceplayer
-	setspeaker Name_Dhruba
+	setspeaker Name_Mahesh
 	msgbox ChandakaRoad_Text_26, MSGBOX_DEFAULT
 	release
 	end

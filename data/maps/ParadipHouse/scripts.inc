@@ -96,7 +96,7 @@ ParadipHouse_Text_1:
 
 ParadipHouse_Text_2:
 	.string "You’re looking at my lamp. Everyone\n"
-	.string "does. My son Bapi was out in the big\l"
+	.string "does. My son Biju was out in the big\l"
 	.string "storm, the one before yours. Eleven\l"
 	.string "years. His boat was called Sagarika. She\l"
 	.string "never came in.$"

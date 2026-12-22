@@ -16,7 +16,7 @@
   "connections": null,
   "object_events": [
     {
-      "local_id": "LOCALID_PARADIP_LOFT_KAMALA",
+      "local_id": "LOCALID_PARADIP_LOFT_SANDHYA",
       "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
       "x": 5,
       "y": 4,
@@ -26,7 +26,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "ParadipLoft_EventScript_Kamala",
+      "script": "ParadipLoft_EventScript_Sandhya",
       "flag": "0"
     },
     {
@@ -44,7 +44,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_PARADIP_LOFT_LALI",
+      "local_id": "LOCALID_PARADIP_LOFT_MILI",
       "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
       "x": 10,
       "y": 7,
@@ -54,7 +54,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "ParadipLoft_EventScript_Lali",
+      "script": "ParadipLoft_EventScript_Mili",
       "flag": "0"
     },
     {

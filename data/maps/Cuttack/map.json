@@ -130,7 +130,7 @@
     {
       "local_id": "LOCALID_CUTTACK_JEWEL",
       "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
-      "x": 18,
+      "x": 19,
       "y": 23,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
@@ -144,7 +144,7 @@
     {
       "local_id": "LOCALID_CUTTACK_JEWEL_MA",
       "graphics_id": "OBJ_EVENT_GFX_MAUSI",
-      "x": 19,
+      "x": 20,
       "y": 23,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
@@ -852,14 +852,6 @@
     },
     {
       "type": "sign",
-      "x": 35,
-      "y": 23,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Boat"
-    },
-    {
-      "type": "sign",
       "x": 36,
       "y": 23,
       "elevation": 0,
@@ -876,19 +868,11 @@
     },
     {
       "type": "sign",
-      "x": 38,
-      "y": 23,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Boat"
-    },
-    {
-      "type": "sign",
       "x": 14,
       "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign6"
+      "script": "Cuttack_EventScript_Sign4"
     },
     {
       "type": "sign",
@@ -896,7 +880,7 @@
       "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign7"
+      "script": "Cuttack_EventScript_Sign5"
     },
     {
       "type": "sign",
@@ -904,7 +888,7 @@
       "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign8"
+      "script": "Cuttack_EventScript_Sign6"
     },
     {
       "type": "sign",
@@ -912,7 +896,7 @@
       "y": 28,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign9"
+      "script": "Cuttack_EventScript_Sign7"
     },
     {
       "type": "sign",
@@ -920,7 +904,7 @@
       "y": 48,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign10"
+      "script": "Cuttack_EventScript_Sign8"
     },
     {
       "type": "sign",
@@ -928,7 +912,7 @@
       "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign11"
+      "script": "Cuttack_EventScript_Sign9"
     },
     {
       "type": "sign",
@@ -936,7 +920,7 @@
       "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign12"
+      "script": "Cuttack_EventScript_Sign10"
     },
     {
       "type": "sign",
@@ -944,7 +928,7 @@
       "y": 35,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign13"
+      "script": "Cuttack_EventScript_Sign11"
     },
     {
       "type": "sign",
@@ -952,7 +936,7 @@
       "y": 35,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign14"
+      "script": "Cuttack_EventScript_Sign12"
     },
     {
       "type": "sign",
@@ -960,7 +944,7 @@
       "y": 35,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign15"
+      "script": "Cuttack_EventScript_Sign13"
     },
     {
       "type": "sign",
@@ -968,7 +952,7 @@
       "y": 35,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign16"
+      "script": "Cuttack_EventScript_Sign14"
     },
     {
       "type": "sign",
@@ -976,7 +960,7 @@
       "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign17"
+      "script": "Cuttack_EventScript_Sign15"
     },
     {
       "type": "sign",
@@ -984,7 +968,7 @@
       "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign18"
+      "script": "Cuttack_EventScript_Sign16"
     },
     {
       "type": "sign",
@@ -992,7 +976,7 @@
       "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign19"
+      "script": "Cuttack_EventScript_Sign17"
     },
     {
       "type": "sign",
@@ -1000,7 +984,7 @@
       "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign20"
+      "script": "Cuttack_EventScript_Sign18"
     },
     {
       "type": "sign",
@@ -1008,7 +992,7 @@
       "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign21"
+      "script": "Cuttack_EventScript_Sign19"
     },
     {
       "type": "sign",
@@ -1016,7 +1000,7 @@
       "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign22"
+      "script": "Cuttack_EventScript_Sign20"
     },
     {
       "type": "sign",
@@ -1024,7 +1008,7 @@
       "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Cuttack_EventScript_Sign23"
+      "script": "Cuttack_EventScript_Sign21"
     }
   ]
 }

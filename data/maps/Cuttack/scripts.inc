@@ -223,15 +223,15 @@ Cuttack_EventScript_Sable::
 	release
 	end
 
-Cuttack_EventScript_Sign6::
+Cuttack_EventScript_Sign4::
 	msgbox Cuttack_Text_28, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign7::
+Cuttack_EventScript_Sign5::
 	msgbox Cuttack_Text_29, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign8::
+Cuttack_EventScript_Sign6::
 	msgbox Cuttack_Text_30, MSGBOX_SIGN
 	end
 
@@ -602,63 +602,63 @@ Cuttack_EventScript_Mason2::
 	release
 	end
 
-Cuttack_EventScript_Sign9::
+Cuttack_EventScript_Sign7::
 	msgbox Cuttack_Text_88, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign10::
+Cuttack_EventScript_Sign8::
 	msgbox Cuttack_Text_89, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign11::
+Cuttack_EventScript_Sign9::
 	msgbox Cuttack_Text_90, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign12::
+Cuttack_EventScript_Sign10::
 	msgbox Cuttack_Text_91, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign13::
+Cuttack_EventScript_Sign11::
 	msgbox Cuttack_Text_92, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign14::
+Cuttack_EventScript_Sign12::
 	msgbox Cuttack_Text_93, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign15::
+Cuttack_EventScript_Sign13::
 	msgbox Cuttack_Text_94, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign16::
+Cuttack_EventScript_Sign14::
 	msgbox Cuttack_Text_95, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign17::
+Cuttack_EventScript_Sign15::
 	msgbox Cuttack_Text_96, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign18::
+Cuttack_EventScript_Sign16::
 	msgbox Cuttack_Text_97, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign19::
+Cuttack_EventScript_Sign17::
 	msgbox Cuttack_Text_98, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign20::
+Cuttack_EventScript_Sign18::
 	msgbox Cuttack_Text_99, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign21::
+Cuttack_EventScript_Sign19::
 	msgbox Cuttack_Text_100, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign22::
+Cuttack_EventScript_Sign20::
 	msgbox Cuttack_Text_101, MSGBOX_SIGN
 	end
 
-Cuttack_EventScript_Sign23::
+Cuttack_EventScript_Sign21::
 	msgbox Cuttack_Text_102, MSGBOX_SIGN
 	end
 

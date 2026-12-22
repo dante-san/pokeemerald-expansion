@@ -23,16 +23,16 @@ DeltaRoad_EventScript_Mitali::
 	release
 	end
 
-DeltaRoad_EventScript_Babu::
-	trainerbattle_single TRAINER_CH_BABU, DeltaRoad_Text_10, DeltaRoad_Text_11
-	setspeaker Name_Babu
+DeltaRoad_EventScript_Tapu::
+	trainerbattle_single TRAINER_CH_TAPU, DeltaRoad_Text_10, DeltaRoad_Text_11
+	setspeaker Name_Tapu
 	msgbox DeltaRoad_Text_12, MSGBOX_DEFAULT
 	release
 	end
 
-DeltaRoad_EventScript_Sarita::
-	trainerbattle_single TRAINER_CH_SARITA, DeltaRoad_Text_13, DeltaRoad_Text_14
-	setspeaker Name_Sarita
+DeltaRoad_EventScript_Urmila::
+	trainerbattle_single TRAINER_CH_URMILA, DeltaRoad_Text_13, DeltaRoad_Text_14
+	setspeaker Name_Urmila
 	msgbox DeltaRoad_Text_15, MSGBOX_DEFAULT
 	release
 	end
@@ -227,7 +227,7 @@ DeltaRoad_Text_9:
 	.string "something to HIM.$"
 
 DeltaRoad_Text_10:
-	.string "{SPEAKER SP_NAME_BABU}I got caught in the rain, so I ran, and I\n"
+	.string "{SPEAKER SP_NAME_TAPU}I got caught in the rain, so I ran, and I\n"
 	.string "ran right out of it. Look! It’s raining\l"
 	.string "THERE and not HERE! Quick, let’s battle\l"
 	.string "on the line!$"
@@ -242,7 +242,7 @@ DeltaRoad_Text_12:
 	.string "week.$"
 
 DeltaRoad_Text_13:
-	.string "{SPEAKER SP_NAME_SARITA}Stay on the boards, please! Every one\n"
+	.string "{SPEAKER SP_NAME_URMILA}Stay on the boards, please! Every one\n"
 	.string "of those little spikes is a root,\l"
 	.string "breathing. You wouldn’t step on\l"
 	.string "somebody’s nose. …Would you?$"

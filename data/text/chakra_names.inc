@@ -12,7 +12,7 @@ Name_Sahoo::
 Name_Kuku::
 	.string "Kuku$"
 Name_Dhruba::
-	.string "Dhruba$"
+	.string "Dhruba Sir$"
 Name_Kuntala::
 	.string "Kuntala$"
 Name_Tuku::
@@ -24,7 +24,7 @@ Name_Radish::
 Name_Roof::
 	.string "Man on the roof$"
 Name_Wife::
-	.string "Mary$"
+	.string "Nirupama$"
 Name_Loom::
 	.string "Malati$"
 Name_Smith::
@@ -67,6 +67,8 @@ Name_Lili::
 	.string "Lili$"
 Name_Priti::
 	.string "Priti$"
+Name_Mahesh::
+	.string "Mahesh$"
 Name_Bulu::
 	.string "Bulu$"
 Name_Nirmala::
@@ -104,7 +106,7 @@ Name_Kamala::
 Name_Natabar::
 	.string "Natabar$"
 Name_Babu::
-	.string "Babu$"
+	.string "Rabi uncle$"
 Name_Gopi::
 	.string "Gopi$"
 Name_Laxmi::
@@ -130,7 +132,7 @@ Name_Gran1::
 Name_Gran2::
 	.string "Asha$"
 Name_Rosy::
-	.string "Mohan$"
+	.string "Rosy$"
 Name_Nanda::
 	.string "Nanda Sir$"
 Name_Suni::
@@ -219,12 +221,18 @@ Name_Kuna::
 	.string "Kuna$"
 Name_Mitali::
 	.string "Mitali$"
+Name_Tapu::
+	.string "Tapu$"
+Name_Urmila::
+	.string "Urmila$"
 Name_Lata::
 	.string "Lata$"
 Name_Tiki::
 	.string "Tiki$"
 Name_Bansi::
 	.string "Bansi$"
+Name_Mohan::
+	.string "Mohan$"
 Name_Basanti::
 	.string "Basanti$"
 Name_Bidder::
@@ -232,9 +240,11 @@ Name_Bidder::
 Name_Bidder2::
 	.string "Uncle Rao$"
 Name_Netman2::
-	.string "Gobinda$"
+	.string "Shyam$"
 Name_Pinki::
 	.string "Pinki$"
+Name_Chintu::
+	.string "Chintu$"
 Name_Beam::
 	.string "Laltu$"
 Name_Aunty::
@@ -242,18 +252,26 @@ Name_Aunty::
 Name_Ferryman::
 	.string "Nakula$"
 Name_Painter::
-	.string "Hari$"
+	.string "Naran$"
 Name_Jhuna::
 	.string "Jhuna$"
+Name_Sanjay::
+	.string "Sanjay$"
 Name_NurseLili::
 	.string "Nurse Lili$"
-Name_Malati::
-	.string "Malati$"
+Name_Nitu::
+	.string "Nitu$"
+Name_Rupa::
+	.string "Rupa$"
+Name_Jagat::
+	.string "Jagat$"
 Name_Dipti::
 	.string "Dipti$"
+Name_Sandhya::
+	.string "Sandhya$"
 Name_Radha2::
 	.string "Radha$"
-Name_Lali::
-	.string "Lali$"
+Name_Mili::
+	.string "Mili$"
 Name_Sailor::
 	.string "Joseph$"

@@ -1723,6 +1723,14 @@ void UpdateTimeOfDay(bool32 updateBlend)
     hours = sHoursOverride ? sHoursOverride : gLocalTime.hours;
     minutes = sHoursOverride ? 0 : gLocalTime.minutes;
 
+    // The names are said on Paradip's beach at dusk, whatever the clock says.
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_PARADIP) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_PARADIP)
+     && VarGet(VAR_ACT1_STATE) >= ACT1_SEAL4 && VarGet(VAR_ACT1_STATE) <= ACT1_CALLED)
+    {
+        hours = NIGHT_HOUR_BEGIN;
+        minutes = VarGet(VAR_ACT1_STATE) == ACT1_SEAL4 ? 0 : 25;
+    }
+
     if (IsBetweenHours(hours, MORNING_HOUR_BEGIN, MORNING_HOUR_MIDDLE)) // night->morning
     {
         if (updateBlend)

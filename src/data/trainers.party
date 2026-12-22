@@ -16468,15 +16468,15 @@ AI: Basic Trainer
 
 Flaaffy
 Level: 22
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 
 Azumarill
-Level: 22
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Level: 21
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 
 Tiger (Herdier)
 Level: 24
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 
 === TRAINER_CH_SABITA ===
 Name: Sabita
@@ -16868,7 +16868,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Sand Attack
 
 Onix @ Oran Berry
-Level: 19
+Level: 18
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Rock Tomb
 - Bind
@@ -16926,8 +16926,8 @@ Chatot
 Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_BABU ===
-Name: Babu
+=== TRAINER_CH_TAPU ===
+Name: Tapu
 Class: Student
 Pic: Chakra Student
 Gender: Male
@@ -16943,8 +16943,8 @@ Electrike
 Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_SARITA ===
-Name: Sarita
+=== TRAINER_CH_URMILA ===
+Name: Urmila
 Class: Forest Ranger
 Pic: Chakra Ranger
 Gender: Female
@@ -16981,8 +16981,8 @@ Crabrawler
 Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_MALATI ===
-Name: Malati
+=== TRAINER_CH_RUPA ===
+Name: Rupa
 Class: Student
 Pic: Chakra Student
 Gender: Female
@@ -16998,8 +16998,8 @@ Charcadet
 Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CH_GAGAN ===
-Name: Gagan
+=== TRAINER_CH_JAGAT ===
+Name: Jagat
 Class: Boatman
 Pic: Chakra Boatman
 Gender: Male
@@ -17027,23 +17027,23 @@ AI: Basic Trainer
 
 Litwick
 Level: 22
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Confuse Ray
 - Hex
 - Smog
 - Ember
 
 Growlithe
-Level: 23
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Level: 22
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Flame Wheel
 - Bite
 - Howl
 
 Torkoal @ Sitrus Berry
-Level: 25
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Flame Wheel
-- Rapid Spin
+Level: 24
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+- Ember
+- Smog
 - Smokescreen
 - Protect

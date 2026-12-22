@@ -2,16 +2,16 @@
 ParadipLoft_MapScripts::
 	.byte 0
 
-ParadipLoft_EventScript_Kamala::
+ParadipLoft_EventScript_Sandhya::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, ParadipLoft_EventScript_Kamala_c0
-	setspeaker Name_Kamala
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, ParadipLoft_EventScript_Sandhya_c0
+	setspeaker Name_Sandhya
 	msgbox ParadipLoft_Text_1, MSGBOX_DEFAULT
 	release
 	end
-ParadipLoft_EventScript_Kamala_c0::
-	setspeaker Name_Kamala
+ParadipLoft_EventScript_Sandhya_c0::
+	setspeaker Name_Sandhya
 	msgbox ParadipLoft_Text_2, MSGBOX_DEFAULT
 	release
 	end
@@ -24,10 +24,10 @@ ParadipLoft_EventScript_Radha2::
 	release
 	end
 
-ParadipLoft_EventScript_Lali::
+ParadipLoft_EventScript_Mili::
 	lock
 	faceplayer
-	setspeaker Name_Lali
+	setspeaker Name_Mili
 	msgbox ParadipLoft_Text_4, MSGBOX_DEFAULT
 	release
 	end

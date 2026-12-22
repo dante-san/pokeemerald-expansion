@@ -30,7 +30,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_PARADIP_ROSY",
+      "local_id": "LOCALID_PARADIP_MOHAN",
       "graphics_id": "OBJ_EVENT_GFX_CH_ENGINEER",
       "x": 40,
       "y": 18,
@@ -40,7 +40,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_Rosy",
+      "script": "Paradip_EventScript_Mohan",
       "flag": "0"
     },
     {
@@ -198,7 +198,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_PARADIP_TUKU",
+      "local_id": "LOCALID_PARADIP_CHINTU",
       "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
       "x": 44,
       "y": 30,
@@ -208,7 +208,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_Tuku",
+      "script": "Paradip_EventScript_Chintu",
       "flag": "0"
     },
     {
@@ -340,7 +340,7 @@
     {
       "local_id": "LOCALID_PARADIP_PAINTER",
       "graphics_id": "OBJ_EVENT_GFX_AJA",
-      "x": 48,
+      "x": 56,
       "y": 53,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
@@ -354,7 +354,7 @@
     {
       "local_id": "LOCALID_PARADIP_BRUSH",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(SMEARGLE)",
-      "x": 50,
+      "x": 58,
       "y": 53,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
@@ -408,7 +408,7 @@
       "flag": "FLAG_TEMP_12"
     },
     {
-      "local_id": "LOCALID_PARADIP_DHRUBA",
+      "local_id": "LOCALID_PARADIP_SANJAY",
       "graphics_id": "OBJ_EVENT_GFX_CH_GRIEVING_M",
       "x": 14,
       "y": 50,
@@ -418,7 +418,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_Dhruba",
+      "script": "Paradip_EventScript_Sanjay",
       "flag": "FLAG_TEMP_12"
     },
     {

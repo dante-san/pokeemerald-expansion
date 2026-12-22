@@ -77,7 +77,17 @@ BalugaonHomeMend_EventScript_MaBetween::
 	return
 
 BalugaonHomeMend_EventScript_MaSeal::
+	goto_if_ge VAR_ACT1_STATE, ACT1_VISITED, BalugaonHomeMend_EventScript_MaFour
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, BalugaonHomeMend_EventScript_MaMore
 	say Name_Ma, BalugaonHomeMend_Text_MaSeal
+	return
+
+BalugaonHomeMend_EventScript_MaMore::
+	say Name_Ma, BalugaonHomeMend_Text_MaMore
+	return
+
+BalugaonHomeMend_EventScript_MaFour::
+	say Name_Ma, BalugaonHomeMend_Text_MaFour
 	return
 
 @ After a lost battle.
@@ -137,6 +147,18 @@ BalugaonHomeMend_Text_MaSeal:
 	.string "before the boats were in.\p"
 	.string "Bapa says he isn’t crying. He says it’s\n"
 	.string "the sawdust.$"
+
+BalugaonHomeMend_Text_MaMore:
+	.string "Another one! Put it on the table. No,\n"
+	.string "next to the rice, where I can see it.\p"
+	.string "Bapa’s made a box for them. It’s got\n"
+	.string "eight holes. He measured twice.$"
+
+BalugaonHomeMend_Text_MaFour:
+	.string "Four! That’s half of Bapa’s box.\p"
+	.string "I go past the new door every morning.\n"
+	.string "I don’t knock. I just say what’s for\l"
+	.string "lunch, in case.$"
 
 BalugaonHomeMend_Text_WhiteOut1:
 	.string "Lie still. Mini’s uncle carried you home\n"

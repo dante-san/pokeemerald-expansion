@@ -145,7 +145,7 @@ static const u8 sSteps_DeltaRoad_Pinch3[] = {21, 10, 10, 12, 12, 21, 6, 6, 23, 1
 static const u8 sSteps_DeltaRoad_Hop[] = {19, 20, 21, 3, 3, 19, 20, 22, 0, 21, 10, 10, 0};
 static const u8 sSteps_DeltaRoad_Tern[] = {31, 23, 29, 26, 26, 26, 26, 27, 27, 27, 27, 27, 27, 27, 27, 27, 25, 25, 25, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 30, 21, 5, 9, 0};
 static const u8 sSteps_DeltaRoad_Tern2[] = {31, 23, 29, 26, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 25, 25, 25, 27, 27, 27, 27, 27, 27, 27, 27, 30, 21, 5, 9, 0};
-static const u8 sSteps_Paradip_Rosy[] = {14, 21, 14, 14, 22, 0, 21, 8, 8, 14, 21, 10, 10, 16, 21, 4, 4, 0};
+static const u8 sSteps_Paradip_Mohan[] = {14, 21, 14, 14, 22, 0, 21, 8, 8, 14, 21, 10, 10, 16, 21, 4, 4, 0};
 static const u8 sSteps_Paradip_Lift[] = {4, 4, 4, 4, 4, 4, 21, 5, 5, 22, 4, 21, 6, 6, 3, 3, 3, 3, 3, 3, 21, 8, 8, 0};
 static const u8 sSteps_Paradip_Tally[] = {14, 21, 10, 10, 22, 5, 21, 8, 8, 16, 21, 8, 8, 14, 21, 6, 6, 0};
 static const u8 sSteps_Paradip_Post[] = {31, 23, 29, 26, 26, 26, 26, 26, 26, 26, 26, 26, 27, 27, 27, 27, 27, 27, 25, 25, 25, 25, 25, 25, 25, 25, 25, 28, 28, 28, 28, 28, 28, 30, 21, 6, 10, 0};
@@ -156,7 +156,7 @@ static const u8 sSteps_Paradip_Paw[] = {15, 21, 10, 10, 16, 21, 2, 2, 22, 6, 21,
 static const u8 sSteps_Paradip_Netman2[] = {14, 21, 14, 14, 22, 1, 21, 10, 10, 0};
 static const u8 sSteps_Paradip_Snip[] = {14, 21, 5, 5, 19, 21, 4, 4, 22, 0, 21, 8, 8, 15, 21, 4, 4, 0};
 static const u8 sSteps_Paradip_Pinki[] = {21, 6, 6, 19, 22, 0, 21, 10, 10, 13, 21, 6, 6, 0};
-static const u8 sSteps_Paradip_Tuku[] = {5, 5, 5, 5, 5, 5, 5, 21, 2, 2, 6, 6, 6, 6, 6, 6, 6, 21, 3, 3, 0};
+static const u8 sSteps_Paradip_Chintu[] = {5, 5, 5, 5, 5, 5, 5, 21, 2, 2, 6, 6, 6, 6, 6, 6, 6, 21, 3, 3, 0};
 static const u8 sSteps_Paradip_Beam[] = {15, 21, 10, 10, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_Paradip_Light[] = {13, 21, 4, 4, 15, 21, 4, 4, 14, 21, 4, 4, 16, 21, 4, 4, 0};
 static const u8 sSteps_Paradip_Ship1[] = {21, 6, 6, 16, 21, 10, 10, 17, 21, 2, 2, 16, 21, 12, 12, 0};
@@ -168,14 +168,14 @@ static const u8 sSteps_Paradip_Sailor[] = {13, 21, 16, 16, 22, 1, 21, 12, 12, 15
 static const u8 sSteps_Paradip_Brush[] = {14, 21, 8, 8, 18, 21, 4, 4, 22, 9, 21, 10, 10, 15, 21, 6, 6, 0};
 static const u8 sSteps_Paradip_Painter[] = {16, 21, 12, 12, 14, 21, 10, 10, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_Paradip_Ambika2[] = {13, 21, 16, 16, 22, 1, 21, 12, 12, 0};
-static const u8 sSteps_Paradip_Dhruba[] = {13, 21, 14, 14, 16, 21, 10, 10, 0};
+static const u8 sSteps_Paradip_Sanjay[] = {13, 21, 14, 14, 16, 21, 10, 10, 0};
 static const u8 sSteps_Paradip_Jitu2[] = {15, 21, 10, 10, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_Paradip_Left[] = {13, 21, 16, 16, 22, 5, 21, 12, 12, 0};
 static const u8 sSteps_ParadipHouse_Jhuna[] = {13, 21, 16, 16, 16, 21, 8, 8, 22, 1, 21, 10, 10, 0};
 static const u8 sSteps_ParadipHouse_Wick[] = {14, 21, 14, 14, 22, 0, 21, 10, 10, 13, 21, 14, 14, 0};
-static const u8 sSteps_ParadipLoft_Kamala[] = {13, 21, 10, 10, 22, 0, 21, 6, 6, 16, 21, 5, 5, 13, 21, 8, 8, 0};
+static const u8 sSteps_ParadipLoft_Sandhya[] = {13, 21, 10, 10, 22, 0, 21, 6, 6, 16, 21, 5, 5, 13, 21, 8, 8, 0};
 static const u8 sSteps_ParadipLoft_Radha2[] = {15, 21, 8, 8, 22, 7, 21, 6, 6, 13, 21, 10, 10, 0};
-static const u8 sSteps_ParadipLoft_Lali[] = {14, 21, 10, 10, 18, 21, 3, 3, 22, 9, 21, 8, 8, 0};
+static const u8 sSteps_ParadipLoft_Mili[] = {14, 21, 10, 10, 18, 21, 3, 3, 22, 9, 21, 8, 8, 0};
 static const u8 sSteps_ParadipLoft_Thread[] = {21, 6, 6, 20, 21, 1, 1, 16, 21, 6, 6, 22, 5, 21, 8, 8, 0};
 
 static const struct Life sLives[] =
@@ -334,7 +334,7 @@ static const struct Life sLives[] =
     {MAP_DELTA_ROAD, LOCALID_DELTA_ROAD_HOP, 0, 0, 3, sSteps_DeltaRoad_Hop},
     {MAP_DELTA_ROAD, LOCALID_DELTA_ROAD_TERN, 0, 0, 3, sSteps_DeltaRoad_Tern},
     {MAP_DELTA_ROAD, LOCALID_DELTA_ROAD_TERN2, 0, 0, 4, sSteps_DeltaRoad_Tern2},
-    {MAP_PARADIP, LOCALID_PARADIP_ROSY, 0, 0, 2, sSteps_Paradip_Rosy},
+    {MAP_PARADIP, LOCALID_PARADIP_MOHAN, 0, 0, 2, sSteps_Paradip_Mohan},
     {MAP_PARADIP, LOCALID_PARADIP_LIFT, 0, 0, 4, sSteps_Paradip_Lift},
     {MAP_PARADIP, LOCALID_PARADIP_TALLY, 0, 0, 2, sSteps_Paradip_Tally},
     {MAP_PARADIP, LOCALID_PARADIP_POST, 0, 0, 3, sSteps_Paradip_Post},
@@ -345,7 +345,7 @@ static const struct Life sLives[] =
     {MAP_PARADIP, LOCALID_PARADIP_NETMAN2, 0, 0, 2, sSteps_Paradip_Netman2},
     {MAP_PARADIP, LOCALID_PARADIP_SNIP, 0, 0, 3, sSteps_Paradip_Snip},
     {MAP_PARADIP, LOCALID_PARADIP_PINKI, 0, 0, 3, sSteps_Paradip_Pinki},
-    {MAP_PARADIP, LOCALID_PARADIP_TUKU, 0, 1, 1, sSteps_Paradip_Tuku},
+    {MAP_PARADIP, LOCALID_PARADIP_CHINTU, 0, 1, 1, sSteps_Paradip_Chintu},
     {MAP_PARADIP, LOCALID_PARADIP_BEAM, 0, 0, 3, sSteps_Paradip_Beam},
     {MAP_PARADIP, LOCALID_PARADIP_LIGHT, 0, 0, 1, sSteps_Paradip_Light},
     {MAP_PARADIP, LOCALID_PARADIP_SHIP1, 0, 0, 4, sSteps_Paradip_Ship1},
@@ -357,13 +357,13 @@ static const struct Life sLives[] =
     {MAP_PARADIP, LOCALID_PARADIP_BRUSH, 0, 0, 3, sSteps_Paradip_Brush},
     {MAP_PARADIP, LOCALID_PARADIP_PAINTER, 0, 0, 4, sSteps_Paradip_Painter},
     {MAP_PARADIP, LOCALID_PARADIP_AMBIKA2, 0, 0, 1, sSteps_Paradip_Ambika2},
-    {MAP_PARADIP, LOCALID_PARADIP_DHRUBA, 0, 0, 4, sSteps_Paradip_Dhruba},
+    {MAP_PARADIP, LOCALID_PARADIP_SANJAY, 0, 0, 4, sSteps_Paradip_Sanjay},
     {MAP_PARADIP, LOCALID_PARADIP_JITU2, 0, 0, 3, sSteps_Paradip_Jitu2},
     {MAP_PARADIP, LOCALID_PARADIP_LEFT, 0, 0, 1, sSteps_Paradip_Left},
     {MAP_PARADIP_HOUSE, LOCALID_PARADIP_HOUSE_JHUNA, 0, 0, 1, sSteps_ParadipHouse_Jhuna},
     {MAP_PARADIP_HOUSE, LOCALID_PARADIP_HOUSE_WICK, 0, 0, 1, sSteps_ParadipHouse_Wick},
-    {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_KAMALA, 0, 0, 1, sSteps_ParadipLoft_Kamala},
+    {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_SANDHYA, 0, 0, 1, sSteps_ParadipLoft_Sandhya},
     {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_RADHA2, 0, 0, 1, sSteps_ParadipLoft_Radha2},
-    {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_LALI, 0, 0, 2, sSteps_ParadipLoft_Lali},
+    {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_MILI, 0, 0, 2, sSteps_ParadipLoft_Mili},
     {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_THREAD, 0, 0, 4, sSteps_ParadipLoft_Thread},
 };
