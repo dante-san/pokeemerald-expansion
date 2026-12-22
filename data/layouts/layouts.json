@@ -9400,6 +9400,94 @@
       "border_filepath": "data/layouts/ChakraTitle/border.bin",
       "blockdata_filepath": "data/layouts/ChakraTitle/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_HOME_MEND",
+      "name": "BalugaonHomeMend_Layout",
+      "width": 13,
+      "height": 11,
+      "primary_tileset": "gTileset_BalugaonInDay",
+      "secondary_tileset": "gTileset_BalugaonInBDay",
+      "border_filepath": "data/layouts/BalugaonHomeMend/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonHomeMend/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_MEND",
+      "name": "BalugaonMend_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_BalugaonMend",
+      "secondary_tileset": "gTileset_BalugaonBMend",
+      "border_filepath": "data/layouts/BalugaonMend/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonMend/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_HALL",
+      "name": "BalugaonHall_Layout",
+      "width": 19,
+      "height": 14,
+      "primary_tileset": "gTileset_BalugaonInDay",
+      "secondary_tileset": "gTileset_BalugaonInBDay",
+      "border_filepath": "data/layouts/BalugaonShelter/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonShelter/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_ROAD",
+      "name": "KhordhaRoad_Layout",
+      "width": 48,
+      "height": 72,
+      "primary_tileset": "gTileset_KhordhaRoad",
+      "secondary_tileset": "gTileset_KhordhaRoadB",
+      "border_filepath": "data/layouts/KhordhaRoad/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA",
+      "name": "Khordha_Layout",
+      "width": 48,
+      "height": 49,
+      "primary_tileset": "gTileset_Khordha",
+      "secondary_tileset": "gTileset_KhordhaB",
+      "border_filepath": "data/layouts/Khordha/border.bin",
+      "blockdata_filepath": "data/layouts/Khordha/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_CENTRE",
+      "name": "KhordhaCentre_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_KhordhaIn",
+      "secondary_tileset": "gTileset_KhordhaInB",
+      "border_filepath": "data/layouts/KhordhaCentre/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_OFFICE",
+      "name": "KhordhaOffice_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_KhordhaIn",
+      "secondary_tileset": "gTileset_KhordhaInB",
+      "border_filepath": "data/layouts/KhordhaOffice/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaOffice/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_AKHADA",
+      "name": "KhordhaAkhada_Layout",
+      "width": 15,
+      "height": 18,
+      "primary_tileset": "gTileset_KhordhaIn",
+      "secondary_tileset": "gTileset_KhordhaInB",
+      "border_filepath": "data/layouts/KhordhaAkhada/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaAkhada/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

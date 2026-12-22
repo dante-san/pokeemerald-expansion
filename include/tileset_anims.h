@@ -41,4 +41,10 @@ void InitTilesetAnim_CeladonGym(void);
 void InitTilesetAnim_SilphCo(void);
 void InitTilesetAnim_MtEmber(void);
 
+void InitTilesetAnim_BalugaonStorm(void);
+void InitTilesetAnim_BalugaonDawn(void);
+void InitTilesetAnim_BalugaonMend(void);
+void InitTilesetAnim_KhordhaRoad(void);
+void InitTilesetAnim_Khordha(void);
+
 #endif // GUARD_TILESET_ANIMS_H

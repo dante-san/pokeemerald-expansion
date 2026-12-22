@@ -1134,3 +1134,13 @@ EMOJI_BIGANGER = F9 FE
 '\l' = FA @ scroll up window text
 '\p' = FB @ new paragraph
 '\n' = FE @ new line
+
+@ speaker names for {SPEAKER ...}, in the order of constants/speaker_names.h
+SP_NAME_MINI = 03
+SP_NAME_RAGHU = 04
+SP_NAME_DEEPAK = 05
+SP_NAME_FARIDA = 06
+SP_NAME_SUMATI = 07
+SP_NAME_CHANDAN = 08
+SP_NAME_BIRA = 09
+SP_NAME_ISHA = 0A

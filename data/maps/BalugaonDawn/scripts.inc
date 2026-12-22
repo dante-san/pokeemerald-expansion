@@ -4,6 +4,7 @@ BalugaonDawn_MapScripts::
 
 BalugaonDawn_OnFrame:
 	map_script_2 VAR_BALUGAON_STATE, 6, BalugaonDawn_EventScript_Morning
+	map_script_2 VAR_BALUGAON_STATE, 8, Act1_EventScript_ThreeWeeksLater
 	.2byte 0
 
 BalugaonDawn_EventScript_Morning::

@@ -349,6 +349,26 @@
       "y": 12,
       "respawn_map": "MAP_SIX_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_SIX_ISLAND_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_BALUGAON",
+      "map": "MAP_BALUGAON_MEND",
+      "x": 11,
+      "y": 15,
+      "respawn_map": "MAP_BALUGAON_HOME_MEND",
+      "respawn_npc": "LOCALID_HOME_MEND_MA",
+      "respawn_x": 3,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_KHORDHA",
+      "map": "MAP_KHORDHA",
+      "x": 10,
+      "y": 20,
+      "respawn_map": "MAP_KHORDHA_CENTRE",
+      "respawn_npc": "LOCALID_KHORDHA_NURSE",
+      "respawn_x": 6,
+      "respawn_y": 5
     }
   ]
 }

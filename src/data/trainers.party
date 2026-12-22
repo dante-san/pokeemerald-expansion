@@ -16877,3 +16877,159 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_MINI ===
+Name: Mini
+Class: Villager
+Pic: Chakra Mini
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Tiger (Lillipup) (M)
+Level: 3
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Leer
+
+=== TRAINER_RAGHU ===
+Name: Raghu
+Class: Fisherman
+Pic: Chakra Lake Fisher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Krabby
+Level: 5
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_DEEPAK ===
+Name: Deepak
+Class: Milk Cyclist
+Pic: Chakra Milk Cyclist
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Mareep
+Level: 5
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Growl
+- Thunder Shock
+
+=== TRAINER_FARIDA ===
+Name: Farida
+Class: Birdwatcher
+Pic: Chakra Birdwatcher
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Rookidee
+Level: 4
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Peck
+- Leer
+
+Ducklett
+Level: 5
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Gun
+- Water Sport
+
+=== TRAINER_SUMATI ===
+Name: Sumati
+Class: Cashew Picker
+Pic: Chakra Picker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Combee
+Level: 5
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Struggle Bug
+- Sweet Scent
+
+Cherubi
+Level: 7
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Growth
+
+=== TRAINER_CHANDAN ===
+Name: Chandan
+Class: Student
+Pic: Chakra Akhada M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Mankey
+Level: 8
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Scratch
+- Leer
+- Low Kick
+
+=== TRAINER_AKHADA_BIRA ===
+Name: Bira
+Class: Student
+Pic: Chakra Akhada M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Machop
+Level: 8
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Low Kick
+- Leer
+- Focus Energy
+
+=== TRAINER_AKHADA_ISHA ===
+Name: Isha
+Class: Student
+Pic: Chakra Akhada F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Meditite
+Level: 8
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Pound
+- Detect
+
+=== TRAINER_KALPANA ===
+Name: Kalpana
+Class: Leader
+Pic: Chakra Kalpana
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Makuhita
+Level: 8
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Rock Smash
+- Focus Energy
+
+Falinks
+Level: 9
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Protect
+- Focus Energy

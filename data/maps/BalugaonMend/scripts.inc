@@ -1,0 +1,436 @@
+BalugaonMend_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BalugaonMend_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, BalugaonMend_OnFrame
+	.byte 0
+
+BalugaonMend_OnTransition:
+	call_if_ge VAR_ACT1_STATE, ACT1_HALL, BalugaonMend_EventScript_LeagueGone
+	call_if_eq VAR_ACT1_STATE, ACT1_CHOSEN, BalugaonMend_EventScript_MaWaits
+	end
+
+BalugaonMend_EventScript_LeagueGone::
+	setflag FLAG_HIDE_MEND_LEAGUE
+	return
+
+BalugaonMend_EventScript_MaWaits::
+	clearflag FLAG_HIDE_MEND_MA
+	return
+
+BalugaonMend_OnFrame:
+	map_script_2 VAR_ACT1_STATE, ACT1_CHOSEN, BalugaonMend_EventScript_Goodbye
+	.2byte 0
+
+@ The League has come to close the gym for good. The player asks for the chance to earn it.
+BalugaonMend_EventScript_Clerk::
+	lock
+	faceplayer
+	say Name_Clerk, BalugaonMend_Text_Clerk
+	release
+	end
+
+BalugaonMend_EventScript_Registrar::
+	lockall
+	applymovement LOCALID_MEND_REGISTRAR, Common_Movement_FacePlayer
+	waitmovement 0
+	say Name_Registrar, BalugaonMend_Text_Registrar1
+	say Name_Clerk, BalugaonMend_Text_Clerk1
+	closemessage
+	applymovement LOCALID_MEND_AJA, BalugaonMend_Movement_Shout
+	waitmovement 0
+	say Name_Aja, BalugaonMend_Text_Aja1
+	say Name_Registrar, BalugaonMend_Text_Registrar2
+	closemessage
+	delay 30
+	setspeaker NULL
+	msgbox BalugaonMend_Text_OpenBook, MSGBOX_DEFAULT
+	say Name_Registrar, BalugaonMend_Text_Registrar3
+	setspeaker NULL
+	msgbox BalugaonMend_Text_Ask, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BalugaonMend_EventScript_NotAsked
+	msgbox BalugaonMend_Text_LetMeEarnIt, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MEND_CLERK, Common_Movement_WalkInPlaceFasterLeft
+	delay 40
+	say Name_Registrar, BalugaonMend_Text_Registrar4
+	say Name_Registrar, BalugaonMend_Text_Registrar5
+	say Name_Aja, BalugaonMend_Text_Aja2
+	say Name_Registrar, BalugaonMend_Text_Registrar6
+	closemessage
+	playse SE_CLICK
+	delay 40
+	setspeaker NULL
+	msgbox BalugaonMend_Text_Pencil, MSGBOX_DEFAULT
+	say Name_Registrar, BalugaonMend_Text_Registrar7
+	say Name_Aja, BalugaonMend_Text_Aja3
+	closemessage
+	setvar VAR_ACT1_STATE, ACT1_HALL
+	playse SE_DOOR
+	warp MAP_BALUGAON_HALL, 9, 12
+	waitstate
+	releaseall
+	end
+
+BalugaonMend_EventScript_NotAsked::
+	say Name_Registrar, BalugaonMend_Text_TakeYourTime
+	releaseall
+	end
+
+BalugaonMend_Movement_Shout:
+	emote_exclamation_mark
+	delay_16
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	step_end
+
+@ Ma says goodbye outside the hall.
+BalugaonMend_EventScript_Goodbye::
+	lockall
+	applymovement LOCALID_PLAYER, BalugaonMend_Movement_DownSteps
+	waitmovement 0
+	say Name_Ma, BalugaonMend_Text_Ma1
+	say Name_Ma, BalugaonMend_Text_Ma2
+	setspeaker NULL
+	giveitem ITEM_POKE_BALL, 5
+	giveitem ITEM_POTION, 3
+	say Name_Ma, BalugaonMend_Text_Ma3
+	closemessage
+	setflag FLAG_SYS_B_DASH
+	playfanfare MUS_OBTAIN_ITEM
+	setspeaker NULL
+	message BalugaonMend_Text_Shoes
+	waitfanfare
+	waitmessage
+	waitbuttonpress
+	bufferpartymonnick STR_VAR_1, 0
+	say Name_Ma, BalugaonMend_Text_Ma4
+	closemessage
+	setvar VAR_ACT1_STATE, ACT1_ROAD
+	applymovement LOCALID_MEND_MA, BalugaonMend_Movement_MaLeaves
+	waitmovement 0
+	setflag FLAG_HIDE_MEND_MA
+	removeobject LOCALID_MEND_MA
+	releaseall
+	end
+
+BalugaonMend_EventScript_Ma::
+	bufferpartymonnick STR_VAR_1, 0
+	talk Name_Ma, BalugaonMend_Text_Ma4
+
+BalugaonMend_Movement_DownSteps:
+	walk_down
+	walk_down
+	step_end
+
+BalugaonMend_Movement_MaLeaves:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+@ Bikash keeps the player off the Khordha road until there is a Pokémon to go with.
+BalugaonMend_EventScript_NotYet::
+	lockall
+	applymovement LOCALID_MEND_DRIVER, Common_Movement_FacePlayer
+	waitmovement 0
+	say Name_Driver, BalugaonMend_Text_NotYet
+	closemessage
+	applymovement LOCALID_PLAYER, BalugaonMend_Movement_StepBack
+	waitmovement 0
+	releaseall
+	end
+
+BalugaonMend_Movement_StepBack:
+	walk_left
+	step_end
+
+BalugaonMend_EventScript_Driver::
+	lock
+	faceplayer
+	goto_if_lt VAR_ACT1_STATE, ACT1_ROAD, BalugaonMend_EventScript_DriverEarly
+	say Name_Driver, BalugaonMend_Text_Driver
+	release
+	end
+
+BalugaonMend_EventScript_DriverEarly::
+	say Name_Driver, BalugaonMend_Text_NotYet
+	release
+	end
+
+BalugaonMend_EventScript_Aja::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_REGISTERED, BalugaonMend_EventScript_AjaSeal
+	goto_if_ge VAR_ACT1_STATE, ACT1_CHOOSE, BalugaonMend_EventScript_AjaRoad
+	say Name_Aja, BalugaonMend_Text_AjaBefore
+	release
+	end
+
+BalugaonMend_EventScript_AjaRoad::
+	say Name_Aja, BalugaonMend_Text_AjaRoad
+	release
+	end
+
+BalugaonMend_EventScript_AjaSeal::
+	say Name_Aja, BalugaonMend_Text_AjaSeal
+	release
+	end
+
+BalugaonMend_EventScript_Bapa::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_ROAD, BalugaonMend_EventScript_BapaRoad
+	say Name_Bapa, BalugaonMend_Text_Bapa
+	release
+	end
+
+BalugaonMend_EventScript_BapaRoad::
+	say Name_Bapa, BalugaonMend_Text_BapaRoad
+	release
+	end
+
+BalugaonMend_EventScript_Mausi::
+	talk Name_Mausi, BalugaonMend_Text_Mausi
+
+BalugaonMend_EventScript_Weaver::
+	talk Name_Weaver, BalugaonMend_Text_Weaver
+
+BalugaonMend_EventScript_Farmer::
+	talk Name_Farmer, BalugaonMend_Text_Farmer
+
+BalugaonMend_EventScript_Fisher::
+	talk Name_Fisher, BalugaonMend_Text_Fisher
+
+BalugaonMend_EventScript_Bride::
+	talk Name_Bride, BalugaonMend_Text_Bride
+
+BalugaonMend_EventScript_Lotad::
+	mon SPECIES_LOTAD, BalugaonMend_Text_Lotad
+
+BalugaonMend_EventScript_Miltank::
+	mon SPECIES_MILTANK, BalugaonMend_Text_Miltank
+
+BalugaonMend_EventScript_Notice::
+	lockall
+	goto_if_ge VAR_ACT1_STATE, ACT1_HALL, BalugaonMend_EventScript_NoticeNew
+	msgbox BalugaonMend_Text_Notice, MSGBOX_DEFAULT
+	releaseall
+	end
+
+BalugaonMend_EventScript_NoticeNew::
+	msgbox BalugaonMend_Text_NoticeNew, MSGBOX_DEFAULT
+	releaseall
+	end
+
+BalugaonMend_EventScript_Plinth::
+	msgbox BalugaonMend_Text_Plinth, MSGBOX_SIGN
+	end
+
+BalugaonMend_EventScript_TubeWell::
+	msgbox BalugaonMend_Text_TubeWell, MSGBOX_SIGN
+	end
+
+BalugaonMend_Text_Clerk:
+	.string "It’s only a form. One box says LEADER.\n"
+	.string "If the box is empty, there’s another\l"
+	.string "form.$"
+
+BalugaonMend_Text_Registrar1:
+	.string "Good morning. Ananya Mohanty,\n"
+	.string "registrar of the League at Khordha.\p"
+	.string "I’m sorry to come like this. I’m here to\n"
+	.string "close the Balugaon gym. For good.$"
+
+BalugaonMend_Text_Clerk1:
+	.string "Leader, deceased. Successor, none. It’s\n"
+	.string "only the form, sir.$"
+
+BalugaonMend_Text_Aja1:
+	.string "Only the form! Two hundred and ten of\n"
+	.string "us were inside your form!$"
+
+BalugaonMend_Text_Registrar2:
+	.string "I know what this building did. I’ve read\n"
+	.string "every page of it. Twice.\p"
+	.string "But the League pays for a gym’s doors,\n"
+	.string "its lamps, its siren. With no leader, the\l"
+	.string "money stops.\p"
+	.string "That’s the rule. I don’t like it. I can’t\n"
+	.string "bend it.$"
+
+BalugaonMend_Text_OpenBook:
+	.string "Kuni Apa’s book is in your bag. It is\n"
+	.string "always in your bag.\p"
+	.string "You open it to the first page, and hold\n"
+	.string "it out.$"
+
+BalugaonMend_Text_Registrar3:
+	.string "LEADER. She crossed out her own name.\p"
+	.string "…And she left a space.\p"
+	.string "You’re the one who kept the count that\n"
+	.string "night. What is it you’re asking me?$"
+
+BalugaonMend_Text_Ask:
+	.string "Ask for the chance to earn it?$"
+
+BalugaonMend_Text_LetMeEarnIt:
+	.string "“Don’t give it to me.”\p"
+	.string "“Let me earn it.”$"
+
+BalugaonMend_Text_TakeYourTime:
+	.string "It’s all right. I’ve got tea to finish,\n"
+	.string "and my driver’s asleep. Take your time.$"
+
+BalugaonMend_Text_Registrar4:
+	.string "…Ranjan. Put the pen down.$"
+
+BalugaonMend_Text_Registrar5:
+	.string "Then hear what it costs. Eight seals,\n"
+	.string "from eight leaders, in eight towns. Not\l"
+	.string "one of them will give you anything.\p"
+	.string "After that you come home, and the\n"
+	.string "League tests you here. At this door. In\l"
+	.string "front of everyone.$"
+
+BalugaonMend_Text_Aja2:
+	.string "And if the child does it?$"
+
+BalugaonMend_Text_Registrar6:
+	.string "Then it stays a gym, and it stays a\n"
+	.string "shelter, and I burn this form myself.$"
+
+BalugaonMend_Text_Pencil:
+	.string "She writes your name in the space. She\n"
+	.string "writes it in pencil.$"
+
+BalugaonMend_Text_Registrar7:
+	.string "That’s all I can do, {PLAYER}. You ink it.\p"
+	.string "Now. A challenger needs a Pokémon. Have\n"
+	.string "you got one?$"
+
+BalugaonMend_Text_Aja3:
+	.string "Come inside, both of you. Kuni Apa had\n"
+	.string "five.$"
+
+BalugaonMend_Text_Ma1:
+	.string "Eight towns.$"
+
+BalugaonMend_Text_Ma2:
+	.string "Bapa said no. Then he went and mended\n"
+	.string "the strap on your bag. So.\p"
+	.string "Here. It’s packed.$"
+
+BalugaonMend_Text_Ma3:
+	.string "And take those sandals off. These have\n"
+	.string "proper soles.$"
+
+BalugaonMend_Text_Shoes:
+	.string "{PLAYER} put on the new shoes.\p"
+	.string "Hold down the B Button to run!$"
+
+BalugaonMend_Text_Ma4:
+	.string "You come home between towns. Not after\n"
+	.string "all of them. Between.\p"
+	.string "You and {STR_VAR_1}. Go, before I say no\n"
+	.string "too.$"
+
+BalugaonMend_Text_NotYet:
+	.string "Whoa, whoa! The road’s open, but the\n"
+	.string "grass isn’t empty.\p"
+	.string "You don’t walk to Khordha without a\n"
+	.string "Pokémon beside you. Not while I’m\l"
+	.string "standing here.$"
+
+BalugaonMend_Text_Driver:
+	.string "I’d drive you, but there’s still salt in\n"
+	.string "the engine. It coughs like my father.\p"
+	.string "My niece Mini is just up the road. She\n"
+	.string "battles everyone. Everyone. You’ve\l"
+	.string "been warned!$"
+
+BalugaonMend_Text_AjaBefore:
+	.string "They’ve been standing there an hour.\n"
+	.string "She keeps reading the marigolds.$"
+
+BalugaonMend_Text_AjaRoad:
+	.string "Start with Kalpana at the Khordha\n"
+	.string "akhada. She’ll shout. That’s how you\l"
+	.string "know she likes you.$"
+
+BalugaonMend_Text_AjaSeal:
+	.string "One! I read it to the hall. All four of\n"
+	.string "them listened. Lotad pretended not to.$"
+
+BalugaonMend_Text_Bapa:
+	.string "Thirty more tiles and it’s a house\n"
+	.string "again. Your mother’s promised a feast.\p"
+	.string "Careful of the wet lime.$"
+
+BalugaonMend_Text_BapaRoad:
+	.string "The strap was loose. I only fixed the\n"
+	.string "strap.\p"
+	.string "…Keep your feet dry.$"
+
+BalugaonMend_Text_Mausi:
+	.string "First chhena poda since the storm! The\n"
+	.string "oven’s crooked, so it’s burnt on one\l"
+	.string "side.\p"
+	.string "Everyone wants the burnt side.$"
+
+BalugaonMend_Text_Weaver:
+	.string "Three saris on the line. Last week it\n"
+	.string "was one.\p"
+	.string "I’ve put a thin red border on all of\n"
+	.string "them. For the night. You’d have to know\l"
+	.string "to see it.$"
+
+BalugaonMend_Text_Farmer:
+	.string "We opened the channel and washed the\n"
+	.string "salt out, plot by plot. Look, the pond\l"
+	.string "did most of it.\p"
+	.string "That one’s flowering already.$"
+
+BalugaonMend_Text_Fisher:
+	.string "Mangroves. They’re small now, but water\n"
+	.string "gets tired walking through mangroves.\p"
+	.string "In ten years this shore will have a wall\n"
+	.string "that grows.$"
+
+BalugaonMend_Text_Bride:
+	.string "I planted that one crooked. Gopal says\n"
+	.string "leave it, crooked ones hold best.\p"
+	.string "We’re having the wedding here.\n"
+	.string "Everyone’s invited. I counted.$"
+
+BalugaonMend_Text_Lotad:
+	.string "Kuni Apa’s old Lotad is still watching\n"
+	.string "the shelter door.$"
+
+BalugaonMend_Text_Miltank:
+	.string "Miltank is eating somebody’s bunting.$"
+
+BalugaonMend_Text_Notice:
+	.string "LEAGUE NOTICE. This gym has no leader.\n"
+	.string "It will be struck off the list today.\p"
+	.string "Somebody has hung marigolds over it.$"
+
+BalugaonMend_Text_NoticeNew:
+	.string "LEAGUE NOTICE. Balugaon gym: open to\n"
+	.string "one challenger.\p"
+	.string "Below it, in pencil: {PLAYER}.$"
+
+BalugaonMend_Text_Plinth:
+	.string "The floor of Prasanta’s house, swept\n"
+	.string "clean. There are fresh marigolds on the\l"
+	.string "step.\p"
+	.string "He left for Khordha on foot, nine days\n"
+	.string "ago. Gyarados went by the canal, beside\l"
+	.string "him.$"
+
+BalugaonMend_Text_TubeWell:
+	.string "The new tube well stands on a high\n"
+	.string "step. The water’s cold, and it’s sweet.$"

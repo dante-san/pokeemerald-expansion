@@ -533,6 +533,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_RubySapphireMay,       OBJ_EVENT_PAL_TAG_RS_MAY},
     {gObjectEventPal_Odia1,                 OBJ_EVENT_PAL_TAG_ODIA_1},
     {gObjectEventPal_Odia2,                 OBJ_EVENT_PAL_TAG_ODIA_2},
+    {gObjectEventPal_Odia3,                 OBJ_EVENT_PAL_TAG_ODIA_3},
 #if IS_FRLG
     {gObjectEventPal_PlayerFrlg,            OBJ_EVENT_PAL_TAG_PLAYER_RED},
     {gObjectEventPal_PlayerReflectionFrlg,  OBJ_EVENT_PAL_TAG_PLAYER_RED_REFLECTION},

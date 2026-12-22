@@ -1,0 +1,159 @@
+@ Act 1. VAR_ACT1_STATE is listed in include/constants/chakra.h
+BalugaonHomeMend_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BalugaonHomeMend_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, BalugaonHomeMend_OnFrame
+	.byte 0
+
+BalugaonHomeMend_OnTransition:
+	setrespawn HEAL_LOCATION_BALUGAON
+	end
+
+BalugaonHomeMend_OnFrame:
+	map_script_2 VAR_ACT1_STATE, ACT1_HOME, BalugaonHomeMend_EventScript_WakeUp
+	.2byte 0
+
+BalugaonHomeMend_EventScript_WakeUp::
+	lockall
+	delay 30
+	applymovement LOCALID_HOME_MEND_MA, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	say Name_Ma, BalugaonHomeMend_Text_Wake1
+	closemessage
+	applymovement LOCALID_HOME_MEND_MA, BalugaonHomeMend_Movement_MaToBed
+	applymovement LOCALID_PLAYER, BalugaonHomeMend_Movement_FaceMa
+	waitmovement 0
+	say Name_Ma, BalugaonHomeMend_Text_Wake2
+	say Name_Ma, BalugaonHomeMend_Text_Wake3
+	closemessage
+	applymovement LOCALID_HOME_MEND_MA, BalugaonHomeMend_Movement_MaBack
+	waitmovement 0
+	setvar VAR_ACT1_STATE, ACT1_VILLAGE
+	releaseall
+	end
+
+BalugaonHomeMend_Movement_MaToBed:
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+BalugaonHomeMend_Movement_FaceMa:
+	delay_16
+	delay_16
+	walk_in_place_faster_left
+	step_end
+
+BalugaonHomeMend_Movement_MaBack:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_in_place_faster_down
+	step_end
+
+@ Ma feeds the player and the party after the first Pokémon.
+BalugaonHomeMend_EventScript_Ma::
+	lock
+	faceplayer
+	goto_if_lt VAR_ACT1_STATE, ACT1_CHOSEN, BalugaonHomeMend_EventScript_MaEarly
+	say Name_Ma, BalugaonHomeMend_Text_Eat
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	call_if_lt VAR_ACT1_STATE, ACT1_REGISTERED, BalugaonHomeMend_EventScript_MaBetween
+	call_if_ge VAR_ACT1_STATE, ACT1_REGISTERED, BalugaonHomeMend_EventScript_MaSeal
+	release
+	end
+
+BalugaonHomeMend_EventScript_MaEarly::
+	say Name_Ma, BalugaonHomeMend_Text_MaEarly
+	release
+	end
+
+BalugaonHomeMend_EventScript_MaBetween::
+	say Name_Ma, BalugaonHomeMend_Text_Between
+	return
+
+BalugaonHomeMend_EventScript_MaSeal::
+	say Name_Ma, BalugaonHomeMend_Text_MaSeal
+	return
+
+@ After a lost battle.
+BalugaonHomeMend_EventScript_WhiteOut::
+	lockall
+	applymovement LOCALID_HOME_MEND_MA, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	say Name_Ma, BalugaonHomeMend_Text_WhiteOut1
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	say Name_Ma, BalugaonHomeMend_Text_WhiteOut2
+	closemessage
+	fadedefaultbgm
+	releaseall
+	end
+
+BalugaonHomeMend_EventScript_Radio::
+	lockall
+	say Name_Radio, BalugaonHomeMend_Text_Radio
+	releaseall
+	end
+
+BalugaonHomeMend_EventScript_Bedding::
+	msgbox BalugaonHomeMend_Text_Bedding, MSGBOX_SIGN
+	end
+
+BalugaonHomeMend_Text_Wake1:
+	.string "You were counting again.$"
+
+BalugaonHomeMend_Text_Wake2:
+	.string "In your sleep. You get to two hundred\n"
+	.string "and ten, and then you start from one.$"
+
+BalugaonHomeMend_Text_Wake3:
+	.string "Bapa is outside with the last of the\n"
+	.string "roof tiles. There’s pakhala and fried\l"
+	.string "fish. Eat first.\p"
+	.string "Then go up to the gym. A car came from\n"
+	.string "Khordha this morning. From the League.$"
+
+BalugaonHomeMend_Text_MaEarly:
+	.string "Two people from the League are at the\n"
+	.string "gym door. They haven’t knocked.\p"
+	.string "Go on. I’d go myself, but I would say\n"
+	.string "something.$"
+
+BalugaonHomeMend_Text_Eat:
+	.string "You’re back! Sit. Both of you. I made\n"
+	.string "too much, as always.$"
+
+BalugaonHomeMend_Text_Between:
+	.string "There. Now you look like someone I know.\n"
+	.string "The road will still be there tomorrow.$"
+
+BalugaonHomeMend_Text_MaSeal:
+	.string "One of eight! I told the whole ghat\n"
+	.string "before the boats were in.\p"
+	.string "Bapa says he isn’t crying. He says it’s\n"
+	.string "the sawdust.$"
+
+BalugaonHomeMend_Text_WhiteOut1:
+	.string "Lie still. Mini’s uncle carried you home\n"
+	.string "in his arms, shouting the whole way.$"
+
+BalugaonHomeMend_Text_WhiteOut2:
+	.string "Your partner’s fine. You’re fine. You\n"
+	.string "lost, that’s all. Kuni Apa lost plenty.$"
+
+BalugaonHomeMend_Text_Radio:
+	.string "…a light shower on the Khordha road\n"
+	.string "this afternoon, and sun after. Nothing\l"
+	.string "more than that.\p"
+	.string "We’ll say it twice, for everyone on the\n"
+	.string "shore. Nothing more than that.$"
+
+BalugaonHomeMend_Text_Bedding:
+	.string "New bedding, rolled up where the blue\n"
+	.string "trunk used to stand. Your school bag\l"
+	.string "has dried out, mostly.$"

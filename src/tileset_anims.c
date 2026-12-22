@@ -1433,35 +1433,47 @@ void InitTilesetAnim_CeladonGym(void)
 }
 
 // Chakra
-const u16 gTilesetAnims_Balugaon_Water_Frame0[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_0.png", ".4bpp");
-const u16 gTilesetAnims_Balugaon_Water_Frame1[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_1.png", ".4bpp");
-const u16 gTilesetAnims_Balugaon_Water_Frame2[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_2.png", ".4bpp");
-const u16 gTilesetAnims_Balugaon_Water_Frame3[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_3.png", ".4bpp");
-const u16 gTilesetAnims_Balugaon_Water_Frame4[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_4.png", ".4bpp");
-const u16 gTilesetAnims_Balugaon_Water_Frame5[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_5.png", ".4bpp");
-const u16 gTilesetAnims_Balugaon_Water_Frame6[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_6.png", ".4bpp");
-const u16 gTilesetAnims_Balugaon_Water_Frame7[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/water_7.png", ".4bpp");
+// Wind and water. The moving tiles of a tileset sit together right after its blank tile, and wind.png holds
+// WIND_FRAMES pictures of all of them, one under another. A frame goes out over WIND_PARTS vblanks to keep each copy small.
+#define WIND_FRAMES 16
+#define WIND_PARTS  8
+#define WIND_BREEZE 16 // ticks per frame
+#define WIND_GALE   8
 
-static const u16 *const sTilesetAnims_Balugaon_Water[] = {
-    gTilesetAnims_Balugaon_Water_Frame0,
-    gTilesetAnims_Balugaon_Water_Frame1,
-    gTilesetAnims_Balugaon_Water_Frame2,
-    gTilesetAnims_Balugaon_Water_Frame3,
-    gTilesetAnims_Balugaon_Water_Frame4,
-    gTilesetAnims_Balugaon_Water_Frame5,
-    gTilesetAnims_Balugaon_Water_Frame6,
-    gTilesetAnims_Balugaon_Water_Frame7,
-};
+const u16 gTilesetAnims_Balugaon_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_BalugaonStorm_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_storm/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_BalugaonDawn_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_dawn/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_BalugaonMend_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_mend/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_KhordhaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/khordha_road/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_Khordha_Wind[] = INCGFX_U16("data/tilesets/primary/khordha/anim/wind.png", ".4bpp");
 
-static void TilesetAnim_Balugaon(u16 timer)
+static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
 {
-    if (timer % 16 == 0)
-        AppendTilesetAnimToBuffer(sTilesetAnims_Balugaon_Water[(timer / 16) % ARRAY_COUNT(sTilesetAnims_Balugaon_Water)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(1)), 16 * TILE_SIZE_4BPP);
+    u32 part = timer % ticks;
+    u32 frameSize = sheetSize / WIND_FRAMES;
+    u32 partSize = frameSize / WIND_PARTS;
+    u32 offset = part * partSize;
+
+    if (part < WIND_PARTS)
+        AppendTilesetAnimToBuffer(frames + ((timer / ticks) % WIND_FRAMES * frameSize + offset) / sizeof(u16), (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(1) + offset), partSize);
 }
 
-void InitTilesetAnim_Balugaon(void)
-{
-    sPrimaryTilesetAnimCounter = 0;
-    sPrimaryTilesetAnimCounterMax = 256;
-    sPrimaryTilesetAnimCallback = TilesetAnim_Balugaon;
-}
+#define WIND_ANIM(name, ticks)                                                                                       \
+    STATIC_ASSERT(sizeof(gTilesetAnims_##name##_Wind) % (WIND_FRAMES * WIND_PARTS * TILE_SIZE_4BPP) == 0, WindSheetSize_##name) \
+    static void TilesetAnim_##name(u16 timer)                                                                        \
+    {                                                                                                                \
+        QueueAnimTiles_Wind(gTilesetAnims_##name##_Wind, sizeof(gTilesetAnims_##name##_Wind), ticks, timer);         \
+    }                                                                                                                \
+    void InitTilesetAnim_##name(void)                                                                                \
+    {                                                                                                                \
+        sPrimaryTilesetAnimCounter = 0;                                                                              \
+        sPrimaryTilesetAnimCounterMax = WIND_FRAMES * ticks;                                                         \
+        sPrimaryTilesetAnimCallback = TilesetAnim_##name;                                                            \
+    }
+
+WIND_ANIM(Balugaon, WIND_BREEZE)
+WIND_ANIM(BalugaonStorm, WIND_GALE)
+WIND_ANIM(BalugaonDawn, WIND_BREEZE)
+WIND_ANIM(BalugaonMend, WIND_BREEZE)
+WIND_ANIM(KhordhaRoad, WIND_BREEZE)
+WIND_ANIM(Khordha, WIND_BREEZE)

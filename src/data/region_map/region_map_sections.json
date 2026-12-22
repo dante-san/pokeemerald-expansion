@@ -1634,6 +1634,14 @@
     {
       "id": "MAPSEC_BALUGAON",
       "name": "BALUGAON"
+    },
+    {
+      "id": "MAPSEC_KHORDHA_ROAD",
+      "name": "KHORDHA ROAD"
+    },
+    {
+      "id": "MAPSEC_KHORDHA",
+      "name": "KHORDHA"
     }
   ]
 }

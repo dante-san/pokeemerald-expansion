@@ -560,6 +560,24 @@ const union AnimCmd *const sBackAnims_OldManPokedude[] = {
     sAnim_GeneralFrame0,
 };
 
+// Chakra
+const u32 gTrainerFrontPic_ChakraKalpana[] = INCGFX_U32("graphics/trainers/front_pics/chakra_kalpana.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraKalpana[] = INCGFX_U16("graphics/trainers/front_pics/chakra_kalpana.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraAkhadaM[] = INCGFX_U32("graphics/trainers/front_pics/chakra_akhada_m.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraAkhadaM[] = INCGFX_U16("graphics/trainers/front_pics/chakra_akhada_m.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraAkhadaF[] = INCGFX_U32("graphics/trainers/front_pics/chakra_akhada_f.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraAkhadaF[] = INCGFX_U16("graphics/trainers/front_pics/chakra_akhada_f.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraMini[] = INCGFX_U32("graphics/trainers/front_pics/chakra_mini.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraMini[] = INCGFX_U16("graphics/trainers/front_pics/chakra_mini.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraLakeFisher[] = INCGFX_U32("graphics/trainers/front_pics/chakra_lake_fisher.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraLakeFisher[] = INCGFX_U16("graphics/trainers/front_pics/chakra_lake_fisher.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraBirdwatcher[] = INCGFX_U32("graphics/trainers/front_pics/chakra_birdwatcher.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraBirdwatcher[] = INCGFX_U16("graphics/trainers/front_pics/chakra_birdwatcher.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraPicker[] = INCGFX_U32("graphics/trainers/front_pics/chakra_picker.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraPicker[] = INCGFX_U16("graphics/trainers/front_pics/chakra_picker.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraMilkCyclist[] = INCGFX_U32("graphics/trainers/front_pics/chakra_milk_cyclist.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraMilkCyclist[] = INCGFX_U16("graphics/trainers/front_pics/chakra_milk_cyclist.png", ".gbapal");
+
 // The first two parameters invoke a front pic and palette by
 // calling a "TRAINER_PIC" constant (e.g. TRAINER_PIC_HIKER), and
 // gTrainerFrontPic/gTrainerPalette pointers, (e.g "gTrainerFrontPic_Hiker" and "gTrainerPalette_Hiker").
@@ -1225,5 +1243,37 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_PAINTER_FRLG] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_PainterFrlg, gTrainerPalette_PainterFrlg),
+    },
+    [TRAINER_PIC_CHAKRA_KALPANA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraKalpana, gTrainerPalette_ChakraKalpana),
+    },
+    [TRAINER_PIC_CHAKRA_AKHADA_M] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraAkhadaM, gTrainerPalette_ChakraAkhadaM),
+    },
+    [TRAINER_PIC_CHAKRA_AKHADA_F] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraAkhadaF, gTrainerPalette_ChakraAkhadaF),
+    },
+    [TRAINER_PIC_CHAKRA_MINI] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraMini, gTrainerPalette_ChakraMini),
+    },
+    [TRAINER_PIC_CHAKRA_LAKE_FISHER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraLakeFisher, gTrainerPalette_ChakraLakeFisher),
+    },
+    [TRAINER_PIC_CHAKRA_BIRDWATCHER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraBirdwatcher, gTrainerPalette_ChakraBirdwatcher),
+    },
+    [TRAINER_PIC_CHAKRA_PICKER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraPicker, gTrainerPalette_ChakraPicker),
+    },
+    [TRAINER_PIC_CHAKRA_MILK_CYCLIST] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraMilkCyclist, gTrainerPalette_ChakraMilkCyclist),
     },
 };

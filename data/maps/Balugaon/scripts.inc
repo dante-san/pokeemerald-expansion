@@ -1,6 +1,6 @@
 @ Prologue, Balugaon. VAR_BALUGAON_STATE:
 @ 0 opening shot, 1 afternoon, 2 sent home for the register bag, 3 storm, 4 carried into the shelter,
-@ 5 free to talk in the shelter, 6 dawn, 7 dawn after the first words, 8 prologue finished
+@ 5 free to talk in the shelter, 6 dawn, 7 dawn after the first words, 8 prologue finished, 9 Act 1 (see VAR_ACT1_STATE)
 
 	.macro say name:req, text:req
 	setspeaker \name
@@ -217,6 +217,46 @@ Name_Bride::
 	.string "Lipi$"
 Name_Radio::
 	.string "Radio$"
+Name_Ma::
+	.string "Ma$"
+Name_Bapa::
+	.string "Bapa$"
+Name_Registrar::
+	.string "Ms Mohanty$"
+Name_Clerk::
+	.string "Ranjan$"
+Name_Mini::
+	.string "Mini$"
+Name_Raghu::
+	.string "Raghu$"
+Name_Deepak::
+	.string "Deepak$"
+Name_Farida::
+	.string "Farida$"
+Name_Sumati::
+	.string "Sumati$"
+Name_Chandan::
+	.string "Chandan$"
+Name_Bira::
+	.string "Bira$"
+Name_Isha::
+	.string "Isha$"
+Name_Kalpana::
+	.string "Kalpana$"
+Name_Nurse::
+	.string "Nurse Smita$"
+Name_Tea::
+	.string "Sarojini$"
+Name_Merchant::
+	.string "Harish$"
+Name_Uncle::
+	.string "Nabin$"
+Name_Aai::
+	.string "Basanti Aai$"
+Name_Marigold::
+	.string "Phula$"
+Name_College::
+	.string "Arup$"
 
 Balugaon_Text_Opening1:
 	.string "Where the Eastern Ghats run out of\n"

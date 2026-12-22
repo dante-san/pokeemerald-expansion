@@ -5,6 +5,14 @@ enum SpeakerNames {
     SP_NAME_NONE = 0,
     SP_NAME_MOM,
     SP_NAME_PLAYER,
+    SP_NAME_MINI,
+    SP_NAME_RAGHU,
+    SP_NAME_DEEPAK,
+    SP_NAME_FARIDA,
+    SP_NAME_SUMATI,
+    SP_NAME_CHANDAN,
+    SP_NAME_BIRA,
+    SP_NAME_ISHA,
     SP_NAME_COUNT
 };
 

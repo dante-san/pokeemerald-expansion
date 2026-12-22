@@ -52,23 +52,23 @@
 #else
 
 #define FLAG_BALUGAON_HEARD_RADIO    0x20
-#define FLAG_UNUSED_0x021    0x21 // Unused Flag
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
-#define FLAG_UNUSED_0x023    0x23 // Unused Flag
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
-#define FLAG_UNUSED_0x025    0x25 // Unused Flag
-#define FLAG_UNUSED_0x026    0x26 // Unused Flag
-#define FLAG_UNUSED_0x027    0x27 // Unused Flag
-#define FLAG_UNUSED_0x028    0x28 // Unused Flag
-#define FLAG_UNUSED_0x029    0x29 // Unused Flag
-#define FLAG_UNUSED_0x02A    0x2A // Unused Flag
-#define FLAG_UNUSED_0x02B    0x2B // Unused Flag
-#define FLAG_UNUSED_0x02C    0x2C // Unused Flag
-#define FLAG_UNUSED_0x02D    0x2D // Unused Flag
-#define FLAG_UNUSED_0x02E    0x2E // Unused Flag
-#define FLAG_UNUSED_0x02F    0x2F // Unused Flag
-#define FLAG_UNUSED_0x030    0x30 // Unused Flag
-#define FLAG_UNUSED_0x031    0x31 // Unused Flag
+#define FLAG_HIDE_MEND_LEAGUE       0x21
+#define FLAG_HIDE_MEND_MA           0x22
+#define FLAG_HALL_TOOK_LAMP         0x23
+#define FLAG_HALL_TOOK_WATER        0x24
+#define FLAG_HALL_TOOK_BANK         0x25
+#define FLAG_HALL_TOOK_SIREN        0x26
+#define FLAG_HALL_TOOK_DOOR         0x27
+#define FLAG_HIDE_HALL_GUESTS       0x28
+#define FLAG_HIDE_OFFICE_PRASANTA   0x29
+#define FLAG_HIDE_OFFICE_CROWD      0x2A
+#define FLAG_HIDE_ROAD_CROWD        0x2B
+#define FLAG_ITEM_KHORDHA_ROAD_1    0x2C
+#define FLAG_ITEM_KHORDHA_ROAD_2    0x2D
+#define FLAG_ITEM_KHORDHA_ROAD_3    0x2E
+#define FLAG_RECEIVED_TM_KALPANA    0x2F
+#define FLAG_KHORDHA_TEA            0x30
+#define FLAG_HIDE_HOME_BAPA         0x31
 #define FLAG_UNUSED_0x032    0x32 // Unused Flag
 #define FLAG_UNUSED_0x033    0x33 // Unused Flag
 #define FLAG_UNUSED_0x034    0x34 // Unused Flag

@@ -1463,7 +1463,15 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
         if (WaitForWeatherFadeIn() == TRUE)
         {
             DestroyTask(taskId);
-            if (gTasks[taskId].tIsPlayerHouse)
+            if (gMapHeader.regionMapSectionId == MAPSEC_BALUGAON)
+            {
+                ScriptContext_SetupScript(BalugaonHomeMend_EventScript_WhiteOut);
+            }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_KHORDHA)
+            {
+                ScriptContext_SetupScript(KhordhaCentre_EventScript_WhiteOut);
+            }
+            else if (gTasks[taskId].tIsPlayerHouse)
             {
                 if (IS_FRLG)
                     StringCopy(gStringVar1, COMPOUND_STRING("PROF. OAK"));

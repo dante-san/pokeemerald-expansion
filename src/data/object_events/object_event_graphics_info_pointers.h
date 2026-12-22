@@ -62,6 +62,25 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LakeFisher;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Driver;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Weaver;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Farmer;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Aai;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_AkhadaF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_AkhadaM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Bapa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Birdwatcher;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LeagueClerk;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Kalpana;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LineFisher;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ma;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Merchant;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Milkman;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mini;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChakraNurse;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Picker;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Registrar;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TeaSeller;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Uncle;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Marigold;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_College;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TuberF;
@@ -428,6 +447,25 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DRIVER] = &gObjectEventGraphicsInfo_Driver,
     [OBJ_EVENT_GFX_WEAVER] = &gObjectEventGraphicsInfo_Weaver,
     [OBJ_EVENT_GFX_FARMER] = &gObjectEventGraphicsInfo_Farmer,
+    [OBJ_EVENT_GFX_AAI] = &gObjectEventGraphicsInfo_Aai,
+    [OBJ_EVENT_GFX_AKHADA_F] = &gObjectEventGraphicsInfo_AkhadaF,
+    [OBJ_EVENT_GFX_AKHADA_M] = &gObjectEventGraphicsInfo_AkhadaM,
+    [OBJ_EVENT_GFX_BAPA] = &gObjectEventGraphicsInfo_Bapa,
+    [OBJ_EVENT_GFX_BIRDWATCHER] = &gObjectEventGraphicsInfo_Birdwatcher,
+    [OBJ_EVENT_GFX_LEAGUE_CLERK] = &gObjectEventGraphicsInfo_LeagueClerk,
+    [OBJ_EVENT_GFX_KALPANA] = &gObjectEventGraphicsInfo_Kalpana,
+    [OBJ_EVENT_GFX_LINE_FISHER] = &gObjectEventGraphicsInfo_LineFisher,
+    [OBJ_EVENT_GFX_MA] = &gObjectEventGraphicsInfo_Ma,
+    [OBJ_EVENT_GFX_MERCHANT] = &gObjectEventGraphicsInfo_Merchant,
+    [OBJ_EVENT_GFX_MILKMAN] = &gObjectEventGraphicsInfo_Milkman,
+    [OBJ_EVENT_GFX_MINI] = &gObjectEventGraphicsInfo_Mini,
+    [OBJ_EVENT_GFX_CHAKRA_NURSE] = &gObjectEventGraphicsInfo_ChakraNurse,
+    [OBJ_EVENT_GFX_PICKER] = &gObjectEventGraphicsInfo_Picker,
+    [OBJ_EVENT_GFX_REGISTRAR] = &gObjectEventGraphicsInfo_Registrar,
+    [OBJ_EVENT_GFX_TEA_SELLER] = &gObjectEventGraphicsInfo_TeaSeller,
+    [OBJ_EVENT_GFX_UNCLE] = &gObjectEventGraphicsInfo_Uncle,
+    [OBJ_EVENT_GFX_MARIGOLD] = &gObjectEventGraphicsInfo_Marigold,
+    [OBJ_EVENT_GFX_COLLEGE] = &gObjectEventGraphicsInfo_College,
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,
     [OBJ_EVENT_GFX_BRENDAN_SURFING] =          &gObjectEventGraphicsInfo_BrendanSurfing,
