@@ -292,7 +292,7 @@ Balugaon_Text_Babuli:
 	.string "…Ten. That one is my toe.$"
 
 Balugaon_Text_Aja:
-	.string "I sat in this stone pavilion as a\n"
+	.string "I sat on these temple steps as a\n"
 	.string "boy, and my Aja before me.\p"
 	.string "The lake was cooler then. Storms\n"
 	.string "came, but they came like guests.\p"
@@ -361,8 +361,8 @@ Balugaon_Text_Milestone:
 	.string "“Khordha 34 km”$"
 
 Balugaon_Text_Pavilion:
-	.string "An old rest house of pink stone,\n"
-	.string "its roof stepped like folded hills.\p"
+	.string "A small temple of pink stone. Its\n"
+	.string "tower leans in like a cresting wave.\p"
 	.string "It has stood through every storm.$"
 
 Balugaon_Text_Door:

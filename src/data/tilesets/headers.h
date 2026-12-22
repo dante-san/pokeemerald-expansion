@@ -1572,10 +1572,10 @@ const struct Tileset gTileset_BalugaonStorm =
     .isCompressed = FALSE,
     .isSecondary = FALSE,
     .isHandLit = TRUE,
-    .tiles = gTilesetTiles_Balugaon,
+    .tiles = gTilesetTiles_BalugaonStorm,
     .palettes = gTilesetPalettes_BalugaonStorm,
-    .metatiles = gMetatiles_Balugaon,
-    .metatileAttributes = gMetatileAttributes_Balugaon,
+    .metatiles = gMetatiles_BalugaonStorm,
+    .metatileAttributes = gMetatileAttributes_BalugaonStorm,
     .callback = InitTilesetAnim_Balugaon,
 };
 
@@ -1584,10 +1584,10 @@ const struct Tileset gTileset_BalugaonBStorm =
     .isCompressed = FALSE,
     .isSecondary = TRUE,
     .isHandLit = TRUE,
-    .tiles = gTilesetTiles_BalugaonB,
+    .tiles = gTilesetTiles_BalugaonBStorm,
     .palettes = gTilesetPalettes_BalugaonStorm,
-    .metatiles = gMetatiles_BalugaonB,
-    .metatileAttributes = gMetatileAttributes_BalugaonB,
+    .metatiles = gMetatiles_BalugaonBStorm,
+    .metatileAttributes = gMetatileAttributes_BalugaonBStorm,
     .callback = NULL,
 };
 
@@ -1596,10 +1596,10 @@ const struct Tileset gTileset_BalugaonDawn =
     .isCompressed = FALSE,
     .isSecondary = FALSE,
     .isHandLit = TRUE,
-    .tiles = gTilesetTiles_Balugaon,
+    .tiles = gTilesetTiles_BalugaonDawn,
     .palettes = gTilesetPalettes_BalugaonDawn,
-    .metatiles = gMetatiles_Balugaon,
-    .metatileAttributes = gMetatileAttributes_Balugaon,
+    .metatiles = gMetatiles_BalugaonDawn,
+    .metatileAttributes = gMetatileAttributes_BalugaonDawn,
     .callback = InitTilesetAnim_Balugaon,
 };
 
@@ -1608,10 +1608,10 @@ const struct Tileset gTileset_BalugaonBDawn =
     .isCompressed = FALSE,
     .isSecondary = TRUE,
     .isHandLit = TRUE,
-    .tiles = gTilesetTiles_BalugaonB,
+    .tiles = gTilesetTiles_BalugaonBDawn,
     .palettes = gTilesetPalettes_BalugaonDawn,
-    .metatiles = gMetatiles_BalugaonB,
-    .metatileAttributes = gMetatileAttributes_BalugaonB,
+    .metatiles = gMetatiles_BalugaonBDawn,
+    .metatileAttributes = gMetatileAttributes_BalugaonBDawn,
     .callback = NULL,
 };
 
