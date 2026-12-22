@@ -36,6 +36,7 @@ enum SpeakerNames {
     SP_NAME_TAPAN,
     SP_NAME_IPSITA,
     SP_NAME_MINI2,
+    SP_NAME_TUTU,
     SP_NAME_KUNAL,
     SP_NAME_TEACHER,
     SP_NAME_JEJEMA,
@@ -66,6 +67,7 @@ enum SpeakerNames {
     SP_NAME_COT,
     SP_NAME_CARROM,
     SP_NAME_CARROM2,
+    SP_NAME_SULO,
     SP_NAME_SARITA,
     SP_NAME_GAGAN,
 // [/chakra names]

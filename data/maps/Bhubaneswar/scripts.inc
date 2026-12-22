@@ -215,40 +215,120 @@ Bhubaneswar_EventScript_Pidove::
 	release
 	end
 
+Bhubaneswar_EventScript_Flock2::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PIDOVE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_33, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Bhubaneswar_EventScript_Flock3::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PIDOVE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_34, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Bhubaneswar_EventScript_Flock4::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PIDOVE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_35, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Bhubaneswar_EventScript_Flock5::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PIDOVE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_36, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Bhubaneswar_EventScript_Tutu::
+	lock
+	faceplayer
+	setspeaker Name_Tutu
+	msgbox Bhubaneswar_Text_37, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_38, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Bhubaneswar_EventScript_Tutu_no
+	setspeaker Name_Tutu
+	msgbox Bhubaneswar_Text_39, MSGBOX_DEFAULT
+	closemessage
+	playse SE_M_HYPER_BEAM2
+	callnative ChakraLife_Startle
+	applymovement LOCALID_BHUBANESWAR_SABY, Bhubaneswar_Movement_40
+	applymovement LOCALID_BHUBANESWAR_JYOTI, Bhubaneswar_Movement_41
+	delay 100
+	playse SE_M_HYPER_BEAM2
+	delay 100
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_42, MSGBOX_DEFAULT
+	setspeaker Name_Tutu
+	msgbox Bhubaneswar_Text_43, MSGBOX_DEFAULT
+	setspeaker Name_Tutu
+	msgbox Bhubaneswar_Text_44, MSGBOX_DEFAULT
+	release
+	end
+Bhubaneswar_EventScript_Tutu_no::
+	setspeaker Name_Tutu
+	msgbox Bhubaneswar_Text_45, MSGBOX_DEFAULT
+	release
+	end
+
 Bhubaneswar_EventScript_Sign1::
-	msgbox Bhubaneswar_Text_33, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_46, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Sign2::
-	msgbox Bhubaneswar_Text_34, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_47, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Sign3::
-	msgbox Bhubaneswar_Text_35, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_48, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Sign4::
-	msgbox Bhubaneswar_Text_36, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_49, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Sign5::
-	msgbox Bhubaneswar_Text_37, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_50, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Sign6::
-	msgbox Bhubaneswar_Text_38, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_51, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Sign7::
-	msgbox Bhubaneswar_Text_39, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_52, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Sign8::
-	msgbox Bhubaneswar_Text_40, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_53, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Sign9::
-	msgbox Bhubaneswar_Text_41, MSGBOX_SIGN
+	msgbox Bhubaneswar_Text_54, MSGBOX_SIGN
 	end
 
 Bhubaneswar_EventScript_Conductor::
@@ -258,7 +338,7 @@ Bhubaneswar_EventScript_Conductor::
 	playmoncry SPECIES_PIDOVE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_42, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_55, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -267,7 +347,7 @@ Bhubaneswar_EventScript_Kunal::
 	lock
 	faceplayer
 	setspeaker Name_Kunal
-	msgbox Bhubaneswar_Text_43, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_56, MSGBOX_DEFAULT
 	release
 	end
 
@@ -278,7 +358,7 @@ Bhubaneswar_EventScript_Machop::
 	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_44, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_57, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -287,7 +367,7 @@ Bhubaneswar_EventScript_Teacher::
 	lock
 	faceplayer
 	setspeaker Name_Teacher
-	msgbox Bhubaneswar_Text_45, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_58, MSGBOX_DEFAULT
 	release
 	end
 
@@ -298,7 +378,7 @@ Bhubaneswar_EventScript_Pupil::
 	playmoncry SPECIES_GROWLITHE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_46, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_59, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -308,12 +388,12 @@ Bhubaneswar_EventScript_Flower::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, Bhubaneswar_EventScript_Flower_c0
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_47, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_60, MSGBOX_DEFAULT
 	release
 	end
 Bhubaneswar_EventScript_Flower_c0::
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_48, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_61, MSGBOX_DEFAULT
 	release
 	end
 
@@ -324,7 +404,7 @@ Bhubaneswar_EventScript_Duck1::
 	playmoncry SPECIES_PSYDUCK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_49, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_62, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -336,7 +416,7 @@ Bhubaneswar_EventScript_Duck2::
 	playmoncry SPECIES_DUCKLETT, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_50, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_63, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -416,8 +496,10 @@ Bhubaneswar_Movement_14:
 
 Bhubaneswar_Text_15:
 	.string "See the mast with the red horns? I keep\n"
-	.string "it running. There’s a newer one.\l"
-	.string "Somebody has to love the old one.$"
+	.string "it running. The dome turns, the\l"
+	.string "pinwheels spin, and everybody takes\l"
+	.string "their photo. Nobody takes one of my\l"
+	.string "horns.$"
 
 Bhubaneswar_Text_16:
 	.string "What’s this? “…Fishermen are advised to\n"
@@ -500,7 +582,7 @@ Bhubaneswar_Text_28:
 	.string "Miltank in the way. I miss the Miltank.$"
 
 Bhubaneswar_Text_29:
-	.string "I walk to the radar dome and back each\n"
+	.string "I walk to the dome and back each\n"
 	.string "morning. Doctor’s orders. The dome goes\l"
 	.string "round, I go straight. We nod to each\l"
 	.string "other.$"
@@ -520,48 +602,109 @@ Bhubaneswar_Text_32:
 	.string "confidence.$"
 
 Bhubaneswar_Text_33:
-	.string "BHUBANESWAR\p"
-	.string "Planned city. Unplanned friendships.$"
+	.string "Pidove lets you get exactly this close.\n"
+	.string "It has measured.$"
 
 Bhubaneswar_Text_34:
+	.string "Pidove lets you get exactly this close.\n"
+	.string "It has measured.$"
+
+Bhubaneswar_Text_35:
+	.string "Pidove lets you get exactly this close.\n"
+	.string "It has measured.$"
+
+Bhubaneswar_Text_36:
+	.string "Pidove lets you get exactly this close.\n"
+	.string "It has measured.$"
+
+Bhubaneswar_Text_37:
+	.string "See the red horns? I look after the\n"
+	.string "drill. First of the month, ten o’clock,\l"
+	.string "one long blast. And any other day, if\l"
+	.string "somebody who’s been through a storm\l"
+	.string "wants to hear it for themselves.$"
+
+Bhubaneswar_Text_38:
+	.string "Do you want to press it?$"
+
+Bhubaneswar_Text_39:
+	.string "Hold it down. Count with me.$"
+
+Bhubaneswar_Movement_40:
+	emote_exclamation_mark
+	step_end
+
+Bhubaneswar_Movement_41:
+	emote_exclamation_mark
+	step_end
+
+Bhubaneswar_Text_42:
+	.string "Every bird on the square goes up at\n"
+	.string "once. Then doors, all down the avenue.\l"
+	.string "Nobody shouts.$"
+
+Bhubaneswar_Text_43:
+	.string "…thirty-six, thirty-seven,\n"
+	.string "thirty-eight. There! That’s the last\l"
+	.string "grandmother at the school gate.$"
+
+Bhubaneswar_Text_44:
+	.string "It used to take four minutes. We’ve\n"
+	.string "pressed this button a hundred and nine\l"
+	.string "times. That’s all it is. That’s the whole\l"
+	.string "secret.\p"
+	.string "It isn’t the noise that saves people.\n"
+	.string "It’s the hundred and nine times.$"
+
+Bhubaneswar_Text_45:
+	.string "That’s all right. Some people stand here\n"
+	.string "for a while first. I did.$"
+
+Bhubaneswar_Text_46:
+	.string "BHUBANESWAR, CITY OF WIND\p"
+	.string "Every child here makes a pinwheel in\n"
+	.string "class one. When they all spin one way,\l"
+	.string "look at the sky.$"
+
+Bhubaneswar_Text_47:
 	.string "STORM WARNING CENTRE, FORECASTER\n"
 	.string "BARSHA NAYAK\p"
 	.string "Today: gusty. Tomorrow: ask tomorrow.\p"
 	.string "Pinned below, in a child’s hand: “thank\n"
 	.string "you for telling us”.$"
 
-Bhubaneswar_Text_35:
+Bhubaneswar_Text_48:
 	.string "Two people are arguing about whether\n"
 	.string "to call it a hill.$"
 
-Bhubaneswar_Text_36:
+Bhubaneswar_Text_49:
 	.string "A pressure cooker whistles three times.\n"
 	.string "Lunch.$"
 
-Bhubaneswar_Text_37:
+Bhubaneswar_Text_50:
 	.string "Somebody’s learning the flute.\n"
 	.string "Somebody else is learning patience.$"
 
-Bhubaneswar_Text_38:
+Bhubaneswar_Text_51:
 	.string "A whole class is chanting: “C is for\n"
 	.string "cyclone! S is for siren! W is for WALK, DO\l"
 	.string "NOT RUN!”$"
 
-Bhubaneswar_Text_39:
+Bhubaneswar_Text_52:
 	.string "The lift is out of order. It has been\n"
 	.string "given flowers.$"
 
-Bhubaneswar_Text_40:
+Bhubaneswar_Text_53:
 	.string "NEEM SAHI\p"
 	.string "Twenty homes, one tea stall. Straight\n"
 	.string "in, under the arch.$"
 
-Bhubaneswar_Text_41:
+Bhubaneswar_Text_54:
 	.string "Chalked on the gate post:\p"
 	.string "“FINAL TODAY. If a ball comes over, DO\n"
 	.string "NOT KEEP IT.”$"
 
-Bhubaneswar_Text_42:
+Bhubaneswar_Text_55:
 	.string "Conductor broke a wing in the storm. It\n"
 	.string "healed, but not for flying. So now\l"
 	.string "Pidove rides up front and has been to\l"
@@ -569,18 +712,18 @@ Bhubaneswar_Text_42:
 	.string "It checks your ticket. There are no\n"
 	.string "tickets.$"
 
-Bhubaneswar_Text_43:
+Bhubaneswar_Text_56:
 	.string "Machop is on our side because we’re\n"
 	.string "short of people. We’re always short of\l"
 	.string "people. We tell them that so Machop can\l"
 	.string "play.$"
 
-Bhubaneswar_Text_44:
+Bhubaneswar_Text_57:
 	.string "Machop kicks very gently. Machop once\n"
 	.string "did not kick gently, and the school got\l"
 	.string "a new wall.$"
 
-Bhubaneswar_Text_45:
+Bhubaneswar_Text_58:
 	.string "Growlithe waits at our gate from two\n"
 	.string "o’clock. School ends at four. I tried to\l"
 	.string "explain. Growlithe explained back, with\l"
@@ -588,29 +731,29 @@ Bhubaneswar_Text_45:
 	.string "So now we have a Growlithe on the\n"
 	.string "attendance list. Ninety-eight per cent.$"
 
-Bhubaneswar_Text_46:
+Bhubaneswar_Text_59:
 	.string "Growlithe is waiting for one particular\n"
 	.string "child, out of three hundred. It will know\l"
 	.string "the footsteps.$"
 
-Bhubaneswar_Text_47:
+Bhubaneswar_Text_60:
 	.string "The Chansey from the Centre buys one\n"
 	.string "flower here each morning, for whoever\l"
 	.string "slept worst. She pays with an egg. I\l"
 	.string "don’t argue.$"
 
-Bhubaneswar_Text_48:
+Bhubaneswar_Text_61:
 	.string "You beat Barsha! My stall is fifty steps\n"
 	.string "from the dome. I’ve seen forty people\l"
 	.string "go in there whistling. You came out\l"
 	.string "whistling.$"
 
-Bhubaneswar_Text_49:
+Bhubaneswar_Text_62:
 	.string "Psyduck has forgotten which side of\n"
-	.string "the pond it lives on. It’s a round pond.\l"
+	.string "the pond it lives on. It’s a square pond.\l"
 	.string "It’ll be fine.$"
 
-Bhubaneswar_Text_50:
+Bhubaneswar_Text_63:
 	.string "Ducklett is teaching a very small\n"
 	.string "Ducklett to stand on one leg. Neither\l"
 	.string "of them is good at it.$"

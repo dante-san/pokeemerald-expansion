@@ -33,6 +33,7 @@ const u8 *const gSpeakerNamesTable[SP_NAME_COUNT] =
     [SP_NAME_TAPAN] = COMPOUND_STRING("Tapan"),
     [SP_NAME_IPSITA] = COMPOUND_STRING("Ipsita"),
     [SP_NAME_MINI2] = COMPOUND_STRING("Mini"),
+    [SP_NAME_TUTU] = COMPOUND_STRING("Tutu"),
     [SP_NAME_KUNAL] = COMPOUND_STRING("Kunal"),
     [SP_NAME_TEACHER] = COMPOUND_STRING("Miss Panda"),
     [SP_NAME_JEJEMA] = COMPOUND_STRING("Jejema"),
@@ -63,6 +64,7 @@ const u8 *const gSpeakerNamesTable[SP_NAME_COUNT] =
     [SP_NAME_COT] = COMPOUND_STRING("Aja"),
     [SP_NAME_CARROM] = COMPOUND_STRING("Sipu"),
     [SP_NAME_CARROM2] = COMPOUND_STRING("Litu"),
+    [SP_NAME_SULO] = COMPOUND_STRING("Sulochana"),
     [SP_NAME_SARITA] = COMPOUND_STRING("Sarita"),
     [SP_NAME_GAGAN] = COMPOUND_STRING("Gagan"),
 // [/chakra names]

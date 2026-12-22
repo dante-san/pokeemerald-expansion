@@ -43,6 +43,8 @@ Name_Ipsita::
 	.string "Ipsita$"
 Name_Mini2::
 	.string "Mini$"
+Name_Tutu::
+	.string "Tutu$"
 Name_Kunal::
 	.string "Kunal$"
 Name_Teacher::
@@ -103,6 +105,8 @@ Name_Carrom::
 	.string "Sipu$"
 Name_Carrom2::
 	.string "Litu$"
+Name_Sulo::
+	.string "Sulochana$"
 Name_Sarita::
 	.string "Sarita$"
 Name_Gagan::
