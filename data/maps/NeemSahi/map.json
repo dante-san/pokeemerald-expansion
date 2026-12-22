@@ -424,7 +424,7 @@
     {
       "local_id": "LOCALID_NEEM_SAHI_JAGU",
       "graphics_id": "OBJ_EVENT_GFX_CH_ENGINEER",
-      "x": 18,
+      "x": 19,
       "y": 43,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
@@ -578,7 +578,7 @@
     {
       "local_id": "LOCALID_NEEM_SAHI_SULO",
       "graphics_id": "OBJ_EVENT_GFX_CH_STUDENT",
-      "x": 26,
+      "x": 27,
       "y": 35,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
@@ -899,24 +899,16 @@
     },
     {
       "type": "sign",
+      "x": 26,
+      "y": 33,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "NeemSahi_EventScript_Sign8"
+    },
+    {
+      "type": "sign",
       "x": 27,
-      "y": 34,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign8"
-    },
-    {
-      "type": "sign",
-      "x": 28,
-      "y": 34,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign8"
-    },
-    {
-      "type": "sign",
-      "x": 36,
-      "y": 34,
+      "y": 33,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "NeemSahi_EventScript_Sign8"
@@ -924,15 +916,23 @@
     {
       "type": "sign",
       "x": 37,
-      "y": 34,
+      "y": 33,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign8"
+      "script": "NeemSahi_EventScript_Sign10"
     },
     {
       "type": "sign",
-      "x": 18,
-      "y": 41,
+      "x": 38,
+      "y": 33,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "NeemSahi_EventScript_Sign10"
+    },
+    {
+      "type": "sign",
+      "x": 20,
+      "y": 42,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "NeemSahi_EventScript_Sign12"

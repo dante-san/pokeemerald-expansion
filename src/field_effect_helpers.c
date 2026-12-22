@@ -1,4 +1,5 @@
 #include "global.h"
+#include "chakra_life.h"
 #include "event_object_movement.h"
 #include "field_camera.h"
 #include "field_effect.h"
@@ -387,6 +388,15 @@ void UpdateShadowFieldEffect(struct Sprite *sprite)
         struct ObjectEvent *objectEvent = &gObjectEvents[objectEventId];
         struct Sprite *linkedSprite = &gSprites[objectEvent->spriteId];
         sprite->oam.priority = linkedSprite->oam.priority;
+        if (ChakraLife_IsFlying(objectEvent))       // the shadow of a bird lies on the ground, behind everybody: a see-through sprite in front of another one hides it
+        {
+            sprite->oam.priority = 2;
+            sprite->subpriority = 0xFF;
+        }
+        else if (sprite->subpriority == 0xFF)
+        {
+            sprite->subpriority = OW_OBJECT_SUBPRIORITY + 1;
+        }
         sprite->x = linkedSprite->x;
         #if OW_LARGE_OW_SUPPORT
         // Read 'live' size from linked sprite

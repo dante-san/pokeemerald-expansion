@@ -39,7 +39,7 @@ enum
     OP_PERCH,              // sit until somebody comes close, or something startles the whole flock
 };
 
-#define FLY_HEIGHT    26
+#define FLY_HEIGHT    20
 #define FLY_ELEVATION 14   // no ground has it, so nobody bumps into a bird or talks to one overhead
 
 struct Life
@@ -119,6 +119,11 @@ static u32 ToPlayer(struct ObjectEvent *obj)
     return Away(player->currentCoords.x, obj->currentCoords.x) + Away(player->currentCoords.y, obj->currentCoords.y);
 }
 
+bool32 ChakraLife_IsFlying(const struct ObjectEvent *obj)
+{
+    return obj->movementType == MOVEMENT_TYPE_CHAKRA_LIFE && obj->currentElevation == FLY_ELEVATION;
+}
+
 static bool32 SomebodyBelow(struct ObjectEvent *obj)
 {
     u32 i;
@@ -143,7 +148,11 @@ static void Lift(struct ObjectEvent *obj, struct Sprite *sprite, struct LifeStat
     else if (!s->up && s->height != 0)
         s->height--;
     else if (s->height == 0)
+    {
+        if (s->life->steps != NULL && s->life->steps[s->pc] == OP_PERCH)
+            sprite->y2 = 4;                                       // the bird pictures hover: sitting, the feet touch the ground
         return;
+    }
 
     if (s->height == 0)
     {

@@ -682,19 +682,11 @@ NeemSahi_EventScript_Sign8::
 	msgbox NeemSahi_Text_106, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Bird1::
-	lock
-	faceplayer
-	waitse
-	playmoncry SPECIES_PIDOVE, CRY_MODE_NORMAL
-	setspeaker NULL
-	setspeaker NULL
-	msgbox NeemSahi_Text_107, MSGBOX_DEFAULT
-	waitmoncry
-	release
+NeemSahi_EventScript_Sign10::
+	msgbox NeemSahi_Text_107, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Bird2::
+NeemSahi_EventScript_Bird1::
 	lock
 	faceplayer
 	waitse
@@ -706,72 +698,84 @@ NeemSahi_EventScript_Bird2::
 	release
 	end
 
-NeemSahi_EventScript_Sign12::
-	msgbox NeemSahi_Text_109, MSGBOX_SIGN
+NeemSahi_EventScript_Bird2::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PIDOVE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox NeemSahi_Text_109, MSGBOX_DEFAULT
+	waitmoncry
+	release
 	end
 
-NeemSahi_EventScript_Sign13::
+NeemSahi_EventScript_Sign12::
 	msgbox NeemSahi_Text_110, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign14::
+NeemSahi_EventScript_Sign13::
 	msgbox NeemSahi_Text_111, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign15::
+NeemSahi_EventScript_Sign14::
 	msgbox NeemSahi_Text_112, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign16::
+NeemSahi_EventScript_Sign15::
 	msgbox NeemSahi_Text_113, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign17::
+NeemSahi_EventScript_Sign16::
 	msgbox NeemSahi_Text_114, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign18::
+NeemSahi_EventScript_Sign17::
 	msgbox NeemSahi_Text_115, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign19::
+NeemSahi_EventScript_Sign18::
 	msgbox NeemSahi_Text_116, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign20::
+NeemSahi_EventScript_Sign19::
 	msgbox NeemSahi_Text_117, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign21::
+NeemSahi_EventScript_Sign20::
 	msgbox NeemSahi_Text_118, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign22::
+NeemSahi_EventScript_Sign21::
 	msgbox NeemSahi_Text_119, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign23::
+NeemSahi_EventScript_Sign22::
 	msgbox NeemSahi_Text_120, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign24::
+NeemSahi_EventScript_Sign23::
 	msgbox NeemSahi_Text_121, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign25::
+NeemSahi_EventScript_Sign24::
 	msgbox NeemSahi_Text_122, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign26::
+NeemSahi_EventScript_Sign25::
 	msgbox NeemSahi_Text_123, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign27::
+NeemSahi_EventScript_Sign26::
 	msgbox NeemSahi_Text_124, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign28::
+NeemSahi_EventScript_Sign27::
 	msgbox NeemSahi_Text_125, MSGBOX_SIGN
+	end
+
+NeemSahi_EventScript_Sign28::
+	msgbox NeemSahi_Text_126, MSGBOX_SIGN
 	end
 
 NeemSahi_Text_1:
@@ -1305,14 +1309,15 @@ NeemSahi_Text_105:
 	.string "company.$"
 
 NeemSahi_Text_106:
-	.string "A swing, made from a door that blew off\n"
-	.string "in the storm. It still says 14 on the\l"
-	.string "underneath.$"
+	.string "“Higher! No, higher than THAT!” Nobody\n"
+	.string "has ever gone right over the bough. She\l"
+	.string "means to be the first.$"
 
 NeemSahi_Text_107:
-	.string "Pidove goes all the way round the tree,\n"
-	.string "and lands where it started. It looks at\l"
-	.string "you as if you did that.$"
+	.string "The seat is a plank from a door that\n"
+	.string "blew off in the storm. It still says 14\l"
+	.string "underneath, and nobody from number 14\l"
+	.string "will take it back.$"
 
 NeemSahi_Text_108:
 	.string "Pidove goes all the way round the tree,\n"
@@ -1320,68 +1325,73 @@ NeemSahi_Text_108:
 	.string "you as if you did that.$"
 
 NeemSahi_Text_109:
+	.string "Pidove goes all the way round the tree,\n"
+	.string "and lands where it started. It looks at\l"
+	.string "you as if you did that.$"
+
+NeemSahi_Text_110:
 	.string "A ladder. “RETURN TO JAGU” is painted\n"
 	.string "on one side. “RETURN TO BHOLA” is\l"
 	.string "painted on the other, older.$"
 
-NeemSahi_Text_110:
+NeemSahi_Text_111:
 	.string "A string cot. The quilt’s still warm.$"
 
-NeemSahi_Text_111:
+NeemSahi_Text_112:
 	.string "A blue scooter, polished every day and\n"
 	.string "started every twelfth kick.$"
 
-NeemSahi_Text_112:
+NeemSahi_Text_113:
 	.string "“Have you eaten? Then eat again!”$"
 
-NeemSahi_Text_113:
+NeemSahi_Text_114:
 	.string "A shop the size of a cupboard. “Shut\n"
 	.string "for five minutes”, says the card. The\l"
 	.string "card looks years old.$"
 
-NeemSahi_Text_114:
+NeemSahi_Text_115:
 	.string "“Have you eaten?”$"
 
-NeemSahi_Text_115:
+NeemSahi_Text_116:
 	.string "“Whoever it is, have you eaten?”$"
 
-NeemSahi_Text_116:
+NeemSahi_Text_117:
 	.string "“You’ve eaten? At THEIR house? Come in\n"
 	.string "and eat properly.”$"
 
-NeemSahi_Text_117:
+NeemSahi_Text_118:
 	.string "A wedding video is playing. Someone\n"
 	.string "says, “Look, that’s the ladder!”$"
 
-NeemSahi_Text_118:
+NeemSahi_Text_119:
 	.string "“If it’s about the ladder, it’s next\n"
 	.string "door.”$"
 
-NeemSahi_Text_119:
+NeemSahi_Text_120:
 	.string "Somebody’s learning the tabla.\n"
 	.string "Somebody else has gone to live with\l"
 	.string "their sister for a week.$"
 
-NeemSahi_Text_120:
+NeemSahi_Text_121:
 	.string "“If it’s about the ladder, it’s next\n"
 	.string "door.”$"
 
-NeemSahi_Text_121:
+NeemSahi_Text_122:
 	.string "Four families, one television, one over\n"
 	.string "left. Best not to knock.$"
 
-NeemSahi_Text_122:
+NeemSahi_Text_123:
 	.string "“We’re not in!” calls someone who is in.$"
 
-NeemSahi_Text_123:
+NeemSahi_Text_124:
 	.string "“Have you eaten?” It’s the fifth house.\n"
 	.string "You’re beginning to feel you haven’t.$"
 
-NeemSahi_Text_124:
+NeemSahi_Text_125:
 	.string "A note: “Key is with Usha. If Usha’s out,\n"
 	.string "key is with Asha. If they’re not\l"
 	.string "speaking, key is under the pot.”$"
 
-NeemSahi_Text_125:
+NeemSahi_Text_126:
 	.string "It smells of frying. There’s a queue of\n"
 	.string "Pokémon, very well behaved.$"
