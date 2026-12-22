@@ -115,7 +115,7 @@
     },
     {
       "local_id": "LOCALID_BHUBANESWAR_BAPUN",
-      "graphics_id": "OBJ_EVENT_GFX_BABULI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
       "x": 38,
       "y": 26,
       "elevation": 3,
@@ -129,7 +129,7 @@
     },
     {
       "local_id": "LOCALID_BHUBANESWAR_LILI",
-      "graphics_id": "OBJ_EVENT_GFX_MITU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
       "x": 42,
       "y": 42,
       "elevation": 3,
@@ -534,15 +534,15 @@
       "x": 62,
       "y": 24,
       "elevation": 0,
-      "dest_map": "MAP_BHUBANESWAR",
+      "dest_map": "MAP_KATHAJODI_ROAD",
       "dest_warp_id": "0"
     },
     {
       "x": 62,
       "y": 25,
       "elevation": 0,
-      "dest_map": "MAP_BHUBANESWAR",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_KATHAJODI_ROAD",
+      "dest_warp_id": "1"
     },
     {
       "x": 11,

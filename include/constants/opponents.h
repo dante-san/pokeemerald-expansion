@@ -888,6 +888,27 @@
 #define TRAINER_CH_IPSITA                    TRAINER_DUSTY_5
 #define TRAINER_CH_BARSHA                    TRAINER_GABBY_AND_TY_2
 #define TRAINER_CH_MINI2                     TRAINER_GABBY_AND_TY_3
+#define TRAINER_CH_HARIBANDHU                TRAINER_GABBY_AND_TY_4
+#define TRAINER_CH_LOPA                      TRAINER_GABBY_AND_TY_5
+#define TRAINER_CH_KANHU                     TRAINER_LOLA_2
+#define TRAINER_CH_JITU                      TRAINER_LOLA_3
+#define TRAINER_CH_BIDU                      TRAINER_LOLA_4
+#define TRAINER_CH_MEERA                     TRAINER_LOLA_5
+#define TRAINER_CH_PINTU                     TRAINER_RICKY_2
+#define TRAINER_CH_RAJU                      TRAINER_RICKY_3
+#define TRAINER_CH_SABITRI                   TRAINER_RICKY_4
+#define TRAINER_CH_PURNA2                    TRAINER_RICKY_5
+#define TRAINER_CH_DIBAKAR                   TRAINER_WILTON_2
+#define TRAINER_CH_BASUDEV                   TRAINER_WILTON_3
+#define TRAINER_CH_KUNA                      TRAINER_WILTON_4
+#define TRAINER_CH_MITALI                    TRAINER_WILTON_5
+#define TRAINER_CH_BABU                      TRAINER_BROOKE_2
+#define TRAINER_CH_SARITA                    TRAINER_BROOKE_3
+#define TRAINER_CH_LATA                      TRAINER_BROOKE_4
+#define TRAINER_CH_MALATI                    TRAINER_BROOKE_5
+#define TRAINER_CH_GAGAN                     TRAINER_VALERIE_2
+#define TRAINER_CH_DIPTI                     TRAINER_VALERIE_3
+#define TRAINER_CH_MINI4                     TRAINER_VALERIE_4
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

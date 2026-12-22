@@ -44,6 +44,7 @@ void InitTilesetAnim_MtEmber(void);
 void InitTilesetAnim_BalugaonStorm(void);
 void InitTilesetAnim_BalugaonDawn(void);
 void InitTilesetAnim_BalugaonMend(void);
+void InitTilesetAnim_BalugaonGrown(void);
 void InitTilesetAnim_KhordhaRoad(void);
 void InitTilesetAnim_Khordha(void);
 // [chakra anims] written by world/build.py
@@ -52,6 +53,9 @@ void InitTilesetAnim_Bhubaneswar(void);
 void InitTilesetAnim_KathajodiRoad(void);
 void InitTilesetAnim_Cuttack(void);
 void InitTilesetAnim_NeemSahi(void);
+void InitTilesetAnim_CuttackRoofs(void);
+void InitTilesetAnim_Paradip(void);
+void InitTilesetAnim_DeltaRoad(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

@@ -1036,7 +1036,8 @@ static bool8 TryPushBoulder(s16 x, s16 y, enum Direction direction)
             x = gObjectEvents[objectEventId].currentCoords.x;
             y = gObjectEvents[objectEventId].currentCoords.y;
             MoveCoords(direction, &x, &y);
-            if (GetCollisionAtCoords(&gObjectEvents[objectEventId], x, y, direction) == COLLISION_NONE
+            if ((GetCollisionAtCoords(&gObjectEvents[objectEventId], x, y, direction) == COLLISION_NONE
+              || (MapGridGetMetatileBehaviorAt(x, y) == MB_STRENGTH_BUTTON && GetObjectEventIdByXY(x, y) == OBJECT_EVENTS_COUNT)) // a breach takes a stone, though nobody can walk there
              && MetatileBehavior_IsNonAnimDoor(MapGridGetMetatileBehaviorAt(x, y)) == FALSE)
             {
                 StartStrengthAnim(objectEventId, direction);

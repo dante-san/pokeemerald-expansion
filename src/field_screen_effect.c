@@ -1476,6 +1476,14 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             {
                 ScriptContext_SetupScript(BhubaneswarCentre_EventScript_WhiteOut);
             }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_CUTTACK)
+            {
+                ScriptContext_SetupScript(CuttackCentre_EventScript_WhiteOut);
+            }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_PARADIP)
+            {
+                ScriptContext_SetupScript(ParadipCentre_EventScript_WhiteOut);
+            }
 // [/chakra whiteout]
             else if (gTasks[taskId].tIsPlayerHouse)
             {

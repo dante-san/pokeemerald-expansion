@@ -503,6 +503,7 @@ gStdScripts_End::
 	.include "data/maps/KhordhaOffice/scripts.inc"
 	.include "data/maps/KhordhaAkhada/scripts.inc"
 @ [chakra maps] written by world/build.py
+	.include "data/maps/BalugaonGrown/scripts.inc"
 	.include "data/maps/ChandakaRoad/scripts.inc"
 	.include "data/maps/Bhubaneswar/scripts.inc"
 	.include "data/maps/NeemSahi/scripts.inc"
@@ -514,6 +515,20 @@ gStdScripts_End::
 	.include "data/maps/BhubaneswarHouse/scripts.inc"
 	.include "data/maps/BhubaneswarRadio/scripts.inc"
 	.include "data/maps/BhubaneswarGym/scripts.inc"
+	.include "data/maps/KathajodiRoad/scripts.inc"
+	.include "data/maps/Cuttack/scripts.inc"
+	.include "data/maps/CuttackRoofs/scripts.inc"
+	.include "data/maps/CuttackCentre/scripts.inc"
+	.include "data/maps/CuttackSilver/scripts.inc"
+	.include "data/maps/CuttackHouse/scripts.inc"
+	.include "data/maps/CuttackWatch/scripts.inc"
+	.include "data/maps/CuttackGym/scripts.inc"
+	.include "data/maps/DeltaRoad/scripts.inc"
+	.include "data/maps/Paradip/scripts.inc"
+	.include "data/maps/ParadipCentre/scripts.inc"
+	.include "data/maps/ParadipHouse/scripts.inc"
+	.include "data/maps/ParadipLoft/scripts.inc"
+	.include "data/maps/ParadipGym/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

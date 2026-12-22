@@ -76,6 +76,7 @@
 #include "vs_seeker.h"
 #include "frontier_util.h"
 #include "constants/abilities.h"
+#include "constants/chakra.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
 #include "constants/layouts.h"
@@ -619,8 +620,11 @@ const struct MapLayout *GetMapLayout(u16 mapLayoutId)
     return gMapLayouts[mapLayoutId - 1];
 }
 
+static void ChakraStandIn(struct WarpData *warp);
+
 void ApplyCurrentWarp(void)
 {
+    ChakraStandIn(&sWarpDestination);
     gLastUsedWarp = gSaveBlock1Ptr->location;
     gSaveBlock1Ptr->location = sWarpDestination;
     sFixedDiveWarp = sDummyWarpData;
@@ -712,9 +716,20 @@ void WarpIntoMap(void)
     SetPlayerCoordsFromWarp();
 }
 
+// Balugaon grows back while the player is away: from the evening at Paradip every way home leads to the rebuilt village. Its doors are in the same order.
+static void ChakraStandIn(struct WarpData *warp)
+{
+    if (warp->mapGroup == MAP_GROUP(MAP_BALUGAON_MEND) && warp->mapNum == MAP_NUM(MAP_BALUGAON_MEND) && VarGet(VAR_ACT1_STATE) >= ACT1_CALLED)
+    {
+        warp->mapGroup = MAP_GROUP(MAP_BALUGAON_GROWN);
+        warp->mapNum = MAP_NUM(MAP_BALUGAON_GROWN);
+    }
+}
+
 void SetWarpDestination(s8 mapGroup, s8 mapNum, s8 warpId, s8 x, s8 y)
 {
     SetWarpData(&sWarpDestination, mapGroup, mapNum, warpId, x, y);
+    ChakraStandIn(&sWarpDestination);
 }
 
 void SetWarpDestinationToMapWarp(s8 mapGroup, s8 mapNum, s8 warpId)
@@ -1781,7 +1796,8 @@ void UpdateTimeOfDay(bool32 updateBlend)
 bool32 MapHasNaturalLight(enum MapType mapType)
 {
     return (OW_ENABLE_DNS
-         && !(gMapHeader.mapLayout != NULL && gMapHeader.mapLayout->primaryTileset->isHandLit)
+         && !(gMapHeader.mapLayout != NULL && gMapHeader.mapLayout->primaryTileset->isHandLit
+            && !(gMapHeader.mapLayoutId == LAYOUT_BALUGAON_MEND && VarGet(VAR_ACT1_STATE) >= ACT1_ROAD)) // the League comes in the morning; after that Balugaon has evenings too
          && (mapType == MAP_TYPE_TOWN
           || mapType == MAP_TYPE_CITY
           || mapType == MAP_TYPE_ROUTE
@@ -2148,6 +2164,12 @@ void CB2_ContinueSavedGame(void)
     UnlockPlayerFieldControls();
     gExitStairsMovementDisabled = TRUE;
     InitMatchCallCounters();
+    // Maps redrawn since this save was made: walk in afresh, so people and doors are where they are now.
+    if (VarGet(VAR_CHAKRA_MAP_ART) != CHAKRA_MAP_ART && !UseContinueGameWarp())
+    {
+        SetWarpData(&gSaveBlock1Ptr->continueGameWarp, gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, WARP_ID_NONE, gSaveBlock1Ptr->pos.x, gSaveBlock1Ptr->pos.y);
+        SetContinueGameWarpStatus();
+    }
     if (UseContinueGameWarp() == TRUE)
     {
         ClearContinueGameWarpStatus();

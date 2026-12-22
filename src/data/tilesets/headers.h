@@ -1735,11 +1735,35 @@ const struct Tileset gTileset_BalugaonBMend =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_BalugaonGrown =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_BalugaonGrown,
+    .palettes = gTilesetPalettes_BalugaonGrown,
+    .metatiles = gMetatiles_BalugaonGrown,
+    .metatileAttributes = gMetatileAttributes_BalugaonGrown,
+    .callback = InitTilesetAnim_BalugaonGrown,
+};
+
+const struct Tileset gTileset_BalugaonBGrown =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_BalugaonBGrown,
+    .palettes = gTilesetPalettes_BalugaonGrown,
+    .metatiles = gMetatiles_BalugaonBGrown,
+    .metatileAttributes = gMetatileAttributes_BalugaonBGrown,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_KhordhaRoad =
 {
     .isCompressed = FALSE,
     .isSecondary = FALSE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_KhordhaRoad,
     .palettes = gTilesetPalettes_KhordhaRoad,
     .metatiles = gMetatiles_KhordhaRoad,
@@ -1751,7 +1775,7 @@ const struct Tileset gTileset_KhordhaRoadB =
 {
     .isCompressed = FALSE,
     .isSecondary = TRUE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_KhordhaRoadB,
     .palettes = gTilesetPalettes_KhordhaRoad,
     .metatiles = gMetatiles_KhordhaRoadB,
@@ -1763,7 +1787,7 @@ const struct Tileset gTileset_Khordha =
 {
     .isCompressed = FALSE,
     .isSecondary = FALSE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_Khordha,
     .palettes = gTilesetPalettes_Khordha,
     .metatiles = gMetatiles_Khordha,
@@ -1775,7 +1799,7 @@ const struct Tileset gTileset_KhordhaB =
 {
     .isCompressed = FALSE,
     .isSecondary = TRUE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_KhordhaB,
     .palettes = gTilesetPalettes_Khordha,
     .metatiles = gMetatiles_KhordhaB,
@@ -1973,6 +1997,102 @@ const struct Tileset gTileset_NeemSahiB =
     .palettes = gTilesetPalettes_NeemSahi,
     .metatiles = gMetatiles_NeemSahiB,
     .metatileAttributes = gMetatileAttributes_NeemSahiB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CuttackRoofs =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CuttackRoofs,
+    .palettes = gTilesetPalettes_CuttackRoofs,
+    .metatiles = gMetatiles_CuttackRoofs,
+    .metatileAttributes = gMetatileAttributes_CuttackRoofs,
+    .callback = InitTilesetAnim_CuttackRoofs,
+};
+
+const struct Tileset gTileset_CuttackRoofsB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CuttackRoofsB,
+    .palettes = gTilesetPalettes_CuttackRoofs,
+    .metatiles = gMetatiles_CuttackRoofsB,
+    .metatileAttributes = gMetatileAttributes_CuttackRoofsB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Paradip =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Paradip,
+    .palettes = gTilesetPalettes_Paradip,
+    .metatiles = gMetatiles_Paradip,
+    .metatileAttributes = gMetatileAttributes_Paradip,
+    .callback = InitTilesetAnim_Paradip,
+};
+
+const struct Tileset gTileset_ParadipB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ParadipB,
+    .palettes = gTilesetPalettes_Paradip,
+    .metatiles = gMetatiles_ParadipB,
+    .metatileAttributes = gMetatileAttributes_ParadipB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DeltaRoad =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DeltaRoad,
+    .palettes = gTilesetPalettes_DeltaRoad,
+    .metatiles = gMetatiles_DeltaRoad,
+    .metatileAttributes = gMetatileAttributes_DeltaRoad,
+    .callback = InitTilesetAnim_DeltaRoad,
+};
+
+const struct Tileset gTileset_DeltaRoadB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DeltaRoadB,
+    .palettes = gTilesetPalettes_DeltaRoad,
+    .metatiles = gMetatiles_DeltaRoadB,
+    .metatileAttributes = gMetatileAttributes_DeltaRoadB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ParadipIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ParadipIn,
+    .palettes = gTilesetPalettes_ParadipIn,
+    .metatiles = gMetatiles_ParadipIn,
+    .metatileAttributes = gMetatileAttributes_ParadipIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ParadipInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ParadipInB,
+    .palettes = gTilesetPalettes_ParadipIn,
+    .metatiles = gMetatiles_ParadipInB,
+    .metatileAttributes = gMetatileAttributes_ParadipInB,
     .callback = NULL,
 };
 // [/chakra headers]

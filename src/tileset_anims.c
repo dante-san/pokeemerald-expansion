@@ -1444,6 +1444,7 @@ const u16 gTilesetAnims_Balugaon_Wind[] = INCGFX_U16("data/tilesets/primary/balu
 const u16 gTilesetAnims_BalugaonStorm_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_storm/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_BalugaonDawn_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_dawn/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_BalugaonMend_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_mend/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_BalugaonGrown_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_grown/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_KhordhaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/khordha_road/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_Khordha_Wind[] = INCGFX_U16("data/tilesets/primary/khordha/anim/wind.png", ".4bpp");
 // [chakra wind] written by world/build.py
@@ -1452,6 +1453,9 @@ const u16 gTilesetAnims_Bhubaneswar_Wind[] = INCGFX_U16("data/tilesets/primary/b
 const u16 gTilesetAnims_KathajodiRoad_Wind[] = INCGFX_U16("data/tilesets/primary/kathajodi/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_Cuttack_Wind[] = INCGFX_U16("data/tilesets/primary/cuttack/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_NeemSahi_Wind[] = INCGFX_U16("data/tilesets/primary/neem_sahi/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_CuttackRoofs_Wind[] = INCGFX_U16("data/tilesets/primary/cuttack_roofs/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_Paradip_Wind[] = INCGFX_U16("data/tilesets/primary/paradip/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_DeltaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/delta/anim/wind.png", ".4bpp");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
@@ -1482,6 +1486,7 @@ WIND_ANIM(Balugaon, WIND_BREEZE)
 WIND_ANIM(BalugaonStorm, WIND_GALE)
 WIND_ANIM(BalugaonDawn, WIND_BREEZE)
 WIND_ANIM(BalugaonMend, WIND_BREEZE)
+WIND_ANIM(BalugaonGrown, WIND_BREEZE)
 WIND_ANIM(KhordhaRoad, WIND_BREEZE)
 WIND_ANIM(Khordha, WIND_BREEZE)
 // [chakra windanims] written by world/build.py
@@ -1490,4 +1495,7 @@ WIND_ANIM(Bhubaneswar, WIND_BREEZE)
 WIND_ANIM(KathajodiRoad, WIND_BREEZE)
 WIND_ANIM(Cuttack, WIND_BREEZE)
 WIND_ANIM(NeemSahi, WIND_BREEZE)
+WIND_ANIM(CuttackRoofs, WIND_BREEZE)
+WIND_ANIM(Paradip, WIND_BREEZE)
+WIND_ANIM(DeltaRoad, WIND_BREEZE)
 // [/chakra windanims]

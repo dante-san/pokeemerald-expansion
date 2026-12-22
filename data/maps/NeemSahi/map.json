@@ -171,7 +171,7 @@
     },
     {
       "local_id": "LOCALID_NEEM_SAHI_PEAS",
-      "graphics_id": "OBJ_EVENT_GFX_SUJATA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_WOMAN",
       "x": 33,
       "y": 45,
       "elevation": 3,
@@ -227,7 +227,7 @@
     },
     {
       "local_id": "LOCALID_NEEM_SAHI_BOSS",
-      "graphics_id": "OBJ_EVENT_GFX_BAPA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_FARMER",
       "x": 16,
       "y": 30,
       "elevation": 3,
@@ -297,7 +297,7 @@
     },
     {
       "local_id": "LOCALID_NEEM_SAHI_CHIKU",
-      "graphics_id": "OBJ_EVENT_GFX_BABULI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
       "x": 23,
       "y": 27,
       "elevation": 3,
@@ -311,7 +311,7 @@
     },
     {
       "local_id": "LOCALID_NEEM_SAHI_MINATI",
-      "graphics_id": "OBJ_EVENT_GFX_MITU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
       "x": 21,
       "y": 27,
       "elevation": 3,
@@ -507,7 +507,7 @@
     },
     {
       "local_id": "LOCALID_NEEM_SAHI_GRAN2",
-      "graphics_id": "OBJ_EVENT_GFX_REGISTRAR",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
       "x": 36,
       "y": 47,
       "elevation": 3,

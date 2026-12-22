@@ -1,3 +1,117 @@
+@ [chakra life] written by world/build.py
+BalugaonMend_EventScript_Tukuna::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, BalugaonMend_EventScript_Tukuna_c0
+	setspeaker Name_Tukuna
+	msgbox BalugaonMend_Text_1, MSGBOX_DEFAULT
+	release
+	end
+BalugaonMend_EventScript_Tukuna_c0::
+	setspeaker Name_Tukuna
+	msgbox BalugaonMend_Text_2, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonMend_EventScript_Timburr::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TIMBURR, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonMend_Text_3, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonMend_EventScript_Runu::
+	lock
+	faceplayer
+	setspeaker Name_Runu
+	msgbox BalugaonMend_Text_4, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonMend_EventScript_Wooper::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonMend_Text_5, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonMend_EventScript_Boatman::
+	lock
+	faceplayer
+	setspeaker Name_Boatman
+	msgbox BalugaonMend_Text_6, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonMend_EventScript_Gull::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonMend_Text_7, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonMend_EventScript_OurSign11::
+	msgbox BalugaonMend_Text_8, MSGBOX_SIGN
+	end
+
+BalugaonMend_Text_1:
+	.string "The whole roof’s a morning’s work, if\n"
+	.string "somebody had a ladder. We HAD a ladder.\l"
+	.string "My uncle lent it to a man called Jagu.\p"
+	.string "So Timburr throws, and your father\n"
+	.string "catches. We’ve only lost four tiles.$"
+
+BalugaonMend_Text_2:
+	.string "Two seals, and I still haven’t got a\n"
+	.string "ladder. I know which one I’m more\l"
+	.string "surprised about.$"
+
+BalugaonMend_Text_3:
+	.string "Timburr carried that beam up from the\n"
+	.string "beach by itself. It wants you to look at\l"
+	.string "the beam. Look at the beam.$"
+
+BalugaonMend_Text_4:
+	.string "Wooper found my slate! It was right\n"
+	.string "down in the mud. It still says seven\l"
+	.string "eights on it, and it’s still wrong.$"
+
+BalugaonMend_Text_5:
+	.string "Wooper digs, and finds things, and gives\n"
+	.string "them back. There’s a whole row of them\l"
+	.string "on the wall: a cup, one bell, eleven left\l"
+	.string "shoes.$"
+
+BalugaonMend_Text_6:
+	.string "She turned over twice and came home on\n"
+	.string "her own. You don’t scrap a boat like\l"
+	.string "that. You say thank you, and you get\l"
+	.string "the tar.$"
+
+BalugaonMend_Text_7:
+	.string "Wingull sat out the whole storm on the\n"
+	.string "shelter roof, shouting. People say it\l"
+	.string "helped.$"
+
+BalugaonMend_Text_8:
+	.string "ROAD WASHED OUT.\p"
+	.string "Under it, in crayon: “but only a bit”.$"
+@ [/chakra life]
 BalugaonMend_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, BalugaonMend_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, BalugaonMend_OnFrame

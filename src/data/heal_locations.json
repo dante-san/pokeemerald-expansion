@@ -379,6 +379,26 @@
       "respawn_npc": "LOCALID_BHUBANESWAR_CENTRE_NURSE_LATA",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_CUTTACK",
+      "map": "MAP_CUTTACK",
+      "x": 35,
+      "y": 36,
+      "respawn_map": "MAP_CUTTACK_CENTRE",
+      "respawn_npc": "LOCALID_CUTTACK_CENTRE_NURSE_MINU",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_PARADIP",
+      "map": "MAP_PARADIP",
+      "x": 14,
+      "y": 21,
+      "respawn_map": "MAP_PARADIP_CENTRE",
+      "respawn_npc": "LOCALID_PARADIP_CENTRE_NURSE_LILI",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

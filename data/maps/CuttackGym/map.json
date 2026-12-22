@@ -1,0 +1,167 @@
+{
+  "id": "MAP_CUTTACK_GYM",
+  "name": "CuttackGym",
+  "layout": "LAYOUT_CUTTACK_GYM",
+  "music": "MUS_GYM",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_CUTTACK",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_GYM",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_CUTTACK_GYM_STONE1",
+      "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+      "x": 8,
+      "y": 19,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "CuttackGym_EventScript_Stone",
+      "flag": "FLAG_CH_BANK17"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_GYM_STONE2",
+      "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+      "x": 6,
+      "y": 13,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "CuttackGym_EventScript_Stone",
+      "flag": "FLAG_CH_BANK11"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_GYM_STONE3",
+      "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+      "x": 9,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "CuttackGym_EventScript_Stone",
+      "flag": "FLAG_CH_BANK6"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_GYM_SABITRI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ENGINEER",
+      "x": 13,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "5",
+      "script": "CuttackGym_EventScript_Sabitri",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_GYM_PURNA2",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ENGINEER",
+      "x": 3,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "5",
+      "script": "CuttackGym_EventScript_Purna2",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_GYM_DIBAKAR",
+      "graphics_id": "OBJ_EVENT_GFX_CH_DIBAKAR",
+      "x": 8,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "CuttackGym_EventScript_Dibakar",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 8,
+      "y": 22,
+      "elevation": 0,
+      "dest_map": "MAP_CUTTACK",
+      "dest_warp_id": "5"
+    }
+  ],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 17,
+      "elevation": 3,
+      "var": "VAR_TEMP_F",
+      "var_value": "99",
+      "script": "CuttackGym_EventScript_Bank17"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 11,
+      "elevation": 3,
+      "var": "VAR_TEMP_F",
+      "var_value": "99",
+      "script": "CuttackGym_EventScript_Bank11"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_TEMP_F",
+      "var_value": "99",
+      "script": "CuttackGym_EventScript_Bank6"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 11,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CuttackGym_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CuttackGym_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 1,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CuttackGym_EventScript_Sign3"
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+@ Written by world/build.py. Edit world/, not this file.
+BalugaonGrown_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BalugaonGrown_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, BalugaonGrown_OnFrame
+	.byte 0
+
+BalugaonGrown_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_ge VAR_ACT1_STATE, ACT1_VISITED, BalugaonGrown_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_ge VAR_ACT1_STATE, ACT1_CALLED, BalugaonGrown_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_ge VAR_ACT1_STATE, ACT1_VISITED, BalugaonGrown_EventScript_Show_TEMP_14
+	end
+
+BalugaonGrown_OnFrame:
+	map_script_2 VAR_ACT1_STATE, ACT1_CALLED, BalugaonGrown_EventScript_Gather
+	map_script_2 VAR_0x8009, 78, BalugaonGrown_EventScript_Beam
+	.2byte 0
+
+BalugaonGrown_EventScript_Show_TEMP_12::
+	clearflag FLAG_TEMP_12
+	return
+
+BalugaonGrown_EventScript_Show_TEMP_13::
+	goto_if_ge VAR_ACT1_STATE, ACT1_VISITED, BalugaonGrown_EventScript_Show_TEMP_13No
+	clearflag FLAG_TEMP_13
+	return
+
+BalugaonGrown_EventScript_Show_TEMP_13No::
+	return
+
+BalugaonGrown_EventScript_Show_TEMP_14::
+	goto_if_ge VAR_ACT1_STATE, ACT1_MINI4, BalugaonGrown_EventScript_Show_TEMP_14No
+	clearflag FLAG_TEMP_14
+	return
+
+BalugaonGrown_EventScript_Show_TEMP_14No::
+	return
+
+BalugaonGrown_EventScript_Gather::
+	lockall
+	goto_if_eq VAR_0x8009, 78, BalugaonGrown_EventScript_Beam
+	fadescreen FADE_TO_BLACK
+	setvar VAR_0x8009, 78
+	warp MAP_BALUGAON_GROWN, 31, 26
+	waitstate
+	releaseall
+	end
+
+BalugaonGrown_EventScript_Timburr1::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TIMBURR, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_1, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonGrown_EventScript_Beam::
+	lockall
+	setvar VAR_0x8009, 0
+	applymovement LOCALID_PLAYER, BalugaonGrown_Movement_2
+	waitmovement 0
+	delay 30
+	applymovement LOCALID_BALUGAON_GROWN_AJA1, BalugaonGrown_Movement_3
+	waitmovement 0
+	setspeaker Name_Aja
+	msgbox BalugaonGrown_Text_4, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_GROWN_MA1, BalugaonGrown_Movement_5
+	waitmovement 0
+	applymovement LOCALID_PLAYER, BalugaonGrown_Movement_6
+	waitmovement 0
+	setspeaker Name_Ma
+	msgbox BalugaonGrown_Text_7, MSGBOX_DEFAULT
+	applymovement LOCALID_PLAYER, BalugaonGrown_Movement_8
+	waitmovement 0
+	setspeaker Name_Tukuna
+	msgbox BalugaonGrown_Text_9, MSGBOX_DEFAULT
+	setspeaker Name_Driver
+	msgbox BalugaonGrown_Text_10, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_GROWN_BAPA1, BalugaonGrown_Movement_11
+	waitmovement 0
+	setspeaker Name_Bapa
+	msgbox BalugaonGrown_Text_12, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_13, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, BalugaonGrown_EventScript_Beam_lift
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_14, MSGBOX_DEFAULT
+BalugaonGrown_EventScript_Beam_lift::
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_15, MSGBOX_DEFAULT
+	setspeaker Name_Bapa
+	msgbox BalugaonGrown_Text_16, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_BALUGAON_GROWN_TUKUNA1, BalugaonGrown_Movement_17
+	waitmovement 0
+	delay 20
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_18, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, BalugaonGrown_Movement_19
+	waitmovement 0
+	applymovement LOCALID_BALUGAON_GROWN_FARMER1, BalugaonGrown_Movement_20
+	waitmovement 0
+	applymovement LOCALID_BALUGAON_GROWN_FISHER1, BalugaonGrown_Movement_21
+	waitmovement 0
+	applymovement LOCALID_BALUGAON_GROWN_TIMBURR1, BalugaonGrown_Movement_22
+	waitmovement 0
+	playse SE_M_ROCK_THROW
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_23, MSGBOX_DEFAULT
+	closemessage
+	playfanfare MUS_LEVEL_UP
+	waitfanfare
+	applymovement LOCALID_BALUGAON_GROWN_MA1, BalugaonGrown_Movement_24
+	waitmovement 0
+	applymovement LOCALID_PLAYER, BalugaonGrown_Movement_25
+	waitmovement 0
+	setspeaker Name_Ma
+	msgbox BalugaonGrown_Text_26, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_27, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	applymovement LOCALID_BALUGAON_GROWN_AJA1, BalugaonGrown_Movement_28
+	waitmovement 0
+	setspeaker Name_Aja
+	msgbox BalugaonGrown_Text_29, MSGBOX_DEFAULT
+	setspeaker Name_Ma
+	msgbox BalugaonGrown_Text_30, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_GROWN_BAPA1, BalugaonGrown_Movement_31
+	waitmovement 0
+	setspeaker Name_Bapa
+	msgbox BalugaonGrown_Text_32, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	special HealPlayerParty
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_33, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_ACT1_STATE, ACT1_VISITED
+	clearflag FLAG_CH_MA_OUT
+	warp MAP_BALUGAON_GROWN, 31, 26
+	waitstate
+	releaseall
+	end
+
+BalugaonGrown_EventScript_Mini::
+	lockall
+	applymovement LOCALID_BALUGAON_GROWN_MINI, BalugaonGrown_Movement_34
+	waitmovement 0
+	setspeaker Name_Mini
+	msgbox BalugaonGrown_Text_35, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox BalugaonGrown_Text_36, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox BalugaonGrown_Text_37, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox BalugaonGrown_Text_38, MSGBOX_DEFAULT
+	closemessage
+	setspeaker NULL
+	setvar VAR_LAST_TALKED, LOCALID_BALUGAON_GROWN_MINI
+	trainerbattle_no_intro TRAINER_CH_MINI4, BalugaonGrown_Text_39
+	setspeaker Name_Mini
+	msgbox BalugaonGrown_Text_40, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox BalugaonGrown_Text_41, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox BalugaonGrown_Text_42, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_ACT1_STATE, ACT1_MINI4
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_BALUGAON_GROWN_MINI
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+BalugaonGrown_EventScript_Aja::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_MINI4, BalugaonGrown_EventScript_Aja_c0
+	setspeaker Name_Aja
+	msgbox BalugaonGrown_Text_43, MSGBOX_DEFAULT
+	release
+	end
+BalugaonGrown_EventScript_Aja_c0::
+	setspeaker Name_Aja
+	msgbox BalugaonGrown_Text_44, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Bapa::
+	lock
+	faceplayer
+	setspeaker Name_Bapa
+	msgbox BalugaonGrown_Text_45, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Tukuna2::
+	lock
+	faceplayer
+	setspeaker Name_Tukuna
+	msgbox BalugaonGrown_Text_46, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Timburr2::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TIMBURR, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_47, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonGrown_EventScript_Mausi::
+	lock
+	faceplayer
+	setspeaker Name_Mausi
+	msgbox BalugaonGrown_Text_48, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Weaver::
+	lock
+	faceplayer
+	setspeaker Name_Weaver
+	msgbox BalugaonGrown_Text_49, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Farmer::
+	lock
+	faceplayer
+	setspeaker Name_Farmer
+	msgbox BalugaonGrown_Text_50, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Fisher::
+	lock
+	faceplayer
+	setspeaker Name_Fisher
+	msgbox BalugaonGrown_Text_51, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Crab::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_52, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonGrown_EventScript_Bride::
+	lock
+	faceplayer
+	setspeaker Name_Bride
+	msgbox BalugaonGrown_Text_53, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Boatman::
+	lock
+	faceplayer
+	setspeaker Name_Boatman
+	msgbox BalugaonGrown_Text_54, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Runu::
+	lock
+	faceplayer
+	setspeaker Name_Runu
+	msgbox BalugaonGrown_Text_55, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Wooper::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_56, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonGrown_EventScript_Kuku::
+	lock
+	faceplayer
+	setspeaker Name_Kuku
+	msgbox BalugaonGrown_Text_57, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Lotad::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_LOTAD, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_58, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonGrown_EventScript_Miltank::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_59, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonGrown_EventScript_Gull::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_60, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+BalugaonGrown_EventScript_Sahoo::
+	lock
+	faceplayer
+	setspeaker Name_Sahoo
+	msgbox BalugaonGrown_Text_61, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Sign1::
+	msgbox BalugaonGrown_Text_62, MSGBOX_SIGN
+	end
+
+BalugaonGrown_EventScript_Sign2::
+	msgbox BalugaonGrown_Text_63, MSGBOX_SIGN
+	end
+
+BalugaonGrown_EventScript_Sign3::
+	msgbox BalugaonGrown_Text_64, MSGBOX_SIGN
+	end
+
+BalugaonGrown_Text_1:
+	.string "Timburr has been ready since yesterday.$"
+
+BalugaonGrown_Movement_2:
+	walk_in_place_faster_up
+	step_end
+
+BalugaonGrown_Movement_3:
+	walk_in_place_faster_right
+	step_end
+
+BalugaonGrown_Text_4:
+	.string "There. That’s everybody. Now it’ll go up.$"
+
+BalugaonGrown_Movement_5:
+	walk_in_place_faster_right
+	step_end
+
+BalugaonGrown_Movement_6:
+	walk_in_place_faster_left
+	step_end
+
+BalugaonGrown_Text_7:
+	.string "You’re thin. …We’ll do that after. Get\n"
+	.string "hold of this end.$"
+
+BalugaonGrown_Movement_8:
+	walk_in_place_faster_up
+	step_end
+
+BalugaonGrown_Text_9:
+	.string "Right! There’s no ladder. We all know WHY\n"
+	.string "there’s no ladder. So it’s shoulders.\l"
+	.string "Twelve pairs of shoulders, and a\l"
+	.string "Timburr.$"
+
+BalugaonGrown_Text_10:
+	.string "They stood on my BUS this morning.\n"
+	.string "There’s a footprint on the roof. It’s a\l"
+	.string "small one. I’m keeping it.$"
+
+BalugaonGrown_Movement_11:
+	emote_exclamation_mark
+	step_end
+
+BalugaonGrown_Text_12:
+	.string "On three. Not on two, Tukuna. THREE.$"
+
+BalugaonGrown_Text_13:
+	.string "Take the end of the beam?$"
+
+BalugaonGrown_Text_14:
+	.string "Ma looks at you. You take the end of the\n"
+	.string "beam.$"
+
+BalugaonGrown_Text_15:
+	.string "It’s sal wood. It came down across the\n"
+	.string "Khordha road that night, and Bapa went\l"
+	.string "back for it with a saw. It’s heavier than\l"
+	.string "it looks, and it looks heavy.$"
+
+BalugaonGrown_Text_16:
+	.string "One. Two…$"
+
+BalugaonGrown_Movement_17:
+	jump_in_place_up
+	step_end
+
+BalugaonGrown_Text_18:
+	.string "Tukuna goes on two.$"
+
+BalugaonGrown_Movement_19:
+	jump_in_place_up
+	step_end
+
+BalugaonGrown_Movement_20:
+	jump_in_place_up
+	step_end
+
+BalugaonGrown_Movement_21:
+	jump_in_place_up
+	step_end
+
+BalugaonGrown_Movement_22:
+	jump_in_place_up
+	step_end
+
+BalugaonGrown_Text_23:
+	.string "The beam drops into the walls with a\n"
+	.string "sound like a book being shut. Nobody\l"
+	.string "says a word. Then everybody does.$"
+
+BalugaonGrown_Movement_24:
+	walk_in_place_faster_right
+	step_end
+
+BalugaonGrown_Movement_25:
+	walk_in_place_faster_left
+	step_end
+
+BalugaonGrown_Text_26:
+	.string "He doesn’t know, does he?$"
+
+BalugaonGrown_Text_27:
+	.string "You tell them. The beach, and the bus\n"
+	.string "horn, and “my house?”, and “some day”.\l"
+	.string "And that the left side of that wall was\l"
+	.string "always low.$"
+
+BalugaonGrown_Movement_28:
+	walk_in_place_faster_up
+	step_end
+
+BalugaonGrown_Text_29:
+	.string "Hm. …He’s right. It WAS always low. We’d\n"
+	.string "better do the left side again.$"
+
+BalugaonGrown_Text_30:
+	.string "It isn’t so he’ll come and live in it. I\n"
+	.string "know that. It’s so there’s a door. If\l"
+	.string "you’re not ready to go in, you’ve got to\l"
+	.string "have a door to not be ready at.$"
+
+BalugaonGrown_Movement_31:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonGrown_Text_32:
+	.string "Under a new beam, you eat. I don’t know\n"
+	.string "whose rule that is. Mine, now.$"
+
+BalugaonGrown_Text_33:
+	.string "You eat on the floor he swept.\n"
+	.string "Somebody’s put out four plates too\l"
+	.string "many. Nobody takes them away.$"
+
+BalugaonGrown_Movement_34:
+	emote_exclamation_mark
+	step_end
+
+BalugaonGrown_Text_35:
+	.string "{PLAYER}! Wait. I was on the bus. I was\n"
+	.string "on it the whole way from Paradip. I was\l"
+	.string "right at the back, under Bikash’s coat.\l"
+	.string "I didn’t want to talk.$"
+
+BalugaonGrown_Text_36:
+	.string "I was on the beach. I put my hand up. He\n"
+	.string "said “who’d come?”, and I didn’t even\l"
+	.string "THINK. It just went.$"
+
+BalugaonGrown_Text_37:
+	.string "My father was out that night, too. And\n"
+	.string "he came back. Everybody on that beach\l"
+	.string "had somebody, and I’ve got a dad who\l"
+	.string "came BACK. So I never say anything.\p"
+	.string "And I still put my hand up.$"
+
+BalugaonGrown_Text_38:
+	.string "Don’t say anything. Battle me. I think\n"
+	.string "better when I’m battling.$"
+
+BalugaonGrown_Text_39:
+	.string "…Okay. Okay, that’s better.$"
+
+BalugaonGrown_Text_40:
+	.string "I don’t think he’s right. I think he’s\n"
+	.string "SAD. But what if he IS right, {PLAYER}?\l"
+	.string "What if somebody could’ve stopped it,\l"
+	.string "and they didn’t, because there’s a rule?$"
+
+BalugaonGrown_Text_41:
+	.string "So I’m going to go and see it all. Every\n"
+	.string "place that got hurt, and every place\l"
+	.string "that needs the rain. And THEN I’ll\l"
+	.string "decide if my hand’s still up.$"
+
+BalugaonGrown_Text_42:
+	.string "Race you to the forest. You’ll win. I’m\n"
+	.string "just telling you that I’m racing.$"
+
+BalugaonGrown_Text_43:
+	.string "That’s half the book, child. HALF. She’d\n"
+	.string "have pretended she’d expected it.$"
+
+BalugaonGrown_Text_44:
+	.string "Four! I read it to the hall. Lotad\n"
+	.string "opened one eye. I think it was the good\l"
+	.string "one.\p"
+	.string "It’s the forest next, isn’t it? Bikash\n"
+	.string "says the boat goes from Paradip. Listen\l"
+	.string "to Budhan. He’ll say eleven words, and\l"
+	.string "nine of them will matter.$"
+
+BalugaonGrown_Text_45:
+	.string "The roof’s done. The step’s done. I’ve\n"
+	.string "mended the gate. We haven’t GOT a gate.\l"
+	.string "I made one so that I could mend it.\p"
+	.string "Don’t tell your mother I like the\n"
+	.string "staging. I go up there to look at the\l"
+	.string "lake.$"
+
+BalugaonGrown_Text_46:
+	.string "We’re doing the left side again. It’s a\n"
+	.string "hand’s width low. He never said a word\l"
+	.string "about it in twenty years. Now he\l"
+	.string "mentions it.$"
+
+BalugaonGrown_Text_47:
+	.string "Timburr’s holding up a wall that doesn’t\n"
+	.string "need holding up. It’s very good at it.$"
+
+BalugaonGrown_Text_48:
+	.string "Chhena poda! From an oven that’s\n"
+	.string "STRAIGHT now. And do you know what?\l"
+	.string "Nobody likes it. They want the burnt\l"
+	.string "side. I’ve had to put a brick under it to\l"
+	.string "make it crooked again.$"
+
+BalugaonGrown_Text_49:
+	.string "I don’t put the border so thin any more.\n"
+	.string "People were asking what it was. So I tell\l"
+	.string "them.$"
+
+BalugaonGrown_Text_50:
+	.string "First green since the salt. Come here.\n"
+	.string "Put your face down near it. Go on,\l"
+	.string "nobody’s looking. That’s what it’s all\l"
+	.string "FOR.\p"
+	.string "Give me rain in June and I’ll give you\n"
+	.string "rice in November. That’s the bargain.$"
+
+BalugaonGrown_Text_51:
+	.string "They’ve taken! Every one of them. And\n"
+	.string "last night something moved in the mud\l"
+	.string "down there. I thought it was a stone. It\l"
+	.string "pinched me. I’ve never been so pleased.$"
+
+BalugaonGrown_Text_52:
+	.string "The first Krabby back. It’s chosen the\n"
+	.string "crooked mangrove.$"
+
+BalugaonGrown_Text_53:
+	.string "The wedding’s after the harvest, right\n"
+	.string "here on the sand. Gopal’s counted the\l"
+	.string "guests. It’s four hundred. It’s a village\l"
+	.string "of two hundred and ten.$"
+
+BalugaonGrown_Text_54:
+	.string "Fifth coat. She doesn’t need a fifth\n"
+	.string "coat. I just like it when people ask me\l"
+	.string "what I’m doing.$"
+
+BalugaonGrown_Text_55:
+	.string "School’s open! It’s seven eights again.\n"
+	.string "I went under WATER, and it’s still seven\l"
+	.string "eights.$"
+
+BalugaonGrown_Text_56:
+	.string "Wooper’s found a right shoe. The whole\n"
+	.string "wall’s going to have to be rearranged.$"
+
+BalugaonGrown_Text_57:
+	.string "I’m not playing, I’m GUARDING. Lotad’s\n"
+	.string "the general. He’s asleep, but that’s so\l"
+	.string "the enemy won’t know.$"
+
+BalugaonGrown_Text_58:
+	.string "Kuni Apa’s old Lotad. It’s come down off\n"
+	.string "the step, to sit in the sun with a child.\l"
+	.string "It hasn’t done that since June.$"
+
+BalugaonGrown_Text_59:
+	.string "Miltank’s bell has been polished. It\n"
+	.string "keeps turning its head to hear it.$"
+
+BalugaonGrown_Text_60:
+	.string "Wingull’s got a nest on the shelter\n"
+	.string "roof, right next to the siren. It’s going\l"
+	.string "to be a very calm bird, or a very nervous\l"
+	.string "one.$"
+
+BalugaonGrown_Text_61:
+	.string "I came to write “VILLAGE, TWO MONTHS\n"
+	.string "AFTER”. They gave me lunch. Then they\l"
+	.string "gave me a hammer. I’ve been here for\l"
+	.string "nine days.$"
+
+BalugaonGrown_Text_62:
+	.string "The door of Prasanta’s house. It’s new.\n"
+	.string "It isn’t locked. There’s a pair of his old\l"
+	.string "sandals on the step, and somebody’s\l"
+	.string "mended the strap.$"
+
+BalugaonGrown_Text_63:
+	.string "THE BALUGAON GYM: CLOSED… no.\n"
+	.string "Somebody’s crossed that out. THE\l"
+	.string "BALUGAON GYM: OUT. BACK SOON.\p"
+	.string "Under it there’s a row of eight boxes in\n"
+	.string "chalk. Four of them are ticked.$"
+
+BalugaonGrown_Text_64:
+	.string "ROAD WASHED OUT.\p"
+	.string "Under it, in crayon: “but only a bit”.\n"
+	.string "Under that: “I HAVE BEEN PAST IT. IT’S\l"
+	.string "FINE. MINI”$"

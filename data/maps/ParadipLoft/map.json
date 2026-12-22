@@ -1,0 +1,86 @@
+{
+  "id": "MAP_PARADIP_LOFT",
+  "name": "ParadipLoft",
+  "layout": "LAYOUT_PARADIP_LOFT",
+  "music": "MUS_OLDALE",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_PARADIP",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_PARADIP_LOFT_KAMALA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
+      "x": 5,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipLoft_EventScript_Kamala",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_LOFT_RADHA2",
+      "graphics_id": "OBJ_EVENT_GFX_MARIGOLD",
+      "x": 7,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipLoft_EventScript_Radha2",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_LOFT_LALI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
+      "x": 10,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipLoft_EventScript_Lali",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_LOFT_THREAD",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SPINARAK)",
+      "x": 3,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipLoft_EventScript_Thread",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 6,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "5"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

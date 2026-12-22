@@ -269,7 +269,9 @@ static void GetInFrontOfPlayerPosition(struct MapPosition *position)
 
     GetXYCoordsOneStepInFrontOfPlayer(&position->x, &position->y);
     PlayerGetDestCoords(&x, &y);
-    if (MapGridGetElevationAt(x, y) != ELEVATION_TRANSITION)
+    if (MapGridGetElevationAt(position->x, position->y) == 1) // from the bank you can talk to whoever is in the water
+        position->elevation = ELEVATION_TRANSITION;
+    else if (MapGridGetElevationAt(x, y) != ELEVATION_TRANSITION)
         position->elevation = PlayerGetElevation();
     else
         position->elevation = ELEVATION_TRANSITION;

@@ -22,6 +22,8 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
+#define CHAKRA_MAP_ART 0xAD5D      // changes whenever a map is drawn again
+
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
 #define ACT1_MINI2        12
@@ -81,6 +83,61 @@
 #define FLAG_CH_ITEM_NEEM_SAHI_2                 0x047
 #define FLAG_CH_BALL_K                           0x048
 #define FLAG_CH_BALL_S                           0x049
+#define FLAG_CH_DRUM                             0x04A
+#define FLAG_CH_ITEM_KATHAJODI_ROAD_1            0x04B
+#define FLAG_CH_ITEM_KATHAJODI_ROAD_2            0x04C
+#define FLAG_CH_ITEM_KATHAJODI_ROAD_3            0x04D
+#define FLAG_CH_ITEM_KATHAJODI_ROAD_4            0x04E
+#define FLAG_CH_ITEM_KATHAJODI_ROAD_5            0x04F
+#define FLAG_CH_ITEM_KATHAJODI_ROAD_6            0x054
+#define FLAG_CH_SEEN_CUTTACK                     0x055
+#define FLAG_CH_AMBIKA                           0x068
+#define FLAG_CH_BELLS                            0x0E9
+#define FLAG_CH_ROPE                             0x1AA
+#define FLAG_CH_NATA                             0x1AB
+#define FLAG_CH_ITEM_CUTTACK_1                   0x1DA
+#define FLAG_CH_ITEM_CUTTACK_2                   0x1DE
+#define FLAG_CH_KITES                            0x1DF
+#define FLAG_CH_ITEM_CUTTACK_ROOFS_1             0x1E0
+#define FLAG_CH_ITEM_CUTTACK_ROOFS_2             0x1E1
+#define FLAG_CH_ITEM_CUTTACK_ROOFS_3             0x1E2
+#define FLAG_CH_CHARM_A                          0x1E3
+#define FLAG_CH_CHARM_B                          0x264
+#define FLAG_CH_CHARM_C                          0x265
+#define FLAG_CH_LUNCH                            0x266
+#define FLAG_CH_TOLD                             0x267
+#define FLAG_CH_BANK17                           0x268
+#define FLAG_CH_BANK11                           0x269
+#define FLAG_CH_BANK6                            0x26A
+#define FLAG_CH_TM_DIBAKAR                       0x26B
+#define FLAG_CH_OLD_ROD                          0x26C
+#define FLAG_CH_FLOAT                            0x26D
+#define FLAG_CH_ITEM_DELTA_ROAD_1                0x26E
+#define FLAG_CH_ITEM_DELTA_ROAD_2                0x26F
+#define FLAG_CH_ITEM_DELTA_ROAD_3                0x270
+#define FLAG_CH_ITEM_DELTA_ROAD_4                0x271
+#define FLAG_CH_ITEM_DELTA_ROAD_5                0x272
+#define FLAG_CH_ITEM_DELTA_ROAD_6                0x273
+#define FLAG_CH_SEEN_PARADIP                     0x274
+#define FLAG_CH_SHARED                           0x275
+#define FLAG_CH_SHARE                            0x276
+#define FLAG_CH_SHARE_A                          0x277
+#define FLAG_CH_SHARE_B                          0x278
+#define FLAG_CH_SHARE_C                          0x279
+#define FLAG_CH_LIGHT                            0x27A
+#define FLAG_CH_SEEN_BALUGAON                    0x27B
+#define FLAG_CH_MA_OUT                           0x27C
+#define FLAG_CH_ITEM_PARADIP_1                   0x27D
+#define FLAG_CH_ITEM_PARADIP_2                   0x27E
+#define FLAG_CH_ITEM_PARADIP_3                   0x27F
+#define FLAG_CH_ITEM_PARADIP_4                   0x280
+#define FLAG_CH_BAND                             0x281
+#define FLAG_CH_LAMP0                            0x282
+#define FLAG_CH_LAMP1                            0x283
+#define FLAG_CH_LAMP2                            0x284
+#define FLAG_CH_LAMP3                            0x285
+#define FLAG_CH_FOUND                            0x286
+#define FLAG_CH_TM_DIPTI                         0x287
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

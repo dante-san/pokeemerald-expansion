@@ -1,0 +1,86 @@
+{
+  "id": "MAP_CUTTACK_HOUSE",
+  "name": "CuttackHouse",
+  "layout": "LAYOUT_CUTTACK_HOUSE",
+  "music": "MUS_OLDALE",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_CUTTACK",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_CUTTACK_HOUSE_BADAMA",
+      "graphics_id": "OBJ_EVENT_GFX_AAI",
+      "x": 3,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "CuttackHouse_EventScript_Badama",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_HOUSE_BAPI",
+      "graphics_id": "OBJ_EVENT_GFX_BAPA",
+      "x": 10,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "CuttackHouse_EventScript_Bapi",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_HOUSE_COUSIN",
+      "graphics_id": "OBJ_EVENT_GFX_COLLEGE",
+      "x": 3,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "CuttackHouse_EventScript_Cousin",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_HOUSE_KEYS",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(KLEFKI)",
+      "x": 10,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "CuttackHouse_EventScript_Keys",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 7,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_CUTTACK",
+      "dest_warp_id": "8"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

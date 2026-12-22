@@ -1,0 +1,1203 @@
+@ Written by world/build.py. Edit world/, not this file.
+Cuttack_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Cuttack_OnTransition
+	.byte 0
+
+Cuttack_OnTransition:
+	gettimeofday
+	setflag FLAG_TEMP_12
+	call_if_unset FLAG_CH_AMBIKA, Cuttack_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_unset FLAG_CH_TOLD, Cuttack_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_set FLAG_CH_TOLD, Cuttack_EventScript_Show_TEMP_14
+	setflag FLAG_TEMP_15
+	call_if_eq VAR_0x8000, TIME_MORNING, Cuttack_EventScript_Show_TEMP_15
+	call_if_eq VAR_0x8000, TIME_DAY, Cuttack_EventScript_Show_TEMP_15
+	setflag FLAG_TEMP_16
+	call_if_ge VAR_ACT1_STATE, ACT1_HOME, Cuttack_EventScript_Show_TEMP_16
+	setflag FLAG_TEMP_17
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Show_TEMP_17
+	setflag FLAG_CH_SEEN_CUTTACK
+	call_if_eq VAR_ACT1_STATE, ACT1_MINI2, Cuttack_EventScript_Arrive
+	end
+
+Cuttack_EventScript_Show_TEMP_12::
+	clearflag FLAG_TEMP_12
+	return
+
+Cuttack_EventScript_Show_TEMP_13::
+	clearflag FLAG_TEMP_13
+	return
+
+Cuttack_EventScript_Show_TEMP_14::
+	clearflag FLAG_TEMP_14
+	return
+
+Cuttack_EventScript_Show_TEMP_15::
+	clearflag FLAG_TEMP_15
+	return
+
+Cuttack_EventScript_Show_TEMP_16::
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Show_TEMP_16No
+	clearflag FLAG_TEMP_16
+	return
+
+Cuttack_EventScript_Show_TEMP_16No::
+	return
+
+Cuttack_EventScript_Show_TEMP_17::
+	clearflag FLAG_TEMP_17
+	return
+
+Cuttack_EventScript_Arrive::
+	setvar VAR_ACT1_STATE, ACT1_CUTTACK
+	return
+
+Cuttack_EventScript_AmbikaTalk::
+	lock
+	faceplayer
+	goto Cuttack_EventScript_AmbikaSay
+
+Cuttack_EventScript_Ambika::
+	lockall
+	goto_if_set FLAG_CH_AMBIKA, Cuttack_EventScript_Ambika_x
+	applymovement LOCALID_PLAYER, Cuttack_Movement_1
+	waitmovement 0
+	goto Cuttack_EventScript_AmbikaSay
+Cuttack_EventScript_Ambika_x::
+	releaseall
+	end
+
+Cuttack_EventScript_AmbikaSay::
+	applymovement LOCALID_CUTTACK_AMBIKA, Cuttack_Movement_2
+	waitmovement 0
+	setspeaker Name_Ambika
+	msgbox Cuttack_Text_3, MSGBOX_DEFAULT
+	setspeaker Name_Ambika
+	msgbox Cuttack_Text_4, MSGBOX_DEFAULT
+	setspeaker Name_Ambika
+	msgbox Cuttack_Text_5, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Cuttack_Text_6, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Cuttack_EventScript_AmbikaSay_no
+	setspeaker Name_Ambika
+	msgbox Cuttack_Text_7, MSGBOX_DEFAULT
+	goto Cuttack_EventScript_AmbikaSay_go
+Cuttack_EventScript_AmbikaSay_no::
+	setspeaker Name_Ambika
+	msgbox Cuttack_Text_8, MSGBOX_DEFAULT
+Cuttack_EventScript_AmbikaSay_go::
+	closemessage
+	applymovement LOCALID_CUTTACK_AMBIKA, Cuttack_Movement_9
+	delay 40
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_CUTTACK_AMBIKA
+	setflag FLAG_CH_AMBIKA
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+Cuttack_EventScript_Warden::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Warden_open
+	setspeaker NULL
+	msgbox Cuttack_Text_10, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Warden_open::
+	setspeaker NULL
+	msgbox Cuttack_Text_11, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_East::
+	lockall
+	applymovement LOCALID_CUTTACK_WARDEN, Cuttack_Movement_12
+	waitmovement 0
+	setspeaker NULL
+	msgbox Cuttack_Text_13, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, Cuttack_Movement_14
+	waitmovement 0
+	releaseall
+	end
+
+Cuttack_EventScript_Guide::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_BELLS, Cuttack_EventScript_Guide_c0
+	setspeaker Name_Guide
+	msgbox Cuttack_Text_15, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Guide_c0::
+	setspeaker Name_Guide
+	msgbox Cuttack_Text_16, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Makru::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Makru_c0
+	setspeaker Name_Makru
+	msgbox Cuttack_Text_17, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Makru_c0::
+	setspeaker Name_Makru
+	msgbox Cuttack_Text_18, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Eater::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_19, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Crow::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MURKROW, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_20, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Tuni::
+	lock
+	faceplayer
+	setspeaker Name_Tuni
+	msgbox Cuttack_Text_21, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Boat::
+	lockall
+	goto_if_set FLAG_CH_BELLS, Cuttack_EventScript_Boat_new
+	setspeaker NULL
+	msgbox Cuttack_Text_22, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Cuttack_Text_23, MSGBOX_DEFAULT
+	releaseall
+	end
+Cuttack_EventScript_Boat_new::
+	setspeaker NULL
+	msgbox Cuttack_Text_24, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Cuttack_EventScript_Jewel::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_25, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_JewelMa::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_26, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Sable::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SABLEYE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_27, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Sign6::
+	msgbox Cuttack_Text_28, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign7::
+	msgbox Cuttack_Text_29, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign8::
+	msgbox Cuttack_Text_30, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Paban::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Paban_c0
+	setspeaker Name_Paban
+	msgbox Cuttack_Text_31, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Paban_c0::
+	setspeaker Name_Paban
+	msgbox Cuttack_Text_32, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Marble1::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_33, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Marble2::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_34, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Roll::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SANDSHREW, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_35, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Gita2::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Gita2_c0
+	setspeaker Name_Gita2
+	msgbox Cuttack_Text_36, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Gita2_c0::
+	setspeaker Name_Gita2
+	msgbox Cuttack_Text_37, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Mamuni::
+	lock
+	faceplayer
+	setspeaker Name_Mamuni
+	msgbox Cuttack_Text_38, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Ferry::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_DUCKLETT, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_39, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Walker::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_40, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Netman::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_41, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Knot::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PSYDUCK, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_42, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Nata::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_ROPE, Cuttack_EventScript_Nata_rope
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_43, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_44, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_45, MSGBOX_DEFAULT
+	setflag FLAG_CH_NATA
+	release
+	end
+Cuttack_EventScript_Nata_rope::
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_46, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_47, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_48, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_49, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Hadu::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_ROPE, Cuttack_EventScript_Hadu_again
+	goto_if_set FLAG_CH_NATA, Cuttack_EventScript_Hadu_ask
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_50, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Hadu_ask::
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_51, MSGBOX_DEFAULT
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_52, MSGBOX_DEFAULT
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_53, MSGBOX_DEFAULT
+	setspeaker NULL
+	playfanfare MUS_OBTAIN_ITEM
+	message Cuttack_Text_54
+	waitfanfare
+	waitmessage
+	waitbuttonpress
+	setflag FLAG_CH_ROPE
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_55, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Hadu_again::
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_56, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Nata2::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_BELLS, Cuttack_EventScript_Nata2_after
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_57, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_58, MSGBOX_DEFAULT
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_59, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_60, MSGBOX_DEFAULT
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_61, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_62, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_63, MSGBOX_DEFAULT
+	setspeaker NULL
+	giveitem ITEM_SHELL_BELL
+	goto_if_eq VAR_RESULT, FALSE, Cuttack_EventScript_Nata2_full
+	setflag FLAG_CH_BELLS
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_64, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Nata2_full::
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_65, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Nata2_after::
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_66, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Hadu2::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_BELLS, Cuttack_EventScript_Hadu2_after
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_67, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Hadu2_after::
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_68, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Dibakar2::
+	lock
+	faceplayer
+	setspeaker Name_Dibakar
+	msgbox Cuttack_Text_69, MSGBOX_DEFAULT
+	setspeaker Name_Dibakar
+	msgbox Cuttack_Text_70, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Crew::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Crew_c0
+	setspeaker NULL
+	msgbox Cuttack_Text_71, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Crew_c0::
+	setspeaker NULL
+	msgbox Cuttack_Text_72, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Choke::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MACHOKE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_73, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Runner::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_74, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Bun::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SKWOVET, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_75, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Bandmaster::
+	lock
+	faceplayer
+	setspeaker Name_Bandmaster
+	msgbox Cuttack_Text_76, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Drum::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_LOUDRED, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_77, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Fife::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_KRICKETOT, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_78, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Ladder::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Ladder_c0
+	setspeaker NULL
+	msgbox Cuttack_Text_79, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Ladder_c0::
+	setspeaker NULL
+	msgbox Cuttack_Text_80, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Cloth::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Cloth_c0
+	setspeaker NULL
+	msgbox Cuttack_Text_81, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Cloth_c0::
+	setspeaker NULL
+	msgbox Cuttack_Text_82, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Aunt::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox Cuttack_Text_83, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Cart::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MUDSDALE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox Cuttack_Text_84, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Cuttack_EventScript_Mason::
+	lock
+	faceplayer
+	setspeaker Name_Mason
+	msgbox Cuttack_Text_85, MSGBOX_DEFAULT
+	setspeaker Name_Mason
+	msgbox Cuttack_Text_86, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Mason2::
+	lock
+	faceplayer
+	setspeaker Name_Mason
+	msgbox Cuttack_Text_87, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Sign9::
+	msgbox Cuttack_Text_88, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign10::
+	msgbox Cuttack_Text_89, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign11::
+	msgbox Cuttack_Text_90, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign12::
+	msgbox Cuttack_Text_91, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign13::
+	msgbox Cuttack_Text_92, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign14::
+	msgbox Cuttack_Text_93, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign15::
+	msgbox Cuttack_Text_94, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign16::
+	msgbox Cuttack_Text_95, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign17::
+	msgbox Cuttack_Text_96, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign18::
+	msgbox Cuttack_Text_97, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign19::
+	msgbox Cuttack_Text_98, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign20::
+	msgbox Cuttack_Text_99, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign21::
+	msgbox Cuttack_Text_100, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign22::
+	msgbox Cuttack_Text_101, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Sign23::
+	msgbox Cuttack_Text_102, MSGBOX_SIGN
+	end
+
+Cuttack_EventScript_Yard::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Yard_c0
+	setspeaker NULL
+	msgbox Cuttack_Text_103, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Yard_c0::
+	setspeaker NULL
+	msgbox Cuttack_Text_104, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_Movement_1:
+	walk_in_place_faster_right
+	step_end
+
+Cuttack_Movement_2:
+	emote_exclamation_mark
+	step_end
+
+Cuttack_Text_3:
+	.string "Excuse me. Is this the road to Paradip?\n"
+	.string "…You’re the child from the film. You\l"
+	.string "stood next to him.$"
+
+Cuttack_Text_4:
+	.string "My husband drove the ferry at\n"
+	.string "Kendrapara. It’ll be four years in\l"
+	.string "August. The river came up in the night\l"
+	.string "and he went to move the boat.$"
+
+Cuttack_Text_5:
+	.string "I don’t know what I think about\n"
+	.string "catching anything. I’m not going for\l"
+	.string "that. I just want to stand near\l"
+	.string "somebody who doesn’t say “time heals”.$"
+
+Cuttack_Text_6:
+	.string "Point her to the east road?$"
+
+Cuttack_Text_7:
+	.string "East, then. Thank you. …Is he well? Is\n"
+	.string "he eating?$"
+
+Cuttack_Text_8:
+	.string "You’re not sure? No. Neither am I. I’ll\n"
+	.string "ask along the way. It’s nice, asking.\l"
+	.string "People are kind when you’re lost.$"
+
+Cuttack_Movement_9:
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+Cuttack_Text_10:
+	.string "Delta road’s shut while they mend the\n"
+	.string "bund. Water’s got to go somewhere, and\l"
+	.string "today it’s going there.$"
+
+Cuttack_Text_11:
+	.string "Bund’s holding, road’s dry. Paradip’s\n"
+	.string "straight on till you smell fish. Then\l"
+	.string "keep going till you can’t smell anything\l"
+	.string "else.$"
+
+Cuttack_Movement_12:
+	walk_in_place_faster_down
+	step_end
+
+Cuttack_Text_13:
+	.string "Sorry, not today! The delta road’s under\n"
+	.string "water till Dibakar babu shuts the bund.\l"
+	.string "He’s at the works, up in the yard.\p"
+	.string "And the yard gate’s shut. You go over\n"
+	.string "the roofs. Everyone does.$"
+
+Cuttack_Movement_14:
+	walk_left
+	step_end
+
+Cuttack_Text_15:
+	.string "Two thousand years ago our boats went\n"
+	.string "from here to Java and Bali, with the\l"
+	.string "wind in October, and came back with the\l"
+	.string "wind in spring.\p"
+	.string "Most came back. The smiths made this\n"
+	.string "for them. Every smith in Cuttack adds\l"
+	.string "one piece in their life.$"
+
+Cuttack_Text_16:
+	.string "There’s a new bell. The third from the\n"
+	.string "prow. I count them each morning, you\l"
+	.string "know. Somebody should.$"
+
+Cuttack_Text_17:
+	.string "Dahibara! Aloodum! Ghuguni! It’s\n"
+	.string "breakfast. It’s also lunch. Some people\l"
+	.string "have it on the way home from dinner.\p"
+	.string "Cuttack has two rivers and one opinion,\n"
+	.string "and it’s that MINE is the best.$"
+
+Cuttack_Text_18:
+	.string "You held the ground! Then you must be\n"
+	.string "fed. Three plates. That isn’t an offer,\l"
+	.string "that’s a rule.$"
+
+Cuttack_Text_19:
+	.string "I’ve eaten here every morning for\n"
+	.string "thirty years. My doctor says stop. My\l"
+	.string "doctor’s behind me in the queue.$"
+
+Cuttack_Text_20:
+	.string "Murkrow isn’t looking at the silver\n"
+	.string "boat. Murkrow is very carefully not\l"
+	.string "looking at the silver boat.$"
+
+Cuttack_Text_21:
+	.string "I’m going to add a piece when I’m big.\n"
+	.string "It’ll be a dog. Everyone puts flowers.\l"
+	.string "There isn’t ONE dog on there.$"
+
+Cuttack_Text_22:
+	.string "THE SILVER BOAT. Wire as thin as hair,\n"
+	.string "eleven thousand pieces, and not one\l"
+	.string "nail.$"
+
+Cuttack_Text_23:
+	.string "Under the rail hang small gold bells, one\n"
+	.string "for every boat that ever came home\l"
+	.string "late. When the wind comes off the river,\l"
+	.string "they all go at once.$"
+
+Cuttack_Text_24:
+	.string "One of the bells is new. Around the rim,\n"
+	.string "in tiny letters: “SHE HELD.”$"
+
+Cuttack_Text_25:
+	.string "The wedding’s on Friday. These earrings\n"
+	.string "are too heavy. I love them. I can’t turn\l"
+	.string "my head. I love them.$"
+
+Cuttack_Text_26:
+	.string "She’ll only wear them once. I only wore\n"
+	.string "mine once. We’ve been not wearing them\l"
+	.string "since 1890.$"
+
+Cuttack_Text_27:
+	.string "Sableye has its nose against the glass.\n"
+	.string "It comes every day at ten, looks until\l"
+	.string "six, and goes home. It has never once\l"
+	.string "touched.\p"
+	.string "Bansidhar puts the best piece on its\n"
+	.string "side of the window.$"
+
+Cuttack_Text_28:
+	.string "BANSIDHAR & DAUGHTER, SILVER\p"
+	.string "Bring us something from the river. We’ll\n"
+	.string "make it into something else.$"
+
+Cuttack_Text_29:
+	.string "KITE STAIRS. Mind your head on the way\n"
+	.string "up, and your manners on the top.$"
+
+Cuttack_Text_30:
+	.string "KITE STAIRS. Mind your head on the way\n"
+	.string "up, and your manners on the top.$"
+
+Cuttack_Text_31:
+	.string "If you want the works, it’s up those\n"
+	.string "stairs and over the roofs. There’s a\l"
+	.string "gate at the bottom too. But who’d want\l"
+	.string "to go by the BOTTOM?$"
+
+Cuttack_Text_32:
+	.string "You went over the roofs! Did you see\n"
+	.string "Salma’s kite? Did you see it from ABOVE?$"
+
+Cuttack_Text_33:
+	.string "That one’s a cat’s eye. It’s worth ten.\n"
+	.string "She’s offered me eleven, and a biscuit.\l"
+	.string "I’m thinking about it.$"
+
+Cuttack_Text_34:
+	.string "He says it’s worth ten. It’s worth four.\n"
+	.string "The biscuit’s worth seven. I’m doing him\l"
+	.string "a favour.$"
+
+Cuttack_Text_35:
+	.string "Sandshrew is the biggest marble. It’s\n"
+	.string "been won twice today.$"
+
+Cuttack_Text_36:
+	.string "Nata lives at the north ghat and Hadu\n"
+	.string "lives at the south wall, and I live in the\l"
+	.string "middle. So I carry the messages. “Tell\l"
+	.string "him he’s a donkey.” “Tell him he’s a\l"
+	.string "bigger one.”\p"
+	.string "It’s nine years now. I’ve started making\n"
+	.string "them up. I make them nicer.$"
+
+Cuttack_Text_37:
+	.string "Nata and Hadu are talking! To each\n"
+	.string "OTHER! I’ve lived between those two for\l"
+	.string "nine years, passing messages. I don’t\l"
+	.string "know what to do with my evenings.$"
+
+Cuttack_Text_38:
+	.string "I made a paper boat with a lamp in it! In\n"
+	.string "November everybody does, all at once,\l"
+	.string "before it’s light. The whole river’s full\l"
+	.string "of little lamps.\p"
+	.string "It’s for the sailors, so they know we\n"
+	.string "didn’t forget to look.$"
+
+Cuttack_Text_39:
+	.string "Ducklett is following a paper boat down\n"
+	.string "the river to make sure it gets there.$"
+
+Cuttack_Text_40:
+	.string "One lap of the bund, every morning.\n"
+	.string "Seven kilometres. My knees go to bed at\l"
+	.string "the halfway mark, and I carry on\l"
+	.string "without them.$"
+
+Cuttack_Text_41:
+	.string "Psyduck is the only one who can\n"
+	.string "untangle these. Nobody knows how. We’ve\l"
+	.string "stopped watching. It puts it off.$"
+
+Cuttack_Text_42:
+	.string "Psyduck pulls one string. The whole net\n"
+	.string "falls open. Psyduck looks more\l"
+	.string "surprised than anybody.$"
+
+Cuttack_Text_43:
+	.string "Boat? No. I mend other people’s. I had\n"
+	.string "one. Laxmi. Blue, with a red eye. The\l"
+	.string "best boat on two rivers.$"
+
+Cuttack_Text_44:
+	.string "Nine years ago the flood came up at\n"
+	.string "night and she was GONE in the morning.\l"
+	.string "And do you know why? My brother Hadu\l"
+	.string "tied her that night. My brother Hadu\l"
+	.string "can’t tie a KNOT.$"
+
+Cuttack_Text_45:
+	.string "He’s on the south wall. We don’t talk. If\n"
+	.string "you see him, tell him… no. Don’t tell him\l"
+	.string "anything. Tell him his roof’s leaking, I\l"
+	.string "can see it from here.$"
+
+Cuttack_Text_46:
+	.string "What’s that you’ve got? That’s her rope.\n"
+	.string "That’s… give it here.$"
+
+Cuttack_Text_47:
+	.string "It hasn’t slipped. It’s CUT. Clean, with a\n"
+	.string "big blade. Who’d cut a boat loose, in a\l"
+	.string "flood?$"
+
+Cuttack_Text_48:
+	.string "…Nine years. He told me he’d tied it. He\n"
+	.string "told me every day for a month. And I…$"
+
+Cuttack_Text_49:
+	.string "Only one lot of people were out on that\n"
+	.string "wall that night. The bund crew. Ask\l"
+	.string "Dibakar babu. I can’t. My voice has gone\l"
+	.string "funny.$"
+
+Cuttack_Text_50:
+	.string "I look at the river and the river looks\n"
+	.string "at me. We’ve got a brother in common. We\l"
+	.string "don’t discuss him.$"
+
+Cuttack_Text_51:
+	.string "He said WHAT? My roof? …It IS leaking.\n"
+	.string "How can he see that from there?$"
+
+Cuttack_Text_52:
+	.string "I tied that boat. Two turns and a hitch,\n"
+	.string "the way our father showed us. I’ve tied\l"
+	.string "that knot in my sleep for nine years to\l"
+	.string "see if I could get it wrong. I can’t.$"
+
+Cuttack_Text_53:
+	.string "Here. I kept the end. It was still on the\n"
+	.string "post in the morning. I never showed him.\l"
+	.string "He was shouting. Then he’d stopped, and\l"
+	.string "it was too late to start.$"
+
+Cuttack_Text_54:
+	.string "{PLAYER} took the end of an old blue\n"
+	.string "rope. The knot’s perfect. The other end\l"
+	.string "is cut straight across.$"
+
+Cuttack_Text_55:
+	.string "Look at it, though. Look at it properly.\n"
+	.string "I never did till this minute.$"
+
+Cuttack_Text_56:
+	.string "Cut. All this time. I thought it had\n"
+	.string "frayed. I thought maybe I HAD…\p"
+	.string "Show it to somebody who was out that\n"
+	.string "night.$"
+
+Cuttack_Text_57:
+	.string "Lean over. There, where the stone\n"
+	.string "curves. That isn’t stone. That’s her\l"
+	.string "bow. That’s Laxmi.$"
+
+Cuttack_Text_58:
+	.string "We’ve walked over her every day for nine\n"
+	.string "years, on opposite sides of the road.$"
+
+Cuttack_Text_59:
+	.string "Two turns and a hitch.$"
+
+Cuttack_Text_60:
+	.string "Two turns and a hitch. I know. I KNOW.\n"
+	.string "I’ve said sorry eleven times, how many\l"
+	.string "do you want?$"
+
+Cuttack_Text_61:
+	.string "Twelve.$"
+
+Cuttack_Text_62:
+	.string "She’s the best bit of the wall, he says.\n"
+	.string "Never leaked once. Well, of course not. I\l"
+	.string "built her.$"
+
+Cuttack_Text_63:
+	.string "We had a bell each, the kind you hang\n"
+	.string "when a boat comes home late. One’s gone\l"
+	.string "up on the silver boat. We only need the\l"
+	.string "one. You have the other.$"
+
+Cuttack_Text_64:
+	.string "You walked up and down this town\n"
+	.string "carrying a bit of rope for two old fools.\l"
+	.string "That’s what it’s for.$"
+
+Cuttack_Text_65:
+	.string "Your bag’s full. Go and eat something\n"
+	.string "out of it. We’ll wait. We’re good at it.$"
+
+Cuttack_Text_66:
+	.string "We’re building another. He’s doing the\n"
+	.string "knots.$"
+
+Cuttack_Text_67:
+	.string "Ask him. He likes telling it. I’d\n"
+	.string "forgotten how much he likes telling\l"
+	.string "things.$"
+
+Cuttack_Text_68:
+	.string "He came and fixed my roof. He says it\n"
+	.string "still leaks. He says he’ll have to come\l"
+	.string "back tomorrow. And the day after,\l"
+	.string "probably.$"
+
+Cuttack_Text_69:
+	.string "I told them. They looked at the wall.\n"
+	.string "Then they looked at each other. Then\l"
+	.string "they hit me with a fish. One each.\p"
+	.string "I’d been hoping for worse, to be honest.\n"
+	.string "It would’ve been easier.$"
+
+Cuttack_Text_70:
+	.string "A wall’s got to be opened up sometimes,\n"
+	.string "to see what’s holding it. I knew that\l"
+	.string "about walls.$"
+
+Cuttack_Text_71:
+	.string "We change one stone a day. That’s all.\n"
+	.string "One goes soft, one goes in. My father\l"
+	.string "did that one there. I say good morning\l"
+	.string "to it.$"
+
+Cuttack_Text_72:
+	.string "It’s shut. It’s SHUT! I’m going to sleep\n"
+	.string "for a week. Then I’ll check it.$"
+
+Cuttack_Text_73:
+	.string "Machoke holds the stone exactly where\n"
+	.string "it goes, for as long as it takes. Nobody\l"
+	.string "has ever found out how long that is.$"
+
+Cuttack_Text_74:
+	.string "It got my bun! It always gets my bun! I\n"
+	.string "bring two now, and it STILL gets mine!$"
+
+Cuttack_Text_75:
+	.string "Skwovet has a bun in each cheek and is\n"
+	.string "hoping you won’t bring it up.$"
+
+Cuttack_Text_76:
+	.string "Brass band, weddings only! We’re\n"
+	.string "rehearsing. The bride’s father asked\l"
+	.string "for “something quiet”.\p"
+	.string "We looked it up. We don’t have one.$"
+
+Cuttack_Text_77:
+	.string "Loudred takes a deep breath. The whole\n"
+	.string "street puts its fingers in its ears,\l"
+	.string "smiling.$"
+
+Cuttack_Text_78:
+	.string "Kricketot plays the triangle. It’s the\n"
+	.string "only one in tune.$"
+
+Cuttack_Text_79:
+	.string "A ladder? From BHUBANESWAR? With\n"
+	.string "“return to Jagu” on it? …Never seen it.\l"
+	.string "Why do you ask? Who sent you?$"
+
+Cuttack_Text_80:
+	.string "Jagu’s ladder? It’s the bridge now. On\n"
+	.string "the roofs, between the garden and the\l"
+	.string "big one. It’s got planks tied on. It’s a\l"
+	.string "very good bridge. Don’t tell Jagu.$"
+
+Cuttack_Text_81:
+	.string "Everyone who comes in asks for the\n"
+	.string "same blue as the fisherman’s shirt. I’ve\l"
+	.string "run out. I don’t know how I feel about\l"
+	.string "having sold it.$"
+
+Cuttack_Text_82:
+	.string "My cousin’s closed her shop and gone to\n"
+	.string "Paradip to hear him. She lost nobody.\l"
+	.string "She says that’s why she should go.$"
+
+Cuttack_Text_83:
+	.string "My husband says the works are ugly. I\n"
+	.string "say, go and sleep on the other side of\l"
+	.string "it, then. He’s gone quiet.$"
+
+Cuttack_Text_84:
+	.string "Mudsdale pulls the goods cart from the\n"
+	.string "river to the bazaar. When there’s no\l"
+	.string "cart, it walks the same road anyway, for\l"
+	.string "the company.$"
+
+Cuttack_Text_85:
+	.string "Gate’s shut till the cement dries. I\n"
+	.string "leaned on it once to see. See? That’s my\l"
+	.string "elbow. That’s there for ever now.$"
+
+Cuttack_Text_86:
+	.string "If it’s the works you want, take the\n"
+	.string "KITE STAIRS, by the big silver boat, and\l"
+	.string "come over the roofs. It drops you right\l"
+	.string "in our yard.$"
+
+Cuttack_Text_87:
+	.string "It’s dry! Look, there’s my elbow. Dibakar\n"
+	.string "babu says to leave it. He says every\l"
+	.string "wall needs one.$"
+
+Cuttack_Text_88:
+	.string "BUND WORKS, SECTION 9\p"
+	.string "TODAY’S RIVER: 24 feet 6. THE WALL: 27\n"
+	.string "feet.\p"
+	.string "Below, in chalk: “Still here.”$"
+
+Cuttack_Text_89:
+	.string "CUTTACK SOUTH WALL\p"
+	.string "Laid 900 years ago. Mended this morning.$"
+
+Cuttack_Text_90:
+	.string "“Bangles, one side! Pots, the other\n"
+	.string "side! NOT by the bangles, Paban!”$"
+
+Cuttack_Text_91:
+	.string "Through the window: four people, one\n"
+	.string "accounts book, and total silence. It\l"
+	.string "must be the end of the month.$"
+
+Cuttack_Text_92:
+	.string "It smells of cardamom, and of\n"
+	.string "somebody’s third cup of tea.$"
+
+Cuttack_Text_93:
+	.string "Tap, tap, tap. A tiny hammer. It doesn’t\n"
+	.string "stop when you knock.$"
+
+Cuttack_Text_94:
+	.string "The bell plays a film song. All of it. You\n"
+	.string "wait.$"
+
+Cuttack_Text_95:
+	.string "A card on the door: “GONE TO PARADIP.\n"
+	.string "BACK WHEN HE’S FINISHED.”$"
+
+Cuttack_Text_96:
+	.string "Someone’s practising a speech about\n"
+	.string "the fisherman. They get as far as\l"
+	.string "“Ladies and gentlemen”, and start\l"
+	.string "again.$"
+
+Cuttack_Text_97:
+	.string "Two radios are on, on different\n"
+	.string "stations, arguing.$"
+
+Cuttack_Text_98:
+	.string "You hear a sewing machine, and somebody\n"
+	.string "singing to it.$"
+
+Cuttack_Text_99:
+	.string "“If it’s about the ladder, we gave it to\n"
+	.string "Salma!”$"
+
+Cuttack_Text_100:
+	.string "A baby’s laughing at something. Now\n"
+	.string "everybody inside is laughing at the\l"
+	.string "baby.$"
+
+Cuttack_Text_101:
+	.string "There’s a bucket under the pipe, and a\n"
+	.string "very calm Lotad in the bucket.$"
+
+Cuttack_Text_102:
+	.string "The step’s been scrubbed so clean you’d\n"
+	.string "rather not stand on it.$"
+
+Cuttack_Text_103:
+	.string "Works is through the big door. Bring\n"
+	.string "your own stones? Ha! We’ve got stones.\l"
+	.string "We’ve got nothing BUT stones.$"
+
+Cuttack_Text_104:
+	.string "You did three breaches in one morning.\n"
+	.string "I’ve got men who’ve been on one since\l"
+	.string "Tuesday.$"

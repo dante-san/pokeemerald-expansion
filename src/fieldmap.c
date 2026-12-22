@@ -14,6 +14,8 @@
 #include "secret_base.h"
 #include "trainer_hill.h"
 #include "tv.h"
+#include "event_data.h"
+#include "constants/chakra.h"
 #include "constants/rgb.h"
 #include "constants/layouts.h"
 #include "constants/metatile_behaviors.h"
@@ -531,6 +533,7 @@ void SaveMapView(void)
     s32 x, y;
     u16 *mapView;
     s32 width;
+    VarSet(VAR_CHAKRA_MAP_ART, CHAKRA_MAP_ART);
     mapView = gSaveBlock1Ptr->mapView;
     width = gBackupMapLayout.width;
     x = gSaveBlock1Ptr->pos.x;
@@ -575,6 +578,9 @@ static void LoadSavedMapView(void)
     u16 *mapView;
     s32 width;
     mapView = gSaveBlock1Ptr->mapView;
+    // Maps redrawn since this save was made: its picture of the ground no longer fits them.
+    if (VarGet(VAR_CHAKRA_MAP_ART) != CHAKRA_MAP_ART)
+        ClearSavedMapView();
     if (SavedMapViewIsEmpty())
         return;
 

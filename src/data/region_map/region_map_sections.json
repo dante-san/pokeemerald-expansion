@@ -1654,6 +1654,26 @@
     {
       "id": "MAPSEC_NEEM_SAHI",
       "name": "Neem Sahi"
+    },
+    {
+      "id": "MAPSEC_KATHAJODI_ROAD",
+      "name": "Kathajodi Road"
+    },
+    {
+      "id": "MAPSEC_CUTTACK",
+      "name": "Cuttack"
+    },
+    {
+      "id": "MAPSEC_OLD_TOWN_ROOFS",
+      "name": "Old Town Roofs"
+    },
+    {
+      "id": "MAPSEC_DELTA_ROAD",
+      "name": "Delta Road"
+    },
+    {
+      "id": "MAPSEC_PARADIP",
+      "name": "Paradip"
     }
   ]
 }

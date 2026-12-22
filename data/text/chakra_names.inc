@@ -1,4 +1,46 @@
 @ Written by world/build.py
+Name_Tukuna::
+	.string "Tukuna$"
+Name_Boatman::
+	.string "Sudam$"
+Name_Runu::
+	.string "Runu$"
+Name_Mini4::
+	.string "Mini$"
+Name_Sahoo::
+	.string "Sahoo$"
+Name_Kuku::
+	.string "Kuku$"
+Name_Dhruba::
+	.string "Dhruba$"
+Name_Kuntala::
+	.string "Kuntala$"
+Name_Tuku::
+	.string "Tuku$"
+Name_Tikan::
+	.string "Tikan$"
+Name_Radish::
+	.string "Gobinda$"
+Name_Roof::
+	.string "Man on the roof$"
+Name_Wife::
+	.string "Mary$"
+Name_Loom::
+	.string "Malati$"
+Name_Smith::
+	.string "Kasinath$"
+Name_Puff::
+	.string "Puchu$"
+Name_Story::
+	.string "Rinki$"
+Name_Story2::
+	.string "Bittu$"
+Name_Milk::
+	.string "Madan$"
+Name_Reader::
+	.string "Subrat$"
+Name_Ghugni::
+	.string "Bishu$"
 Name_Sabita::
 	.string "Sabita$"
 Name_Barsha::
@@ -25,8 +67,6 @@ Name_Lili::
 	.string "Lili$"
 Name_Priti::
 	.string "Priti$"
-Name_Dhruba::
-	.string "Dhruba$"
 Name_Bulu::
 	.string "Bulu$"
 Name_Nirmala::
@@ -64,7 +104,7 @@ Name_Kamala::
 Name_Natabar::
 	.string "Natabar$"
 Name_Babu::
-	.string "Rabi uncle$"
+	.string "Babu$"
 Name_Gopi::
 	.string "Gopi$"
 Name_Laxmi::
@@ -90,7 +130,7 @@ Name_Gran1::
 Name_Gran2::
 	.string "Asha$"
 Name_Rosy::
-	.string "Rosy$"
+	.string "Mohan$"
 Name_Nanda::
 	.string "Nanda Sir$"
 Name_Suni::
@@ -111,3 +151,109 @@ Name_Sarita::
 	.string "Sarita$"
 Name_Gagan::
 	.string "Gagan$"
+Name_Haribandhu::
+	.string "Haribandhu$"
+Name_Lopa::
+	.string "Lopa$"
+Name_Kanhu::
+	.string "Kanhu$"
+Name_Jitu::
+	.string "Jitu$"
+Name_Bidu::
+	.string "Bidu$"
+Name_Meera::
+	.string "Meera$"
+Name_Nata::
+	.string "Nata$"
+Name_Hadu::
+	.string "Hadu$"
+Name_Dibakar::
+	.string "Dibakar$"
+Name_Bansidhar::
+	.string "Bansidhar$"
+Name_Tara::
+	.string "Tara$"
+Name_Makru::
+	.string "Makru$"
+Name_Ambika::
+	.string "Ambika$"
+Name_Salma::
+	.string "Salma$"
+Name_Pintu::
+	.string "Pintu$"
+Name_Rafiq::
+	.string "Rafiq$"
+Name_Raju::
+	.string "Raju$"
+Name_Mamuni::
+	.string "Mamuni$"
+Name_Mason::
+	.string "Ghana$"
+Name_Pickle::
+	.string "Subhadra$"
+Name_Bandmaster::
+	.string "Bandmaster$"
+Name_Gita2::
+	.string "Gitanjali$"
+Name_Badama::
+	.string "Bada Ma$"
+Name_Paban::
+	.string "Paban$"
+Name_NurseMinu::
+	.string "Nurse Minu$"
+Name_Tuni::
+	.string "Tuni$"
+Name_Guide::
+	.string "Hemalata$"
+Name_Sabitri::
+	.string "Sabitri$"
+Name_Purna2::
+	.string "Purna$"
+Name_Kaka::
+	.string "Kaka$"
+Name_Kundan::
+	.string "Kundan$"
+Name_Basudev::
+	.string "Basudev$"
+Name_Kuna::
+	.string "Kuna$"
+Name_Mitali::
+	.string "Mitali$"
+Name_Lata::
+	.string "Lata$"
+Name_Tiki::
+	.string "Tiki$"
+Name_Bansi::
+	.string "Bansi$"
+Name_Basanti::
+	.string "Basanti$"
+Name_Bidder::
+	.string "Uncle Pati$"
+Name_Bidder2::
+	.string "Uncle Rao$"
+Name_Netman2::
+	.string "Gobinda$"
+Name_Pinki::
+	.string "Pinki$"
+Name_Beam::
+	.string "Laltu$"
+Name_Aunty::
+	.string "Aunty Das$"
+Name_Ferryman::
+	.string "Nakula$"
+Name_Painter::
+	.string "Hari$"
+Name_Jhuna::
+	.string "Jhuna$"
+Name_NurseLili::
+	.string "Nurse Lili$"
+Name_Malati::
+	.string "Malati$"
+Name_Dipti::
+	.string "Dipti$"
+Name_Radha2::
+	.string "Radha$"
+Name_Lali::
+	.string "Lali$"
+Name_Sailor::
+	.string "Joseph$"

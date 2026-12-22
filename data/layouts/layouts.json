@@ -9581,7 +9581,7 @@
       "id": "LAYOUT_CUTTACK",
       "name": "Cuttack_Layout",
       "width": 66,
-      "height": 60,
+      "height": 62,
       "primary_tileset": "gTileset_Cuttack",
       "secondary_tileset": "gTileset_CuttackB",
       "border_filepath": "data/layouts/Cuttack/border.bin",
@@ -9685,6 +9685,94 @@
       "secondary_tileset": "gTileset_BhubaneswarInB",
       "border_filepath": "data/layouts/NeemSahiMusic/border.bin",
       "blockdata_filepath": "data/layouts/NeemSahiMusic/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_ROOFS",
+      "name": "CuttackRoofs_Layout",
+      "width": 56,
+      "height": 46,
+      "primary_tileset": "gTileset_CuttackRoofs",
+      "secondary_tileset": "gTileset_CuttackRoofsB",
+      "border_filepath": "data/layouts/CuttackRoofs/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackRoofs/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PARADIP",
+      "name": "Paradip_Layout",
+      "width": 74,
+      "height": 64,
+      "primary_tileset": "gTileset_Paradip",
+      "secondary_tileset": "gTileset_ParadipB",
+      "border_filepath": "data/layouts/Paradip/border.bin",
+      "blockdata_filepath": "data/layouts/Paradip/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DELTA_ROAD",
+      "name": "DeltaRoad_Layout",
+      "width": 74,
+      "height": 50,
+      "primary_tileset": "gTileset_DeltaRoad",
+      "secondary_tileset": "gTileset_DeltaRoadB",
+      "border_filepath": "data/layouts/DeltaRoad/border.bin",
+      "blockdata_filepath": "data/layouts/DeltaRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PARADIP_CENTRE",
+      "name": "ParadipCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_ParadipIn",
+      "secondary_tileset": "gTileset_ParadipInB",
+      "border_filepath": "data/layouts/ParadipCentre/border.bin",
+      "blockdata_filepath": "data/layouts/ParadipCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PARADIP_GYM",
+      "name": "ParadipGym_Layout",
+      "width": 17,
+      "height": 32,
+      "primary_tileset": "gTileset_ParadipIn",
+      "secondary_tileset": "gTileset_ParadipInB",
+      "border_filepath": "data/layouts/ParadipGym/border.bin",
+      "blockdata_filepath": "data/layouts/ParadipGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PARADIP_HOUSE",
+      "name": "ParadipHouse_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_ParadipIn",
+      "secondary_tileset": "gTileset_ParadipInB",
+      "border_filepath": "data/layouts/ParadipHouse/border.bin",
+      "blockdata_filepath": "data/layouts/ParadipHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PARADIP_LOFT",
+      "name": "ParadipLoft_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_ParadipIn",
+      "secondary_tileset": "gTileset_ParadipInB",
+      "border_filepath": "data/layouts/ParadipLoft/border.bin",
+      "blockdata_filepath": "data/layouts/ParadipLoft/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_GROWN",
+      "name": "BalugaonGrown_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_BalugaonGrown",
+      "secondary_tileset": "gTileset_BalugaonBGrown",
+      "border_filepath": "data/layouts/BalugaonGrown/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonGrown/map.bin",
       "layout_version": "emerald"
     }
   ]

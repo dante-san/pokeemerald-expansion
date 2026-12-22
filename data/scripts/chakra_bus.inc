@@ -7,12 +7,18 @@ Chakra_EventScript_Bus::
 	goto_if_eq VAR_RESULT, NO, Chakra_EventScript_BusNo
 	message Chakra_Text_BusWhere
 	waitmessage
-	call_if_set FLAG_CH_SEEN_KHORDHA, Chakra_EventScript_BusPush0
-	call_if_set FLAG_CH_SEEN_BHUBANESWAR, Chakra_EventScript_BusPush1
+	call_if_set FLAG_CH_SEEN_BALUGAON, Chakra_EventScript_BusPush0
+	call_if_set FLAG_CH_SEEN_KHORDHA, Chakra_EventScript_BusPush1
+	call_if_set FLAG_CH_SEEN_BHUBANESWAR, Chakra_EventScript_BusPush2
+	call_if_set FLAG_CH_SEEN_CUTTACK, Chakra_EventScript_BusPush3
+	call_if_set FLAG_CH_SEEN_PARADIP, Chakra_EventScript_BusPush4
 	dynmultistack 0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
 	goto_if_eq VAR_RESULT, 0, Chakra_EventScript_BusGo0
 	goto_if_eq VAR_RESULT, 1, Chakra_EventScript_BusGo1
+	goto_if_eq VAR_RESULT, 2, Chakra_EventScript_BusGo2
+	goto_if_eq VAR_RESULT, 3, Chakra_EventScript_BusGo3
+	goto_if_eq VAR_RESULT, 4, Chakra_EventScript_BusGo4
 Chakra_EventScript_BusNo::
 	msgbox Chakra_Text_BusNo, MSGBOX_DEFAULT
 	closemessage
@@ -29,7 +35,7 @@ Chakra_EventScript_BusGo0::
 	fadescreen FADE_TO_BLACK
 	playse SE_TRUCK_MOVE
 	delay 90
-	warp MAP_KHORDHA, 29, 23
+	warp MAP_BALUGAON_GROWN, 38, 17
 	waitstate
 	release
 	end
@@ -44,7 +50,52 @@ Chakra_EventScript_BusGo1::
 	fadescreen FADE_TO_BLACK
 	playse SE_TRUCK_MOVE
 	delay 90
+	warp MAP_KHORDHA, 29, 23
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush2::
+	dynmultipush Chakra_Text_BusStop2, 2
+	return
+
+Chakra_EventScript_BusGo2::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
 	warp MAP_BHUBANESWAR, 57, 32
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush3::
+	dynmultipush Chakra_Text_BusStop3, 3
+	return
+
+Chakra_EventScript_BusGo3::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_CUTTACK, 29, 38
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush4::
+	dynmultipush Chakra_Text_BusStop4, 4
+	return
+
+Chakra_EventScript_BusGo4::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_PARADIP, 25, 22
 	waitstate
 	release
 	end
@@ -66,8 +117,17 @@ Chakra_Text_BusGo:
 	.string "Pokémon!$"
 
 Chakra_Text_BusStop0:
-	.string "Khordha$"
+	.string "Balugaon$"
 
 Chakra_Text_BusStop1:
+	.string "Khordha$"
+
+Chakra_Text_BusStop2:
 	.string "Bhubaneswar$"
+
+Chakra_Text_BusStop3:
+	.string "Cuttack$"
+
+Chakra_Text_BusStop4:
+	.string "Paradip$"
 
