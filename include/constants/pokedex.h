@@ -1301,6 +1301,7 @@ enum NationalDexOrder
     F(HARIYAMA) \
     F(FALINKS) \
     F(ROTOM) \
+    F(TAUROS) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

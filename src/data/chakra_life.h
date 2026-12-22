@@ -39,6 +39,22 @@ static const u8 sSteps_Khordha_Puff[] = {13, 21, 8, 12, 17, 21, 6, 6, 22, 0, 21,
 static const u8 sSteps_Khordha_Reader[] = {13, 21, 16, 24, 22, 5, 21, 12, 12, 0};
 static const u8 sSteps_Khordha_Ghugni[] = {13, 21, 10, 10, 22, 9, 21, 10, 10, 16, 21, 6, 6, 0};
 static const u8 sSteps_Khordha_Glow[] = {21, 6, 6, 22, 0, 21, 10, 10, 16, 21, 8, 8, 14, 21, 6, 6, 0};
+static const u8 sSteps_KhordhaRoad_Natabar[] = {14, 21, 10, 16, 22, 1, 21, 8, 8, 16, 21, 8, 8, 14, 21, 6, 6, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaRoad_Gouri[] = {14, 21, 12, 12, 15, 21, 6, 6, 22, 5, 21, 8, 8, 14, 21, 10, 10, 0};
+static const u8 sSteps_KhordhaRoad_Plough[] = {15, 21, 10, 14, 19, 21, 4, 4, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaRoad_Pinch[] = {21, 2, 2, 8, 8, 8, 21, 2, 2, 22, 0, 7, 7, 7, 21, 1, 1, 20, 21, 6, 9, 0};
+static const u8 sSteps_KhordhaRoad_Mast[] = {31, 23, 29, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 27, 27, 27, 27, 27, 27, 27, 27, 27, 25, 25, 30, 21, 5, 9, 0};
+static const u8 sSteps_KhordhaRoad_Daya[] = {16, 21, 12, 18, 22, 9, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaRoad_Moti[] = {16, 21, 14, 20, 22, 1, 21, 8, 8, 13, 21, 10, 10, 23, 21, 6, 6, 0};
+static const u8 sSteps_KhordhaRoad_Jhunu[] = {16, 21, 8, 8, 22, 9, 21, 10, 10, 14, 21, 6, 6, 0};
+static const u8 sSteps_KhordhaRoad_Babula[] = {13, 21, 10, 10, 22, 5, 21, 10, 10, 15, 21, 6, 6, 13, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaRoad_Lift[] = {13, 21, 6, 6, 17, 21, 2, 2, 17, 21, 4, 4, 22, 4, 21, 10, 14, 0};
+static const u8 sSteps_KhordhaRoad_Sadhu[] = {15, 21, 12, 12, 22, 5, 21, 8, 8, 13, 21, 10, 10, 15, 21, 6, 6, 0};
+static const u8 sSteps_KhordhaRoad_Kanak[] = {15, 21, 14, 14, 22, 1, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaRoad_Drink[] = {15, 21, 10, 16, 22, 1, 21, 6, 6, 14, 21, 4, 4, 0};
+static const u8 sSteps_KhordhaRoad_Seed[] = {21, 3, 3, 7, 7, 18, 21, 2, 2, 8, 8, 13, 21, 4, 4, 22, 0, 21, 5, 5, 0};
+static const u8 sSteps_KhordhaRoad_Bee[] = {21, 2, 2, 4, 21, 3, 3, 22, 9, 3, 21, 4, 4, 1, 21, 2, 2, 2, 21, 5, 5, 0};
+static const u8 sSteps_KhordhaRoad_Drip[] = {16, 21, 12, 18, 22, 0, 21, 10, 10, 13, 21, 8, 8, 0};
 static const u8 sSteps_ChandakaRoad_Mother[] = {21, 6, 10, 10, 10, 10, 10, 10, 10, 10, 21, 8, 8, 22, 1, 21, 10, 10, 16, 21, 6, 6, 9, 9, 9, 9, 9, 9, 9, 13, 21, 8, 8, 0};
 static const u8 sSteps_ChandakaRoad_Bee1[] = {21, 2, 2, 4, 4, 21, 3, 3, 20, 21, 2, 2, 1, 21, 3, 3, 22, 0, 3, 3, 2, 21, 3, 3, 0};
 static const u8 sSteps_ChandakaRoad_Bee2[] = {21, 4, 4, 3, 21, 2, 2, 2, 19, 21, 4, 4, 4, 1, 21, 5, 5, 0};
@@ -220,6 +236,23 @@ static const struct Life sLives[] =
     {MAP_KHORDHA, LOCALID_KHORDHA_READER, 0, 0, 1, sSteps_Khordha_Reader},
     {MAP_KHORDHA, LOCALID_KHORDHA_GHUGNI, 0, 0, 1, sSteps_Khordha_Ghugni},
     {MAP_KHORDHA, LOCALID_KHORDHA_GLOW, 0, 0, 2, sSteps_Khordha_Glow},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_NATABAR, 0, 0, 2, sSteps_KhordhaRoad_Natabar},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_GOURI, 0, 0, 2, sSteps_KhordhaRoad_Gouri},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_PLOUGH, 0, 0, 3, sSteps_KhordhaRoad_Plough},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_CHIKU, LOCALID_KHORDHA_ROAD_PINCH, 0, 3, NULL},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_PINCH, 0, 0, 4, sSteps_KhordhaRoad_Pinch},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_MAST, 0, 0, 3, sSteps_KhordhaRoad_Mast},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_DAYA, 0, 0, 4, sSteps_KhordhaRoad_Daya},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_MOTI, 0, 0, 4, sSteps_KhordhaRoad_Moti},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_JHUNU, 0, 0, 4, sSteps_KhordhaRoad_Jhunu},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_BABULA, 0, 0, 1, sSteps_KhordhaRoad_Babula},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_LIFT, 0, 0, 1, sSteps_KhordhaRoad_Lift},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_SADHU, 0, 0, 3, sSteps_KhordhaRoad_Sadhu},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_KANAK, 0, 0, 3, sSteps_KhordhaRoad_Kanak},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_DRINK, 0, 8, 3, sSteps_KhordhaRoad_Drink},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_SEED, 0, 5, 3, sSteps_KhordhaRoad_Seed},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_BEE, 0, 0, 3, sSteps_KhordhaRoad_Bee},
+    {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_DRIP, 0, 0, 4, sSteps_KhordhaRoad_Drip},
     {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_MOTHER, 0, 8, 2, sSteps_ChandakaRoad_Mother},
     {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_CALF, LOCALID_CHANDAKA_ROAD_MOTHER, 0, 2, NULL},
     {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_BEE1, 0, 0, 4, sSteps_ChandakaRoad_Bee1},

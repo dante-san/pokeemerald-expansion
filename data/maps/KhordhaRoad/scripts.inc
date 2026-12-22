@@ -1,3 +1,330 @@
+@ [chakra life] written by world/build.py
+KhordhaRoad_EventScript_Natabar::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, KhordhaRoad_EventScript_Natabar_c0
+	setspeaker Name_Natabar
+	msgbox KhordhaRoad_Text_1, MSGBOX_DEFAULT
+	release
+	end
+KhordhaRoad_EventScript_Natabar_c0::
+	setspeaker Name_Natabar
+	msgbox KhordhaRoad_Text_2, MSGBOX_DEFAULT
+	release
+	end
+
+KhordhaRoad_EventScript_Gouri::
+	lock
+	faceplayer
+	setspeaker Name_Gouri
+	msgbox KhordhaRoad_Text_3, MSGBOX_DEFAULT
+	release
+	end
+
+KhordhaRoad_EventScript_Plough::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TAUROS, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_4, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_Chiku::
+	lock
+	faceplayer
+	setspeaker Name_Chiku
+	msgbox KhordhaRoad_Text_5, MSGBOX_DEFAULT
+	release
+	end
+
+KhordhaRoad_EventScript_Pinch::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_6, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_Mast::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_7, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_Daya::
+	lock
+	faceplayer
+	setspeaker Name_Daya
+	msgbox KhordhaRoad_Text_8, MSGBOX_DEFAULT
+	release
+	end
+
+KhordhaRoad_EventScript_Moti::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_9, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_Jhunu::
+	lock
+	faceplayer
+	setspeaker Name_Jhunu
+	msgbox KhordhaRoad_Text_10, MSGBOX_DEFAULT
+	release
+	end
+
+KhordhaRoad_EventScript_Babula::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, KhordhaRoad_EventScript_Babula_c0
+	setspeaker Name_Babula
+	msgbox KhordhaRoad_Text_11, MSGBOX_DEFAULT
+	release
+	end
+KhordhaRoad_EventScript_Babula_c0::
+	setspeaker Name_Babula
+	msgbox KhordhaRoad_Text_12, MSGBOX_DEFAULT
+	release
+	end
+
+KhordhaRoad_EventScript_Lift::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_13, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_Sadhu::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, KhordhaRoad_EventScript_Sadhu_c0
+	setspeaker Name_Sadhu
+	msgbox KhordhaRoad_Text_14, MSGBOX_DEFAULT
+	release
+	end
+KhordhaRoad_EventScript_Sadhu_c0::
+	setspeaker Name_Sadhu
+	msgbox KhordhaRoad_Text_15, MSGBOX_DEFAULT
+	release
+	end
+
+KhordhaRoad_EventScript_Kanak::
+	lock
+	faceplayer
+	setspeaker Name_Kanak
+	msgbox KhordhaRoad_Text_16, MSGBOX_DEFAULT
+	release
+	end
+
+KhordhaRoad_EventScript_Drink::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_DEERLING, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_17, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_Seed::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MANKEY, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_18, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_Bee::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_COMBEE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_19, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_Drip::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_20, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+KhordhaRoad_EventScript_OurSign22::
+	msgbox KhordhaRoad_Text_21, MSGBOX_SIGN
+	end
+
+KhordhaRoad_EventScript_OurSign23::
+	msgbox KhordhaRoad_Text_22, MSGBOX_SIGN
+	end
+
+KhordhaRoad_Text_1:
+	.string "The stream comes down off the red hill,\n"
+	.string "has a rest in the pond, and then it\l"
+	.string "comes to work.\p"
+	.string "Nobody pays it. We say thank you at\n"
+	.string "harvest.$"
+
+KhordhaRoad_Text_2:
+	.string "They ask me what I’m planting this year.\n"
+	.string "Rice. What else would I be planting?\p"
+	.string "…And one row of marigolds. For the boy’s\n"
+	.string "wedding. He doesn’t know about it yet.$"
+
+KhordhaRoad_Text_3:
+	.string "My husband talks to the rice. It’s been\n"
+	.string "growing very fast lately.\p"
+	.string "I think it’s trying to get away.$"
+
+KhordhaRoad_Text_4:
+	.string "Tauros ploughs any old way until\n"
+	.string "somebody’s watching. Then he does it\l"
+	.string "beautifully.$"
+
+KhordhaRoad_Text_5:
+	.string "It’s got my biscuit! I don’t want it\n"
+	.string "BACK. I want it to say SORRY.$"
+
+KhordhaRoad_Text_6:
+	.string "Krabby is holding a biscuit over its\n"
+	.string "head. It isn’t going to eat it. It just\l"
+	.string "likes being chased.$"
+
+KhordhaRoad_Text_7:
+	.string "Wingull has decided that this is its\n"
+	.string "boat. It has decided that about all the\l"
+	.string "boats.$"
+
+KhordhaRoad_Text_8:
+	.string "Khordha? Straight on, left at the tree\n"
+	.string "that fell down, and say hello to the\l"
+	.string "banyan.\p"
+	.string "Paris? Straight on, left at the tree\n"
+	.string "that fell down. I’ve sent eleven people\l"
+	.string "to Paris. Nobody’s ever come back to\l"
+	.string "complain.$"
+
+KhordhaRoad_Text_9:
+	.string "This is where Deepak’s ninety litres\n"
+	.string "come from. Miltank watches him ride off\l"
+	.string "every morning with the face of\l"
+	.string "somebody who knows about the brakes.$"
+
+KhordhaRoad_Text_10:
+	.string "Every sheet I own went out to sea. Then\n"
+	.string "every sheet I own came back. Salty, but\l"
+	.string "folded.\p"
+	.string "All right, not folded. But I tell people\n"
+	.string "folded.$"
+
+KhordhaRoad_Text_11:
+	.string "There’s a form for moving a tree. The\n"
+	.string "owner has to sign it. The hill owns the\l"
+	.string "tree. So I’ve written to the hill.$"
+
+KhordhaRoad_Text_12:
+	.string "The hill hasn’t answered. I’ve sent it a\n"
+	.string "reminder. In the meantime people have\l"
+	.string "started having lunch on the tree, so\l"
+	.string "now there’s a petition to keep it.$"
+
+KhordhaRoad_Text_13:
+	.string "Machop has lifted one end. Now it has to\n"
+	.string "decide what to do about the other end.$"
+
+KhordhaRoad_Text_14:
+	.string "Letters don’t mind the rain. Postmen do.\p"
+	.string "This one’s been going round for three\n"
+	.string "weeks. It only says, “To the girl who\l"
+	.string "shared her umbrella, Khordha Road.” I’ve\l"
+	.string "asked everybody. …It wasn’t you, was\l"
+	.string "it?$"
+
+KhordhaRoad_Text_15:
+	.string "I found her! She keeps a stall in\n"
+	.string "Khordha. She remembers the umbrella.\l"
+	.string "She doesn’t remember HIM. She’s written\l"
+	.string "back to say so, and he’s written back to\l"
+	.string "that.\p"
+	.string "I’m a very busy man now.$"
+
+KhordhaRoad_Text_16:
+	.string "All of it starts here. The pond, the\n"
+	.string "paddy, everybody’s tea.\p"
+	.string "First water’s for whoever’s thirsty.\n"
+	.string "Second’s for the pot. That’s\l"
+	.string "Grandmother’s rule. She has eleven, but\l"
+	.string "that one’s the best.$"
+
+KhordhaRoad_Text_17:
+	.string "Deerling drinks, looks up, drinks. If you\n"
+	.string "breathe quietly, it forgets to be afraid\l"
+	.string "of you.$"
+
+KhordhaRoad_Text_18:
+	.string "Mankey throws a sal seed at you. Sal\n"
+	.string "seeds have wings, so it takes a while to\l"
+	.string "arrive.$"
+
+KhordhaRoad_Text_19:
+	.string "Three faces, one hum. The cashews here\n"
+	.string "fruit twice as well as the ones across\l"
+	.string "the bay, and Sumati says that’s who to\l"
+	.string "thank.$"
+
+KhordhaRoad_Text_20:
+	.string "Wooper is letting the stream go through\n"
+	.string "its mouth and out again. It has been\l"
+	.string "doing this all day. It looks wonderful.$"
+
+KhordhaRoad_Text_21:
+	.string "Milk cans by the door, and a pair of\n"
+	.string "brakes, still in the packet.$"
+
+KhordhaRoad_Text_22:
+	.string "A line of little sal seeds on the step,\n"
+	.string "sorted by size. Somebody small is very\l"
+	.string "serious about this.$"
+@ [/chakra life]
 KhordhaRoad_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, KhordhaRoad_OnTransition
 	.byte 0

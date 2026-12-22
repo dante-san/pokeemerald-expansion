@@ -41,6 +41,22 @@ Name_Reader::
 	.string "Subrat$"
 Name_Ghugni::
 	.string "Bishu$"
+Name_Natabar::
+	.string "Natabar$"
+Name_Gouri::
+	.string "Gouri$"
+Name_Chiku::
+	.string "Chiku$"
+Name_Daya::
+	.string "Dayanidhi$"
+Name_Babula::
+	.string "Babula$"
+Name_Sadhu::
+	.string "Sadhu$"
+Name_Kanak::
+	.string "Kanak$"
+Name_Jhunu::
+	.string "Jhunu$"
 Name_Sabita::
 	.string "Sabita$"
 Name_Barsha::
@@ -95,16 +111,12 @@ Name_Jejema::
 	.string "Jejema$"
 Name_Gungun::
 	.string "Gungun$"
-Name_Chiku::
-	.string "Chiku$"
 Name_Umpire::
 	.string "Tuna, umpire$"
 Name_Minati::
 	.string "Minati$"
 Name_Kamala::
 	.string "Kamala$"
-Name_Natabar::
-	.string "Natabar$"
 Name_Babu::
 	.string "Rabi uncle$"
 Name_Gopi::
