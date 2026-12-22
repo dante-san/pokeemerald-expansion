@@ -529,6 +529,10 @@ gStdScripts_End::
 	.include "data/maps/ParadipHouse/scripts.inc"
 	.include "data/maps/ParadipLoft/scripts.inc"
 	.include "data/maps/ParadipGym/scripts.inc"
+	.include "data/maps/Dipajala/scripts.inc"
+	.include "data/maps/DipajalaSchool/scripts.inc"
+	.include "data/maps/NuaDipajala/scripts.inc"
+	.include "data/maps/NuaDipajalaHouse/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

@@ -1766,6 +1766,22 @@
       "y": 11,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_DIPAJALA",
+      "name": "Dipajala",
+      "x": 22,
+      "y": 5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_NUA_DIPAJALA",
+      "name": "Nua Dipajala",
+      "x": 21,
+      "y": 5,
+      "width": 1,
+      "height": 1
     }
   ]
 }

@@ -48,10 +48,10 @@ CuttackSilver_EventScript_Bansidhar_C::
 	goto CuttackSilver_EventScript_Bansidhar_makeC
 CuttackSilver_EventScript_Bansidhar_makeA::
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	playse SE_M_METRONOME
 	delay 60
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	setspeaker NULL
 	giveitem ITEM_AMULET_COIN
 	setflag FLAG_CH_CHARM_A
@@ -61,10 +61,10 @@ CuttackSilver_EventScript_Bansidhar_makeA::
 	end
 CuttackSilver_EventScript_Bansidhar_makeB::
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	playse SE_M_METRONOME
 	delay 60
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	setspeaker NULL
 	giveitem ITEM_BRIGHT_POWDER
 	setflag FLAG_CH_CHARM_B
@@ -74,10 +74,10 @@ CuttackSilver_EventScript_Bansidhar_makeB::
 	end
 CuttackSilver_EventScript_Bansidhar_makeC::
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	playse SE_M_METRONOME
 	delay 60
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	setspeaker NULL
 	giveitem ITEM_SILK_SCARF
 	setflag FLAG_CH_CHARM_C

@@ -909,6 +909,7 @@
 #define TRAINER_CH_URMILA                    TRAINER_BROOKE_3
 #define TRAINER_CH_SOMU                      TRAINER_BROOKE_5
 #define TRAINER_CH_JAGAT                     TRAINER_VALERIE_2
+#define TRAINER_CH_NILIMA                    TRAINER_VALERIE_5
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

@@ -91,10 +91,10 @@ Cuttack_EventScript_AmbikaSay_go::
 	closemessage
 	applymovement LOCALID_CUTTACK_AMBIKA, Cuttack_Movement_9
 	delay 40
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_CUTTACK_AMBIKA
 	setflag FLAG_CH_AMBIKA
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	releaseall
 	end
 

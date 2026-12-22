@@ -287,3 +287,13 @@ Name_Mili::
 	.string "Mili$"
 Name_Sailor::
 	.string "Joseph$"
+Name_Haladhar::
+	.string "Haladhar$"
+Name_Sulochana::
+	.string "Sulochana$"
+Name_Rasmi::
+	.string "Rasmi$"
+Name_Bhabani::
+	.string "Bhabani$"
+Name_Nilima::
+	.string "Nilima$"

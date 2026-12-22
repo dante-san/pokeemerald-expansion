@@ -1302,6 +1302,26 @@ enum NationalDexOrder
     F(FALINKS) \
     F(ROTOM) \
     F(TAUROS) \
+    F(SHUPPET) \
+    F(BANETTE) \
+    F(DUSKULL) \
+    F(DUSCLOPS) \
+    F(DUSKNOIR) \
+    F(GASTLY) \
+    F(HAUNTER) \
+    F(GENGAR) \
+    F(DRIFLOON) \
+    F(DRIFBLIM) \
+    F(MISDREAVUS) \
+    F(MISMAGIUS) \
+    F(YAMASK) \
+    F(RUNERIGUS) \
+    F(PHANTUMP) \
+    F(TREVENANT) \
+    F(GREAVARD) \
+    F(HOUNDSTONE) \
+    F(FRILLISH) \
+    F(JELLICENT) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

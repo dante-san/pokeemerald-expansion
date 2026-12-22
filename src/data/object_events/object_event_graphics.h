@@ -704,4 +704,5 @@ const u32 gObjectEventPic_ChWheelGirl[] = INCGFX_U32("graphics/object_events/pic
 const u32 gObjectEventPic_ChMusicTeacher[] = INCGFX_U32("graphics/object_events/pics/people/chakra/music_teacher.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChKidBoy[] = INCGFX_U32("graphics/object_events/pics/people/chakra/kid_boy.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChKidGirl[] = INCGFX_U32("graphics/object_events/pics/people/chakra/kid_girl.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChNilima[] = INCGFX_U32("graphics/object_events/pics/people/chakra/nilima.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

@@ -496,5 +496,17 @@ const u16 gMetatiles_ParadipIn[] = INCBIN_U16("data/tilesets/primary/paradip_in/
 const u16 gMetatileAttributes_ParadipIn[] = INCBIN_U16("data/tilesets/primary/paradip_in/metatile_attributes.bin");
 const u16 gMetatiles_ParadipInB[] = INCBIN_U16("data/tilesets/secondary/paradip_in_b/metatiles.bin");
 const u16 gMetatileAttributes_ParadipInB[] = INCBIN_U16("data/tilesets/secondary/paradip_in_b/metatile_attributes.bin");
+const u16 gMetatiles_Dipajala[] = INCBIN_U16("data/tilesets/primary/dipajala/metatiles.bin");
+const u16 gMetatileAttributes_Dipajala[] = INCBIN_U16("data/tilesets/primary/dipajala/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaB[] = INCBIN_U16("data/tilesets/secondary/dipajala_b/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaB[] = INCBIN_U16("data/tilesets/secondary/dipajala_b/metatile_attributes.bin");
+const u16 gMetatiles_NuaDipajala[] = INCBIN_U16("data/tilesets/primary/nua_dipajala/metatiles.bin");
+const u16 gMetatileAttributes_NuaDipajala[] = INCBIN_U16("data/tilesets/primary/nua_dipajala/metatile_attributes.bin");
+const u16 gMetatiles_NuaDipajalaB[] = INCBIN_U16("data/tilesets/secondary/nua_dipajala_b/metatiles.bin");
+const u16 gMetatileAttributes_NuaDipajalaB[] = INCBIN_U16("data/tilesets/secondary/nua_dipajala_b/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaIn[] = INCBIN_U16("data/tilesets/primary/dipajala_in/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaIn[] = INCBIN_U16("data/tilesets/primary/dipajala_in/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaInB[] = INCBIN_U16("data/tilesets/secondary/dipajala_in_b/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaInB[] = INCBIN_U16("data/tilesets/secondary/dipajala_in_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

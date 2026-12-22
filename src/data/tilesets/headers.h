@@ -2095,5 +2095,77 @@ const struct Tileset gTileset_ParadipInB =
     .metatileAttributes = gMetatileAttributes_ParadipInB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Dipajala =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Dipajala,
+    .palettes = gTilesetPalettes_Dipajala,
+    .metatiles = gMetatiles_Dipajala,
+    .metatileAttributes = gMetatileAttributes_Dipajala,
+    .callback = InitTilesetAnim_Dipajala,
+};
+
+const struct Tileset gTileset_DipajalaB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaB,
+    .palettes = gTilesetPalettes_Dipajala,
+    .metatiles = gMetatiles_DipajalaB,
+    .metatileAttributes = gMetatileAttributes_DipajalaB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NuaDipajala =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaDipajala,
+    .palettes = gTilesetPalettes_NuaDipajala,
+    .metatiles = gMetatiles_NuaDipajala,
+    .metatileAttributes = gMetatileAttributes_NuaDipajala,
+    .callback = InitTilesetAnim_NuaDipajala,
+};
+
+const struct Tileset gTileset_NuaDipajalaB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaDipajalaB,
+    .palettes = gTilesetPalettes_NuaDipajala,
+    .metatiles = gMetatiles_NuaDipajalaB,
+    .metatileAttributes = gMetatileAttributes_NuaDipajalaB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DipajalaIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaIn,
+    .palettes = gTilesetPalettes_DipajalaIn,
+    .metatiles = gMetatiles_DipajalaIn,
+    .metatileAttributes = gMetatileAttributes_DipajalaIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DipajalaInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaInB,
+    .palettes = gTilesetPalettes_DipajalaIn,
+    .metatiles = gMetatiles_DipajalaInB,
+    .metatileAttributes = gMetatileAttributes_DipajalaInB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

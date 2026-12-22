@@ -176,9 +176,9 @@ BalugaonGrown_EventScript_Mini::
 	msgbox BalugaonGrown_Text_42, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_ACT1_STATE, ACT1_MINI4
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_BALUGAON_GROWN_MINI
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	releaseall
 	end
 

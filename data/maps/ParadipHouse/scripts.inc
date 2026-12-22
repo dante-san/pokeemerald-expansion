@@ -65,10 +65,42 @@ ParadipHouse_EventScript_Jhuna_full::
 	msgbox ParadipHouse_Text_15, MSGBOX_DEFAULT
 	release
 	end
-ParadipHouse_EventScript_Jhuna_after::
-	goto_if_unset FLAG_CH_BAND, ParadipHouse_EventScript_Jhuna_give
+ParadipHouse_EventScript_Jhuna_found::
+	setflag FLAG_CH_SAGARIKA_TOLD
 	setspeaker Name_Jhuna
 	msgbox ParadipHouse_Text_16, MSGBOX_DEFAULT
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_17, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	applymovement LOCALID_PARADIP_HOUSE_JHUNA, ParadipHouse_Movement_18
+	waitmovement 0
+	delay 60
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_19, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox ParadipHouse_Text_20, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_21, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PARADIP_HOUSE_JHUNA, ParadipHouse_Movement_22
+	waitmovement 0
+	delay 40
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_23, MSGBOX_DEFAULT
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_24, MSGBOX_DEFAULT
+	release
+	end
+ParadipHouse_EventScript_Jhuna_after::
+	goto_if_unset FLAG_CH_BAND, ParadipHouse_EventScript_Jhuna_give
+	goto_if_unset FLAG_CH_SAGARIKA, ParadipHouse_EventScript_Jhuna_slept
+	goto_if_unset FLAG_CH_SAGARIKA_TOLD, ParadipHouse_EventScript_Jhuna_found
+ParadipHouse_EventScript_Jhuna_slept::
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_25, MSGBOX_DEFAULT
 	release
 	end
 
@@ -79,13 +111,13 @@ ParadipHouse_EventScript_Wick::
 	playmoncry SPECIES_LITWICK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox ParadipHouse_Text_17, MSGBOX_DEFAULT
+	msgbox ParadipHouse_Text_26, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
 ParadipHouse_EventScript_Sign1::
-	msgbox ParadipHouse_Text_18, MSGBOX_SIGN
+	msgbox ParadipHouse_Text_27, MSGBOX_SIGN
 	end
 
 ParadipHouse_Text_1:
@@ -164,17 +196,55 @@ ParadipHouse_Text_15:
 	.string "on the hook. It’s used to the hook.$"
 
 ParadipHouse_Text_16:
+	.string "You’ve got sand on you. That’s not our\n"
+	.string "sand.$"
+
+ParadipHouse_Text_17:
+	.string "…At Dipajala? She’s at DIPAJALA? With\n"
+	.string "her lamp on?$"
+
+ParadipHouse_Movement_18:
+	walk_in_place_faster_up
+	step_end
+
+ParadipHouse_Text_19:
+	.string "What did it say? On the wall? Say it\n"
+	.string "again.$"
+
+ParadipHouse_Text_20:
+	.string "“4 a.m. Can see both lights. Nearly in.”$"
+
+ParadipHouse_Text_21:
+	.string "He always wrote that. “Nearly in.” He\n"
+	.string "wrote it on his school books. He was\l"
+	.string "never nearly in. He was always an hour\l"
+	.string "late, and he’d always eaten.$"
+
+ParadipHouse_Movement_22:
+	walk_in_place_faster_down
+	step_end
+
+ParadipHouse_Text_23:
+	.string "BOTH lights. You heard him. He could see\n"
+	.string "mine.$"
+
+ParadipHouse_Text_24:
+	.string "And something’s held her up, all this\n"
+	.string "time, so she wouldn’t go down? I hope\l"
+	.string "you said thank you to it.$"
+
+ParadipHouse_Text_25:
 	.string "I slept right through. Litwick lit it by\n"
 	.string "itself. I came down in the morning, and\l"
 	.string "it looked so PLEASED with itself.$"
 
-ParadipHouse_Text_17:
+ParadipHouse_Text_26:
 	.string "Litwick sits under the lamp in the\n"
 	.string "window. It turned up in the third winter\l"
 	.string "and got to work, without being asked.\l"
 	.string "It’s never once let the flame go out.$"
 
-ParadipHouse_Text_18:
+ParadipHouse_Text_27:
 	.string "One plate, one cup. And one more plate,\n"
 	.string "and one more cup, washed and turned\l"
 	.string "over.$"

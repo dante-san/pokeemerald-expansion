@@ -1730,6 +1730,14 @@ void UpdateTimeOfDay(bool32 updateBlend)
         hours = NIGHT_HOUR_BEGIN;
         minutes = VarGet(VAR_ACT1_STATE) == ACT1_SEAL4 ? 0 : 25;
     }
+    // In the drowned village it's dusk when you land and night from the bell on, until everybody is home.
+    if (((gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_DIPAJALA) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_DIPAJALA))
+      || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_NUA_DIPAJALA) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_NUA_DIPAJALA)))
+     && !FlagGet(FLAG_CH_V_HOME))
+    {
+        hours = NIGHT_HOUR_BEGIN;
+        minutes = FlagGet(FLAG_CH_V_BELL) ? 55 : 10;
+    }
 
     if (IsBetweenHours(hours, MORNING_HOUR_BEGIN, MORNING_HOUR_MIDDLE)) // night->morning
     {

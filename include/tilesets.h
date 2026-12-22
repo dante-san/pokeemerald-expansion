@@ -50,6 +50,12 @@ extern const struct Tileset gTileset_DeltaRoad;
 extern const struct Tileset gTileset_DeltaRoadB;
 extern const struct Tileset gTileset_ParadipIn;
 extern const struct Tileset gTileset_ParadipInB;
+extern const struct Tileset gTileset_Dipajala;
+extern const struct Tileset gTileset_DipajalaB;
+extern const struct Tileset gTileset_NuaDipajala;
+extern const struct Tileset gTileset_NuaDipajalaB;
+extern const struct Tileset gTileset_DipajalaIn;
+extern const struct Tileset gTileset_DipajalaInB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

@@ -193,6 +193,24 @@ static const u8 sSteps_ParadipLoft_Sandhya[] = {13, 21, 10, 10, 22, 0, 21, 6, 6,
 static const u8 sSteps_ParadipLoft_Radha2[] = {15, 21, 8, 8, 22, 7, 21, 6, 6, 13, 21, 10, 10, 0};
 static const u8 sSteps_ParadipLoft_Mili[] = {14, 21, 10, 10, 18, 21, 3, 3, 22, 9, 21, 8, 8, 0};
 static const u8 sSteps_ParadipLoft_Thread[] = {21, 6, 6, 20, 21, 1, 1, 16, 21, 6, 6, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_Dipajala_Shirt0[] = {16, 21, 4, 4, 20, 19, 21, 4, 4, 16, 21, 6, 6, 0};
+static const u8 sSteps_Dipajala_Keeper[] = {13, 21, 12, 12, 22, 0, 21, 10, 10, 15, 21, 6, 6, 16, 21, 6, 6, 0};
+static const u8 sSteps_Dipajala_Keeper2[] = {13, 21, 10, 10, 3, 3, 3, 21, 6, 6, 4, 4, 4, 21, 8, 8, 22, 1, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajala_Float[] = {16, 21, 8, 8, 22, 6, 21, 8, 8, 18, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajala_Haladhar[] = {15, 21, 12, 12, 22, 0, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajala_Rasmi[] = {13, 21, 8, 8, 16, 21, 4, 4, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Ten[] = {14, 21, 14, 14, 22, 0, 17, 21, 3, 3, 15, 21, 3, 3, 16, 21, 3, 3, 13, 21, 3, 3, 0};
+static const u8 sSteps_NuaDipajala_Gugu[] = {15, 21, 8, 8, 13, 21, 3, 3, 22, 7, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Dhruba[] = {15, 21, 16, 16, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Shirt2[] = {13, 21, 4, 4, 17, 18, 21, 6, 6, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Bell[] = {15, 21, 8, 8, 14, 21, 6, 6, 22, 9, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Bhabani[] = {16, 21, 12, 12, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajala_Nilima[] = {13, 21, 14, 14, 22, 5, 21, 8, 8, 13, 21, 10, 10, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajala_Reader[] = {15, 21, 10, 10, 22, 9, 21, 8, 8, 15, 21, 6, 6, 19, 20, 0};
+static const u8 sSteps_NuaDipajala_Netman[] = {14, 21, 16, 16, 22, 2, 21, 8, 8, 14, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Mala[] = {14, 21, 12, 12, 15, 21, 4, 4, 22, 6, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Bloom[] = {14, 21, 16, 16, 22, 0, 21, 12, 12, 0};
+static const u8 sSteps_NuaDipajalaHouse_Sit[] = {13, 21, 10, 10, 22, 6, 21, 8, 8, 13, 21, 12, 12, 0};
 
 static const struct Life sLives[] =
 {
@@ -399,4 +417,22 @@ static const struct Life sLives[] =
     {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_RADHA2, 0, 0, 1, sSteps_ParadipLoft_Radha2},
     {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_MILI, 0, 0, 2, sSteps_ParadipLoft_Mili},
     {MAP_PARADIP_LOFT, LOCALID_PARADIP_LOFT_THREAD, 0, 0, 4, sSteps_ParadipLoft_Thread},
+    {MAP_DIPAJALA, LOCALID_DIPAJALA_SHIRT0, 0, 8, 4, sSteps_Dipajala_Shirt0},
+    {MAP_DIPAJALA, LOCALID_DIPAJALA_KEEPER, 0, 0, 1, sSteps_Dipajala_Keeper},
+    {MAP_DIPAJALA, LOCALID_DIPAJALA_KEEPER2, 0, 0, 1, sSteps_Dipajala_Keeper2},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_FLOAT, 0, 0, 4, sSteps_NuaDipajala_Float},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_HALADHAR, 0, 0, 3, sSteps_NuaDipajala_Haladhar},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_RASMI, 0, 0, 1, sSteps_NuaDipajala_Rasmi},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_TEN, 0, 0, 2, sSteps_NuaDipajala_Ten},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_GUGU, 0, 0, 3, sSteps_NuaDipajala_Gugu},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_DHRUBA, 0, 0, 3, sSteps_NuaDipajala_Dhruba},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_SHIRT2, 0, 0, 1, sSteps_NuaDipajala_Shirt2},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BELL, 0, 0, 3, sSteps_NuaDipajala_Bell},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BHABANI, 0, 0, 4, sSteps_NuaDipajala_Bhabani},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_NILIMA, 0, 0, 1, sSteps_NuaDipajala_Nilima},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_READER, 0, 0, 3, sSteps_NuaDipajala_Reader},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_NETMAN, 0, 0, 2, sSteps_NuaDipajala_Netman},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_MALA, 0, 0, 2, sSteps_NuaDipajala_Mala},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BLOOM, 0, 0, 2, sSteps_NuaDipajala_Bloom},
+    {MAP_NUA_DIPAJALA_HOUSE, LOCALID_NUA_DIPAJALA_HOUSE_SIT, 0, 0, 1, sSteps_NuaDipajalaHouse_Sit},
 };

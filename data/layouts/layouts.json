@@ -9774,6 +9774,50 @@
       "border_filepath": "data/layouts/BalugaonGrown/border.bin",
       "blockdata_filepath": "data/layouts/BalugaonGrown/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIPAJALA",
+      "name": "Dipajala_Layout",
+      "width": 62,
+      "height": 68,
+      "primary_tileset": "gTileset_Dipajala",
+      "secondary_tileset": "gTileset_DipajalaB",
+      "border_filepath": "data/layouts/Dipajala/border.bin",
+      "blockdata_filepath": "data/layouts/Dipajala/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NUA_DIPAJALA",
+      "name": "NuaDipajala_Layout",
+      "width": 60,
+      "height": 88,
+      "primary_tileset": "gTileset_NuaDipajala",
+      "secondary_tileset": "gTileset_NuaDipajalaB",
+      "border_filepath": "data/layouts/NuaDipajala/border.bin",
+      "blockdata_filepath": "data/layouts/NuaDipajala/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIPAJALA_SCHOOL",
+      "name": "DipajalaSchool_Layout",
+      "width": 15,
+      "height": 11,
+      "primary_tileset": "gTileset_DipajalaIn",
+      "secondary_tileset": "gTileset_DipajalaInB",
+      "border_filepath": "data/layouts/DipajalaSchool/border.bin",
+      "blockdata_filepath": "data/layouts/DipajalaSchool/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NUA_DIPAJALA_HOUSE",
+      "name": "NuaDipajalaHouse_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_DipajalaIn",
+      "secondary_tileset": "gTileset_DipajalaInB",
+      "border_filepath": "data/layouts/NuaDipajalaHouse/border.bin",
+      "blockdata_filepath": "data/layouts/NuaDipajalaHouse/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

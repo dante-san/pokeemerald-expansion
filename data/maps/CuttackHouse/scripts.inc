@@ -19,11 +19,11 @@ CuttackHouse_EventScript_Badama_yes::
 	msgbox CuttackHouse_Text_4, MSGBOX_DEFAULT
 CuttackHouse_EventScript_Badama_feed::
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	playse SE_USE_ITEM
 	delay 60
 	special HealPlayerParty
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	setspeaker NULL
 	msgbox CuttackHouse_Text_5, MSGBOX_DEFAULT
 	setspeaker Name_Badama

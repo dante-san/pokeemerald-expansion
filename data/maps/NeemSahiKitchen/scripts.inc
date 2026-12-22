@@ -15,11 +15,11 @@ NeemSahiKitchen_EventScript_Suni_ball::
 	setspeaker Name_Suni
 	msgbox NeemSahiKitchen_Text_2, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	playse SE_USE_ITEM
 	delay 60
 	special HealPlayerParty
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	setspeaker NULL
 	msgbox NeemSahiKitchen_Text_3, MSGBOX_DEFAULT
 	setspeaker Name_Suni

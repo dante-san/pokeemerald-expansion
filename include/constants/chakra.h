@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x131F      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xDA67      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -138,6 +138,44 @@
 #define FLAG_CH_LAMP3                            0x285
 #define FLAG_CH_FOUND                            0x286
 #define FLAG_CH_TM_DIPTI                         0x287
+#define FLAG_CH_V_HOME                           0x288
+#define FLAG_CH_V_SEEN                           0x289
+#define FLAG_CH_SAGARIKA_TOLD                    0x28A
+#define FLAG_CH_SAGARIKA                         0x28B
+#define FLAG_CH_V_BELL                           0x28C
+#define FLAG_CH_V_RUNG                           0x28D
+#define FLAG_CH_ITEM_DIPAJALA_1                  0x28E
+#define FLAG_CH_ITEM_DIPAJALA_2                  0x28F
+#define FLAG_CH_ITEM_DIPAJALA_3                  0x290
+#define FLAG_CH_ITEM_DIPAJALA_4                  0x291
+#define FLAG_CH_ITEM_DIPAJALA_5                  0x292
+#define FLAG_CH_V_SHID                           0x293
+#define FLAG_CH_V_PHID                           0x294
+#define FLAG_CH_V_LAMP                           0x295
+#define FLAG_CH_V_STEPS                          0x296
+#define FLAG_CH_V_WAVE                           0x297
+#define FLAG_CH_V_COUNT                          0x298
+#define FLAG_CH_V_YARD                           0x299
+#define FLAG_CH_V_NIL                            0x29A
+#define FLAG_CH_V_TOLD                           0x29B
+#define FLAG_CH_V_TIDE1                          0x29C
+#define FLAG_CH_V_TIDE2                          0x29D
+#define FLAG_CH_V_TIDE3                          0x29E
+#define FLAG_CH_V_TIDE4                          0x29F
+#define FLAG_CH_ITEM_DIPAJALA_SCHOOL_1           0x2A0
+#define FLAG_CH_V_B4                             0x2A1
+#define FLAG_CH_V_B0                             0x2A2
+#define FLAG_CH_V_B3                             0x2A3
+#define FLAG_CH_V_B1                             0x2A4
+#define FLAG_CH_V_B2                             0x2A5
+#define FLAG_CH_V_GONE                           0x2A6
+#define FLAG_CH_V_ROAD                           0x2A7
+#define FLAG_CH_V_TEN                            0x2A8
+#define FLAG_CH_ITEM_NUA_DIPAJALA_1              0x2A9
+#define FLAG_CH_ITEM_NUA_DIPAJALA_2              0x2AA
+#define FLAG_CH_ITEM_NUA_DIPAJALA_3              0x2AB
+#define FLAG_CH_ITEM_NUA_DIPAJALA_4              0x2AC
+#define FLAG_CH_V_SCENE                          0x2AD
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

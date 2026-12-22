@@ -76,9 +76,9 @@ Bhubaneswar_EventScript_Mini::
 	closemessage
 	applymovement LOCALID_BHUBANESWAR_MINI, Bhubaneswar_Movement_14
 	delay 48
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_BHUBANESWAR_MINI
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	releaseall
 	end
 

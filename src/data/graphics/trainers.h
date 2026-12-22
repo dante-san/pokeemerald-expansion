@@ -614,6 +614,8 @@ const u32 gTrainerFrontPic_ChakraNews[] = INCGFX_U32("graphics/trainers/front_pi
 const u16 gTrainerPalette_ChakraNews[] = INCGFX_U16("graphics/trainers/front_pics/chakra_news.png", ".gbapal");
 const u32 gTrainerFrontPic_ChakraStudent[] = INCGFX_U32("graphics/trainers/front_pics/chakra_student.png", ".4bpp.smol");
 const u16 gTrainerPalette_ChakraStudent[] = INCGFX_U16("graphics/trainers/front_pics/chakra_student.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraNilima[] = INCGFX_U32("graphics/trainers/front_pics/chakra_nilima.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraNilima[] = INCGFX_U16("graphics/trainers/front_pics/chakra_nilima.png", ".gbapal");
 // [/chakra pics]
 
 // The first two parameters invoke a front pic and palette by
@@ -1386,6 +1388,10 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_CHAKRA_STUDENT] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraStudent, gTrainerPalette_ChakraStudent),
+    },
+    [TRAINER_PIC_CHAKRA_NILIMA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraNilima, gTrainerPalette_ChakraNilima),
     },
 // [/chakra pictable]
 };

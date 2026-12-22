@@ -1456,6 +1456,8 @@ const u16 gTilesetAnims_NeemSahi_Wind[] = INCGFX_U16("data/tilesets/primary/neem
 const u16 gTilesetAnims_CuttackRoofs_Wind[] = INCGFX_U16("data/tilesets/primary/cuttack_roofs/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_Paradip_Wind[] = INCGFX_U16("data/tilesets/primary/paradip/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_DeltaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/delta/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_Dipajala_Wind[] = INCGFX_U16("data/tilesets/primary/dipajala/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_NuaDipajala_Wind[] = INCGFX_U16("data/tilesets/primary/nua_dipajala/anim/wind.png", ".4bpp");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
@@ -1498,4 +1500,6 @@ WIND_ANIM(NeemSahi, WIND_BREEZE)
 WIND_ANIM(CuttackRoofs, WIND_BREEZE)
 WIND_ANIM(Paradip, WIND_BREEZE)
 WIND_ANIM(DeltaRoad, WIND_BREEZE)
+WIND_ANIM(Dipajala, WIND_BREEZE)
+WIND_ANIM(NuaDipajala, WIND_BREEZE)
 // [/chakra windanims]

@@ -45,6 +45,9 @@ static const u16 sPal_FortBank[] = INCGFX_U16("graphics/battle_environment/chakr
 static const u32 sTiles_LampRoom[] = INCGFX_U32("graphics/battle_environment/chakra/lamp_room/tiles.png", ".4bpp.smol");
 static const u32 sMap_LampRoom[] = INCGFX_U32("graphics/battle_environment/chakra/lamp_room/map.bin", ".smolTM");
 static const u16 sPal_LampRoom[] = INCGFX_U16("graphics/battle_environment/chakra/lamp_room/palette.pal", ".gbapal");
+static const u32 sTiles_Drowned[] = INCGFX_U32("graphics/battle_environment/chakra/drowned/tiles.png", ".4bpp.smol");
+static const u32 sMap_Drowned[] = INCGFX_U32("graphics/battle_environment/chakra/drowned/map.bin", ".smolTM");
+static const u16 sPal_Drowned[] = INCGFX_U16("graphics/battle_environment/chakra/drowned/palette.pal", ".gbapal");
 static const u32 sTiles_Lagoon[] = INCGFX_U32("graphics/battle_environment/chakra/lagoon/tiles.png", ".4bpp.smol");
 static const u32 sMap_Lagoon[] = INCGFX_U32("graphics/battle_environment/chakra/lagoon/map.bin", ".smolTM");
 static const u16 sPal_Lagoon[] = INCGFX_U16("graphics/battle_environment/chakra/lagoon/palette.pal", ".gbapal");
@@ -79,6 +82,7 @@ static const struct
     [MAP_BATTLE_SCENE_WIND_HALL - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(WindHall), NULL},
     [MAP_BATTLE_SCENE_FORT_BANK - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(FortBank), NULL},
     [MAP_BATTLE_SCENE_LAMP_ROOM - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(LampRoom), NULL},
+    [MAP_BATTLE_SCENE_DROWNED - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(Drowned), &sSea},
 };
 
 const struct ChakraStage *GetChakraStage(u32 scene, u32 environment)

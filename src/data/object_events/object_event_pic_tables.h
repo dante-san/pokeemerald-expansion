@@ -2723,4 +2723,7 @@ static const struct SpriteFrameImage sPicTable_ChKidBoy[] = {
 static const struct SpriteFrameImage sPicTable_ChKidGirl[] = {
     overworld_ascending_frames(gObjectEventPic_ChKidGirl, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_ChNilima[] = {
+    overworld_ascending_frames(gObjectEventPic_ChNilima, 2, 4),
+};
 // [/chakra cast]

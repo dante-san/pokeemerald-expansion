@@ -56,6 +56,8 @@ void InitTilesetAnim_NeemSahi(void);
 void InitTilesetAnim_CuttackRoofs(void);
 void InitTilesetAnim_Paradip(void);
 void InitTilesetAnim_DeltaRoad(void);
+void InitTilesetAnim_Dipajala(void);
+void InitTilesetAnim_NuaDipajala(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H
