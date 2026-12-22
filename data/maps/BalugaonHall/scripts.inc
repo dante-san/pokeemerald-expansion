@@ -205,7 +205,6 @@ BalugaonHall_EventScript_After::
 	waitbuttonpress
 	setflag FLAG_SYS_POKEDEX_GET
 	special SetUnlockedPokedexFlags
-	special EnableNationalPokedex
 	say Name_Aja, BalugaonHall_Text_After2
 	say Name_Registrar, BalugaonHall_Text_After3
 	closemessage

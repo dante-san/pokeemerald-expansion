@@ -1633,47 +1633,139 @@
     },
     {
       "id": "MAPSEC_BALUGAON",
-      "name": "Balugaon"
+      "name": "Balugaon",
+      "x": 11,
+      "y": 11,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_KHORDHA_ROAD",
-      "name": "Khordha Road"
+      "name": "Khordha Road",
+      "x": 11,
+      "y": 9,
+      "width": 1,
+      "height": 2
     },
     {
       "id": "MAPSEC_KHORDHA",
-      "name": "Khordha"
+      "name": "Khordha",
+      "x": 11,
+      "y": 8,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_CHANDAKA_ROAD",
-      "name": "Chandaka Road"
+      "name": "Chandaka Road",
+      "x": 12,
+      "y": 8,
+      "width": 2,
+      "height": 1
     },
     {
       "id": "MAPSEC_BHUBANESWAR",
-      "name": "Bhubaneswar"
+      "name": "Bhubaneswar",
+      "x": 14,
+      "y": 8,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_NEEM_SAHI",
-      "name": "Neem Sahi"
+      "name": "Neem Sahi",
+      "x": 14,
+      "y": 7,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_KATHAJODI_ROAD",
-      "name": "Kathajodi Road"
+      "name": "Kathajodi Road",
+      "x": 15,
+      "y": 7,
+      "width": 2,
+      "height": 1
     },
     {
       "id": "MAPSEC_CUTTACK",
-      "name": "Cuttack"
+      "name": "Cuttack",
+      "x": 17,
+      "y": 6,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_OLD_TOWN_ROOFS",
-      "name": "Old Town Roofs"
+      "name": "Old Town Roofs",
+      "x": 17,
+      "y": 5,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_DELTA_ROAD",
-      "name": "Delta Road"
+      "name": "Delta Road",
+      "x": 18,
+      "y": 6,
+      "width": 3,
+      "height": 1
     },
     {
       "id": "MAPSEC_PARADIP",
-      "name": "Paradip"
+      "name": "Paradip",
+      "x": 21,
+      "y": 7,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_SIMLIPAL",
+      "name": "Simlipal",
+      "x": 19,
+      "y": 2,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_ROURKELA",
+      "name": "Rourkela",
+      "x": 11,
+      "y": 1,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_SAMBALPUR",
+      "name": "Sambalpur",
+      "x": 6,
+      "y": 4,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_KORAPUT",
+      "name": "Koraput",
+      "x": 3,
+      "y": 12,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_CHILIKA",
+      "name": "Chilika Lake",
+      "x": 11,
+      "y": 12,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_BAY",
+      "name": "Bay of Bengal",
+      "x": 20,
+      "y": 11,
+      "width": 1,
+      "height": 1
     }
   ]
 }

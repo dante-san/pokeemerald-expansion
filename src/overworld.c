@@ -2147,6 +2147,9 @@ void CB2_ContinueSavedGame(void)
     if (gSaveFileStatus == SAVE_STATUS_ERROR)
         ResetWinStreaks();
 
+    if (IsNationalPokedexEnabled()) // saves from before the Odisha Pokédex
+        DisableNationalPokedex();
+
     LoadSaveblockMapHeader();
     ClearDiveAndHoleWarps();
     trainerHillMapId = GetCurrentTrainerHillMapId();

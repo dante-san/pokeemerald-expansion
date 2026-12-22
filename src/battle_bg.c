@@ -7,6 +7,7 @@
 #include "battle_setup.h"
 #include "battle_environment.h"
 #include "bg.h"
+#include "chakra_stage.h"
 #include "data.h"
 #include "decompress.h"
 #include "gpu_regs.h"
@@ -870,9 +871,27 @@ static u8 GetBattleEnvironmentByMapScene(u8 mapBattleScene)
     return BATTLE_ENVIRONMENT_PLAIN;
 }
 
+// The background of the place the player stands in, or NULL for the engine's own.
+static const struct ChakraStage *GetStage(void)
+{
+    if (TestRunner_Battle_GetForcedEnvironment()
+     || gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_LEGENDARY))
+        return NULL;
+    return GetChakraStage(GetCurrentMapBattleScene(), gBattleEnvironment);
+}
+
 // Loads the initial battle environment.
 static void LoadBattleEnvironmentGfx(u16 environment)
 {
+    const struct ChakraStage *stage = GetStage();
+
+    if (stage != NULL)
+    {
+        DecompressDataWithHeaderVram(stage->tileset, (void *)(BG_CHAR_ADDR(2)));
+        DecompressDataWithHeaderVram(stage->tilemap, (void *)(BG_SCREEN_ADDR(26)));
+        LoadStagePalette(stage->palette, BG_PLTT_ID(2), STAGE_PALS);
+        return;
+    }
     if (environment >= NELEMS(gBattleEnvironmentInfo))
         environment = BATTLE_ENVIRONMENT_PLAIN;  // If higher than the number of entries in gBattleEnvironmentInfo, use the default.
     // Copy to bg3
@@ -890,6 +909,19 @@ static void LoadBattleEnvironmentEntryGfx(u16 environment)
     // Copy to bg1
     DecompressDataWithHeaderVram(gBattleEnvironmentInfo[environment].entry.tileset, (void *)BG_CHAR_ADDR(1));
     DecompressDataWithHeaderVram(gBattleEnvironmentInfo[environment].entry.tilemap, (void *)BG_SCREEN_ADDR(28));
+
+    // The passing grass, water or streaks share a palette with the engine's own background, so beside ours they need one to themselves.
+    if (GetStage() != NULL)
+    {
+        vu16 *map = (vu16 *)BG_SCREEN_ADDR(28);
+
+        for (u32 i = 0; i < BG_SCREEN_SIZE / 2; i++)
+        {
+            if (map[i] >> 12 == 4)
+                map[i] = (map[i] & 0xFFF) | (6 << 12);
+        }
+        LoadStagePalette(gBattleEnvironmentInfo[environment].palette + PLTT_ID(2), BG_PLTT_ID(6), 1);
+    }
 }
 
 static u8 GetBattleEnvironmentOverride(void)
@@ -1324,6 +1356,7 @@ void DrawBattleEntryBackground(void)
 bool8 LoadChosenBattleElement(u8 caseId)
 {
     bool8 ret = FALSE;
+    const struct ChakraStage *stage = GetStage();
 
     switch (caseId)
     {
@@ -1338,13 +1371,16 @@ bool8 LoadChosenBattleElement(u8 caseId)
         LoadPalette(gBattleTextboxPalette, BG_PLTT_ID(0), 2 * PLTT_SIZE_4BPP);
         break;
     case 3:
-        DecompressDataWithHeaderVram(gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].background.tileset, (void *)(BG_CHAR_ADDR(2)));
+        DecompressDataWithHeaderVram(stage != NULL ? stage->tileset : gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].background.tileset, (void *)(BG_CHAR_ADDR(2)));
         break;
     case 4:
-        DecompressDataWithHeaderVram(gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].background.tilemap, (void *)(BG_SCREEN_ADDR(26)));
+        DecompressDataWithHeaderVram(stage != NULL ? stage->tilemap : gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].background.tilemap, (void *)(BG_SCREEN_ADDR(26)));
         break;
     case 5:
-        LoadPalette(gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+        if (stage != NULL)
+            LoadStagePalette(stage->palette, BG_PLTT_ID(2), STAGE_PALS);
+        else
+            LoadPalette(gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
         break;
     case 6:
         LoadBattleMenuWindowGfx();
