@@ -1322,6 +1322,16 @@ enum NationalDexOrder
     F(HOUNDSTONE) \
     F(FRILLISH) \
     F(JELLICENT) \
+    F(BARBOACH) \
+    F(WHISCASH) \
+    F(STARYU) \
+    F(STARMIE) \
+    F(SHELLDER) \
+    F(CLOYSTER) \
+    F(MANTYKE) \
+    F(MANTINE) \
+    F(FINNEON) \
+    F(LUMINEON) \
     F(KYOGRE)
 
 // Hoenn Pokédex order
