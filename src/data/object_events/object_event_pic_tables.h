@@ -2623,3 +2623,92 @@ static const struct SpriteFrameImage sPicTable_Marigold[] = {
 static const struct SpriteFrameImage sPicTable_College[] = {
     overworld_ascending_frames(gObjectEventPic_College, 2, 4),
 };
+// [chakra cast] written by world/build.py
+static const struct SpriteFrameImage sPicTable_ChBarsha[] = {
+    overworld_ascending_frames(gObjectEventPic_ChBarsha, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChDibakar[] = {
+    overworld_ascending_frames(gObjectEventPic_ChDibakar, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChDipti[] = {
+    overworld_ascending_frames(gObjectEventPic_ChDipti, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChBudhan[] = {
+    overworld_ascending_frames(gObjectEventPic_ChBudhan, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSalome[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSalome, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChPurna[] = {
+    overworld_ascending_frames(gObjectEventPic_ChPurna, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChJamuna[] = {
+    overworld_ascending_frames(gObjectEventPic_ChJamuna, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChExaminer[] = {
+    overworld_ascending_frames(gObjectEventPic_ChExaminer, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChForecaster[] = {
+    overworld_ascending_frames(gObjectEventPic_ChForecaster, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChBoatman[] = {
+    overworld_ascending_frames(gObjectEventPic_ChBoatman, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChEngineer[] = {
+    overworld_ascending_frames(gObjectEventPic_ChEngineer, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChRanger[] = {
+    overworld_ascending_frames(gObjectEventPic_ChRanger, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSteelworker[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSteelworker, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChHockeyF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChHockeyF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChHockeyM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChHockeyM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChLoomF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChLoomF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChTrekker[] = {
+    overworld_ascending_frames(gObjectEventPic_ChTrekker, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChReporter[] = {
+    overworld_ascending_frames(gObjectEventPic_ChReporter, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChStudent[] = {
+    overworld_ascending_frames(gObjectEventPic_ChStudent, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSilversmith[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSilversmith, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChPortWorker[] = {
+    overworld_ascending_frames(gObjectEventPic_ChPortWorker, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChForestGirl[] = {
+    overworld_ascending_frames(gObjectEventPic_ChForestGirl, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChForestMan[] = {
+    overworld_ascending_frames(gObjectEventPic_ChForestMan, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChHillWoman[] = {
+    overworld_ascending_frames(gObjectEventPic_ChHillWoman, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChHillFarmer[] = {
+    overworld_ascending_frames(gObjectEventPic_ChHillFarmer, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChOldMan[] = {
+    overworld_ascending_frames(gObjectEventPic_ChOldMan, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChGrievingF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChGrievingF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChGrievingM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChGrievingM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChCook[] = {
+    overworld_ascending_frames(gObjectEventPic_ChCook, 2, 4),
+};
+// [/chakra cast]

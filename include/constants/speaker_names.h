@@ -13,6 +13,32 @@ enum SpeakerNames {
     SP_NAME_CHANDAN,
     SP_NAME_BIRA,
     SP_NAME_ISHA,
+// [chakra names] written by world/build.py
+    SP_NAME_SABITA,
+    SP_NAME_BARSHA,
+    SP_NAME_UDAYA,
+    SP_NAME_SABY,
+    SP_NAME_NURSE_LATA,
+    SP_NAME_PINKU,
+    SP_NAME_BIPIN,
+    SP_NAME_REKHA,
+    SP_NAME_JYOTI,
+    SP_NAME_BAPUN,
+    SP_NAME_MANAS,
+    SP_NAME_LILI,
+    SP_NAME_PRITI,
+    SP_NAME_DHRUBA,
+    SP_NAME_BULU,
+    SP_NAME_NIRMALA,
+    SP_NAME_SALIM,
+    SP_NAME_ANJALI,
+    SP_NAME_KARTIK,
+    SP_NAME_TAPAN,
+    SP_NAME_IPSITA,
+    SP_NAME_MINI2,
+    SP_NAME_SARITA,
+    SP_NAME_GAGAN,
+// [/chakra names]
     SP_NAME_COUNT
 };
 

@@ -1446,6 +1446,12 @@ const u16 gTilesetAnims_BalugaonDawn_Wind[] = INCGFX_U16("data/tilesets/primary/
 const u16 gTilesetAnims_BalugaonMend_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_mend/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_KhordhaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/khordha_road/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_Khordha_Wind[] = INCGFX_U16("data/tilesets/primary/khordha/anim/wind.png", ".4bpp");
+// [chakra wind] written by world/build.py
+const u16 gTilesetAnims_ChandakaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/chandaka/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_Bhubaneswar_Wind[] = INCGFX_U16("data/tilesets/primary/bhubaneswar/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_KathajodiRoad_Wind[] = INCGFX_U16("data/tilesets/primary/kathajodi/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_Cuttack_Wind[] = INCGFX_U16("data/tilesets/primary/cuttack/anim/wind.png", ".4bpp");
+// [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
 {
@@ -1477,3 +1483,9 @@ WIND_ANIM(BalugaonDawn, WIND_BREEZE)
 WIND_ANIM(BalugaonMend, WIND_BREEZE)
 WIND_ANIM(KhordhaRoad, WIND_BREEZE)
 WIND_ANIM(Khordha, WIND_BREEZE)
+// [chakra windanims] written by world/build.py
+WIND_ANIM(ChandakaRoad, WIND_BREEZE)
+WIND_ANIM(Bhubaneswar, WIND_BREEZE)
+WIND_ANIM(KathajodiRoad, WIND_BREEZE)
+WIND_ANIM(Cuttack, WIND_BREEZE)
+// [/chakra windanims]

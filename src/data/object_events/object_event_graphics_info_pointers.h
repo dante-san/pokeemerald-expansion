@@ -81,6 +81,37 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TeaSeller;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Uncle;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Marigold;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_College;
+// [chakra cast-extern] written by world/build.py
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBarsha;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChDibakar;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChDipti;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBudhan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSalome;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPurna;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChJamuna;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChExaminer;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChForecaster;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBoatman;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChEngineer;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRanger;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSteelworker;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHockeyF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHockeyM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChLoomF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTrekker;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChReporter;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChStudent;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSilversmith;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPortWorker;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChForestGirl;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChForestMan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHillWoman;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHillFarmer;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChOldMan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChGrievingF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChGrievingM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCook;
+// [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TuberF;
@@ -466,6 +497,37 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_UNCLE] = &gObjectEventGraphicsInfo_Uncle,
     [OBJ_EVENT_GFX_MARIGOLD] = &gObjectEventGraphicsInfo_Marigold,
     [OBJ_EVENT_GFX_COLLEGE] = &gObjectEventGraphicsInfo_College,
+// [chakra cast] written by world/build.py
+    [OBJ_EVENT_GFX_CH_BARSHA] = &gObjectEventGraphicsInfo_ChBarsha,
+    [OBJ_EVENT_GFX_CH_DIBAKAR] = &gObjectEventGraphicsInfo_ChDibakar,
+    [OBJ_EVENT_GFX_CH_DIPTI] = &gObjectEventGraphicsInfo_ChDipti,
+    [OBJ_EVENT_GFX_CH_BUDHAN] = &gObjectEventGraphicsInfo_ChBudhan,
+    [OBJ_EVENT_GFX_CH_SALOME] = &gObjectEventGraphicsInfo_ChSalome,
+    [OBJ_EVENT_GFX_CH_PURNA] = &gObjectEventGraphicsInfo_ChPurna,
+    [OBJ_EVENT_GFX_CH_JAMUNA] = &gObjectEventGraphicsInfo_ChJamuna,
+    [OBJ_EVENT_GFX_CH_EXAMINER] = &gObjectEventGraphicsInfo_ChExaminer,
+    [OBJ_EVENT_GFX_CH_FORECASTER] = &gObjectEventGraphicsInfo_ChForecaster,
+    [OBJ_EVENT_GFX_CH_BOATMAN] = &gObjectEventGraphicsInfo_ChBoatman,
+    [OBJ_EVENT_GFX_CH_ENGINEER] = &gObjectEventGraphicsInfo_ChEngineer,
+    [OBJ_EVENT_GFX_CH_RANGER] = &gObjectEventGraphicsInfo_ChRanger,
+    [OBJ_EVENT_GFX_CH_STEELWORKER] = &gObjectEventGraphicsInfo_ChSteelworker,
+    [OBJ_EVENT_GFX_CH_HOCKEY_F] = &gObjectEventGraphicsInfo_ChHockeyF,
+    [OBJ_EVENT_GFX_CH_HOCKEY_M] = &gObjectEventGraphicsInfo_ChHockeyM,
+    [OBJ_EVENT_GFX_CH_LOOM_F] = &gObjectEventGraphicsInfo_ChLoomF,
+    [OBJ_EVENT_GFX_CH_TREKKER] = &gObjectEventGraphicsInfo_ChTrekker,
+    [OBJ_EVENT_GFX_CH_REPORTER] = &gObjectEventGraphicsInfo_ChReporter,
+    [OBJ_EVENT_GFX_CH_STUDENT] = &gObjectEventGraphicsInfo_ChStudent,
+    [OBJ_EVENT_GFX_CH_SILVERSMITH] = &gObjectEventGraphicsInfo_ChSilversmith,
+    [OBJ_EVENT_GFX_CH_PORT_WORKER] = &gObjectEventGraphicsInfo_ChPortWorker,
+    [OBJ_EVENT_GFX_CH_FOREST_GIRL] = &gObjectEventGraphicsInfo_ChForestGirl,
+    [OBJ_EVENT_GFX_CH_FOREST_MAN] = &gObjectEventGraphicsInfo_ChForestMan,
+    [OBJ_EVENT_GFX_CH_HILL_WOMAN] = &gObjectEventGraphicsInfo_ChHillWoman,
+    [OBJ_EVENT_GFX_CH_HILL_FARMER] = &gObjectEventGraphicsInfo_ChHillFarmer,
+    [OBJ_EVENT_GFX_CH_OLD_MAN] = &gObjectEventGraphicsInfo_ChOldMan,
+    [OBJ_EVENT_GFX_CH_GRIEVING_F] = &gObjectEventGraphicsInfo_ChGrievingF,
+    [OBJ_EVENT_GFX_CH_GRIEVING_M] = &gObjectEventGraphicsInfo_ChGrievingM,
+    [OBJ_EVENT_GFX_CH_COOK] = &gObjectEventGraphicsInfo_ChCook,
+// [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,
     [OBJ_EVENT_GFX_BRENDAN_SURFING] =          &gObjectEventGraphicsInfo_BrendanSurfing,

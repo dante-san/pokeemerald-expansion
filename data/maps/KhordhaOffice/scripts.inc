@@ -286,14 +286,16 @@ KhordhaOffice_Text_End2:
 	.string "League’s book!$"
 
 KhordhaOffice_Text_End3:
-	.string "One down. Seven towns to go. The road\n"
-	.string "to the next one is still being mended.\p"
-	.string "You can keep walking, training and\n"
-	.string "catching. Ma’s keeping dinner.$"
+	.string "One down. Seven towns to go.\p"
+	.string "The road east is mended. It runs\n"
+	.string "through the Chandaka forest to\l"
+	.string "Bhubaneswar, and the storm warning\l"
+	.string "centre.$"
 
 KhordhaOffice_Text_RegistrarAfter:
-	.string "Seven more. The road east should open\n"
-	.string "soon.\p"
+	.string "The road east is open. Bhubaneswar\n"
+	.string "next. Ask for Barsha, under the big\l"
+	.string "white dome.\p"
 	.string "I keep thinking there was a better way\n"
 	.string "to say it. There wasn’t. That’s the\l"
 	.string "worst part.$"

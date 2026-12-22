@@ -876,6 +876,19 @@
 #define TRAINERS_COUNT_EMERALD     864
 #define MAX_TRAINERS_COUNT_EMERALD 864
 
+// [chakra trainers] written by world/build.py
+// Hoenn rematch slots nobody can reach any more
+#define TRAINER_CH_SABITA                    TRAINER_ROSE_2
+#define TRAINER_CH_BULU                      TRAINER_ROSE_3
+#define TRAINER_CH_NIRMALA                   TRAINER_ROSE_4
+#define TRAINER_CH_SALIM                     TRAINER_ROSE_5
+#define TRAINER_CH_ANJALI                    TRAINER_DUSTY_2
+#define TRAINER_CH_KARTIK                    TRAINER_DUSTY_3
+#define TRAINER_CH_TAPAN                     TRAINER_DUSTY_4
+#define TRAINER_CH_IPSITA                    TRAINER_DUSTY_5
+#define TRAINER_CH_BARSHA                    TRAINER_GABBY_AND_TY_2
+#define TRAINER_CH_MINI2                     TRAINER_GABBY_AND_TY_3
+// [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_FRLG

@@ -419,6 +419,18 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_BIRDWATCHER] =          { _("BIRDWATCHER"), 12 },
     [TRAINER_CLASS_CASHEW_PICKER] =        { _("GROWER"), 12 },
     [TRAINER_CLASS_MILK_CYCLIST] =         { _("MILK CYCLIST"), 10 },
+// [chakra classes] written by world/build.py
+    [TRAINER_CLASS_FORECASTER] = { _("FORECASTER"), 12 },
+    [TRAINER_CLASS_BOATMAN] = { _("BOATMAN"), 12 },
+    [TRAINER_CLASS_DAM_ENGINEER] = { _("ENGINEER"), 16 },
+    [TRAINER_CLASS_FOREST_RANGER] = { _("RANGER"), 14 },
+    [TRAINER_CLASS_STEELWORKER] = { _("STEELWORKER"), 16 },
+    [TRAINER_CLASS_HOCKEY_PLAYER] = { _("HOCKEY ACE"), 14 },
+    [TRAINER_CLASS_LOOM_WEAVER] = { _("WEAVER"), 14 },
+    [TRAINER_CLASS_TREKKER] = { _("TREKKER"), 16 },
+    [TRAINER_CLASS_REPORTER] = { _("REPORTER"), 18 },
+    [TRAINER_CLASS_CHIEF_EXAMINER] = { _("EXAMINER"), 40 },
+// [/chakra classes]
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =

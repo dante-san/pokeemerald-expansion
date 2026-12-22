@@ -1642,6 +1642,14 @@
     {
       "id": "MAPSEC_KHORDHA",
       "name": "KHORDHA"
+    },
+    {
+      "id": "MAPSEC_CHANDAKA_ROAD",
+      "name": "Chandaka Road"
+    },
+    {
+      "id": "MAPSEC_BHUBANESWAR",
+      "name": "Bhubaneswar"
     }
   ]
 }

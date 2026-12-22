@@ -446,3 +446,31 @@ const u16 gMetatiles_KhordhaIn[] = INCBIN_U16("data/tilesets/primary/khordha_in/
 const u16 gMetatileAttributes_KhordhaIn[] = INCBIN_U16("data/tilesets/primary/khordha_in/metatile_attributes.bin");
 const u16 gMetatiles_KhordhaInB[] = INCBIN_U16("data/tilesets/secondary/khordha_in_b/metatiles.bin");
 const u16 gMetatileAttributes_KhordhaInB[] = INCBIN_U16("data/tilesets/secondary/khordha_in_b/metatile_attributes.bin");
+
+// [chakra metatiles] written by world/build.py
+const u16 gMetatiles_ChandakaRoad[] = INCBIN_U16("data/tilesets/primary/chandaka/metatiles.bin");
+const u16 gMetatileAttributes_ChandakaRoad[] = INCBIN_U16("data/tilesets/primary/chandaka/metatile_attributes.bin");
+const u16 gMetatiles_ChandakaRoadB[] = INCBIN_U16("data/tilesets/secondary/chandaka_b/metatiles.bin");
+const u16 gMetatileAttributes_ChandakaRoadB[] = INCBIN_U16("data/tilesets/secondary/chandaka_b/metatile_attributes.bin");
+const u16 gMetatiles_Bhubaneswar[] = INCBIN_U16("data/tilesets/primary/bhubaneswar/metatiles.bin");
+const u16 gMetatileAttributes_Bhubaneswar[] = INCBIN_U16("data/tilesets/primary/bhubaneswar/metatile_attributes.bin");
+const u16 gMetatiles_BhubaneswarB[] = INCBIN_U16("data/tilesets/secondary/bhubaneswar_b/metatiles.bin");
+const u16 gMetatileAttributes_BhubaneswarB[] = INCBIN_U16("data/tilesets/secondary/bhubaneswar_b/metatile_attributes.bin");
+const u16 gMetatiles_BhubaneswarIn[] = INCBIN_U16("data/tilesets/primary/bhubaneswar_in/metatiles.bin");
+const u16 gMetatileAttributes_BhubaneswarIn[] = INCBIN_U16("data/tilesets/primary/bhubaneswar_in/metatile_attributes.bin");
+const u16 gMetatiles_BhubaneswarInB[] = INCBIN_U16("data/tilesets/secondary/bhubaneswar_in_b/metatiles.bin");
+const u16 gMetatileAttributes_BhubaneswarInB[] = INCBIN_U16("data/tilesets/secondary/bhubaneswar_in_b/metatile_attributes.bin");
+const u16 gMetatiles_KathajodiRoad[] = INCBIN_U16("data/tilesets/primary/kathajodi/metatiles.bin");
+const u16 gMetatileAttributes_KathajodiRoad[] = INCBIN_U16("data/tilesets/primary/kathajodi/metatile_attributes.bin");
+const u16 gMetatiles_KathajodiRoadB[] = INCBIN_U16("data/tilesets/secondary/kathajodi_b/metatiles.bin");
+const u16 gMetatileAttributes_KathajodiRoadB[] = INCBIN_U16("data/tilesets/secondary/kathajodi_b/metatile_attributes.bin");
+const u16 gMetatiles_Cuttack[] = INCBIN_U16("data/tilesets/primary/cuttack/metatiles.bin");
+const u16 gMetatileAttributes_Cuttack[] = INCBIN_U16("data/tilesets/primary/cuttack/metatile_attributes.bin");
+const u16 gMetatiles_CuttackB[] = INCBIN_U16("data/tilesets/secondary/cuttack_b/metatiles.bin");
+const u16 gMetatileAttributes_CuttackB[] = INCBIN_U16("data/tilesets/secondary/cuttack_b/metatile_attributes.bin");
+const u16 gMetatiles_CuttackIn[] = INCBIN_U16("data/tilesets/primary/cuttack_in/metatiles.bin");
+const u16 gMetatileAttributes_CuttackIn[] = INCBIN_U16("data/tilesets/primary/cuttack_in/metatile_attributes.bin");
+const u16 gMetatiles_CuttackInB[] = INCBIN_U16("data/tilesets/secondary/cuttack_in_b/metatiles.bin");
+const u16 gMetatileAttributes_CuttackInB[] = INCBIN_U16("data/tilesets/secondary/cuttack_in_b/metatile_attributes.bin");
+// [/chakra metatiles]
+// [chakra-end]

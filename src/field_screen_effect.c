@@ -1471,6 +1471,12 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             {
                 ScriptContext_SetupScript(KhordhaCentre_EventScript_WhiteOut);
             }
+// [chakra whiteout] written by world/build.py
+            else if (gMapHeader.regionMapSectionId == MAPSEC_BHUBANESWAR)
+            {
+                ScriptContext_SetupScript(BhubaneswarCentre_EventScript_WhiteOut);
+            }
+// [/chakra whiteout]
             else if (gTasks[taskId].tIsPlayerHouse)
             {
                 if (IS_FRLG)

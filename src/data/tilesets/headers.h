@@ -1806,3 +1806,150 @@ const struct Tileset gTileset_KhordhaInB =
     .metatileAttributes = gMetatileAttributes_KhordhaInB,
     .callback = NULL,
 };
+
+// [chakra headers] written by world/build.py
+const struct Tileset gTileset_ChandakaRoad =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_ChandakaRoad,
+    .palettes = gTilesetPalettes_ChandakaRoad,
+    .metatiles = gMetatiles_ChandakaRoad,
+    .metatileAttributes = gMetatileAttributes_ChandakaRoad,
+    .callback = InitTilesetAnim_ChandakaRoad,
+};
+
+const struct Tileset gTileset_ChandakaRoadB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_ChandakaRoadB,
+    .palettes = gTilesetPalettes_ChandakaRoad,
+    .metatiles = gMetatiles_ChandakaRoadB,
+    .metatileAttributes = gMetatileAttributes_ChandakaRoadB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Bhubaneswar =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_Bhubaneswar,
+    .palettes = gTilesetPalettes_Bhubaneswar,
+    .metatiles = gMetatiles_Bhubaneswar,
+    .metatileAttributes = gMetatileAttributes_Bhubaneswar,
+    .callback = InitTilesetAnim_Bhubaneswar,
+};
+
+const struct Tileset gTileset_BhubaneswarB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BhubaneswarB,
+    .palettes = gTilesetPalettes_Bhubaneswar,
+    .metatiles = gMetatiles_BhubaneswarB,
+    .metatileAttributes = gMetatileAttributes_BhubaneswarB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BhubaneswarIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BhubaneswarIn,
+    .palettes = gTilesetPalettes_BhubaneswarIn,
+    .metatiles = gMetatiles_BhubaneswarIn,
+    .metatileAttributes = gMetatileAttributes_BhubaneswarIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BhubaneswarInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_BhubaneswarInB,
+    .palettes = gTilesetPalettes_BhubaneswarIn,
+    .metatiles = gMetatiles_BhubaneswarInB,
+    .metatileAttributes = gMetatileAttributes_BhubaneswarInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KathajodiRoad =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_KathajodiRoad,
+    .palettes = gTilesetPalettes_KathajodiRoad,
+    .metatiles = gMetatiles_KathajodiRoad,
+    .metatileAttributes = gMetatileAttributes_KathajodiRoad,
+    .callback = InitTilesetAnim_KathajodiRoad,
+};
+
+const struct Tileset gTileset_KathajodiRoadB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_KathajodiRoadB,
+    .palettes = gTilesetPalettes_KathajodiRoad,
+    .metatiles = gMetatiles_KathajodiRoadB,
+    .metatileAttributes = gMetatileAttributes_KathajodiRoadB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Cuttack =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_Cuttack,
+    .palettes = gTilesetPalettes_Cuttack,
+    .metatiles = gMetatiles_Cuttack,
+    .metatileAttributes = gMetatileAttributes_Cuttack,
+    .callback = InitTilesetAnim_Cuttack,
+};
+
+const struct Tileset gTileset_CuttackB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_CuttackB,
+    .palettes = gTilesetPalettes_Cuttack,
+    .metatiles = gMetatiles_CuttackB,
+    .metatileAttributes = gMetatileAttributes_CuttackB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CuttackIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_CuttackIn,
+    .palettes = gTilesetPalettes_CuttackIn,
+    .metatiles = gMetatiles_CuttackIn,
+    .metatileAttributes = gMetatileAttributes_CuttackIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CuttackInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = TRUE,
+    .tiles = gTilesetTiles_CuttackInB,
+    .palettes = gTilesetPalettes_CuttackIn,
+    .metatiles = gMetatiles_CuttackInB,
+    .metatileAttributes = gMetatileAttributes_CuttackInB,
+    .callback = NULL,
+};
+// [/chakra headers]
+// [chakra-end]

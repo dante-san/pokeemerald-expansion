@@ -162,8 +162,8 @@ Khordha_Text_Tank:
 	.string "in summer, four in the rains.$"
 
 Khordha_Text_Barrier:
-	.string "The road past here is still being\n"
-	.string "mended. No through traffic.$"
+	.string "The road west is still being mended. No\n"
+	.string "through traffic.$"
 
 Khordha_Text_DoorA:
 	.string "Someone inside is practising the drum,\n"

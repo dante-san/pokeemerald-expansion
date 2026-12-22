@@ -26,6 +26,20 @@ extern const struct Tileset gTileset_Khordha;
 extern const struct Tileset gTileset_KhordhaB;
 extern const struct Tileset gTileset_KhordhaIn;
 extern const struct Tileset gTileset_KhordhaInB;
+// [chakra tilesets] written by world/build.py
+extern const struct Tileset gTileset_ChandakaRoad;
+extern const struct Tileset gTileset_ChandakaRoadB;
+extern const struct Tileset gTileset_Bhubaneswar;
+extern const struct Tileset gTileset_BhubaneswarB;
+extern const struct Tileset gTileset_BhubaneswarIn;
+extern const struct Tileset gTileset_BhubaneswarInB;
+extern const struct Tileset gTileset_KathajodiRoad;
+extern const struct Tileset gTileset_KathajodiRoadB;
+extern const struct Tileset gTileset_Cuttack;
+extern const struct Tileset gTileset_CuttackB;
+extern const struct Tileset gTileset_CuttackIn;
+extern const struct Tileset gTileset_CuttackInB;
+// [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;
 extern const struct Tileset gTileset_BalugaonInNight;

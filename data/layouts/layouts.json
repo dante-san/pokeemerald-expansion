@@ -9488,6 +9488,160 @@
       "border_filepath": "data/layouts/KhordhaAkhada/border.bin",
       "blockdata_filepath": "data/layouts/KhordhaAkhada/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR",
+      "name": "Bhubaneswar_Layout",
+      "width": 66,
+      "height": 56,
+      "primary_tileset": "gTileset_Bhubaneswar",
+      "secondary_tileset": "gTileset_BhubaneswarB",
+      "border_filepath": "data/layouts/Bhubaneswar/border.bin",
+      "blockdata_filepath": "data/layouts/Bhubaneswar/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHANDAKA_ROAD",
+      "name": "ChandakaRoad_Layout",
+      "width": 60,
+      "height": 44,
+      "primary_tileset": "gTileset_ChandakaRoad",
+      "secondary_tileset": "gTileset_ChandakaRoadB",
+      "border_filepath": "data/layouts/ChandakaRoad/border.bin",
+      "blockdata_filepath": "data/layouts/ChandakaRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_CENTRE",
+      "name": "BhubaneswarCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/BhubaneswarCentre/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_GYM",
+      "name": "BhubaneswarGym_Layout",
+      "width": 17,
+      "height": 24,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/BhubaneswarGym/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_RADIO",
+      "name": "BhubaneswarRadio_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/BhubaneswarRadio/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarRadio/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_FLAT",
+      "name": "BhubaneswarFlat_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/BhubaneswarFlat/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarFlat/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_HOUSE",
+      "name": "BhubaneswarHouse_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/BhubaneswarHouse/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KATHAJODI_ROAD",
+      "name": "KathajodiRoad_Layout",
+      "width": 64,
+      "height": 48,
+      "primary_tileset": "gTileset_KathajodiRoad",
+      "secondary_tileset": "gTileset_KathajodiRoadB",
+      "border_filepath": "data/layouts/KathajodiRoad/border.bin",
+      "blockdata_filepath": "data/layouts/KathajodiRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK",
+      "name": "Cuttack_Layout",
+      "width": 66,
+      "height": 60,
+      "primary_tileset": "gTileset_Cuttack",
+      "secondary_tileset": "gTileset_CuttackB",
+      "border_filepath": "data/layouts/Cuttack/border.bin",
+      "blockdata_filepath": "data/layouts/Cuttack/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_CENTRE",
+      "name": "CuttackCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_CuttackIn",
+      "secondary_tileset": "gTileset_CuttackInB",
+      "border_filepath": "data/layouts/CuttackCentre/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_GYM",
+      "name": "CuttackGym_Layout",
+      "width": 17,
+      "height": 24,
+      "primary_tileset": "gTileset_CuttackIn",
+      "secondary_tileset": "gTileset_CuttackInB",
+      "border_filepath": "data/layouts/CuttackGym/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_SILVER",
+      "name": "CuttackSilver_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_CuttackIn",
+      "secondary_tileset": "gTileset_CuttackInB",
+      "border_filepath": "data/layouts/CuttackSilver/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackSilver/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_HOUSE",
+      "name": "CuttackHouse_Layout",
+      "width": 14,
+      "height": 10,
+      "primary_tileset": "gTileset_CuttackIn",
+      "secondary_tileset": "gTileset_CuttackInB",
+      "border_filepath": "data/layouts/CuttackHouse/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_WATCH",
+      "name": "CuttackWatch_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_CuttackIn",
+      "secondary_tileset": "gTileset_CuttackInB",
+      "border_filepath": "data/layouts/CuttackWatch/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackWatch/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

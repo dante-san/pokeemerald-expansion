@@ -577,6 +577,44 @@ const u32 gTrainerFrontPic_ChakraPicker[] = INCGFX_U32("graphics/trainers/front_
 const u16 gTrainerPalette_ChakraPicker[] = INCGFX_U16("graphics/trainers/front_pics/chakra_picker.png", ".gbapal");
 const u32 gTrainerFrontPic_ChakraMilkCyclist[] = INCGFX_U32("graphics/trainers/front_pics/chakra_milk_cyclist.png", ".4bpp.smol");
 const u16 gTrainerPalette_ChakraMilkCyclist[] = INCGFX_U16("graphics/trainers/front_pics/chakra_milk_cyclist.png", ".gbapal");
+// [chakra pics] written by world/build.py
+const u32 gTrainerFrontPic_ChakraBarsha[] = INCGFX_U32("graphics/trainers/front_pics/chakra_barsha.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraBarsha[] = INCGFX_U16("graphics/trainers/front_pics/chakra_barsha.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraDibakar[] = INCGFX_U32("graphics/trainers/front_pics/chakra_dibakar.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraDibakar[] = INCGFX_U16("graphics/trainers/front_pics/chakra_dibakar.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraDipti[] = INCGFX_U32("graphics/trainers/front_pics/chakra_dipti.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraDipti[] = INCGFX_U16("graphics/trainers/front_pics/chakra_dipti.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraBudhan[] = INCGFX_U32("graphics/trainers/front_pics/chakra_budhan.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraBudhan[] = INCGFX_U16("graphics/trainers/front_pics/chakra_budhan.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraSalome[] = INCGFX_U32("graphics/trainers/front_pics/chakra_salome.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraSalome[] = INCGFX_U16("graphics/trainers/front_pics/chakra_salome.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraPurna[] = INCGFX_U32("graphics/trainers/front_pics/chakra_purna.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraPurna[] = INCGFX_U16("graphics/trainers/front_pics/chakra_purna.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraJamuna[] = INCGFX_U32("graphics/trainers/front_pics/chakra_jamuna.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraJamuna[] = INCGFX_U16("graphics/trainers/front_pics/chakra_jamuna.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraExaminer[] = INCGFX_U32("graphics/trainers/front_pics/chakra_examiner.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraExaminer[] = INCGFX_U16("graphics/trainers/front_pics/chakra_examiner.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraForecaster[] = INCGFX_U32("graphics/trainers/front_pics/chakra_forecaster.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraForecaster[] = INCGFX_U16("graphics/trainers/front_pics/chakra_forecaster.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraBoatman[] = INCGFX_U32("graphics/trainers/front_pics/chakra_boatman.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraBoatman[] = INCGFX_U16("graphics/trainers/front_pics/chakra_boatman.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraEngineer[] = INCGFX_U32("graphics/trainers/front_pics/chakra_engineer.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraEngineer[] = INCGFX_U16("graphics/trainers/front_pics/chakra_engineer.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraRanger[] = INCGFX_U32("graphics/trainers/front_pics/chakra_ranger.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraRanger[] = INCGFX_U16("graphics/trainers/front_pics/chakra_ranger.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraSteelworker[] = INCGFX_U32("graphics/trainers/front_pics/chakra_steelworker.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraSteelworker[] = INCGFX_U16("graphics/trainers/front_pics/chakra_steelworker.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraHockey[] = INCGFX_U32("graphics/trainers/front_pics/chakra_hockey.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraHockey[] = INCGFX_U16("graphics/trainers/front_pics/chakra_hockey.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraWeaver[] = INCGFX_U32("graphics/trainers/front_pics/chakra_weaver.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraWeaver[] = INCGFX_U16("graphics/trainers/front_pics/chakra_weaver.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraTrekker[] = INCGFX_U32("graphics/trainers/front_pics/chakra_trekker.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraTrekker[] = INCGFX_U16("graphics/trainers/front_pics/chakra_trekker.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraNews[] = INCGFX_U32("graphics/trainers/front_pics/chakra_news.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraNews[] = INCGFX_U16("graphics/trainers/front_pics/chakra_news.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraStudent[] = INCGFX_U32("graphics/trainers/front_pics/chakra_student.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraStudent[] = INCGFX_U16("graphics/trainers/front_pics/chakra_student.png", ".gbapal");
+// [/chakra pics]
 
 // The first two parameters invoke a front pic and palette by
 // calling a "TRAINER_PIC" constant (e.g. TRAINER_PIC_HIKER), and
@@ -1276,4 +1314,78 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraMilkCyclist, gTrainerPalette_ChakraMilkCyclist),
     },
+// [chakra pictable] written by world/build.py
+    [TRAINER_PIC_CHAKRA_BARSHA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraBarsha, gTrainerPalette_ChakraBarsha),
+    },
+    [TRAINER_PIC_CHAKRA_DIBAKAR] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraDibakar, gTrainerPalette_ChakraDibakar),
+    },
+    [TRAINER_PIC_CHAKRA_DIPTI] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraDipti, gTrainerPalette_ChakraDipti),
+    },
+    [TRAINER_PIC_CHAKRA_BUDHAN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraBudhan, gTrainerPalette_ChakraBudhan),
+    },
+    [TRAINER_PIC_CHAKRA_SALOME] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraSalome, gTrainerPalette_ChakraSalome),
+    },
+    [TRAINER_PIC_CHAKRA_PURNA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraPurna, gTrainerPalette_ChakraPurna),
+    },
+    [TRAINER_PIC_CHAKRA_JAMUNA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraJamuna, gTrainerPalette_ChakraJamuna),
+    },
+    [TRAINER_PIC_CHAKRA_EXAMINER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraExaminer, gTrainerPalette_ChakraExaminer),
+    },
+    [TRAINER_PIC_CHAKRA_FORECASTER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraForecaster, gTrainerPalette_ChakraForecaster),
+    },
+    [TRAINER_PIC_CHAKRA_BOATMAN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraBoatman, gTrainerPalette_ChakraBoatman),
+    },
+    [TRAINER_PIC_CHAKRA_ENGINEER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraEngineer, gTrainerPalette_ChakraEngineer),
+    },
+    [TRAINER_PIC_CHAKRA_RANGER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraRanger, gTrainerPalette_ChakraRanger),
+    },
+    [TRAINER_PIC_CHAKRA_STEELWORKER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraSteelworker, gTrainerPalette_ChakraSteelworker),
+    },
+    [TRAINER_PIC_CHAKRA_HOCKEY] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraHockey, gTrainerPalette_ChakraHockey),
+    },
+    [TRAINER_PIC_CHAKRA_WEAVER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraWeaver, gTrainerPalette_ChakraWeaver),
+    },
+    [TRAINER_PIC_CHAKRA_TREKKER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraTrekker, gTrainerPalette_ChakraTrekker),
+    },
+    [TRAINER_PIC_CHAKRA_NEWS] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraNews, gTrainerPalette_ChakraNews),
+    },
+    [TRAINER_PIC_CHAKRA_STUDENT] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraStudent, gTrainerPalette_ChakraStudent),
+    },
+// [/chakra pictable]
 };

@@ -21,5 +21,58 @@
 #define ACT1_SEAL        7  // Shield Seal won, not yet registered
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
+// [chakra states] written by world/build.py
+#define ACT1_BBSR         10
+#define ACT1_SEAL2        11
+#define ACT1_MINI2        12
+#define ACT1_CUTTACK      13
+#define ACT1_SEAL3        14
+#define ACT1_PARADIP      15
+#define ACT1_SEAL4        16
+#define ACT1_SPOKE        17
+#define ACT1_CALLED       18
+#define ACT1_VISITED      19
+#define ACT1_MINI4        20
+#define ACT1_SIMLIPAL     21
+#define ACT1_SEAL5        22
+#define ACT1_ROURKELA     23
+#define ACT1_SEAL6        24
+#define ACT1_MINI6        25
+#define ACT1_FAMILIES     26
+#define ACT1_SAMBALPUR    27
+#define ACT1_SEAL7        28
+#define ACT1_KORAPUT      29
+#define ACT1_SEAL8        30
+#define ACT1_MINI8        31
+#define ACT1_RETURNED     32
+#define ACT1_TEST1        33
+#define ACT1_TEST2        34
+#define ACT1_TEST3        35
+#define ACT1_TEST4        36
+#define ACT1_TEST5        37
+#define ACT1_PASSED       38
+#define ACT1_INKED        39
+#define ACT1_TYPED        40
+#define ACT1_LAMPS        41
+#define ACT1_DONE         42
+
+// Flags the base game leaves unused
+#define FLAG_CH_EXP_SHARE                        0x032
+#define FLAG_CH_EXP_ON                           0x033
+#define FLAG_CH_ITEM_CHANDAKA_ROAD_1             0x034
+#define FLAG_CH_ITEM_CHANDAKA_ROAD_2             0x035
+#define FLAG_CH_ITEM_CHANDAKA_ROAD_3             0x036
+#define FLAG_CH_ITEM_CHANDAKA_ROAD_4             0x037
+#define FLAG_CH_ITEM_CHANDAKA_ROAD_5             0x038
+#define FLAG_CH_SEEN_BHUBANESWAR                 0x039
+#define FLAG_CH_BULLETIN                         0x03A
+#define FLAG_CH_PAGE                             0x03B
+#define FLAG_CH_ONAIR                            0x03C
+#define FLAG_CH_ITEM_BHUBANESWAR_1               0x03D
+#define FLAG_CH_ITEM_BHUBANESWAR_2               0x03E
+#define FLAG_CH_SIRENS                           0x03F
+#define FLAG_CH_TM_BARSHA                        0x040
+#define FLAG_CH_SEEN_KHORDHA                     0x041
+// [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

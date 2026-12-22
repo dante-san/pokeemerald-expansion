@@ -369,6 +369,16 @@
       "respawn_npc": "LOCALID_KHORDHA_NURSE",
       "respawn_x": 6,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_BHUBANESWAR",
+      "map": "MAP_BHUBANESWAR",
+      "x": 13,
+      "y": 28,
+      "respawn_map": "MAP_BHUBANESWAR_CENTRE",
+      "respawn_npc": "LOCALID_BHUBANESWAR_CENTRE_NURSE_LATA",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

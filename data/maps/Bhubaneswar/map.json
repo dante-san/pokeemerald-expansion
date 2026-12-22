@@ -1,0 +1,440 @@
+{
+  "id": "MAP_BHUBANESWAR",
+  "name": "Bhubaneswar",
+  "layout": "LAYOUT_BHUBANESWAR",
+  "music": "MUS_RUSTBORO",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_BHUBANESWAR",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_CITY",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_BHUBANESWAR_BIKASH",
+      "graphics_id": "OBJ_EVENT_GFX_DRIVER",
+      "x": 49,
+      "y": 34,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Chakra_EventScript_Bus",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_DHRUBA2",
+      "graphics_id": "OBJ_EVENT_GFX_CH_RANGER",
+      "x": 57,
+      "y": 28,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Dhruba2",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_MINI",
+      "graphics_id": "OBJ_EVENT_GFX_MINI",
+      "x": 57,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Mini",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_SABY",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ENGINEER",
+      "x": 36,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Saby",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_REKHA",
+      "graphics_id": "OBJ_EVENT_GFX_TEA_SELLER",
+      "x": 41,
+      "y": 34,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Rekha",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_MANAS",
+      "graphics_id": "OBJ_EVENT_GFX_COLLEGE",
+      "x": 44,
+      "y": 34,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Manas",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_JYOTI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_REPORTER",
+      "x": 38,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Jyoti",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_BAPUN",
+      "graphics_id": "OBJ_EVENT_GFX_BABULI",
+      "x": 25,
+      "y": 34,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 2,
+      "movement_range_y": 2,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Bapun",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_LILI",
+      "graphics_id": "OBJ_EVENT_GFX_MITU",
+      "x": 27,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Lili",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_PRITI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
+      "x": 18,
+      "y": 40,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Priti",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_PINKU",
+      "graphics_id": "OBJ_EVENT_GFX_MILKMAN",
+      "x": 26,
+      "y": 30,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Pinku",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_WALKER",
+      "graphics_id": "OBJ_EVENT_GFX_UNCLE",
+      "x": 33,
+      "y": 46,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Walker",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_SWEEP",
+      "graphics_id": "OBJ_EVENT_GFX_MARIGOLD",
+      "x": 24,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Sweep",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_MILTANK",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MILTANK)",
+      "x": 46,
+      "y": 44,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Miltank",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_PIDOVE",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIDOVE)",
+      "x": 28,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 2,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Pidove",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 9,
+      "y": 40,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_GREAT_BALL",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_BHUBANESWAR_1"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_ITEM2",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 57,
+      "y": 44,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_ETHER",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_BHUBANESWAR_2"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 30,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_CHANDAKA_ROAD",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 31,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_CHANDAKA_ROAD",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 34,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_CHANDAKA_ROAD",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 35,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_CHANDAKA_ROAD",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 58,
+      "y": 29,
+      "elevation": 0,
+      "dest_map": "MAP_BHUBANESWAR",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 58,
+      "y": 30,
+      "elevation": 0,
+      "dest_map": "MAP_BHUBANESWAR",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 31,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_BHUBANESWAR_GYM",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 13,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_BHUBANESWAR_CENTRE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 41,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_BHUBANESWAR_FLAT",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 40,
+      "y": 42,
+      "elevation": 0,
+      "dest_map": "MAP_BHUBANESWAR_RADIO",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 50,
+      "y": 41,
+      "elevation": 0,
+      "dest_map": "MAP_BHUBANESWAR_HOUSE",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 58,
+      "y": 29,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_BBSR",
+      "script": "Bhubaneswar_EventScript_Mist"
+    },
+    {
+      "type": "trigger",
+      "x": 58,
+      "y": 30,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_BBSR",
+      "script": "Bhubaneswar_EventScript_Mist"
+    },
+    {
+      "type": "trigger",
+      "x": 58,
+      "y": 29,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_SEAL2",
+      "script": "Bhubaneswar_EventScript_Mini"
+    },
+    {
+      "type": "trigger",
+      "x": 58,
+      "y": 30,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_SEAL2",
+      "script": "Bhubaneswar_EventScript_Mini"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 37,
+      "y": 27,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Bhubaneswar_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 13,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Bhubaneswar_EventScript_Sign2"
+    },
+    {
+      "type": "sign",
+      "x": 11,
+      "y": 16,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Bhubaneswar_EventScript_Sign3"
+    },
+    {
+      "type": "sign",
+      "x": 18,
+      "y": 16,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Bhubaneswar_EventScript_Sign4"
+    },
+    {
+      "type": "sign",
+      "x": 48,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Bhubaneswar_EventScript_Sign5"
+    },
+    {
+      "type": "sign",
+      "x": 55,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Bhubaneswar_EventScript_Sign6"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 27,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Bhubaneswar_EventScript_Sign7"
+    },
+    {
+      "type": "sign",
+      "x": 49,
+      "y": 27,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Bhubaneswar_EventScript_Sign8"
+    }
+  ]
+}

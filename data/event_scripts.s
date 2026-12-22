@@ -484,6 +484,9 @@ gStdScripts_End::
 	.include "data/maps/BattleColosseum_4P/scripts.inc"
 	.include "data/maps/ContestHall/scripts.inc"
 	.include "data/maps/InsideOfTruck/scripts.inc"
+@ [chakra nametext] written by world/build.py
+	.include "data/text/chakra_names.inc"
+@ [/chakra nametext]
 	.include "data/maps/Balugaon/scripts.inc"
 	.include "data/maps/BalugaonHome/scripts.inc"
 	.include "data/maps/BalugaonHomeNight/scripts.inc"
@@ -499,6 +502,18 @@ gStdScripts_End::
 	.include "data/maps/KhordhaCentre/scripts.inc"
 	.include "data/maps/KhordhaOffice/scripts.inc"
 	.include "data/maps/KhordhaAkhada/scripts.inc"
+@ [chakra maps] written by world/build.py
+	.include "data/maps/ChandakaRoad/scripts.inc"
+	.include "data/maps/Bhubaneswar/scripts.inc"
+	.include "data/maps/BhubaneswarCentre/scripts.inc"
+	.include "data/maps/BhubaneswarFlat/scripts.inc"
+	.include "data/maps/BhubaneswarHouse/scripts.inc"
+	.include "data/maps/BhubaneswarRadio/scripts.inc"
+	.include "data/maps/BhubaneswarGym/scripts.inc"
+@ [/chakra maps]
+@ [chakra bus] written by world/build.py
+	.include "data/scripts/chakra_bus.inc"
+@ [/chakra bus]
 	.include "data/maps/SSTidalCorridor/scripts.inc"
 	.include "data/maps/SSTidalLowerDeck/scripts.inc"
 	.include "data/maps/SSTidalRooms/scripts.inc"
