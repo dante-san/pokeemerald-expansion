@@ -2707,18 +2707,22 @@ bool8 ScrCmd_waitmoncry(struct ScriptContext *ctx)
     return TRUE;
 }
 
+#define SETMETATILE_LAND 2
+
 bool8 ScrCmd_setmetatile(struct ScriptContext *ctx)
 {
     u16 x = VarGet(ScriptReadHalfword(ctx));
     u16 y = VarGet(ScriptReadHalfword(ctx));
     u16 metatileId = VarGet(ScriptReadHalfword(ctx));
-    bool16 isImpassable = VarGet(ScriptReadHalfword(ctx));
+    u16 isImpassable = VarGet(ScriptReadHalfword(ctx));
 
     Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
 
     x += MAP_OFFSET;
     y += MAP_OFFSET;
-    if (!isImpassable)
+    if (isImpassable == SETMETATILE_LAND) // Chakra: the elevation changes too, so sea can turn into ground
+        MapGridSetMetatileEntryAt(x, y, (metatileId & MAPGRID_METATILE_ID_MASK) | PACK_ELEVATION(ELEVATION_DEFAULT));
+    else if (!isImpassable)
         MapGridSetMetatileIdAt(x, y, metatileId);
     else
         MapGridSetMetatileIdAt(x, y, metatileId | MAPGRID_IMPASSABLE);

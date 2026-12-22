@@ -938,37 +938,37 @@ Dipajala_EventScript_Alt_tide1::
 	setmetatile 14, 44, 36, 1
 	setmetatile 15, 44, 36, 1
 	setmetatile 16, 44, 37, 1
-	setmetatile 17, 44, 39, 0
-	setmetatile 18, 44, 272, 0
-	setmetatile 19, 44, 273, 0
-	setmetatile 20, 44, 39, 0
-	setmetatile 21, 44, 648, 0
-	setmetatile 22, 44, 649, 0
-	setmetatile 23, 44, 650, 0
+	setmetatile 17, 44, 39, 2
+	setmetatile 18, 44, 272, 2
+	setmetatile 19, 44, 273, 2
+	setmetatile 20, 44, 39, 2
+	setmetatile 21, 44, 648, 2
+	setmetatile 22, 44, 649, 2
+	setmetatile 23, 44, 650, 2
 	setmetatile 12, 45, 2, 1
-	setmetatile 13, 45, 39, 0
-	setmetatile 14, 45, 39, 0
-	setmetatile 15, 45, 39, 0
-	setmetatile 16, 45, 39, 0
-	setmetatile 17, 45, 39, 0
+	setmetatile 13, 45, 39, 2
+	setmetatile 14, 45, 39, 2
+	setmetatile 15, 45, 39, 2
+	setmetatile 16, 45, 39, 2
+	setmetatile 17, 45, 39, 2
 	setmetatile 18, 45, 283, 1
 	setmetatile 19, 45, 284, 1
-	setmetatile 20, 45, 39, 0
-	setmetatile 21, 45, 651, 0
-	setmetatile 22, 45, 652, 0
-	setmetatile 23, 45, 653, 0
+	setmetatile 20, 45, 39, 2
+	setmetatile 21, 45, 651, 2
+	setmetatile 22, 45, 652, 2
+	setmetatile 23, 45, 653, 2
 	setmetatile 12, 46, 233, 1
 	setmetatile 13, 46, 237, 1
 	setmetatile 14, 46, 654, 1
 	setmetatile 15, 46, 655, 1
 	setmetatile 16, 46, 39, 1
 	setmetatile 17, 46, 39, 1
-	setmetatile 18, 46, 39, 0
-	setmetatile 19, 46, 39, 0
-	setmetatile 20, 46, 379, 0
-	setmetatile 21, 46, 656, 0
-	setmetatile 22, 46, 657, 0
-	setmetatile 23, 46, 658, 0
+	setmetatile 18, 46, 39, 2
+	setmetatile 19, 46, 39, 2
+	setmetatile 20, 46, 379, 2
+	setmetatile 21, 46, 656, 2
+	setmetatile 22, 46, 657, 2
+	setmetatile 23, 46, 658, 2
 	setmetatile 13, 47, 659, 1
 	setmetatile 14, 47, 660, 1
 	setmetatile 15, 47, 661, 1
@@ -997,44 +997,44 @@ Dipajala_EventScript_Alt_tide2::
 	setmetatile 23, 23, 37, 1
 	setmetatile 11, 24, 35, 1
 	setmetatile 12, 24, 37, 1
-	setmetatile 13, 24, 39, 0
-	setmetatile 14, 24, 216, 0
-	setmetatile 15, 24, 217, 0
-	setmetatile 16, 24, 39, 0
-	setmetatile 17, 24, 670, 0
-	setmetatile 18, 24, 39, 0
-	setmetatile 19, 24, 39, 0
-	setmetatile 20, 24, 39, 0
-	setmetatile 21, 24, 39, 0
-	setmetatile 22, 24, 39, 0
-	setmetatile 23, 24, 39, 0
+	setmetatile 13, 24, 39, 2
+	setmetatile 14, 24, 216, 2
+	setmetatile 15, 24, 217, 2
+	setmetatile 16, 24, 39, 2
+	setmetatile 17, 24, 670, 2
+	setmetatile 18, 24, 39, 2
+	setmetatile 19, 24, 39, 2
+	setmetatile 20, 24, 39, 2
+	setmetatile 21, 24, 39, 2
+	setmetatile 22, 24, 39, 2
+	setmetatile 23, 24, 39, 2
 	setmetatile 11, 25, 2, 1
-	setmetatile 12, 25, 39, 0
-	setmetatile 13, 25, 39, 0
+	setmetatile 12, 25, 39, 2
+	setmetatile 13, 25, 39, 2
 	setmetatile 14, 25, 238, 1
 	setmetatile 15, 25, 239, 1
-	setmetatile 16, 25, 39, 0
+	setmetatile 16, 25, 39, 2
 	setmetatile 17, 25, 671, 1
-	setmetatile 18, 25, 39, 0
-	setmetatile 19, 25, 39, 0
-	setmetatile 20, 25, 39, 0
-	setmetatile 21, 25, 39, 0
-	setmetatile 22, 25, 39, 0
-	setmetatile 23, 25, 39, 0
+	setmetatile 18, 25, 39, 2
+	setmetatile 19, 25, 39, 2
+	setmetatile 20, 25, 39, 2
+	setmetatile 21, 25, 39, 2
+	setmetatile 22, 25, 39, 2
+	setmetatile 23, 25, 39, 2
 	setmetatile 11, 26, 233, 1
 	setmetatile 12, 26, 234, 1
 	setmetatile 13, 26, 234, 1
 	setmetatile 14, 26, 234, 1
 	setmetatile 15, 26, 234, 1
 	setmetatile 16, 26, 237, 1
-	setmetatile 17, 26, 39, 0
-	setmetatile 18, 26, 39, 0
-	setmetatile 19, 26, 39, 0
-	setmetatile 20, 26, 39, 0
-	setmetatile 21, 26, 39, 0
-	setmetatile 22, 26, 39, 0
-	setmetatile 23, 26, 39, 0
-	setmetatile 24, 26, 39, 0
+	setmetatile 17, 26, 39, 2
+	setmetatile 18, 26, 39, 2
+	setmetatile 19, 26, 39, 2
+	setmetatile 20, 26, 39, 2
+	setmetatile 21, 26, 39, 2
+	setmetatile 22, 26, 39, 2
+	setmetatile 23, 26, 39, 2
+	setmetatile 24, 26, 39, 2
 	setmetatile 16, 27, 233, 1
 	setmetatile 17, 27, 234, 1
 	setmetatile 18, 27, 234, 1
@@ -1057,37 +1057,37 @@ Dipajala_EventScript_Alt_tide2::
 	setmetatile 14, 44, 36, 1
 	setmetatile 15, 44, 36, 1
 	setmetatile 16, 44, 37, 1
-	setmetatile 17, 44, 39, 0
-	setmetatile 18, 44, 272, 0
-	setmetatile 19, 44, 273, 0
-	setmetatile 20, 44, 39, 0
-	setmetatile 21, 44, 648, 0
-	setmetatile 22, 44, 649, 0
-	setmetatile 23, 44, 650, 0
+	setmetatile 17, 44, 39, 2
+	setmetatile 18, 44, 272, 2
+	setmetatile 19, 44, 273, 2
+	setmetatile 20, 44, 39, 2
+	setmetatile 21, 44, 648, 2
+	setmetatile 22, 44, 649, 2
+	setmetatile 23, 44, 650, 2
 	setmetatile 12, 45, 2, 1
-	setmetatile 13, 45, 39, 0
-	setmetatile 14, 45, 39, 0
-	setmetatile 15, 45, 39, 0
-	setmetatile 16, 45, 39, 0
-	setmetatile 17, 45, 39, 0
+	setmetatile 13, 45, 39, 2
+	setmetatile 14, 45, 39, 2
+	setmetatile 15, 45, 39, 2
+	setmetatile 16, 45, 39, 2
+	setmetatile 17, 45, 39, 2
 	setmetatile 18, 45, 283, 1
 	setmetatile 19, 45, 284, 1
-	setmetatile 20, 45, 39, 0
-	setmetatile 21, 45, 651, 0
-	setmetatile 22, 45, 652, 0
-	setmetatile 23, 45, 653, 0
+	setmetatile 20, 45, 39, 2
+	setmetatile 21, 45, 651, 2
+	setmetatile 22, 45, 652, 2
+	setmetatile 23, 45, 653, 2
 	setmetatile 12, 46, 233, 1
 	setmetatile 13, 46, 237, 1
 	setmetatile 14, 46, 654, 1
 	setmetatile 15, 46, 655, 1
 	setmetatile 16, 46, 39, 1
 	setmetatile 17, 46, 39, 1
-	setmetatile 18, 46, 39, 0
-	setmetatile 19, 46, 39, 0
-	setmetatile 20, 46, 379, 0
-	setmetatile 21, 46, 656, 0
-	setmetatile 22, 46, 657, 0
-	setmetatile 23, 46, 658, 0
+	setmetatile 18, 46, 39, 2
+	setmetatile 19, 46, 39, 2
+	setmetatile 20, 46, 379, 2
+	setmetatile 21, 46, 656, 2
+	setmetatile 22, 46, 657, 2
+	setmetatile 23, 46, 658, 2
 	setmetatile 13, 47, 659, 1
 	setmetatile 14, 47, 660, 1
 	setmetatile 15, 47, 661, 1
@@ -1116,44 +1116,44 @@ Dipajala_EventScript_Alt_tide3::
 	setmetatile 23, 23, 37, 1
 	setmetatile 11, 24, 35, 1
 	setmetatile 12, 24, 37, 1
-	setmetatile 13, 24, 39, 0
-	setmetatile 14, 24, 216, 0
-	setmetatile 15, 24, 217, 0
-	setmetatile 16, 24, 39, 0
-	setmetatile 17, 24, 670, 0
-	setmetatile 18, 24, 39, 0
-	setmetatile 19, 24, 39, 0
-	setmetatile 20, 24, 39, 0
-	setmetatile 21, 24, 39, 0
-	setmetatile 22, 24, 39, 0
-	setmetatile 23, 24, 39, 0
+	setmetatile 13, 24, 39, 2
+	setmetatile 14, 24, 216, 2
+	setmetatile 15, 24, 217, 2
+	setmetatile 16, 24, 39, 2
+	setmetatile 17, 24, 670, 2
+	setmetatile 18, 24, 39, 2
+	setmetatile 19, 24, 39, 2
+	setmetatile 20, 24, 39, 2
+	setmetatile 21, 24, 39, 2
+	setmetatile 22, 24, 39, 2
+	setmetatile 23, 24, 39, 2
 	setmetatile 11, 25, 2, 1
-	setmetatile 12, 25, 39, 0
-	setmetatile 13, 25, 39, 0
+	setmetatile 12, 25, 39, 2
+	setmetatile 13, 25, 39, 2
 	setmetatile 14, 25, 238, 1
 	setmetatile 15, 25, 239, 1
-	setmetatile 16, 25, 39, 0
+	setmetatile 16, 25, 39, 2
 	setmetatile 17, 25, 671, 1
-	setmetatile 18, 25, 39, 0
-	setmetatile 19, 25, 39, 0
-	setmetatile 20, 25, 39, 0
-	setmetatile 21, 25, 39, 0
-	setmetatile 22, 25, 39, 0
-	setmetatile 23, 25, 39, 0
+	setmetatile 18, 25, 39, 2
+	setmetatile 19, 25, 39, 2
+	setmetatile 20, 25, 39, 2
+	setmetatile 21, 25, 39, 2
+	setmetatile 22, 25, 39, 2
+	setmetatile 23, 25, 39, 2
 	setmetatile 11, 26, 233, 1
 	setmetatile 12, 26, 234, 1
 	setmetatile 13, 26, 234, 1
 	setmetatile 14, 26, 234, 1
 	setmetatile 15, 26, 234, 1
 	setmetatile 16, 26, 237, 1
-	setmetatile 17, 26, 39, 0
-	setmetatile 18, 26, 39, 0
-	setmetatile 19, 26, 39, 0
-	setmetatile 20, 26, 39, 0
-	setmetatile 21, 26, 39, 0
-	setmetatile 22, 26, 39, 0
-	setmetatile 23, 26, 39, 0
-	setmetatile 24, 26, 39, 0
+	setmetatile 17, 26, 39, 2
+	setmetatile 18, 26, 39, 2
+	setmetatile 19, 26, 39, 2
+	setmetatile 20, 26, 39, 2
+	setmetatile 21, 26, 39, 2
+	setmetatile 22, 26, 39, 2
+	setmetatile 23, 26, 39, 2
+	setmetatile 24, 26, 39, 2
 	setmetatile 16, 27, 233, 1
 	setmetatile 17, 27, 234, 1
 	setmetatile 18, 27, 234, 1
@@ -1176,50 +1176,50 @@ Dipajala_EventScript_Alt_tide3::
 	setmetatile 46, 38, 646, 1
 	setmetatile 47, 38, 647, 1
 	setmetatile 48, 38, 41, 1
-	setmetatile 36, 39, 39, 0
-	setmetatile 37, 39, 39, 0
+	setmetatile 36, 39, 39, 2
+	setmetatile 37, 39, 39, 2
 	setmetatile 38, 39, 673, 1
-	setmetatile 39, 39, 39, 0
-	setmetatile 40, 39, 39, 0
-	setmetatile 41, 39, 39, 0
-	setmetatile 42, 39, 39, 0
-	setmetatile 43, 39, 39, 0
-	setmetatile 44, 39, 39, 0
-	setmetatile 45, 39, 39, 0
-	setmetatile 46, 39, 272, 0
-	setmetatile 47, 39, 273, 0
+	setmetatile 39, 39, 39, 2
+	setmetatile 40, 39, 39, 2
+	setmetatile 41, 39, 39, 2
+	setmetatile 42, 39, 39, 2
+	setmetatile 43, 39, 39, 2
+	setmetatile 44, 39, 39, 2
+	setmetatile 45, 39, 39, 2
+	setmetatile 46, 39, 272, 2
+	setmetatile 47, 39, 273, 2
 	setmetatile 48, 39, 40, 1
 	setmetatile 49, 39, 36, 1
 	setmetatile 50, 39, 41, 1
-	setmetatile 36, 40, 39, 0
-	setmetatile 37, 40, 39, 0
-	setmetatile 38, 40, 39, 0
-	setmetatile 39, 40, 39, 0
-	setmetatile 40, 40, 39, 0
-	setmetatile 41, 40, 39, 0
-	setmetatile 42, 40, 39, 0
-	setmetatile 43, 40, 39, 0
-	setmetatile 44, 40, 39, 0
-	setmetatile 45, 40, 39, 0
+	setmetatile 36, 40, 39, 2
+	setmetatile 37, 40, 39, 2
+	setmetatile 38, 40, 39, 2
+	setmetatile 39, 40, 39, 2
+	setmetatile 40, 40, 39, 2
+	setmetatile 41, 40, 39, 2
+	setmetatile 42, 40, 39, 2
+	setmetatile 43, 40, 39, 2
+	setmetatile 44, 40, 39, 2
+	setmetatile 45, 40, 39, 2
 	setmetatile 46, 40, 283, 1
 	setmetatile 47, 40, 284, 1
-	setmetatile 48, 40, 39, 0
-	setmetatile 49, 40, 39, 0
+	setmetatile 48, 40, 39, 2
+	setmetatile 49, 40, 39, 2
 	setmetatile 50, 40, 7, 1
 	setmetatile 36, 41, 674, 1
-	setmetatile 37, 41, 39, 0
-	setmetatile 38, 41, 39, 0
-	setmetatile 39, 41, 39, 0
-	setmetatile 40, 41, 39, 0
-	setmetatile 41, 41, 39, 0
-	setmetatile 42, 41, 39, 0
-	setmetatile 43, 41, 39, 0
-	setmetatile 44, 41, 39, 0
-	setmetatile 45, 41, 39, 0
-	setmetatile 46, 41, 39, 0
-	setmetatile 47, 41, 39, 0
-	setmetatile 48, 41, 39, 0
-	setmetatile 49, 41, 39, 0
+	setmetatile 37, 41, 39, 2
+	setmetatile 38, 41, 39, 2
+	setmetatile 39, 41, 39, 2
+	setmetatile 40, 41, 39, 2
+	setmetatile 41, 41, 39, 2
+	setmetatile 42, 41, 39, 2
+	setmetatile 43, 41, 39, 2
+	setmetatile 44, 41, 39, 2
+	setmetatile 45, 41, 39, 2
+	setmetatile 46, 41, 39, 2
+	setmetatile 47, 41, 39, 2
+	setmetatile 48, 41, 39, 2
+	setmetatile 49, 41, 39, 2
 	setmetatile 50, 41, 7, 1
 	setmetatile 36, 42, 675, 1
 	setmetatile 37, 42, 234, 1
@@ -1249,37 +1249,37 @@ Dipajala_EventScript_Alt_tide3::
 	setmetatile 14, 44, 36, 1
 	setmetatile 15, 44, 36, 1
 	setmetatile 16, 44, 37, 1
-	setmetatile 17, 44, 39, 0
-	setmetatile 18, 44, 272, 0
-	setmetatile 19, 44, 273, 0
-	setmetatile 20, 44, 39, 0
-	setmetatile 21, 44, 648, 0
-	setmetatile 22, 44, 649, 0
-	setmetatile 23, 44, 650, 0
+	setmetatile 17, 44, 39, 2
+	setmetatile 18, 44, 272, 2
+	setmetatile 19, 44, 273, 2
+	setmetatile 20, 44, 39, 2
+	setmetatile 21, 44, 648, 2
+	setmetatile 22, 44, 649, 2
+	setmetatile 23, 44, 650, 2
 	setmetatile 12, 45, 2, 1
-	setmetatile 13, 45, 39, 0
-	setmetatile 14, 45, 39, 0
-	setmetatile 15, 45, 39, 0
-	setmetatile 16, 45, 39, 0
-	setmetatile 17, 45, 39, 0
+	setmetatile 13, 45, 39, 2
+	setmetatile 14, 45, 39, 2
+	setmetatile 15, 45, 39, 2
+	setmetatile 16, 45, 39, 2
+	setmetatile 17, 45, 39, 2
 	setmetatile 18, 45, 283, 1
 	setmetatile 19, 45, 284, 1
-	setmetatile 20, 45, 39, 0
-	setmetatile 21, 45, 651, 0
-	setmetatile 22, 45, 652, 0
-	setmetatile 23, 45, 653, 0
+	setmetatile 20, 45, 39, 2
+	setmetatile 21, 45, 651, 2
+	setmetatile 22, 45, 652, 2
+	setmetatile 23, 45, 653, 2
 	setmetatile 12, 46, 233, 1
 	setmetatile 13, 46, 237, 1
 	setmetatile 14, 46, 654, 1
 	setmetatile 15, 46, 655, 1
 	setmetatile 16, 46, 39, 1
 	setmetatile 17, 46, 39, 1
-	setmetatile 18, 46, 39, 0
-	setmetatile 19, 46, 39, 0
-	setmetatile 20, 46, 379, 0
-	setmetatile 21, 46, 656, 0
-	setmetatile 22, 46, 657, 0
-	setmetatile 23, 46, 658, 0
+	setmetatile 18, 46, 39, 2
+	setmetatile 19, 46, 39, 2
+	setmetatile 20, 46, 379, 2
+	setmetatile 21, 46, 656, 2
+	setmetatile 22, 46, 657, 2
+	setmetatile 23, 46, 658, 2
 	setmetatile 13, 47, 659, 1
 	setmetatile 14, 47, 660, 1
 	setmetatile 15, 47, 661, 1
@@ -1308,44 +1308,44 @@ Dipajala_EventScript_Alt_tide4::
 	setmetatile 23, 23, 37, 1
 	setmetatile 11, 24, 35, 1
 	setmetatile 12, 24, 37, 1
-	setmetatile 13, 24, 39, 0
-	setmetatile 14, 24, 216, 0
-	setmetatile 15, 24, 217, 0
-	setmetatile 16, 24, 39, 0
-	setmetatile 17, 24, 670, 0
-	setmetatile 18, 24, 39, 0
-	setmetatile 19, 24, 39, 0
-	setmetatile 20, 24, 39, 0
-	setmetatile 21, 24, 39, 0
-	setmetatile 22, 24, 39, 0
-	setmetatile 23, 24, 39, 0
+	setmetatile 13, 24, 39, 2
+	setmetatile 14, 24, 216, 2
+	setmetatile 15, 24, 217, 2
+	setmetatile 16, 24, 39, 2
+	setmetatile 17, 24, 670, 2
+	setmetatile 18, 24, 39, 2
+	setmetatile 19, 24, 39, 2
+	setmetatile 20, 24, 39, 2
+	setmetatile 21, 24, 39, 2
+	setmetatile 22, 24, 39, 2
+	setmetatile 23, 24, 39, 2
 	setmetatile 11, 25, 2, 1
-	setmetatile 12, 25, 39, 0
-	setmetatile 13, 25, 39, 0
+	setmetatile 12, 25, 39, 2
+	setmetatile 13, 25, 39, 2
 	setmetatile 14, 25, 238, 1
 	setmetatile 15, 25, 239, 1
-	setmetatile 16, 25, 39, 0
+	setmetatile 16, 25, 39, 2
 	setmetatile 17, 25, 671, 1
-	setmetatile 18, 25, 39, 0
-	setmetatile 19, 25, 39, 0
-	setmetatile 20, 25, 39, 0
-	setmetatile 21, 25, 39, 0
-	setmetatile 22, 25, 39, 0
-	setmetatile 23, 25, 39, 0
+	setmetatile 18, 25, 39, 2
+	setmetatile 19, 25, 39, 2
+	setmetatile 20, 25, 39, 2
+	setmetatile 21, 25, 39, 2
+	setmetatile 22, 25, 39, 2
+	setmetatile 23, 25, 39, 2
 	setmetatile 11, 26, 233, 1
 	setmetatile 12, 26, 234, 1
 	setmetatile 13, 26, 234, 1
 	setmetatile 14, 26, 234, 1
 	setmetatile 15, 26, 234, 1
 	setmetatile 16, 26, 237, 1
-	setmetatile 17, 26, 39, 0
-	setmetatile 18, 26, 39, 0
-	setmetatile 19, 26, 39, 0
-	setmetatile 20, 26, 39, 0
-	setmetatile 21, 26, 39, 0
-	setmetatile 22, 26, 39, 0
-	setmetatile 23, 26, 39, 0
-	setmetatile 24, 26, 39, 0
+	setmetatile 17, 26, 39, 2
+	setmetatile 18, 26, 39, 2
+	setmetatile 19, 26, 39, 2
+	setmetatile 20, 26, 39, 2
+	setmetatile 21, 26, 39, 2
+	setmetatile 22, 26, 39, 2
+	setmetatile 23, 26, 39, 2
+	setmetatile 24, 26, 39, 2
 	setmetatile 16, 27, 233, 1
 	setmetatile 17, 27, 234, 1
 	setmetatile 18, 27, 234, 1
@@ -1368,50 +1368,50 @@ Dipajala_EventScript_Alt_tide4::
 	setmetatile 46, 38, 646, 1
 	setmetatile 47, 38, 647, 1
 	setmetatile 48, 38, 41, 1
-	setmetatile 36, 39, 39, 0
-	setmetatile 37, 39, 39, 0
+	setmetatile 36, 39, 39, 2
+	setmetatile 37, 39, 39, 2
 	setmetatile 38, 39, 673, 1
-	setmetatile 39, 39, 39, 0
-	setmetatile 40, 39, 39, 0
-	setmetatile 41, 39, 39, 0
-	setmetatile 42, 39, 39, 0
-	setmetatile 43, 39, 39, 0
-	setmetatile 44, 39, 39, 0
-	setmetatile 45, 39, 39, 0
-	setmetatile 46, 39, 272, 0
-	setmetatile 47, 39, 273, 0
+	setmetatile 39, 39, 39, 2
+	setmetatile 40, 39, 39, 2
+	setmetatile 41, 39, 39, 2
+	setmetatile 42, 39, 39, 2
+	setmetatile 43, 39, 39, 2
+	setmetatile 44, 39, 39, 2
+	setmetatile 45, 39, 39, 2
+	setmetatile 46, 39, 272, 2
+	setmetatile 47, 39, 273, 2
 	setmetatile 48, 39, 40, 1
 	setmetatile 49, 39, 36, 1
 	setmetatile 50, 39, 41, 1
-	setmetatile 36, 40, 39, 0
-	setmetatile 37, 40, 39, 0
-	setmetatile 38, 40, 39, 0
-	setmetatile 39, 40, 39, 0
-	setmetatile 40, 40, 39, 0
-	setmetatile 41, 40, 39, 0
-	setmetatile 42, 40, 39, 0
-	setmetatile 43, 40, 39, 0
-	setmetatile 44, 40, 39, 0
-	setmetatile 45, 40, 39, 0
+	setmetatile 36, 40, 39, 2
+	setmetatile 37, 40, 39, 2
+	setmetatile 38, 40, 39, 2
+	setmetatile 39, 40, 39, 2
+	setmetatile 40, 40, 39, 2
+	setmetatile 41, 40, 39, 2
+	setmetatile 42, 40, 39, 2
+	setmetatile 43, 40, 39, 2
+	setmetatile 44, 40, 39, 2
+	setmetatile 45, 40, 39, 2
 	setmetatile 46, 40, 283, 1
 	setmetatile 47, 40, 284, 1
-	setmetatile 48, 40, 39, 0
-	setmetatile 49, 40, 39, 0
+	setmetatile 48, 40, 39, 2
+	setmetatile 49, 40, 39, 2
 	setmetatile 50, 40, 7, 1
 	setmetatile 36, 41, 674, 1
-	setmetatile 37, 41, 39, 0
-	setmetatile 38, 41, 39, 0
-	setmetatile 39, 41, 39, 0
-	setmetatile 40, 41, 39, 0
-	setmetatile 41, 41, 39, 0
-	setmetatile 42, 41, 39, 0
-	setmetatile 43, 41, 39, 0
-	setmetatile 44, 41, 39, 0
-	setmetatile 45, 41, 39, 0
-	setmetatile 46, 41, 39, 0
-	setmetatile 47, 41, 39, 0
-	setmetatile 48, 41, 39, 0
-	setmetatile 49, 41, 39, 0
+	setmetatile 37, 41, 39, 2
+	setmetatile 38, 41, 39, 2
+	setmetatile 39, 41, 39, 2
+	setmetatile 40, 41, 39, 2
+	setmetatile 41, 41, 39, 2
+	setmetatile 42, 41, 39, 2
+	setmetatile 43, 41, 39, 2
+	setmetatile 44, 41, 39, 2
+	setmetatile 45, 41, 39, 2
+	setmetatile 46, 41, 39, 2
+	setmetatile 47, 41, 39, 2
+	setmetatile 48, 41, 39, 2
+	setmetatile 49, 41, 39, 2
 	setmetatile 50, 41, 7, 1
 	setmetatile 36, 42, 675, 1
 	setmetatile 37, 42, 234, 1
@@ -1420,9 +1420,9 @@ Dipajala_EventScript_Alt_tide4::
 	setmetatile 40, 42, 676, 1
 	setmetatile 41, 42, 234, 1
 	setmetatile 42, 42, 237, 1
-	setmetatile 43, 42, 39, 0
-	setmetatile 44, 42, 39, 0
-	setmetatile 45, 42, 39, 0
+	setmetatile 43, 42, 39, 2
+	setmetatile 44, 42, 39, 2
+	setmetatile 45, 42, 39, 2
 	setmetatile 46, 42, 274, 1
 	setmetatile 47, 42, 234, 1
 	setmetatile 48, 42, 234, 1
@@ -1437,43 +1437,43 @@ Dipajala_EventScript_Alt_tide4::
 	setmetatile 22, 43, 36, 1
 	setmetatile 23, 43, 37, 1
 	setmetatile 42, 43, 2, 1
-	setmetatile 43, 43, 39, 0
-	setmetatile 44, 43, 39, 0
-	setmetatile 45, 43, 39, 0
+	setmetatile 43, 43, 39, 2
+	setmetatile 44, 43, 39, 2
+	setmetatile 45, 43, 39, 2
 	setmetatile 46, 43, 7, 1
 	setmetatile 12, 44, 35, 1
 	setmetatile 13, 44, 36, 1
 	setmetatile 14, 44, 36, 1
 	setmetatile 15, 44, 36, 1
 	setmetatile 16, 44, 37, 1
-	setmetatile 17, 44, 39, 0
-	setmetatile 18, 44, 272, 0
-	setmetatile 19, 44, 273, 0
-	setmetatile 20, 44, 39, 0
-	setmetatile 21, 44, 648, 0
-	setmetatile 22, 44, 649, 0
-	setmetatile 23, 44, 650, 0
+	setmetatile 17, 44, 39, 2
+	setmetatile 18, 44, 272, 2
+	setmetatile 19, 44, 273, 2
+	setmetatile 20, 44, 39, 2
+	setmetatile 21, 44, 648, 2
+	setmetatile 22, 44, 649, 2
+	setmetatile 23, 44, 650, 2
 	setmetatile 42, 44, 2, 1
-	setmetatile 43, 44, 39, 0
-	setmetatile 44, 44, 39, 0
-	setmetatile 45, 44, 379, 0
+	setmetatile 43, 44, 39, 2
+	setmetatile 44, 44, 39, 2
+	setmetatile 45, 44, 379, 2
 	setmetatile 46, 44, 7, 1
 	setmetatile 12, 45, 2, 1
-	setmetatile 13, 45, 39, 0
-	setmetatile 14, 45, 39, 0
-	setmetatile 15, 45, 39, 0
-	setmetatile 16, 45, 39, 0
-	setmetatile 17, 45, 39, 0
+	setmetatile 13, 45, 39, 2
+	setmetatile 14, 45, 39, 2
+	setmetatile 15, 45, 39, 2
+	setmetatile 16, 45, 39, 2
+	setmetatile 17, 45, 39, 2
 	setmetatile 18, 45, 283, 1
 	setmetatile 19, 45, 284, 1
-	setmetatile 20, 45, 39, 0
-	setmetatile 21, 45, 651, 0
-	setmetatile 22, 45, 652, 0
-	setmetatile 23, 45, 653, 0
+	setmetatile 20, 45, 39, 2
+	setmetatile 21, 45, 651, 2
+	setmetatile 22, 45, 652, 2
+	setmetatile 23, 45, 653, 2
 	setmetatile 42, 45, 2, 1
-	setmetatile 43, 45, 39, 0
-	setmetatile 44, 45, 39, 0
-	setmetatile 45, 45, 392, 0
+	setmetatile 43, 45, 39, 2
+	setmetatile 44, 45, 39, 2
+	setmetatile 45, 45, 392, 2
 	setmetatile 46, 45, 7, 1
 	setmetatile 12, 46, 233, 1
 	setmetatile 13, 46, 237, 1
@@ -1481,16 +1481,16 @@ Dipajala_EventScript_Alt_tide4::
 	setmetatile 15, 46, 655, 1
 	setmetatile 16, 46, 39, 1
 	setmetatile 17, 46, 39, 1
-	setmetatile 18, 46, 39, 0
-	setmetatile 19, 46, 39, 0
-	setmetatile 20, 46, 379, 0
-	setmetatile 21, 46, 656, 0
-	setmetatile 22, 46, 657, 0
-	setmetatile 23, 46, 658, 0
+	setmetatile 18, 46, 39, 2
+	setmetatile 19, 46, 39, 2
+	setmetatile 20, 46, 379, 2
+	setmetatile 21, 46, 656, 2
+	setmetatile 22, 46, 657, 2
+	setmetatile 23, 46, 658, 2
 	setmetatile 42, 46, 2, 1
-	setmetatile 43, 46, 39, 0
-	setmetatile 44, 46, 39, 0
-	setmetatile 45, 46, 670, 0
+	setmetatile 43, 46, 39, 2
+	setmetatile 44, 46, 39, 2
+	setmetatile 45, 46, 670, 2
 	setmetatile 46, 46, 7, 1
 	setmetatile 13, 47, 659, 1
 	setmetatile 14, 47, 660, 1
@@ -1504,76 +1504,76 @@ Dipajala_EventScript_Alt_tide4::
 	setmetatile 22, 47, 666, 1
 	setmetatile 23, 47, 234, 1
 	setmetatile 42, 47, 2, 1
-	setmetatile 43, 47, 39, 0
-	setmetatile 44, 47, 39, 0
+	setmetatile 43, 47, 39, 2
+	setmetatile 44, 47, 39, 2
 	setmetatile 45, 47, 671, 1
 	setmetatile 46, 47, 7, 1
 	setmetatile 41, 48, 677, 1
 	setmetatile 42, 48, 37, 1
-	setmetatile 43, 48, 39, 0
-	setmetatile 44, 48, 39, 0
-	setmetatile 45, 48, 39, 0
+	setmetatile 43, 48, 39, 2
+	setmetatile 44, 48, 39, 2
+	setmetatile 45, 48, 39, 2
 	setmetatile 46, 48, 40, 1
 	setmetatile 47, 48, 36, 1
 	setmetatile 48, 48, 36, 1
 	setmetatile 49, 48, 41, 1
 	setmetatile 41, 49, 678, 1
-	setmetatile 42, 49, 39, 0
-	setmetatile 43, 49, 39, 0
-	setmetatile 44, 49, 39, 0
-	setmetatile 45, 49, 39, 0
-	setmetatile 46, 49, 39, 0
-	setmetatile 47, 49, 39, 0
-	setmetatile 48, 49, 39, 0
+	setmetatile 42, 49, 39, 2
+	setmetatile 43, 49, 39, 2
+	setmetatile 44, 49, 39, 2
+	setmetatile 45, 49, 39, 2
+	setmetatile 46, 49, 39, 2
+	setmetatile 47, 49, 39, 2
+	setmetatile 48, 49, 39, 2
 	setmetatile 49, 49, 40, 1
 	setmetatile 50, 49, 36, 1
 	setmetatile 51, 49, 36, 1
 	setmetatile 52, 49, 36, 1
 	setmetatile 53, 49, 679, 1
 	setmetatile 41, 50, 680, 1
-	setmetatile 42, 50, 39, 0
-	setmetatile 43, 50, 648, 0
-	setmetatile 44, 50, 649, 0
-	setmetatile 45, 50, 650, 0
-	setmetatile 46, 50, 39, 0
-	setmetatile 47, 50, 259, 0
-	setmetatile 48, 50, 260, 0
-	setmetatile 49, 50, 39, 0
-	setmetatile 50, 50, 39, 0
-	setmetatile 51, 50, 39, 0
-	setmetatile 52, 50, 39, 0
+	setmetatile 42, 50, 39, 2
+	setmetatile 43, 50, 648, 2
+	setmetatile 44, 50, 649, 2
+	setmetatile 45, 50, 650, 2
+	setmetatile 46, 50, 39, 2
+	setmetatile 47, 50, 259, 2
+	setmetatile 48, 50, 260, 2
+	setmetatile 49, 50, 39, 2
+	setmetatile 50, 50, 39, 2
+	setmetatile 51, 50, 39, 2
+	setmetatile 52, 50, 39, 2
 	setmetatile 53, 50, 681, 1
 	setmetatile 41, 51, 2, 1
-	setmetatile 42, 51, 39, 0
-	setmetatile 43, 51, 651, 0
-	setmetatile 44, 51, 652, 0
-	setmetatile 45, 51, 653, 0
-	setmetatile 46, 51, 39, 0
-	setmetatile 47, 51, 272, 0
-	setmetatile 48, 51, 273, 0
-	setmetatile 49, 51, 39, 0
-	setmetatile 50, 51, 39, 0
-	setmetatile 51, 51, 39, 0
-	setmetatile 52, 51, 39, 0
+	setmetatile 42, 51, 39, 2
+	setmetatile 43, 51, 651, 2
+	setmetatile 44, 51, 652, 2
+	setmetatile 45, 51, 653, 2
+	setmetatile 46, 51, 39, 2
+	setmetatile 47, 51, 272, 2
+	setmetatile 48, 51, 273, 2
+	setmetatile 49, 51, 39, 2
+	setmetatile 50, 51, 39, 2
+	setmetatile 51, 51, 39, 2
+	setmetatile 52, 51, 39, 2
 	setmetatile 53, 51, 7, 1
 	setmetatile 41, 52, 233, 1
 	setmetatile 42, 52, 234, 1
 	setmetatile 43, 52, 682, 1
-	setmetatile 44, 52, 657, 0
-	setmetatile 45, 52, 658, 0
-	setmetatile 46, 52, 39, 0
+	setmetatile 44, 52, 657, 2
+	setmetatile 45, 52, 658, 2
+	setmetatile 46, 52, 39, 2
 	setmetatile 47, 52, 283, 1
 	setmetatile 48, 52, 284, 1
-	setmetatile 49, 52, 39, 0
-	setmetatile 50, 52, 39, 0
-	setmetatile 51, 52, 39, 0
-	setmetatile 52, 52, 39, 0
+	setmetatile 49, 52, 39, 2
+	setmetatile 50, 52, 39, 2
+	setmetatile 51, 52, 39, 2
+	setmetatile 52, 52, 39, 2
 	setmetatile 53, 52, 7, 1
 	setmetatile 43, 53, 683, 1
 	setmetatile 44, 53, 684, 1
-	setmetatile 45, 53, 39, 0
-	setmetatile 46, 53, 39, 0
-	setmetatile 47, 53, 39, 0
+	setmetatile 45, 53, 39, 2
+	setmetatile 46, 53, 39, 2
+	setmetatile 47, 53, 39, 2
 	setmetatile 48, 53, 39, 1
 	setmetatile 49, 53, 39, 1
 	setmetatile 50, 53, 39, 1
