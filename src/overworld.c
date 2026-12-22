@@ -1686,7 +1686,7 @@ void CB1_Overworld(void)
         DoCB1_Overworld(gMain.newKeys, gMain.heldKeys);
 }
 
-#define TINT_NIGHT Q_8_8(0.456) | Q_8_8(0.456) << 8 | Q_8_8(0.615) << 16
+#define TINT_NIGHT Q_8_8(0.58) | Q_8_8(0.61) << 8 | Q_8_8(0.86) << 16 // moonlight, never murk
 
 const struct BlendSettings gTimeOfDayBlend[] =
 {

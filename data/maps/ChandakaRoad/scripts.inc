@@ -4,14 +4,21 @@ ChandakaRoad_MapScripts::
 	.byte 0
 
 ChandakaRoad_OnTransition:
+	gettimeofday
 	setflag FLAG_TEMP_12
 	call_if_unset FLAG_CH_EXP_SHARE, ChandakaRoad_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_eq VAR_0x8000, TIME_EVENING, ChandakaRoad_EventScript_Show_TEMP_13
 	setflag FLAG_CH_SEEN_KHORDHA
 	call_if_eq VAR_ACT1_STATE, ACT1_REGISTERED, ChandakaRoad_EventScript_Leave
 	end
 
 ChandakaRoad_EventScript_Show_TEMP_12::
 	clearflag FLAG_TEMP_12
+	return
+
+ChandakaRoad_EventScript_Show_TEMP_13::
+	clearflag FLAG_TEMP_13
 	return
 
 ChandakaRoad_EventScript_Leave::
@@ -116,6 +123,98 @@ ChandakaRoad_EventScript_Sign3::
 
 ChandakaRoad_EventScript_Sign4::
 	msgbox ChandakaRoad_Text_30, MSGBOX_SIGN
+	end
+
+ChandakaRoad_EventScript_Mother::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PHANPY, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_31, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ChandakaRoad_EventScript_Calf::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PHANPY, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_32, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ChandakaRoad_EventScript_Bee1::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_CUTIEFLY, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_33, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ChandakaRoad_EventScript_Bee2::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_CUTIEFLY, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_34, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ChandakaRoad_EventScript_Cloud::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SWABLU, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_35, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ChandakaRoad_EventScript_Lily::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_LOTAD, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_36, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ChandakaRoad_EventScript_Nut::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PACHIRISU, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_37, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ChandakaRoad_EventScript_Herder::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_38, MSGBOX_DEFAULT
+	release
 	end
 
 ChandakaRoad_Text_1:
@@ -251,3 +350,41 @@ ChandakaRoad_Text_29:
 
 ChandakaRoad_Text_30:
 	.string "BHUBANESWAR 1$"
+
+ChandakaRoad_Text_31:
+	.string "Phanpy stops, and puts one ear out. You\n"
+	.string "stand still. Phanpy decides you’re a\l"
+	.string "tree, and quite a good one.$"
+
+ChandakaRoad_Text_32:
+	.string "The little one holds on to the big one’s\n"
+	.string "tail. When it lets go, it falls over.$"
+
+ChandakaRoad_Text_33:
+	.string "Cutiefly goes from flower to flower.\n"
+	.string "Every cashew on this road began as\l"
+	.string "this.$"
+
+ChandakaRoad_Text_34:
+	.string "Cutiefly is wearing a little yellow\n"
+	.string "flour. It doesn’t know.$"
+
+ChandakaRoad_Text_35:
+	.string "Swablu is after the insects. The\n"
+	.string "insects are after the flowers. Nobody\l"
+	.string "here is on holiday.$"
+
+ChandakaRoad_Text_36:
+	.string "Lotad sits in the shade of its own leaf,\n"
+	.string "and seems to be thinking about soup.$"
+
+ChandakaRoad_Text_37:
+	.string "Pachirisu has buried a cashew here, and\n"
+	.string "here, and possibly there. The ones it\l"
+	.string "forgets will be trees.$"
+
+ChandakaRoad_Text_38:
+	.string "Every dusk we stop the traffic for\n"
+	.string "them. Lorries, buses, a minister once.\l"
+	.string "The big one always looks at the\l"
+	.string "minister’s car the longest.$"

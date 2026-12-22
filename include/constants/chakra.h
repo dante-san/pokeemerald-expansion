@@ -73,6 +73,14 @@
 #define FLAG_CH_SIRENS                           0x03F
 #define FLAG_CH_TM_BARSHA                        0x040
 #define FLAG_CH_SEEN_KHORDHA                     0x041
+#define FLAG_CH_FINAL                            0x042
+#define FLAG_CH_BALL_ASK                         0x043
+#define FLAG_CH_BALL                             0x044
+#define FLAG_CH_FED                              0x045
+#define FLAG_CH_ITEM_NEEM_SAHI_1                 0x046
+#define FLAG_CH_ITEM_NEEM_SAHI_2                 0x047
+#define FLAG_CH_BALL_K                           0x048
+#define FLAG_CH_BALL_S                           0x049
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

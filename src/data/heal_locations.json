@@ -373,8 +373,8 @@
     {
       "id": "HEAL_LOCATION_BHUBANESWAR",
       "map": "MAP_BHUBANESWAR",
-      "x": 13,
-      "y": 28,
+      "x": 20,
+      "y": 24,
       "respawn_map": "MAP_BHUBANESWAR_CENTRE",
       "respawn_npc": "LOCALID_BHUBANESWAR_CENTRE_NURSE_LATA",
       "respawn_x": 5,

@@ -43,6 +43,66 @@ Name_Ipsita::
 	.string "Ipsita$"
 Name_Mini2::
 	.string "Mini$"
+Name_Kunal::
+	.string "Kunal$"
+Name_Teacher::
+	.string "Miss Panda$"
+Name_Jejema::
+	.string "Jejema$"
+Name_Gungun::
+	.string "Gungun$"
+Name_Chiku::
+	.string "Chiku$"
+Name_Umpire::
+	.string "Tuna, umpire$"
+Name_Minati::
+	.string "Minati$"
+Name_Kamala::
+	.string "Kamala$"
+Name_Natabar::
+	.string "Natabar$"
+Name_Babu::
+	.string "Rabi uncle$"
+Name_Gopi::
+	.string "Gopi$"
+Name_Laxmi::
+	.string "Laxmi$"
+Name_Peas::
+	.string "Sasmita$"
+Name_Beans::
+	.string "Pramila$"
+Name_Boss::
+	.string "Hari$"
+Name_Boss2::
+	.string "Madhu$"
+Name_Jagu::
+	.string "Jagu$"
+Name_Om::
+	.string "Om$"
+Name_Iron::
+	.string "Bablu$"
+Name_Pabitra::
+	.string "Pabitra Sir$"
+Name_Gran1::
+	.string "Usha$"
+Name_Gran2::
+	.string "Asha$"
+Name_Rosy::
+	.string "Rosy$"
+Name_Nanda::
+	.string "Nanda Sir$"
+Name_Suni::
+	.string "Sunita$"
+Name_Rinku::
+	.string "Rinku$"
+Name_Kite::
+	.string "Pupu$"
+Name_Cot::
+	.string "Aja$"
+Name_Carrom::
+	.string "Sipu$"
+Name_Carrom2::
+	.string "Litu$"
 Name_Sarita::
 	.string "Sarita$"
 Name_Gagan::

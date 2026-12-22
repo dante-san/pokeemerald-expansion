@@ -51,6 +51,7 @@ void InitTilesetAnim_ChandakaRoad(void);
 void InitTilesetAnim_Bhubaneswar(void);
 void InitTilesetAnim_KathajodiRoad(void);
 void InitTilesetAnim_Cuttack(void);
+void InitTilesetAnim_NeemSahi(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

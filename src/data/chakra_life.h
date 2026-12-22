@@ -1,0 +1,108 @@
+// Written by world/build.py. Edit world/, not this file.
+#include "constants/map_event_ids.h"
+#include "constants/map_groups.h"
+
+static const u8 sSteps_ChandakaRoad_Mother[] = {21, 6, 10, 10, 10, 10, 10, 10, 10, 10, 21, 8, 8, 22, 1, 21, 10, 10, 16, 21, 6, 6, 9, 9, 9, 9, 9, 9, 9, 13, 21, 8, 8, 0};
+static const u8 sSteps_ChandakaRoad_Bee1[] = {21, 2, 2, 4, 4, 21, 3, 3, 20, 21, 2, 2, 1, 21, 3, 3, 22, 0, 3, 3, 2, 21, 3, 3, 0};
+static const u8 sSteps_ChandakaRoad_Bee2[] = {21, 4, 4, 3, 21, 2, 2, 2, 19, 21, 4, 4, 4, 1, 21, 5, 5, 0};
+static const u8 sSteps_ChandakaRoad_Cloud[] = {21, 5, 9, 3, 3, 19, 21, 3, 3, 3, 21, 6, 6, 22, 9, 21, 4, 4, 4, 4, 4, 0};
+static const u8 sSteps_ChandakaRoad_Lily[] = {21, 12, 20, 22, 1, 21, 8, 8, 15, 21, 8, 8, 16, 0};
+static const u8 sSteps_ChandakaRoad_Nut[] = {21, 3, 3, 8, 8, 13, 21, 4, 4, 22, 5, 5, 5, 15, 19, 21, 3, 3, 6, 6, 7, 7, 14, 21, 5, 5, 0};
+static const u8 sSteps_Bhubaneswar_Walker[] = {21, 4, 4, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 21, 6, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 0};
+static const u8 sSteps_Bhubaneswar_Bapun[] = {4, 4, 4, 4, 4, 14, 21, 3, 3, 22, 5, 21, 4, 4, 3, 3, 3, 3, 3, 13, 21, 3, 3, 22, 8, 21, 6, 6, 0};
+static const u8 sSteps_Bhubaneswar_Pidove[] = {21, 5, 9, 3, 3, 13, 21, 4, 4, 22, 0, 21, 6, 6, 4, 4, 0};
+static const u8 sSteps_Bhubaneswar_Miltank[] = {21, 20, 40, 22, 1, 21, 20, 20, 0};
+static const u8 sSteps_Bhubaneswar_Conductor[] = {21, 10, 20, 13, 21, 6, 6, 20, 21, 10, 18, 22, 0, 14, 21, 8, 8, 0};
+static const u8 sSteps_Bhubaneswar_Kunal[] = {16, 20, 21, 3, 3, 21, 6, 9, 1, 4, 3, 2, 16, 21, 4, 4, 0};
+static const u8 sSteps_Bhubaneswar_Machop[] = {15, 21, 5, 9, 19, 21, 4, 4, 22, 0, 21, 6, 6, 23, 21, 12, 12, 0};
+static const u8 sSteps_Bhubaneswar_Pupil[] = {14, 21, 10, 18, 22, 5, 21, 10, 10, 17, 21, 8, 8, 0};
+static const u8 sSteps_Bhubaneswar_Duck1[] = {21, 8, 8, 9, 9, 9, 21, 6, 12, 22, 8, 21, 6, 6, 10, 10, 10, 21, 8, 8, 0};
+static const u8 sSteps_Bhubaneswar_Duck2[] = {21, 6, 6, 12, 12, 12, 21, 8, 8, 22, 0, 21, 6, 12, 11, 11, 11, 20, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Natabar[] = {21, 6, 6, 12, 12, 12, 12, 12, 12, 14, 21, 6, 10, 11, 11, 11, 11, 11, 11, 13, 21, 4, 4, 0};
+static const u8 sSteps_NeemSahi_Gopi[] = {21, 4, 4, 4, 4, 4, 4, 14, 21, 8, 8, 22, 9, 21, 4, 4, 3, 3, 3, 3, 13, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Kite[] = {14, 21, 8, 12, 22, 2, 21, 4, 4, 18, 21, 3, 3, 18, 21, 8, 8, 16, 21, 4, 4, 0};
+static const u8 sSteps_NeemSahi_Babu[] = {16, 21, 5, 5, 20, 21, 2, 2, 20, 21, 2, 2, 20, 21, 6, 6, 22, 5, 21, 8, 12, 0};
+static const u8 sSteps_NeemSahi_Spark[] = {21, 14, 20, 22, 5, 21, 8, 8, 20, 21, 6, 6, 14, 0};
+static const u8 sSteps_NeemSahi_Jejema[] = {13, 21, 12, 18, 16, 21, 8, 8, 22, 1, 15, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Moti[] = {21, 20, 30, 22, 1, 21, 16, 16, 15, 21, 12, 12, 13, 0};
+static const u8 sSteps_NeemSahi_Laxmi[] = {21, 4, 4, 4, 4, 4, 4, 4, 13, 21, 8, 8, 22, 9, 21, 6, 6, 3, 3, 3, 3, 3, 13, 21, 10, 10, 0};
+static const u8 sSteps_NeemSahi_Peas[] = {24, LOCALID_NEEM_SAHI_BEANS, 21, 8, 14, 22, 7, 21, 6, 6, 13, 21, 6, 6, 0};
+static const u8 sSteps_NeemSahi_Beans[] = {24, LOCALID_NEEM_SAHI_PEAS, 21, 6, 10, 22, 0, 21, 8, 8, 13, 21, 5, 5, 0};
+static const u8 sSteps_NeemSahi_Kettle[] = {14, 21, 14, 22, 23, 18, 21, 1, 1, 18, 21, 1, 1, 22, 7, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Boss[] = {16, 21, 6, 9, 22, 4, 21, 5, 5, 20, 21, 4, 4, 14, 21, 6, 6, 0};
+static const u8 sSteps_NeemSahi_Boss2[] = {15, 21, 5, 9, 22, 5, 21, 6, 6, 22, 4, 21, 4, 4, 19, 21, 5, 5, 0};
+static const u8 sSteps_NeemSahi_Chiku[] = {13, 21, 6, 10, 17, 21, 4, 4, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Minati[] = {13, 21, 9, 14, 17, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Umpire[] = {15, 21, 10, 16, 22, 1, 21, 9, 9, 0};
+static const u8 sSteps_NeemSahi_Extra[] = {21, 6, 10, 6, 6, 7, 19, 21, 1, 1, 23, 8, 5, 5, 15, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Gungun[] = {14, 21, 6, 10, 2, 21, 2, 2, 1, 14, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Rosy[] = {21, 4, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 5, 8, 8, 8, 8, 8, 8, 8, 8, 8, 6, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_NeemSahi_Clip[] = {21, 4, 4, 7, 7, 7, 7, 7, 7, 7, 7, 7, 5, 8, 8, 8, 8, 8, 8, 8, 8, 8, 6, 19, 21, 1, 1, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_NeemSahi_Tula[] = {15, 21, 24, 40, 22, 1, 21, 16, 16, 0};
+static const u8 sSteps_NeemSahi_Om[] = {16, 21, 16, 24, 14, 21, 10, 10, 22, 1, 21, 12, 12, 15, 0};
+static const u8 sSteps_NeemSahi_Jagu[] = {14, 21, 14, 20, 22, 5, 21, 10, 10, 13, 21, 8, 8, 22, 2, 0};
+static const u8 sSteps_NeemSahi_Istri[] = {15, 21, 8, 12, 19, 21, 4, 4, 22, 0, 21, 10, 10, 13, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Iron[] = {16, 21, 8, 8, 13, 21, 10, 14, 22, 9, 21, 9, 9, 0};
+static const u8 sSteps_NeemSahi_Sargam[] = {21, 6, 6, 12, 12, 12, 12, 12, 12, 14, 21, 8, 14, 11, 11, 11, 11, 11, 11, 13, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahi_Skitty[] = {15, 21, 10, 14, 22, 6, 21, 8, 8, 16, 21, 10, 14, 22, 6, 21, 8, 8, 13, 21, 6, 6, 0};
+static const u8 sSteps_NeemSahi_Stray[] = {21, 10, 16, 16, 21, 8, 8, 22, 2, 21, 8, 8, 13, 0};
+static const u8 sSteps_NeemSahi_Owl[] = {21, 20, 20, 22, 5, 21, 20, 20, 16, 21, 8, 8, 13, 0};
+static const u8 sSteps_NeemSahiKitchen_Mixer[] = {21, 8, 14, 17, 21, 2, 2, 22, 9, 21, 10, 10, 0};
+static const u8 sSteps_NeemSahiMusic_Chatot[] = {15, 21, 8, 12, 22, 9, 21, 4, 4, 19, 21, 8, 8, 22, 9, 21, 6, 6, 0};
+
+static const struct Life sLives[] =
+{
+    {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_MOTHER, 0, 8, 2, sSteps_ChandakaRoad_Mother},
+    {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_CALF, LOCALID_CHANDAKA_ROAD_MOTHER, 0, 2, NULL},
+    {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_BEE1, 0, 0, 4, sSteps_ChandakaRoad_Bee1},
+    {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_BEE2, 0, 0, 3, sSteps_ChandakaRoad_Bee2},
+    {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_CLOUD, 0, 9, 3, sSteps_ChandakaRoad_Cloud},
+    {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_LILY, 0, 2, 4, sSteps_ChandakaRoad_Lily},
+    {MAP_CHANDAKA_ROAD, LOCALID_CHANDAKA_ROAD_NUT, 0, 8, 2, sSteps_ChandakaRoad_Nut},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_WALKER, 0, 0, 2, sSteps_Bhubaneswar_Walker},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_BAPUN, 0, 0, 1, sSteps_Bhubaneswar_Bapun},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_PIDOVE, 0, 9, 3, sSteps_Bhubaneswar_Pidove},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_MILTANK, 0, 2, 1, sSteps_Bhubaneswar_Miltank},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_CONDUCTOR, 0, 0, 4, sSteps_Bhubaneswar_Conductor},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_KUNAL, 0, 0, 4, sSteps_Bhubaneswar_Kunal},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_MACHOP, 0, 0, 3, sSteps_Bhubaneswar_Machop},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_PUPIL, 0, 1, 2, sSteps_Bhubaneswar_Pupil},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_DUCK1, 0, 0, 3, sSteps_Bhubaneswar_Duck1},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_DUCK2, 0, 0, 4, sSteps_Bhubaneswar_Duck2},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_NATABAR, 0, 0, 4, sSteps_NeemSahi_Natabar},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_PARCEL, LOCALID_NEEM_SAHI_NATABAR, 0, 4, NULL},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_GOPI, 0, 0, 4, sSteps_NeemSahi_Gopi},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_LALI, LOCALID_NEEM_SAHI_GOPI, 0, 4, NULL},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_KITE, 0, 0, 2, sSteps_NeemSahi_Kite},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_BABU, 0, 0, 4, sSteps_NeemSahi_Babu},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_SPARK, 0, 9, 2, sSteps_NeemSahi_Spark},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_JEJEMA, 0, 0, 1, sSteps_NeemSahi_Jejema},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_MOTI, 0, 1, 1, sSteps_NeemSahi_Moti},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_LAXMI, 0, 0, 4, sSteps_NeemSahi_Laxmi},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_GADHA, LOCALID_NEEM_SAHI_LAXMI, 0, 4, NULL},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_PEAS, 0, 0, 4, sSteps_NeemSahi_Peas},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_BEANS, 0, 0, 3, sSteps_NeemSahi_Beans},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_KETTLE, 0, 1, 2, sSteps_NeemSahi_Kettle},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_BOSS, 0, 0, 4, sSteps_NeemSahi_Boss},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_BOSS2, 0, 0, 3, sSteps_NeemSahi_Boss2},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_CHIKU, 0, 0, 1, sSteps_NeemSahi_Chiku},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_MINATI, 0, 0, 1, sSteps_NeemSahi_Minati},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_UMPIRE, 0, 0, 3, sSteps_NeemSahi_Umpire},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_EXTRA, 0, 1, 3, sSteps_NeemSahi_Extra},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_GUNGUN, 0, 0, 2, sSteps_NeemSahi_Gungun},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_ROSY, 0, 0, 3, sSteps_NeemSahi_Rosy},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_CLIP, 0, 0, 3, sSteps_NeemSahi_Clip},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_TULA, 0, 0, 3, sSteps_NeemSahi_Tula},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_OM, 0, 0, 3, sSteps_NeemSahi_Om},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_JAGU, 0, 0, 2, sSteps_NeemSahi_Jagu},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_ISTRI, 0, 0, 3, sSteps_NeemSahi_Istri},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_IRON, 0, 0, 1, sSteps_NeemSahi_Iron},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_SARGAM, 0, 0, 4, sSteps_NeemSahi_Sargam},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_PABITRA, LOCALID_NEEM_SAHI_SARGAM, 0, 4, NULL},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_SKITTY, 0, 0, 3, sSteps_NeemSahi_Skitty},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_STRAY, 0, 9, 1, sSteps_NeemSahi_Stray},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_FRIEND, LOCALID_PLAYER, 0, 1, NULL},
+    {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_OWL, 0, 0, 1, sSteps_NeemSahi_Owl},
+    {MAP_NEEM_SAHI_KITCHEN, LOCALID_NEEM_SAHI_KITCHEN_MIXER, 0, 0, 1, sSteps_NeemSahiKitchen_Mixer},
+    {MAP_NEEM_SAHI_MUSIC, LOCALID_NEEM_SAHI_MUSIC_CHATOT, 0, 0, 3, sSteps_NeemSahiMusic_Chatot},
+};

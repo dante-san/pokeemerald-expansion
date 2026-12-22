@@ -44,7 +44,7 @@ Chakra_EventScript_BusGo1::
 	fadescreen FADE_TO_BLACK
 	playse SE_TRUCK_MOVE
 	delay 90
-	warp MAP_BHUBANESWAR, 49, 35
+	warp MAP_BHUBANESWAR, 57, 32
 	waitstate
 	release
 	end

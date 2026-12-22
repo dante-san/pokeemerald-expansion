@@ -9492,8 +9492,8 @@
     {
       "id": "LAYOUT_BHUBANESWAR",
       "name": "Bhubaneswar_Layout",
-      "width": 66,
-      "height": 56,
+      "width": 70,
+      "height": 52,
       "primary_tileset": "gTileset_Bhubaneswar",
       "secondary_tileset": "gTileset_BhubaneswarB",
       "border_filepath": "data/layouts/Bhubaneswar/border.bin",
@@ -9641,6 +9641,50 @@
       "secondary_tileset": "gTileset_CuttackInB",
       "border_filepath": "data/layouts/CuttackWatch/border.bin",
       "blockdata_filepath": "data/layouts/CuttackWatch/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEEM_SAHI",
+      "name": "NeemSahi_Layout",
+      "width": 48,
+      "height": 60,
+      "primary_tileset": "gTileset_NeemSahi",
+      "secondary_tileset": "gTileset_NeemSahiB",
+      "border_filepath": "data/layouts/NeemSahi/border.bin",
+      "blockdata_filepath": "data/layouts/NeemSahi/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEEM_SAHI_KITCHEN",
+      "name": "NeemSahiKitchen_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/NeemSahiKitchen/border.bin",
+      "blockdata_filepath": "data/layouts/NeemSahiKitchen/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEEM_SAHI_STUDY",
+      "name": "NeemSahiStudy_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/NeemSahiStudy/border.bin",
+      "blockdata_filepath": "data/layouts/NeemSahiStudy/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEEM_SAHI_MUSIC",
+      "name": "NeemSahiMusic_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/NeemSahiMusic/border.bin",
+      "blockdata_filepath": "data/layouts/NeemSahiMusic/map.bin",
       "layout_version": "emerald"
     }
   ]

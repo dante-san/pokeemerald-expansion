@@ -249,6 +249,13 @@ static void ScriptMovement_TakeStep(u8 taskId, u8 moveScrId, u8 objEventId, cons
         return;
     }
 
+    // Stopped half way through a step of its own: let it put its foot down first
+    if (obj->movementType == MOVEMENT_TYPE_CHAKRA_LIFE && obj->singleMovementActive)
+    {
+        UnfreezeObjectEvent(obj);
+        return;
+    }
+
     nextMoveActionId = *movementScript;
     if (nextMoveActionId == MOVEMENT_ACTION_STEP_END)
     {

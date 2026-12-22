@@ -2711,4 +2711,16 @@ static const struct SpriteFrameImage sPicTable_ChGrievingM[] = {
 static const struct SpriteFrameImage sPicTable_ChCook[] = {
     overworld_ascending_frames(gObjectEventPic_ChCook, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_ChWheelGirl[] = {
+    overworld_ascending_frames(gObjectEventPic_ChWheelGirl, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMusicTeacher[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMusicTeacher, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKidBoy[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKidBoy, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKidGirl[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKidGirl, 2, 4),
+};
 // [/chakra cast]

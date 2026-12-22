@@ -1812,7 +1812,7 @@ const struct Tileset gTileset_ChandakaRoad =
 {
     .isCompressed = FALSE,
     .isSecondary = FALSE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_ChandakaRoad,
     .palettes = gTilesetPalettes_ChandakaRoad,
     .metatiles = gMetatiles_ChandakaRoad,
@@ -1824,7 +1824,7 @@ const struct Tileset gTileset_ChandakaRoadB =
 {
     .isCompressed = FALSE,
     .isSecondary = TRUE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_ChandakaRoadB,
     .palettes = gTilesetPalettes_ChandakaRoad,
     .metatiles = gMetatiles_ChandakaRoadB,
@@ -1836,7 +1836,7 @@ const struct Tileset gTileset_Bhubaneswar =
 {
     .isCompressed = FALSE,
     .isSecondary = FALSE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_Bhubaneswar,
     .palettes = gTilesetPalettes_Bhubaneswar,
     .metatiles = gMetatiles_Bhubaneswar,
@@ -1848,7 +1848,7 @@ const struct Tileset gTileset_BhubaneswarB =
 {
     .isCompressed = FALSE,
     .isSecondary = TRUE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_BhubaneswarB,
     .palettes = gTilesetPalettes_Bhubaneswar,
     .metatiles = gMetatiles_BhubaneswarB,
@@ -1860,7 +1860,7 @@ const struct Tileset gTileset_BhubaneswarIn =
 {
     .isCompressed = FALSE,
     .isSecondary = FALSE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_BhubaneswarIn,
     .palettes = gTilesetPalettes_BhubaneswarIn,
     .metatiles = gMetatiles_BhubaneswarIn,
@@ -1872,7 +1872,7 @@ const struct Tileset gTileset_BhubaneswarInB =
 {
     .isCompressed = FALSE,
     .isSecondary = TRUE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_BhubaneswarInB,
     .palettes = gTilesetPalettes_BhubaneswarIn,
     .metatiles = gMetatiles_BhubaneswarInB,
@@ -1884,7 +1884,7 @@ const struct Tileset gTileset_KathajodiRoad =
 {
     .isCompressed = FALSE,
     .isSecondary = FALSE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_KathajodiRoad,
     .palettes = gTilesetPalettes_KathajodiRoad,
     .metatiles = gMetatiles_KathajodiRoad,
@@ -1896,7 +1896,7 @@ const struct Tileset gTileset_KathajodiRoadB =
 {
     .isCompressed = FALSE,
     .isSecondary = TRUE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_KathajodiRoadB,
     .palettes = gTilesetPalettes_KathajodiRoad,
     .metatiles = gMetatiles_KathajodiRoadB,
@@ -1908,7 +1908,7 @@ const struct Tileset gTileset_Cuttack =
 {
     .isCompressed = FALSE,
     .isSecondary = FALSE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_Cuttack,
     .palettes = gTilesetPalettes_Cuttack,
     .metatiles = gMetatiles_Cuttack,
@@ -1920,7 +1920,7 @@ const struct Tileset gTileset_CuttackB =
 {
     .isCompressed = FALSE,
     .isSecondary = TRUE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_CuttackB,
     .palettes = gTilesetPalettes_Cuttack,
     .metatiles = gMetatiles_CuttackB,
@@ -1932,7 +1932,7 @@ const struct Tileset gTileset_CuttackIn =
 {
     .isCompressed = FALSE,
     .isSecondary = FALSE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_CuttackIn,
     .palettes = gTilesetPalettes_CuttackIn,
     .metatiles = gMetatiles_CuttackIn,
@@ -1944,11 +1944,35 @@ const struct Tileset gTileset_CuttackInB =
 {
     .isCompressed = FALSE,
     .isSecondary = TRUE,
-    .isHandLit = TRUE,
+    .isHandLit = FALSE,
     .tiles = gTilesetTiles_CuttackInB,
     .palettes = gTilesetPalettes_CuttackIn,
     .metatiles = gMetatiles_CuttackInB,
     .metatileAttributes = gMetatileAttributes_CuttackInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NeemSahi =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NeemSahi,
+    .palettes = gTilesetPalettes_NeemSahi,
+    .metatiles = gMetatiles_NeemSahi,
+    .metatileAttributes = gMetatileAttributes_NeemSahi,
+    .callback = InitTilesetAnim_NeemSahi,
+};
+
+const struct Tileset gTileset_NeemSahiB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NeemSahiB,
+    .palettes = gTilesetPalettes_NeemSahi,
+    .metatiles = gMetatiles_NeemSahiB,
+    .metatileAttributes = gMetatileAttributes_NeemSahiB,
     .callback = NULL,
 };
 // [/chakra headers]

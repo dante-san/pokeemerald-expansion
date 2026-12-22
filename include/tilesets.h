@@ -39,6 +39,8 @@ extern const struct Tileset gTileset_Cuttack;
 extern const struct Tileset gTileset_CuttackB;
 extern const struct Tileset gTileset_CuttackIn;
 extern const struct Tileset gTileset_CuttackInB;
+extern const struct Tileset gTileset_NeemSahi;
+extern const struct Tileset gTileset_NeemSahiB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

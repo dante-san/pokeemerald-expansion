@@ -111,6 +111,10 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChOldMan;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChGrievingF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChGrievingM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCook;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChWheelGirl;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMusicTeacher;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKidBoy;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKidGirl;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -527,6 +531,10 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_GRIEVING_F] = &gObjectEventGraphicsInfo_ChGrievingF,
     [OBJ_EVENT_GFX_CH_GRIEVING_M] = &gObjectEventGraphicsInfo_ChGrievingM,
     [OBJ_EVENT_GFX_CH_COOK] = &gObjectEventGraphicsInfo_ChCook,
+    [OBJ_EVENT_GFX_CH_WHEEL_GIRL] = &gObjectEventGraphicsInfo_ChWheelGirl,
+    [OBJ_EVENT_GFX_CH_MUSIC_TEACHER] = &gObjectEventGraphicsInfo_ChMusicTeacher,
+    [OBJ_EVENT_GFX_CH_KID_BOY] = &gObjectEventGraphicsInfo_ChKidBoy,
+    [OBJ_EVENT_GFX_CH_KID_GIRL] = &gObjectEventGraphicsInfo_ChKidGirl,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

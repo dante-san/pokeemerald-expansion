@@ -1650,6 +1650,10 @@
     {
       "id": "MAPSEC_BHUBANESWAR",
       "name": "Bhubaneswar"
+    },
+    {
+      "id": "MAPSEC_NEEM_SAHI",
+      "name": "Neem Sahi"
     }
   ]
 }

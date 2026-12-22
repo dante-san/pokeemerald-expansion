@@ -472,5 +472,9 @@ const u16 gMetatiles_CuttackIn[] = INCBIN_U16("data/tilesets/primary/cuttack_in/
 const u16 gMetatileAttributes_CuttackIn[] = INCBIN_U16("data/tilesets/primary/cuttack_in/metatile_attributes.bin");
 const u16 gMetatiles_CuttackInB[] = INCBIN_U16("data/tilesets/secondary/cuttack_in_b/metatiles.bin");
 const u16 gMetatileAttributes_CuttackInB[] = INCBIN_U16("data/tilesets/secondary/cuttack_in_b/metatile_attributes.bin");
+const u16 gMetatiles_NeemSahi[] = INCBIN_U16("data/tilesets/primary/neem_sahi/metatiles.bin");
+const u16 gMetatileAttributes_NeemSahi[] = INCBIN_U16("data/tilesets/primary/neem_sahi/metatile_attributes.bin");
+const u16 gMetatiles_NeemSahiB[] = INCBIN_U16("data/tilesets/secondary/neem_sahi_b/metatiles.bin");
+const u16 gMetatileAttributes_NeemSahiB[] = INCBIN_U16("data/tilesets/secondary/neem_sahi_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

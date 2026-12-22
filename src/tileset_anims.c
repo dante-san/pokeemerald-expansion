@@ -1451,6 +1451,7 @@ const u16 gTilesetAnims_ChandakaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/
 const u16 gTilesetAnims_Bhubaneswar_Wind[] = INCGFX_U16("data/tilesets/primary/bhubaneswar/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_KathajodiRoad_Wind[] = INCGFX_U16("data/tilesets/primary/kathajodi/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_Cuttack_Wind[] = INCGFX_U16("data/tilesets/primary/cuttack/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_NeemSahi_Wind[] = INCGFX_U16("data/tilesets/primary/neem_sahi/anim/wind.png", ".4bpp");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
@@ -1488,4 +1489,5 @@ WIND_ANIM(ChandakaRoad, WIND_BREEZE)
 WIND_ANIM(Bhubaneswar, WIND_BREEZE)
 WIND_ANIM(KathajodiRoad, WIND_BREEZE)
 WIND_ANIM(Cuttack, WIND_BREEZE)
+WIND_ANIM(NeemSahi, WIND_BREEZE)
 // [/chakra windanims]

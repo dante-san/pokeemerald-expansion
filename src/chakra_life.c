@@ -1,0 +1,261 @@
+// Daily life: pets that keep up with their people, Pokemon and children at play, small feelings over heads.
+//
+// Every entry belongs to one object on one map. A "loop" is a short list of steps that ends where it began;
+// a "pet" follows another object. It is a movement type like the engine's own, so talking, scenes, battles
+// and menus stop it the same way they stop a person who wanders about.
+// The lists are written by world/build.py into src/data/chakra_life.h.
+#include "global.h"
+#include "chakra_life.h"
+#include "event_object_movement.h"
+#include "field_player_avatar.h"
+#include "fieldmap.h"
+#include "data.h"
+#include "follower_helper.h"
+#include "random.h"
+#include "script.h"
+#include "sound.h"
+#include "constants/event_object_movement.h"
+#include "constants/event_objects.h"
+#include "constants/sound.h"
+
+#define sTypeFuncId data[1]   // as in event_object_movement.c
+
+enum
+{
+    OP_AGAIN,              // back to the start
+    OP_WALK,               // 1-4: down, up, left, right
+    OP_RUN = 5,
+    OP_AMBLE = 9,
+    OP_FACE = 13,
+    OP_HOP = 17,
+    OP_WAIT = 21,          // shortest, longest, in units of 16 frames
+    OP_FEEL,               // which face
+    OP_CRY,
+    OP_FACE_WHO,           // turn to another object
+};
+
+struct Life
+{
+    u16 map;               // group << 8 | number
+    u8 who;
+    u8 owner;              // for a pet: whom it follows; 0 for a loop
+    u8 notice;             // the face it makes when you come close, plus one; 0 for none
+    u8 facing;
+    const u8 *steps;
+};
+
+#include "data/chakra_life.h"
+
+struct LifeState
+{
+    const struct Life *life;
+    u8 pc;
+    u8 noticed;
+    u16 wait;              // frames
+    s16 x, y;              // where the steps so far have taken it
+};
+
+static EWRAM_DATA struct LifeState sLife[OBJECT_EVENTS_COUNT] = {0};
+
+static u32 Away(s32 a, s32 b)
+{
+    return a > b ? a - b : b - a;
+}
+
+static u32 Towards(s32 dx, s32 dy)
+{
+    if (Away(dx, 0) > Away(dy, 0))
+        return dx > 0 ? DIR_EAST : DIR_WEST;
+    return dy > 0 ? DIR_SOUTH : DIR_NORTH;
+}
+
+static u32 TowardsObject(struct ObjectEvent *obj, struct ObjectEvent *other)
+{
+    return Towards(other->currentCoords.x - obj->currentCoords.x, other->currentCoords.y - obj->currentCoords.y);
+}
+
+static bool32 Act(struct ObjectEvent *obj, struct Sprite *sprite, u32 action)
+{
+    ObjectEventSetSingleMovement(obj, sprite, action);
+    return TRUE;
+}
+
+static bool32 Step(struct ObjectEvent *obj, struct Sprite *sprite, u32 dir, u32 pace)
+{
+    if (GetCollisionInDirection(obj, dir) != COLLISION_NONE)
+        return FALSE;
+    return Act(obj, sprite, pace == OP_RUN ? GetWalkFastMovementAction(dir) : pace == OP_AMBLE ? GetWalkSlowMovementAction(dir) : GetWalkNormalMovementAction(dir));
+}
+
+// One step nearer to a cell, round a corner if need be
+static bool32 StepTo(struct ObjectEvent *obj, struct Sprite *sprite, s32 x, s32 y, u32 pace)
+{
+    s32 dx = x - obj->currentCoords.x, dy = y - obj->currentCoords.y;
+    u32 dir = Towards(dx, dy);
+
+    if (Step(obj, sprite, dir, pace))
+        return TRUE;
+    if (dir == DIR_EAST || dir == DIR_WEST)
+        return dy != 0 && Step(obj, sprite, dy > 0 ? DIR_SOUTH : DIR_NORTH, pace);
+    return dx != 0 && Step(obj, sprite, dx > 0 ? DIR_EAST : DIR_WEST, pace);
+}
+
+static bool32 Follow(struct ObjectEvent *pet, struct Sprite *sprite, struct ObjectEvent *owner, struct LifeState *s)
+{
+    u32 far = Away(owner->currentCoords.x, pet->currentCoords.x) + Away(owner->currentCoords.y, pet->currentCoords.y);
+
+    if (far > 1)
+    {
+        s->wait = 60;
+        if (owner->previousCoords.x == pet->currentCoords.x && owner->previousCoords.y == pet->currentCoords.y)
+            return FALSE;
+        return StepTo(pet, sprite, owner->previousCoords.x, owner->previousCoords.y, far > 2 ? OP_RUN : OP_WALK);
+    }
+    if (s->wait == 0 && far == 1)
+    {
+        s->wait = 60;
+        if ((Random() & 7) == 0)
+            ObjectEventEmote(pet, Random() & 1 ? FOLLOWER_EMOTION_HAPPY : FOLLOWER_EMOTION_LOVE);
+        if (pet->facingDirection != TowardsObject(pet, owner))
+            return Act(pet, sprite, GetFaceDirectionMovementAction(TowardsObject(pet, owner)));
+    }
+    return FALSE;
+}
+
+static bool32 RunSteps(struct ObjectEvent *obj, struct Sprite *sprite, struct LifeState *s)
+{
+    const u8 *steps = s->life->steps;
+    u32 op, dir, i;
+    u8 other;
+
+    if (s->wait != 0)
+        return FALSE;
+    if (obj->currentCoords.x != s->x || obj->currentCoords.y != s->y)
+        return StepTo(obj, sprite, s->x, s->y, OP_WALK);          // a scene moved it: walk back first
+    for (i = 0; i < 4; i++)
+    {
+        op = steps[s->pc];
+        if (op == OP_AGAIN)
+        {
+            s->pc = 0;
+            return FALSE;
+        }
+        if (op < OP_FACE)
+        {
+            dir = (op - 1) % 4 + 1;
+            if (!Step(obj, sprite, dir, op >= OP_AMBLE ? OP_AMBLE : op >= OP_RUN ? OP_RUN : OP_WALK))
+            {
+                s->wait = 16;                                     // somebody is standing there: wait for them
+                return FALSE;
+            }
+            MoveCoords(dir, &s->x, &s->y);
+            s->pc++;
+            return TRUE;
+        }
+        s->pc++;
+        if (op < OP_HOP)
+            return Act(obj, sprite, GetFaceDirectionMovementAction(op - OP_FACE + 1));
+        if (op < OP_WAIT)
+            return Act(obj, sprite, GetJumpInPlaceMovementAction(op - OP_HOP + 1));
+        switch (op)
+        {
+        case OP_WAIT:
+            s->wait = 16 * (steps[s->pc] + Random() % (steps[s->pc + 1] - steps[s->pc] + 1));
+            s->pc += 2;
+            return FALSE;
+        case OP_FEEL:
+            ObjectEventEmote(obj, steps[s->pc++]);
+            break;
+        case OP_CRY:
+            if (IS_OW_MON_OBJ(obj) && !IsCryPlaying())
+                PlayCry_NormalNoDucking(OW_SPECIES(obj), 0, 40, CRY_PRIORITY_AMBIENT);
+            break;
+        case OP_FACE_WHO:
+            if (!TryGetObjectEventIdByLocalIdAndMap(steps[s->pc++], obj->mapNum, obj->mapGroup, &other))
+                return Act(obj, sprite, GetFaceDirectionMovementAction(TowardsObject(obj, &gObjectEvents[other])));
+            break;
+        }
+    }
+    return FALSE;
+}
+
+static void Begin(struct ObjectEvent *obj, struct LifeState *s)
+{
+    u32 i, map = obj->mapGroup << 8 | obj->mapNum;
+    bool32 home = obj->currentCoords.x == obj->initialCoords.x && obj->currentCoords.y == obj->initialCoords.y;
+
+    if (s->life != NULL && s->life->map == map && s->life->who == obj->localId && !home)
+        return;                                                   // back from a battle or a scene: carry on
+    s->life = NULL;
+    for (i = 0; i < ARRAY_COUNT(sLives); i++)
+    {
+        if (sLives[i].map == map && sLives[i].who == obj->localId)
+        {
+            s->life = &sLives[i];
+            break;
+        }
+    }
+    s->pc = 0;
+    s->noticed = FALSE;
+    s->wait = Random() % 48;
+    s->x = obj->initialCoords.x;
+    s->y = obj->initialCoords.y;
+    if (s->life != NULL && home)
+        SetObjectEventDirection(obj, s->life->facing);
+}
+
+static bool32 Think(struct ObjectEvent *obj, struct Sprite *sprite, struct LifeState *s)
+{
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    u32 near = Away(player->currentCoords.x, obj->currentCoords.x) + Away(player->currentCoords.y, obj->currentCoords.y);
+    u8 owner;
+
+    if (s->life == NULL)
+        return FALSE;
+    if (s->wait != 0)
+        s->wait--;
+    if (near > 5)
+        s->noticed = FALSE;
+    if (s->life->notice != 0 && near <= 2 && !s->noticed)
+    {
+        s->noticed = TRUE;
+        s->wait = 48;
+        ObjectEventEmote(obj, s->life->notice - 1);
+        return Act(obj, sprite, GetFaceDirectionMovementAction(TowardsObject(obj, player)));
+    }
+    if (s->life->owner == 0)
+        return RunSteps(obj, sprite, s);
+    if (!TryGetObjectEventIdByLocalIdAndMap(s->life->owner, obj->mapNum, obj->mapGroup, &owner))
+        return Follow(obj, sprite, &gObjectEvents[owner], s);
+    return FALSE;
+}
+
+bool8 MovementType_ChakraLife_Step(struct ObjectEvent *obj, struct Sprite *sprite)
+{
+    struct LifeState *s = &sLife[obj - gObjectEvents];
+
+    switch (sprite->sTypeFuncId)
+    {
+    case 0:
+        ClearObjectEventMovement(obj, sprite);
+        Begin(obj, s);
+        ObjectEventSetSingleMovement(obj, sprite, GetFaceDirectionMovementAction(obj->facingDirection));
+        sprite->sTypeFuncId = 1;
+        return FALSE;
+    case 1:
+        if (!ObjectEventExecSingleMovementAction(obj, sprite))
+            return FALSE;
+        obj->singleMovementActive = FALSE;
+        sprite->sTypeFuncId = 2;
+        // fall through, so a walk does not stop between two steps
+    default:
+        if (ArePlayerFieldControlsLocked())
+            return FALSE;
+        if (Think(obj, sprite, s))
+        {
+            sprite->sTypeFuncId = 1;
+            return FALSE;
+        }
+        return FALSE;
+    }
+}
