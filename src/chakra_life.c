@@ -27,6 +27,7 @@
 #include "constants/sound.h"
 
 extern const u8 SimlipalGym_EventScript_Woken[];
+extern const u8 SimlipalHigh_EventScript_Woken[];
 
 enum { WAKE_NO, WAKE_LEAVES, WAKE_RAN, WAKE_SEEN };
 
@@ -406,6 +407,11 @@ static bool32 IsAsleep(const struct ObjectEvent *obj)
     return obj->active && obj->graphicsId >= OBJ_EVENT_GFX_CH_SLEEP_FIRST && obj->graphicsId <= OBJ_EVENT_GFX_CH_SLEEP_LAST;
 }
 
+static bool32 OnMap(u32 map)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(map) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(map);
+}
+
 // Budhan's path. Every step you finish: did you run, was it on dry leaves, did a watcher see you move?
 // If so, whoever sleeps nearest wakes up and a script walks you back to where the glade begins.
 bool32 ChakraLife_TryWake(u32 metatileBehavior)
@@ -413,7 +419,7 @@ bool32 ChakraLife_TryWake(u32 metatileBehavior)
     struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId], *near = NULL;
     u32 i, best = 14, why = WAKE_NO;
 
-    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_SIMLIPAL_GYM) || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_SIMLIPAL_GYM) || FlagGet(FLAG_BADGE05_GET))
+    if (FlagGet(FLAG_BADGE05_GET) || (!OnMap(MAP_SIMLIPAL_GYM) && !OnMap(MAP_SIMLIPAL_HIGH)))
         return FALSE;
     for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
     {
@@ -438,7 +444,7 @@ bool32 ChakraLife_TryWake(u32 metatileBehavior)
     gSpecialVar_0x8004 = why;
     PlaySE(why == WAKE_LEAVES ? SE_ICE_CRACK : SE_PIN);
     ObjectEventEmote(near, FOLLOWER_EMOTION_SURPRISE);
-    ScriptContext_SetupScript(SimlipalGym_EventScript_Woken);
+    ScriptContext_SetupScript(OnMap(MAP_SIMLIPAL_HIGH) ? SimlipalHigh_EventScript_Woken : SimlipalGym_EventScript_Woken);
     return TRUE;
 }
 

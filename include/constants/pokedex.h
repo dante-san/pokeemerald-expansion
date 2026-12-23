@@ -1517,6 +1517,21 @@ enum NationalDexOrder
     F(COPPERAJAH) \
     F(SINISTEA) \
     F(POLTEAGEIST) \
+    F(DEWPIDER) \
+    F(ARAQUANID) \
+    F(PETILIL) \
+    F(LILLIGANT) \
+    F(SEWADDLE) \
+    F(SWADLOON) \
+    F(LEAVANNY) \
+    F(SUICUNE) \
+    F(CELEBI) \
+    F(TROPIUS) \
+    F(PUMPKABOO) \
+    F(GOURGEIST) \
+    F(SLAKOTH) \
+    F(VIGOROTH) \
+    F(SLAKING) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

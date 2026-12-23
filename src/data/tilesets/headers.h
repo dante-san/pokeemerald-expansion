@@ -2719,5 +2719,197 @@ const struct Tileset gTileset_NuaDipajalaWoodB =
     .metatileAttributes = gMetatileAttributes_NuaDipajalaWoodB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_SimlipalUp =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalUp,
+    .palettes = gTilesetPalettes_SimlipalUp,
+    .metatiles = gMetatiles_SimlipalUp,
+    .metatileAttributes = gMetatileAttributes_SimlipalUp,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalUpB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalUpB,
+    .palettes = gTilesetPalettes_SimlipalUp,
+    .metatiles = gMetatiles_SimlipalUpB,
+    .metatileAttributes = gMetatileAttributes_SimlipalUpB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalHigh =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalHigh,
+    .palettes = gTilesetPalettes_SimlipalHigh,
+    .metatiles = gMetatiles_SimlipalHigh,
+    .metatileAttributes = gMetatileAttributes_SimlipalHigh,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalHighB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalHighB,
+    .palettes = gTilesetPalettes_SimlipalHigh,
+    .metatiles = gMetatiles_SimlipalHighB,
+    .metatileAttributes = gMetatileAttributes_SimlipalHighB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalCrown =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalCrown,
+    .palettes = gTilesetPalettes_SimlipalCrown,
+    .metatiles = gMetatiles_SimlipalCrown,
+    .metatileAttributes = gMetatileAttributes_SimlipalCrown,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalCrownB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalCrownB,
+    .palettes = gTilesetPalettes_SimlipalCrown,
+    .metatiles = gMetatiles_SimlipalCrownB,
+    .metatileAttributes = gMetatileAttributes_SimlipalCrownB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalUpIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalUpIn,
+    .palettes = gTilesetPalettes_SimlipalUpIn,
+    .metatiles = gMetatiles_SimlipalUpIn,
+    .metatileAttributes = gMetatileAttributes_SimlipalUpIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalUpInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalUpInB,
+    .palettes = gTilesetPalettes_SimlipalUpIn,
+    .metatiles = gMetatiles_SimlipalUpInB,
+    .metatileAttributes = gMetatileAttributes_SimlipalUpInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalDeep =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalDeep,
+    .palettes = gTilesetPalettes_SimlipalDeep,
+    .metatiles = gMetatiles_SimlipalDeep,
+    .metatileAttributes = gMetatileAttributes_SimlipalDeep,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalDeepB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalDeepB,
+    .palettes = gTilesetPalettes_SimlipalDeep,
+    .metatiles = gMetatiles_SimlipalDeepB,
+    .metatileAttributes = gMetatileAttributes_SimlipalDeepB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalCave =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalCave,
+    .palettes = gTilesetPalettes_SimlipalCave,
+    .metatiles = gMetatiles_SimlipalCave,
+    .metatileAttributes = gMetatileAttributes_SimlipalCave,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalCaveB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalCaveB,
+    .palettes = gTilesetPalettes_SimlipalCave,
+    .metatiles = gMetatiles_SimlipalCaveB,
+    .metatileAttributes = gMetatileAttributes_SimlipalCaveB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalGrove =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalGrove,
+    .palettes = gTilesetPalettes_SimlipalGrove,
+    .metatiles = gMetatiles_SimlipalGrove,
+    .metatileAttributes = gMetatileAttributes_SimlipalGrove,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalGroveB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalGroveB,
+    .palettes = gTilesetPalettes_SimlipalGrove,
+    .metatiles = gMetatiles_SimlipalGroveB,
+    .metatileAttributes = gMetatileAttributes_SimlipalGroveB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SimlipalThen =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalThen,
+    .palettes = gTilesetPalettes_SimlipalThen,
+    .metatiles = gMetatiles_SimlipalThen,
+    .metatileAttributes = gMetatileAttributes_SimlipalThen,
+    .callback = InitTilesetAnim_SimlipalThen,
+};
+
+const struct Tileset gTileset_SimlipalThenB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SimlipalThenB,
+    .palettes = gTilesetPalettes_SimlipalThen,
+    .metatiles = gMetatiles_SimlipalThenB,
+    .metatileAttributes = gMetatileAttributes_SimlipalThenB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

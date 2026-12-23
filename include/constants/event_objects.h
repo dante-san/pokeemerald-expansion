@@ -508,6 +508,7 @@ enum
     OBJ_EVENT_GFX_CH_PEMA,
     OBJ_EVENT_GFX_CH_DEBU,
     OBJ_EVENT_GFX_CH_PUNAM,
+    OBJ_EVENT_GFX_CH_BAHA,
 // [/chakra cast]
 // [chakra sleepers] written by world/build.py
     OBJ_EVENT_GFX_CH_SLEEP_SNORLAX,

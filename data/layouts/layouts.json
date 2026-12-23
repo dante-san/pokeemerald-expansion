@@ -10280,6 +10280,149 @@
       "border_filepath": "data/layouts/NuaDipajalaWood/border.bin",
       "blockdata_filepath": "data/layouts/NuaDipajalaWood/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_UP",
+      "name": "SimlipalUp_Layout",
+      "width": 66,
+      "height": 64,
+      "primary_tileset": "gTileset_SimlipalUp",
+      "secondary_tileset": "gTileset_SimlipalUpB",
+      "border_filepath": "data/layouts/SimlipalUp/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalUp/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_CROWN",
+      "name": "SimlipalCrown_Layout",
+      "width": 66,
+      "height": 70,
+      "primary_tileset": "gTileset_SimlipalCrown",
+      "secondary_tileset": "gTileset_SimlipalCrownB",
+      "border_filepath": "data/layouts/SimlipalCrown/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalCrown/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_HIGH",
+      "name": "SimlipalHigh_Layout",
+      "width": 46,
+      "height": 66,
+      "primary_tileset": "gTileset_SimlipalHigh",
+      "secondary_tileset": "gTileset_SimlipalHighB",
+      "border_filepath": "data/layouts/SimlipalHigh/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalHigh/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_TEA",
+      "name": "SimlipalTea_Layout",
+      "width": 14,
+      "height": 10,
+      "primary_tileset": "gTileset_SimlipalUpIn",
+      "secondary_tileset": "gTileset_SimlipalUpInB",
+      "border_filepath": "data/layouts/SimlipalTea/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalTea/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_NANI",
+      "name": "SimlipalNani_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalUpIn",
+      "secondary_tileset": "gTileset_SimlipalUpInB",
+      "border_filepath": "data/layouts/SimlipalNani/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalNani/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_BAHA",
+      "name": "SimlipalBaha_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalUpIn",
+      "secondary_tileset": "gTileset_SimlipalUpInB",
+      "border_filepath": "data/layouts/SimlipalBaha/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalBaha/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_BOAT",
+      "name": "SimlipalBoat_Layout",
+      "width": 14,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalUpIn",
+      "secondary_tileset": "gTileset_SimlipalUpInB",
+      "border_filepath": "data/layouts/SimlipalBoat/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalBoat/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_GHASI",
+      "name": "SimlipalGhasi_Layout",
+      "width": 10,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalUpIn",
+      "secondary_tileset": "gTileset_SimlipalUpInB",
+      "border_filepath": "data/layouts/SimlipalGhasi/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalGhasi/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_HOME",
+      "name": "SimlipalHome_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalUpIn",
+      "secondary_tileset": "gTileset_SimlipalUpInB",
+      "border_filepath": "data/layouts/SimlipalHome/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalHome/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_DEEP",
+      "name": "SimlipalDeep_Layout",
+      "width": 41,
+      "height": 40,
+      "primary_tileset": "gTileset_SimlipalDeep",
+      "secondary_tileset": "gTileset_SimlipalDeepB",
+      "border_filepath": "data/layouts/SimlipalDeep/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalDeep/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_CAVE",
+      "name": "SimlipalCave_Layout",
+      "width": 58,
+      "height": 48,
+      "primary_tileset": "gTileset_SimlipalCave",
+      "secondary_tileset": "gTileset_SimlipalCaveB",
+      "border_filepath": "data/layouts/SimlipalCave/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalCave/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_GROVE",
+      "name": "SimlipalGrove_Layout",
+      "width": 37,
+      "height": 36,
+      "primary_tileset": "gTileset_SimlipalGrove",
+      "secondary_tileset": "gTileset_SimlipalGroveB",
+      "border_filepath": "data/layouts/SimlipalGrove/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalGrove/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_THEN",
+      "name": "SimlipalThen_Layout",
+      "width": 62,
+      "height": 68,
+      "primary_tileset": "gTileset_SimlipalThen",
+      "secondary_tileset": "gTileset_SimlipalThenB",
+      "border_filepath": "data/layouts/SimlipalThen/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalThen/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

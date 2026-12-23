@@ -1,0 +1,128 @@
+{
+  "id": "MAP_SIMLIPAL_GROVE",
+  "name": "SimlipalGrove",
+  "layout": "LAYOUT_SIMLIPAL_GROVE",
+  "music": "MUS_PETALBURG_WOODS",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_SIMLIPAL",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_SAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_SIMLIPAL_GROVE_CELEBI",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(CELEBI)",
+      "x": 18,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalGrove_EventScript_Celebi",
+      "flag": "FLAG_CH_CELEBI"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_GROVE_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 23,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_LUM_BERRY",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_GROVE_1"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_GROVE_ITEM2",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 14,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_LEAF_STONE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_GROVE_2"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_GROVE_ITEM3",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 27,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_RARE_CANDY",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_GROVE_3"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_GROVE_LULL",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MORELULL)",
+      "x": 13,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalGrove_EventScript_Lull",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_GROVE_BARK",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PHANTUMP)",
+      "x": 23,
+      "y": 21,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalGrove_EventScript_Bark",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 17,
+      "y": 31,
+      "elevation": 0,
+      "dest_map": "MAP_SIMLIPAL_SAL",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 18,
+      "y": 31,
+      "elevation": 0,
+      "dest_map": "MAP_SIMLIPAL_SAL",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 19,
+      "y": 31,
+      "elevation": 0,
+      "dest_map": "MAP_SIMLIPAL_SAL",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

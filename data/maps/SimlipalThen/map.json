@@ -1,0 +1,742 @@
+{
+  "id": "MAP_SIMLIPAL_THEN",
+  "name": "SimlipalThen",
+  "layout": "LAYOUT_SIMLIPAL_THEN",
+  "music": "MUS_DUMMY",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_SIMLIPAL",
+  "requires_flash": false,
+  "weather": "WEATHER_FOG_HORIZONTAL",
+  "map_type": "MAP_TYPE_TOWN",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_SAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_SIMLIPAL_THEN_LAMP",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LAMP",
+      "x": 13,
+      "y": 48,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_THEN_MAN",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_FARMER",
+      "x": 12,
+      "y": 48,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 23,
+      "y": 40,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 13,
+      "y": 51,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 41,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 30,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SimlipalThen_EventScript_Door1"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_Yard"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_YardLane"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_YardLane"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_YardLane"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_YardLane"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_YardLane"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_YardLane"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "SimlipalThen_EventScript_YardLane"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "3",
+      "script": "SimlipalThen_EventScript_Door2"
+    },
+    {
+      "type": "trigger",
+      "x": 32,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "4",
+      "script": "SimlipalThen_EventScript_Bridge"
+    },
+    {
+      "type": "trigger",
+      "x": 32,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "4",
+      "script": "SimlipalThen_EventScript_Bridge"
+    },
+    {
+      "type": "trigger",
+      "x": 33,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "4",
+      "script": "SimlipalThen_EventScript_Bridge"
+    },
+    {
+      "type": "trigger",
+      "x": 33,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "4",
+      "script": "SimlipalThen_EventScript_Bridge"
+    },
+    {
+      "type": "trigger",
+      "x": 34,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "4",
+      "script": "SimlipalThen_EventScript_Bridge"
+    },
+    {
+      "type": "trigger",
+      "x": 34,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "4",
+      "script": "SimlipalThen_EventScript_Bridge"
+    }
+  ],
+  "bg_events": []
+}

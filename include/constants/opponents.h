@@ -972,6 +972,11 @@
 #define TRAINER_CH_KANJI                     TRAINER_KAREN_5
 #define TRAINER_CH_PEMA                      TRAINER_ANNA_AND_MEG_2
 #define TRAINER_CH_JIVAN                     TRAINER_ANNA_AND_MEG_3
+#define TRAINER_CH_BAHA                      TRAINER_ANNA_AND_MEG_4
+#define TRAINER_CH_GELHI                     TRAINER_ANNA_AND_MEG_5
+#define TRAINER_CH_SUKUMARI                  TRAINER_MIGUEL_2
+#define TRAINER_CH_LIPSA                     TRAINER_MIGUEL_3
+#define TRAINER_CH_JOGI                      TRAINER_MIGUEL_4
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

@@ -409,6 +409,82 @@ Name_Barun2::
 	.string "Barun$"
 Name_Nirmal2::
 	.string "Binu$"
+Name_Jhano3::
+	.string "Jhano$"
+Name_Potter::
+	.string "Jhano’s mother$"
+Name_Potter2::
+	.string "Jhano’s mother$"
+Name_Baha::
+	.string "Baha$"
+Name_Kanu::
+	.string "Kanu$"
+Name_Tikili::
+	.string "Tikili$"
+Name_Ghasi::
+	.string "Ghasi$"
+Name_Bimba::
+	.string "Bimba$"
+Name_Nila::
+	.string "Nila$"
+Name_Haldi::
+	.string "Haldi$"
+Name_Ratan::
+	.string "Ratan$"
+Name_Jhumpa::
+	.string "Jhumpa$"
+Name_Bapu::
+	.string "Bapu$"
+Name_Rukni::
+	.string "Rukni$"
+Name_Meghu::
+	.string "Meghu$"
+Name_Sebati::
+	.string "Sebati$"
+Name_Kandei::
+	.string "Miss Kandei$"
+Name_Jogi::
+	.string "Jogi$"
+Name_Lipsa::
+	.string "Lipsa$"
+Name_Gelhi::
+	.string "Gelhi$"
+Name_Sukumari::
+	.string "Sukumari$"
+Name_Pano::
+	.string "Pano$"
+Name_Gurubari::
+	.string "Gurubari$"
+Name_Bhima::
+	.string "Bhima$"
+Name_Titli::
+	.string "Titli$"
+Name_Purnima::
+	.string "Purnima$"
+Name_Dolu::
+	.string "Dolu$"
+Name_Chaiti::
+	.string "Chaiti$"
+Name_Lakhan2::
+	.string "Lakhan$"
+Name_Sura::
+	.string "Sura$"
+Name_Baha2::
+	.string "Baha$"
+Name_Fakir::
+	.string "Fakir$"
+Name_Lochan::
+	.string "Lochan$"
+Name_Bisu::
+	.string "Bisu$"
+Name_Subarna::
+	.string "Subarna$"
+Name_Kuber::
+	.string "Kuber$"
+Name_Child::
+	.string "A small voice$"
+Name_Woman::
+	.string "A woman’s voice$"
 Name_Reshma::
 	.string "Reshma$"
 Name_Kishore::

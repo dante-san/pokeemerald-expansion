@@ -8,6 +8,9 @@ SimlipalRoad_OnTransition:
 	setflag FLAG_CH_NOLAMP
 	setvar VAR_TEMP_6, 0
 	call SimlipalRoad_EventScript_Dusk
+	call_if_set FLAG_CH_BAHA, SimlipalRoad_EventScript_Aside
+	call_if_set FLAG_CH_BAHAUP, SimlipalRoad_EventScript_Gone
+	call_if_unset FLAG_CH_BAHAUP, SimlipalRoad_EventScript_Here
 	end
 
 SimlipalRoad_OnFrame:
@@ -165,8 +168,34 @@ SimlipalRoad_EventScript_Barun::
 SimlipalRoad_EventScript_Haladhar::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_JCOLOURS, SimlipalRoad_EventScript_Haladhar_talk
+	goto_if_set FLAG_CH_COLR, SimlipalRoad_EventScript_Haladhar_talk
+	setflag FLAG_CH_COLR
 	setspeaker Name_Haladhar
 	msgbox SimlipalRoad_Text_38, MSGBOX_DEFAULT
+	setspeaker NULL
+	playfanfare MUS_OBTAIN_ITEM
+	message SimlipalRoad_Text_39
+	waitfanfare
+	waitmessage
+	waitbuttonpress
+	setspeaker Name_Haladhar
+	msgbox SimlipalRoad_Text_40, MSGBOX_DEFAULT
+	release
+	end
+SimlipalRoad_EventScript_Haladhar_talk::
+	goto_if_set FLAG_CH_FALLIN, SimlipalRoad_EventScript_Haladhar_in
+	setspeaker Name_Haladhar
+	msgbox SimlipalRoad_Text_41, MSGBOX_DEFAULT
+	setspeaker Name_Haladhar
+	msgbox SimlipalRoad_Text_42, MSGBOX_DEFAULT
+	release
+	end
+SimlipalRoad_EventScript_Haladhar_in::
+	setspeaker Name_Haladhar
+	msgbox SimlipalRoad_Text_43, MSGBOX_DEFAULT
+	setspeaker Name_Haladhar
+	msgbox SimlipalRoad_Text_44, MSGBOX_DEFAULT
 	release
 	end
 
@@ -177,7 +206,7 @@ SimlipalRoad_EventScript_Splash::
 	playmoncry SPECIES_MARILL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_39, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_45, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -189,7 +218,7 @@ SimlipalRoad_EventScript_Fern::
 	playmoncry SPECIES_KECLEON, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_40, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_46, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -201,7 +230,7 @@ SimlipalRoad_EventScript_Doe::
 	playmoncry SPECIES_STANTLER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_41, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_47, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -213,7 +242,7 @@ SimlipalRoad_EventScript_Drum::
 	playmoncry SPECIES_PIKIPEK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_42, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_48, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -225,7 +254,7 @@ SimlipalRoad_EventScript_Cap::
 	playmoncry SPECIES_SHROOMISH, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_43, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_49, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -237,7 +266,7 @@ SimlipalRoad_EventScript_Nut::
 	playmoncry SPECIES_TEDDIURSA, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_44, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_50, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -246,7 +275,7 @@ SimlipalRoad_EventScript_Berry::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_45, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_51, MSGBOX_DEFAULT
 	release
 	end
 
@@ -254,6 +283,7 @@ SimlipalRoad_EventScript_Dusk::
 	gettimeofday
 	goto_if_ne VAR_0x8000, TIME_NIGHT, SimlipalRoad_EventScript_Dusk_no
 	goto_if_set FLAG_UNUSED_0x923, SimlipalRoad_EventScript_Dusk_no
+	goto_if_set FLAG_CH_JHOME, SimlipalRoad_EventScript_Dusk_no
 	clearflag FLAG_CH_NOLAMP
 	setvar VAR_TEMP_6, 1
 SimlipalRoad_EventScript_Dusk_no::
@@ -266,31 +296,240 @@ SimlipalRoad_EventScript_Walks::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, SimlipalRoad_Movement_46
+	applymovement LOCALID_CAMERA, SimlipalRoad_Movement_52
 	waitmovement 0
 	delay 40
-	applymovement LOCALID_PLAYER, SimlipalRoad_Movement_47
+	applymovement LOCALID_PLAYER, SimlipalRoad_Movement_53
 	waitmovement 0
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_48, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_54, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SIMLIPAL_ROAD_LAMP, SimlipalRoad_Movement_49
+	applymovement LOCALID_SIMLIPAL_ROAD_LAMP, SimlipalRoad_Movement_55
 	waitmovement 0
-	applymovement LOCALID_SIMLIPAL_ROAD_LAMP, SimlipalRoad_Movement_50
+	applymovement LOCALID_SIMLIPAL_ROAD_LAMP, SimlipalRoad_Movement_56
 	waitmovement 0
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_51, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_57, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SIMLIPAL_ROAD_LAMP, SimlipalRoad_Movement_52
+	applymovement LOCALID_SIMLIPAL_ROAD_LAMP, SimlipalRoad_Movement_58
 	waitmovement 0
 	removeobject LOCALID_SIMLIPAL_ROAD_LAMP
 	delay 50
 	setspeaker NULL
-	msgbox SimlipalRoad_Text_53, MSGBOX_DEFAULT
+	msgbox SimlipalRoad_Text_59, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_CAMERA, SimlipalRoad_Movement_54
+	applymovement LOCALID_CAMERA, SimlipalRoad_Movement_60
 	waitmovement 0
 	special RemoveCameraObject
+	releaseall
+	end
+
+SimlipalRoad_EventScript_Aside::
+	setobjectxyperm LOCALID_SIMLIPAL_ROAD_BAHA, 31, 12
+	setobjectxyperm LOCALID_SIMLIPAL_ROAD_VIGO, 35, 12
+	return
+
+SimlipalRoad_EventScript_Gone::
+	setflag FLAG_CH_NOBAHA
+	return
+
+SimlipalRoad_EventScript_Here::
+	clearflag FLAG_CH_NOBAHA
+	return
+
+SimlipalRoad_EventScript_Vigo::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_VIGOROTH, CRY_MODE_NORMAL
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_61, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+SimlipalRoad_EventScript_Baha::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_INVITED, SimlipalRoad_EventScript_Baha_page
+	goto_if_set FLAG_CH_BAHA, SimlipalRoad_EventScript_Baha_after
+	goto_if_set FLAG_CH_METBAHA, SimlipalRoad_EventScript_Baha_again
+	setflag FLAG_CH_METBAHA
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_62, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_63, MSGBOX_DEFAULT
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_64, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_65, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, SimlipalRoad_EventScript_Baha_knows
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_66, MSGBOX_DEFAULT
+	goto SimlipalRoad_EventScript_Baha_seals
+SimlipalRoad_EventScript_Baha_knows::
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_67, MSGBOX_DEFAULT
+SimlipalRoad_EventScript_Baha_seals::
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_68, MSGBOX_DEFAULT
+	closemessage
+	delay 40
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_69, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SIMLIPAL_ROAD_BAHA, SimlipalRoad_Movement_70
+	waitmovement 0
+	delay 30
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_71, MSGBOX_DEFAULT
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_72, MSGBOX_DEFAULT
+SimlipalRoad_EventScript_Baha_again::
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_73, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, SimlipalRoad_EventScript_Baha_fight
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_74, MSGBOX_DEFAULT
+	release
+	end
+SimlipalRoad_EventScript_Baha_fight::
+	closemessage
+	setspeaker NULL
+	trainerbattle_no_intro TRAINER_CH_BAHA, SimlipalRoad_Text_75
+	setflag FLAG_CH_BAHA
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_76, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SIMLIPAL_ROAD_VIGO, SimlipalRoad_Movement_77
+	applymovement LOCALID_SIMLIPAL_ROAD_BAHA, SimlipalRoad_Movement_78
+	waitmovement 0
+	waitmovement 0
+	copyobjectxytoperm LOCALID_SIMLIPAL_ROAD_BAHA
+	copyobjectxytoperm LOCALID_SIMLIPAL_ROAD_VIGO
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_79, MSGBOX_DEFAULT
+	closemessage
+	delay 50
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_80, MSGBOX_DEFAULT
+	release
+	end
+SimlipalRoad_EventScript_Baha_after::
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL5, SimlipalRoad_EventScript_Baha_won
+	random 3
+	goto_if_eq VAR_RESULT, 0, SimlipalRoad_EventScript_Baha_a1
+	goto_if_eq VAR_RESULT, 1, SimlipalRoad_EventScript_Baha_a2
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_81, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_82, MSGBOX_DEFAULT
+	release
+	end
+SimlipalRoad_EventScript_Baha_a1::
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_83, MSGBOX_DEFAULT
+	release
+	end
+SimlipalRoad_EventScript_Baha_a2::
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_84, MSGBOX_DEFAULT
+	release
+	end
+SimlipalRoad_EventScript_Baha_won::
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_85, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_86, MSGBOX_YESNO
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_87, MSGBOX_DEFAULT
+	release
+	end
+SimlipalRoad_EventScript_Baha_page::
+	goto SimlipalRoad_EventScript_Page
+	end
+
+SimlipalRoad_EventScript_Tins::
+	lockall
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_88, MSGBOX_DEFAULT
+	goto_if_set FLAG_CH_CANS, SimlipalRoad_EventScript_Tins_end
+	setflag FLAG_CH_CANS
+SimlipalRoad_EventScript_Tins_end::
+	releaseall
+	end
+
+SimlipalRoad_EventScript_Page::
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_89, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_90, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_91, MSGBOX_DEFAULT
+	closemessage
+	delay 70
+	applymovement LOCALID_SIMLIPAL_ROAD_BAHA, SimlipalRoad_Movement_92
+	waitmovement 0
+	delay 90
+	applymovement LOCALID_SIMLIPAL_ROAD_BAHA, SimlipalRoad_Movement_93
+	waitmovement 0
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_94, MSGBOX_DEFAULT
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_95, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_96, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_97, MSGBOX_DEFAULT
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_98, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_99, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_100, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SimlipalRoad_EventScript_Page_no
+	closemessage
+	applymovement LOCALID_SIMLIPAL_ROAD_BAHA, SimlipalRoad_Movement_101
+	waitmovement 0
+	setvar VAR_0x8009, 140
+	delay 20
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_102, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SIMLIPAL_ROAD_BAHA, SimlipalRoad_Movement_103
+	waitmovement 0
+	playse SE_EXIT
+	fadescreen FADE_TO_BLACK
+	delay 60
+	clearflag FLAG_CH_NOGUEST
+	warp MAP_SIMLIPAL_CROWN, 31, 54
+	waitstate
+	releaseall
+	end
+SimlipalRoad_EventScript_Page_no::
+	setspeaker Name_Baha
+	msgbox SimlipalRoad_Text_104, MSGBOX_DEFAULT
+	release
+	end
+
+SimlipalRoad_EventScript_Stone::
+	lockall
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_105, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_106, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalRoad_Text_107, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -382,7 +621,8 @@ SimlipalRoad_Text_16:
 	.string "HE’S FRIENDLY.)$"
 
 SimlipalRoad_Text_17:
-	.string "SIMLIPAL VILLAGE. Please walk in.\p"
+	.string "NORTH: SIMLIPAL VILLAGE. EAST: THE\n"
+	.string "STAIR. (Up. No, further up.)\p"
 	.string "Under it, in chalk: “WALK. Not run. WALK.\n"
 	.string "Thank you. B.”$"
 
@@ -483,40 +723,69 @@ SimlipalRoad_Text_37:
 	.string "awake. …No. The other one. ASLEEP.$"
 
 SimlipalRoad_Text_38:
+	.string "Red? For the little one? Then you want\n"
+	.string "it from HERE, where the water’s had it\l"
+	.string "for a thousand years. Give me your hand.\l"
+	.string "No, the other one, I need that one to\l"
+	.string "lean on.$"
+
+SimlipalRoad_Text_39:
+	.string "{PLAYER} dug out a lump of red earth,\n"
+	.string "wet and bright!$"
+
+SimlipalRoad_Text_40:
+	.string "Her father used to dig it just there. To\n"
+	.string "mend his step with. Left-handed, he\l"
+	.string "was. You can still see the scoops.$"
+
+SimlipalRoad_Text_41:
 	.string "Listen to it. My wife used to say the\n"
 	.string "falls had a word they were trying to get\l"
 	.string "out. Forty years, we sat here. She\l"
-	.string "thought it was “soon”.\p"
-	.string "I think it’s “wash”. She did have her\n"
-	.string "ways of making a man wash.$"
+	.string "thought it was “soon”. I think it’s\l"
+	.string "“wash”.$"
 
-SimlipalRoad_Text_39:
+SimlipalRoad_Text_42:
+	.string "She went in for a look, once. In behind\n"
+	.string "it, off those flat stones on the left.\l"
+	.string "She was gone an hour. She came back,\l"
+	.string "and she never would say. She only held\l"
+	.string "my hand, all the way home.$"
+
+SimlipalRoad_Text_43:
+	.string "You’re wet down one side. Only one side.$"
+
+SimlipalRoad_Text_44:
+	.string "I never told you anything. I’m an old\n"
+	.string "man, looking at some water.$"
+
+SimlipalRoad_Text_45:
 	.string "Marill’s tail is in the water and Marill\n"
 	.string "isn’t. It thinks this is fishing.$"
 
-SimlipalRoad_Text_40:
+SimlipalRoad_Text_46:
 	.string "You’re fairly sure this is a fern.\p"
 	.string "The fern’s got a zigzag on it. The fern’s\n"
 	.string "blinking, one eye at a time.$"
 
-SimlipalRoad_Text_41:
+SimlipalRoad_Text_47:
 	.string "Stantler looks at you, all the way\n"
 	.string "through you, and out at whatever’s\l"
 	.string "behind you. Then it goes on eating.$"
 
-SimlipalRoad_Text_42:
+SimlipalRoad_Text_48:
 	.string "Sixteen knocks a second. Then it\n"
 	.string "listens. Somebody a long way off knocks\l"
 	.string "back.$"
 
-SimlipalRoad_Text_43:
+SimlipalRoad_Text_49:
 	.string "You nearly sat on it. It’s used to that.$"
 
-SimlipalRoad_Text_44:
+SimlipalRoad_Text_50:
 	.string "Teddiursa’s licking the tree. You can\n"
 	.string "see where it’s already licked.$"
 
-SimlipalRoad_Text_45:
+SimlipalRoad_Text_51:
 	.string "Sal leaves. You take the third leaf\n"
 	.string "down, never the first two. The first\l"
 	.string "one’s the tree’s, and the second’s for\l"
@@ -524,23 +793,23 @@ SimlipalRoad_Text_45:
 	.string "My mother told me that. The tree’s never\n"
 	.string "complained.$"
 
-SimlipalRoad_Movement_46:
+SimlipalRoad_Movement_52:
 	walk_right
 	walk_right
 	walk_right
 	walk_right
 	step_end
 
-SimlipalRoad_Movement_47:
+SimlipalRoad_Movement_53:
 	emote_question_mark
 	step_end
 
-SimlipalRoad_Text_48:
+SimlipalRoad_Text_54:
 	.string "There’s a lamp, off between the trees.\n"
 	.string "It’s at about the height somebody\l"
 	.string "would hold it.$"
 
-SimlipalRoad_Movement_49:
+SimlipalRoad_Movement_55:
 	walk_slow_left
 	walk_slow_left
 	delay_16
@@ -549,36 +818,261 @@ SimlipalRoad_Movement_49:
 	delay_16
 	step_end
 
-SimlipalRoad_Movement_50:
+SimlipalRoad_Movement_56:
 	walk_slow_right
 	delay_16
 	delay_16
 	step_end
 
-SimlipalRoad_Text_51:
+SimlipalRoad_Text_57:
 	.string "It’s stopped. It looks as though it’s\n"
 	.string "waiting to see if you’re coming.$"
 
-SimlipalRoad_Movement_52:
+SimlipalRoad_Movement_58:
 	walk_slow_right
 	walk_slow_right
 	delay_16
 	walk_slow_right
 	walk_slow_right
-	walk_slow_right
-	walk_slow_up
 	walk_slow_right
 	walk_slow_right
 	walk_slow_right
 	set_invisible
 	step_end
 
-SimlipalRoad_Text_53:
+SimlipalRoad_Text_59:
 	.string "There wasn’t anybody holding it.$"
 
-SimlipalRoad_Movement_54:
+SimlipalRoad_Movement_60:
 	walk_left
 	walk_left
 	walk_left
 	walk_left
 	step_end
+
+SimlipalRoad_Text_61:
+	.string "Vigoroth’s running on the spot. It’s\n"
+	.string "been running on the spot since before\l"
+	.string "you got here.$"
+
+SimlipalRoad_Text_62:
+	.string "STOP! Feet!$"
+
+SimlipalRoad_Text_63:
+	.string "You look at your feet.$"
+
+SimlipalRoad_Text_64:
+	.string "Good. They’re clean, they’re two, and\n"
+	.string "they’re not boots with somebody’s NAME\l"
+	.string "on. You can stay. You can’t go up.$"
+
+SimlipalRoad_Text_65:
+	.string "“I’m Baha. It means FLOWER. You’ll have\n"
+	.string "met my brother. He’s the one that\l"
+	.string "doesn’t say anything, because I’d used\l"
+	.string "it all. Know what this is, behind me?”$"
+
+SimlipalRoad_Text_66:
+	.string "It’s a TREE! With a STAIR in it! And\n"
+	.string "there’s a whole town on top, with a\l"
+	.string "school, and a market, and a man who’s\l"
+	.string "been cross about a goat since spring.$"
+
+SimlipalRoad_Text_67:
+	.string "Who TOLD you? Was it Haladhar? It was\n"
+	.string "Haladhar. That man’s a colander.$"
+
+SimlipalRoad_Text_68:
+	.string "And nobody goes up because they asked\n"
+	.string "nicely. I had one that asked nicely. He’d\l"
+	.string "brought me sweets.$"
+
+SimlipalRoad_Text_69:
+	.string "So. What I want to know is, has anybody\n"
+	.string "who KNOWS anything looked at you, for\l"
+	.string "longer than a minute, and thought, “Yes.\l"
+	.string "All right”?$"
+
+SimlipalRoad_Movement_70:
+	walk_in_place_faster_down
+	step_end
+
+SimlipalRoad_Text_71:
+	.string "You hold out the seals. She doesn’t\n"
+	.string "touch them. She bends right down, with\l"
+	.string "her hands behind her back, and looks at\l"
+	.string "them one at a time.$"
+
+SimlipalRoad_Text_72:
+	.string "One. Two. Three. FOUR. Four people, and I\n"
+	.string "know what it takes to get a word out of\l"
+	.string "the third one.$"
+
+SimlipalRoad_Text_73:
+	.string "“That’s three quarters of a yes. The\n"
+	.string "last quarter, I do myself. Loudly.\l"
+	.string "Ready?”$"
+
+SimlipalRoad_Text_74:
+	.string "Take your time! I’m here till it falls\n"
+	.string "over.$"
+
+SimlipalRoad_Text_75:
+	.string "HA! There! You didn’t look down, and you\n"
+	.string "didn’t look at the door ONCE. You looked\l"
+	.string "at your Pokémon.$"
+
+SimlipalRoad_Text_76:
+	.string "That’s all it is, you know. That’s the\n"
+	.string "whole test. He kept looking at the door.$"
+
+SimlipalRoad_Movement_77:
+	walk_right
+	step_end
+
+SimlipalRoad_Movement_78:
+	walk_slow_left
+	walk_slow_left
+	walk_in_place_faster_right
+	step_end
+
+SimlipalRoad_Text_79:
+	.string "Two hundred and six steps. Walk on the\n"
+	.string "outsides, the middles are for people’s\l"
+	.string "grandmothers. And when you get up\l"
+	.string "there…$"
+
+SimlipalRoad_Text_80:
+	.string "…Nothing. When you get up there, be up\n"
+	.string "there.$"
+
+SimlipalRoad_Text_81:
+	.string "Up you go! Mind the hundred-and-tenth,\n"
+	.string "it’s been loose since I was six. I’ve\l"
+	.string "been MEANING to…$"
+
+SimlipalRoad_Text_82:
+	.string "She looks up the stair. Then she finds\n"
+	.string "something to shout at Vigoroth about.$"
+
+SimlipalRoad_Text_83:
+	.string "They send my dinner down in the basket.\n"
+	.string "Every night. I never asked for it. I\l"
+	.string "send the plate back washed.$"
+
+SimlipalRoad_Text_84:
+	.string "What’s the market like? Is it still\n"
+	.string "yellow and red? …I don’t CARE, I’m only\l"
+	.string "asking. Somebody said it was pink now.$"
+
+SimlipalRoad_Text_85:
+	.string "ELEVEN words, I heard. ELEVEN! I sat\n"
+	.string "next to that boy for sixteen years, and\l"
+	.string "the most I got was “Mind.”$"
+
+SimlipalRoad_Text_86:
+	.string "“He’s good, isn’t he? He’s the best one\n"
+	.string "of us. Did he… Was anything about the\l"
+	.string "stair?”$"
+
+SimlipalRoad_Text_87:
+	.string "No. No, why would there be. Ha!$"
+
+SimlipalRoad_Text_88:
+	.string "Two watering cans, behind the roots,\n"
+	.string "still dripping. There’s a path worn from\l"
+	.string "here round the back of the tree. It’s\l"
+	.string "only as wide as one person.$"
+
+SimlipalRoad_Text_89:
+	.string "What’s that? That’s a page out of the\n"
+	.string "REGISTER. She doesn’t tear that. She’d\l"
+	.string "sooner tear her sari.$"
+
+SimlipalRoad_Text_90:
+	.string "She reads it. It isn’t long. There’s a\n"
+	.string "column of names, and beside every name\l"
+	.string "it says “Present”.$"
+
+SimlipalRoad_Text_91:
+	.string "The last name but one is “KUSUM”. It\n"
+	.string "says “Absent” three hundred times, and\l"
+	.string "then, in green ink, once: “Present. Come\l"
+	.string "up through the floor. Leaves need\l"
+	.string "wiping.”$"
+
+SimlipalRoad_Movement_92:
+	walk_in_place_faster_up
+	step_end
+
+SimlipalRoad_Movement_93:
+	walk_in_place_faster_down
+	step_end
+
+SimlipalRoad_Text_94:
+	.string "I only put it in the hole. Anybody’d have\n"
+	.string "put something in the hole. You can’t\l"
+	.string "have a HOLE.$"
+
+SimlipalRoad_Text_95:
+	.string "It wanted a bucket every morning,\n"
+	.string "that’s all. It’s dark down there. I’d got\l"
+	.string "the time.$"
+
+SimlipalRoad_Text_96:
+	.string "The last name on the page is hers.\n"
+	.string "There’s a space beside it.$"
+
+SimlipalRoad_Text_97:
+	.string "He was a nice man, that’s what gets me.\n"
+	.string "He really did like birds. He cried,\l"
+	.string "afterwards. They’d told him it was for a\l"
+	.string "MAP.$"
+
+SimlipalRoad_Text_98:
+	.string "Three trees. One was the school. “It\n"
+	.string "was a Sunday, Baha.” Everybody told me\l"
+	.string "that. They came down all these stairs\l"
+	.string "to tell me that.$"
+
+SimlipalRoad_Text_99:
+	.string "It was only a Sunday because he was a\n"
+	.string "day late.$"
+
+SimlipalRoad_Text_100:
+	.string "“It’s two hundred and six steps. Will\n"
+	.string "you walk on the inside?”$"
+
+SimlipalRoad_Movement_101:
+	walk_right
+	walk_right
+	walk_in_place_faster_up
+	step_end
+
+SimlipalRoad_Text_102:
+	.string "She puts one foot on the first step.\n"
+	.string "She takes it off again. She wipes it on\l"
+	.string "the grass, and she puts it back.$"
+
+SimlipalRoad_Movement_103:
+	walk_up
+	step_end
+
+SimlipalRoad_Text_104:
+	.string "No. No, you’re right. …Ask me again. Ask\n"
+	.string "me in a minute.$"
+
+SimlipalRoad_Text_105:
+	.string "A stone, all moss. You rub it with your\n"
+	.string "sleeve.$"
+
+SimlipalRoad_Text_106:
+	.string "“IT WALKED UP THE RIVER FROM THE TOWN,\n"
+	.string "ON ITS OWN ICE, WITH A HAIR OF SILVER\l"
+	.string "ROUND EACH FOOT. IT WAS TIRED. LET IT\l"
+	.string "BE TIRED.”$"
+
+SimlipalRoad_Text_107:
+	.string "Under that, there are some flat wet\n"
+	.string "stones, going off along the foot of the\l"
+	.string "rock, towards the noise.$"

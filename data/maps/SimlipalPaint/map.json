@@ -64,7 +64,7 @@
       "y": 7,
       "elevation": 0,
       "dest_map": "MAP_SIMLIPAL",
-      "dest_warp_id": "11"
+      "dest_warp_id": "12"
     }
   ],
   "coord_events": [],
@@ -76,6 +76,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "SimlipalPaint_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 3,
+      "y": 3,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SimlipalPaint_EventScript_Sign2"
     }
   ]
 }

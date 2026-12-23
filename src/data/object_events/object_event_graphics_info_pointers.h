@@ -174,6 +174,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChJivan;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPema;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChDebu;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPunam;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBaha;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -653,6 +654,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_PEMA] = &gObjectEventGraphicsInfo_ChPema,
     [OBJ_EVENT_GFX_CH_DEBU] = &gObjectEventGraphicsInfo_ChDebu,
     [OBJ_EVENT_GFX_CH_PUNAM] = &gObjectEventGraphicsInfo_ChPunam,
+    [OBJ_EVENT_GFX_CH_BAHA] = &gObjectEventGraphicsInfo_ChBaha,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

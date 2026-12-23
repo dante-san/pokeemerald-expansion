@@ -1822,6 +1822,14 @@
     {
       "id": "MAPSEC_PHERIBA",
       "name": "Pheriba"
+    },
+    {
+      "id": "MAPSEC_DALAGAON",
+      "name": "Dalagaon"
+    },
+    {
+      "id": "MAPSEC_BEHIND_THE_FALLS",
+      "name": "Behind the Falls"
     }
   ]
 }

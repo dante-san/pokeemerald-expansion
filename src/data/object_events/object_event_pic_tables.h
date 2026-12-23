@@ -2900,4 +2900,7 @@ static const struct SpriteFrameImage sPicTable_ChDebu[] = {
 static const struct SpriteFrameImage sPicTable_ChPunam[] = {
     overworld_ascending_frames(gObjectEventPic_ChPunam, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_ChBaha[] = {
+    overworld_ascending_frames(gObjectEventPic_ChBaha, 2, 4),
+};
 // [/chakra cast]

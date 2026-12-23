@@ -240,46 +240,32 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_SIMLIPAL_GYM_CHAMPA",
-      "graphics_id": "OBJ_EVENT_GFX_CH_CHAMPA",
-      "x": 24,
-      "y": 51,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "3",
-      "script": "SimlipalGym_EventScript_Champa",
-      "flag": "0"
-    },
-    {
-      "local_id": "LOCALID_SIMLIPAL_GYM_LAKHAN",
-      "graphics_id": "OBJ_EVENT_GFX_CH_LAKHAN",
-      "x": 21,
-      "y": 32,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "3",
-      "script": "SimlipalGym_EventScript_Lakhan",
-      "flag": "0"
-    },
-    {
-      "local_id": "LOCALID_SIMLIPAL_GYM_BUDHAN",
-      "graphics_id": "OBJ_EVENT_GFX_CH_BUDHAN",
-      "x": 21,
-      "y": 9,
+      "local_id": "LOCALID_SIMLIPAL_GYM_LEARNER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_FOREST_GIRL",
+      "x": 23,
+      "y": 52,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SimlipalGym_EventScript_Budhan",
+      "script": "SimlipalGym_EventScript_Learner",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_GYM_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 22,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_MUSCLE_BAND",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_GYM_1"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_GYM_KNEE",
@@ -341,14 +327,14 @@
       "y": 78,
       "elevation": 0,
       "dest_map": "MAP_SIMLIPAL",
-      "dest_warp_id": "8"
+      "dest_warp_id": "9"
     },
     {
       "x": 21,
       "y": 78,
       "elevation": 0,
       "dest_map": "MAP_SIMLIPAL",
-      "dest_warp_id": "8"
+      "dest_warp_id": "9"
     }
   ],
   "coord_events": [],
@@ -360,6 +346,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "SimlipalGym_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SimlipalGym_EventScript_Sign2"
     }
   ]
 }

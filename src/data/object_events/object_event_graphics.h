@@ -777,4 +777,5 @@ const u32 gObjectEventPic_ChJivan[] = INCGFX_U32("graphics/object_events/pics/pe
 const u32 gObjectEventPic_ChPema[] = INCGFX_U32("graphics/object_events/pics/people/chakra/pema.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChDebu[] = INCGFX_U32("graphics/object_events/pics/people/chakra/debu.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChPunam[] = INCGFX_U32("graphics/object_events/pics/people/chakra/punam.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChBaha[] = INCGFX_U32("graphics/object_events/pics/people/chakra/baha.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

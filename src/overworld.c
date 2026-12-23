@@ -1746,7 +1746,7 @@ static bool32 KeepsHour(void)
 {
     u32 sec = gMapHeader.regionMapSectionId;
     return sec == MAPSEC_SIMLIPAL || sec == MAPSEC_SIMLIPAL_HILLS || sec == MAPSEC_ROURKELA || sec == MAPSEC_PALASH_PLATEAU
-     || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD || sec == MAPSEC_PHERIBA;
+     || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD || sec == MAPSEC_PHERIBA || sec == MAPSEC_DALAGAON || sec == MAPSEC_BEHIND_THE_FALLS;
 }
 
 #define DEFAULT_WEIGHT 256
@@ -1901,6 +1901,12 @@ void UpdateAltBgPalettes(u16 palettes)
     }
 }
 
+// Mist keeps its own light: tinted with the night it only makes the dark darker.
+static bool32 IsMist(u32 paletteNum)
+{
+    return GetCurrentWeather() == WEATHER_FOG_HORIZONTAL && GetSpritePaletteTagByPaletteNum(paletteNum) == PALTAG_WEATHER;
+}
+
 void UpdatePalettesWithTime(u32 palettes)
 {
     if (!MapHasNaturalLight(gMapHeader.mapType))
@@ -1910,7 +1916,7 @@ void UpdatePalettesWithTime(u32 palettes)
     if (palettes >= (1 << 16))
         for (i = 0; i < 16; i++, mask <<= 1)
         {
-            if (IS_BLEND_IMMUNE_TAG(GetSpritePaletteTagByPaletteNum(i)))
+            if (IS_BLEND_IMMUNE_TAG(GetSpritePaletteTagByPaletteNum(i)) || IsMist(i))
                 palettes &= ~(mask);
         }
 
@@ -1923,7 +1929,7 @@ void UpdatePalettesWithTime(u32 palettes)
 u8 UpdateSpritePaletteWithTime(u8 paletteNum)
 {
     if (MapHasNaturalLight(gMapHeader.mapType)
-     && !IS_BLEND_IMMUNE_TAG(GetSpritePaletteTagByPaletteNum(paletteNum)))
+     && !IS_BLEND_IMMUNE_TAG(GetSpritePaletteTagByPaletteNum(paletteNum)) && !IsMist(paletteNum))
         TimeMixPalettes(1, &gPlttBufferUnfaded[OBJ_PLTT_ID(paletteNum)], &gPlttBufferFaded[OBJ_PLTT_ID(paletteNum)], &gTimeBlend.startBlend, &gTimeBlend.endBlend, gTimeBlend.weight);
     return paletteNum;
 }
