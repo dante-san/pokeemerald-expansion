@@ -16452,10 +16452,16 @@ IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 Azumarill
 Level: 21
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+- Bubble Beam
+- Rollout
+- Charm
 
 Tiger (Herdier)
-Level: 24
+Level: 22
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+- Headbutt
+- Bite
+- Baby-Doll Eyes
 
 === TRAINER_CH_SABITA ===
 Name: Sabita

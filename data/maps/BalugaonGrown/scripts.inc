@@ -141,6 +141,7 @@ BalugaonGrown_EventScript_Beam_lift::
 	closemessage
 	fadescreen FADE_TO_BLACK
 	special HealPlayerParty
+	setrespawn HEAL_LOCATION_BALUGAON
 	delay 60
 	setspeaker NULL
 	msgbox BalugaonGrown_Text_33, MSGBOX_DEFAULT
