@@ -94,8 +94,14 @@ Paradip_EventScript_Lift::
 Paradip_EventScript_Tally::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Tally_c0
 	setspeaker NULL
 	msgbox Paradip_Text_7, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Tally_c0::
+	setspeaker NULL
+	msgbox Paradip_Text_8, MSGBOX_DEFAULT
 	release
 	end
 
@@ -106,7 +112,7 @@ Paradip_EventScript_Post::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Paradip_Text_8, MSGBOX_DEFAULT
+	msgbox Paradip_Text_9, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -117,23 +123,23 @@ Paradip_EventScript_Basanti::
 	goto_if_set FLAG_CH_SHARED, Paradip_EventScript_Basanti_after
 	goto_if_set FLAG_CH_SHARE, Paradip_EventScript_Basanti_wait
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_9, MSGBOX_DEFAULT
-	setspeaker Name_Basanti
 	msgbox Paradip_Text_10, MSGBOX_DEFAULT
+	setspeaker Name_Basanti
+	msgbox Paradip_Text_11, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Paradip_Text_11, MSGBOX_YESNO
+	msgbox Paradip_Text_12, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Basanti_no
 	setflag FLAG_CH_SHARE
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_12, MSGBOX_DEFAULT
+	msgbox Paradip_Text_13, MSGBOX_DEFAULT
 Paradip_EventScript_Basanti_who::
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_13, MSGBOX_DEFAULT
+	msgbox Paradip_Text_14, MSGBOX_DEFAULT
 	release
 	end
 Paradip_EventScript_Basanti_no::
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_14, MSGBOX_DEFAULT
+	msgbox Paradip_Text_15, MSGBOX_DEFAULT
 	release
 	end
 Paradip_EventScript_Basanti_wait::
@@ -141,41 +147,53 @@ Paradip_EventScript_Basanti_wait::
 	goto_if_unset FLAG_CH_SHARE_B, Paradip_EventScript_Basanti_who
 	goto_if_unset FLAG_CH_SHARE_C, Paradip_EventScript_Basanti_who
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_15, MSGBOX_DEFAULT
-	setspeaker Name_Basanti
 	msgbox Paradip_Text_16, MSGBOX_DEFAULT
+	setspeaker Name_Basanti
+	msgbox Paradip_Text_17, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_GOOD_ROD
 	goto_if_eq VAR_RESULT, FALSE, Paradip_EventScript_Basanti_full
 	setflag FLAG_CH_SHARED
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_17, MSGBOX_DEFAULT
+	msgbox Paradip_Text_18, MSGBOX_DEFAULT
 	release
 	end
 Paradip_EventScript_Basanti_full::
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_18, MSGBOX_DEFAULT
+	msgbox Paradip_Text_19, MSGBOX_DEFAULT
 	release
 	end
 Paradip_EventScript_Basanti_after::
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_19, MSGBOX_DEFAULT
+	msgbox Paradip_Text_20, MSGBOX_DEFAULT
 	release
 	end
 
 Paradip_EventScript_Bidder::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Bidder_c0
 	setspeaker Name_Bidder
-	msgbox Paradip_Text_20, MSGBOX_DEFAULT
+	msgbox Paradip_Text_21, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Bidder_c0::
+	setspeaker Name_Bidder
+	msgbox Paradip_Text_22, MSGBOX_DEFAULT
 	release
 	end
 
 Paradip_EventScript_Bidder2::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Bidder2_c0
 	setspeaker Name_Bidder2
-	msgbox Paradip_Text_21, MSGBOX_DEFAULT
+	msgbox Paradip_Text_23, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Bidder2_c0::
+	setspeaker Name_Bidder2
+	msgbox Paradip_Text_24, MSGBOX_DEFAULT
 	release
 	end
 
@@ -186,7 +204,7 @@ Paradip_EventScript_Cool::
 	playmoncry SPECIES_PELIPPER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Paradip_Text_22, MSGBOX_DEFAULT
+	msgbox Paradip_Text_25, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -198,7 +216,7 @@ Paradip_EventScript_Paw::
 	playmoncry SPECIES_PURRLOIN, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Paradip_Text_23, MSGBOX_DEFAULT
+	msgbox Paradip_Text_26, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -206,8 +224,14 @@ Paradip_EventScript_Paw::
 Paradip_EventScript_Netman2::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Netman2_c0
 	setspeaker Name_Netman2
-	msgbox Paradip_Text_24, MSGBOX_DEFAULT
+	msgbox Paradip_Text_27, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Netman2_c0::
+	setspeaker Name_Netman2
+	msgbox Paradip_Text_28, MSGBOX_DEFAULT
 	release
 	end
 
@@ -218,7 +242,7 @@ Paradip_EventScript_Snip::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Paradip_Text_25, MSGBOX_DEFAULT
+	msgbox Paradip_Text_29, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -226,16 +250,28 @@ Paradip_EventScript_Snip::
 Paradip_EventScript_Pinki::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Pinki_c0
 	setspeaker Name_Pinki
-	msgbox Paradip_Text_26, MSGBOX_DEFAULT
+	msgbox Paradip_Text_30, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Pinki_c0::
+	setspeaker Name_Pinki
+	msgbox Paradip_Text_31, MSGBOX_DEFAULT
 	release
 	end
 
 Paradip_EventScript_Chintu::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Chintu_c0
 	setspeaker Name_Chintu
-	msgbox Paradip_Text_27, MSGBOX_DEFAULT
+	msgbox Paradip_Text_32, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Chintu_c0::
+	setspeaker Name_Chintu
+	msgbox Paradip_Text_33, MSGBOX_DEFAULT
 	release
 	end
 
@@ -244,27 +280,27 @@ Paradip_EventScript_Ferryman::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_MINI4, Paradip_EventScript_Ferryman_north
 	setspeaker Name_Ferryman
-	msgbox Paradip_Text_28, MSGBOX_DEFAULT
+	msgbox Paradip_Text_34, MSGBOX_DEFAULT
 	release
 	end
 Paradip_EventScript_Ferryman_north::
 	goto_if_set FLAG_CH_V_HOME, Paradip_EventScript_Ferryman_both
 	goto_if_set FLAG_CH_V_SEEN, Paradip_EventScript_Ferryman_again
 	setspeaker Name_Ferryman
-	msgbox Paradip_Text_29, MSGBOX_DEFAULT
+	msgbox Paradip_Text_35, MSGBOX_DEFAULT
 	setspeaker Name_Ferryman
-	msgbox Paradip_Text_30, MSGBOX_DEFAULT
+	msgbox Paradip_Text_36, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Paradip_Text_31, MSGBOX_YESNO
+	msgbox Paradip_Text_37, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Paradip_EventScript_Ferryman_sail
 Paradip_EventScript_Ferryman_no::
 	setspeaker Name_Ferryman
-	msgbox Paradip_Text_32, MSGBOX_DEFAULT
+	msgbox Paradip_Text_38, MSGBOX_DEFAULT
 	release
 	end
 Paradip_EventScript_Ferryman_again::
 	setspeaker NULL
-	msgbox Paradip_Text_33, MSGBOX_YESNO
+	msgbox Paradip_Text_39, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Ferryman_no
 Paradip_EventScript_Ferryman_sail::
 	closemessage
@@ -279,12 +315,12 @@ Paradip_EventScript_Ferryman_sail::
 	end
 Paradip_EventScript_Ferryman_both::
 	setspeaker Name_Ferryman
-	msgbox Paradip_Text_34, MSGBOX_DEFAULT
+	msgbox Paradip_Text_40, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Paradip_Text_35, MSGBOX_YESNO
+	msgbox Paradip_Text_41, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Paradip_EventScript_Ferryman_nua
 	setspeaker NULL
-	msgbox Paradip_Text_36, MSGBOX_YESNO
+	msgbox Paradip_Text_42, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Paradip_EventScript_Ferryman_sail
 	goto Paradip_EventScript_Ferryman_no
 Paradip_EventScript_Ferryman_nua::
@@ -302,7 +338,7 @@ Paradip_EventScript_Beam::
 	lock
 	faceplayer
 	setspeaker Name_Beam
-	msgbox Paradip_Text_37, MSGBOX_DEFAULT
+	msgbox Paradip_Text_43, MSGBOX_DEFAULT
 	release
 	end
 
@@ -312,12 +348,12 @@ Paradip_EventScript_DoorA::
 	goto_if_set FLAG_CH_SHARE_A, Paradip_EventScript_DoorA_plain
 	setflag FLAG_CH_SHARE_A
 	setspeaker NULL
-	msgbox Paradip_Text_38, MSGBOX_DEFAULT
+	msgbox Paradip_Text_44, MSGBOX_DEFAULT
 	releaseall
 	end
 Paradip_EventScript_DoorA_plain::
 	setspeaker NULL
-	msgbox Paradip_Text_39, MSGBOX_DEFAULT
+	msgbox Paradip_Text_45, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -327,12 +363,12 @@ Paradip_EventScript_DoorB::
 	goto_if_set FLAG_CH_SHARE_B, Paradip_EventScript_DoorB_plain
 	setflag FLAG_CH_SHARE_B
 	setspeaker NULL
-	msgbox Paradip_Text_40, MSGBOX_DEFAULT
+	msgbox Paradip_Text_46, MSGBOX_DEFAULT
 	releaseall
 	end
 Paradip_EventScript_DoorB_plain::
 	setspeaker NULL
-	msgbox Paradip_Text_41, MSGBOX_DEFAULT
+	msgbox Paradip_Text_47, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -340,12 +376,12 @@ Paradip_EventScript_DoorC::
 	lockall
 	goto_if_unset FLAG_CH_SHARE, Paradip_EventScript_DoorC_plain
 	setspeaker NULL
-	msgbox Paradip_Text_42, MSGBOX_DEFAULT
+	msgbox Paradip_Text_48, MSGBOX_DEFAULT
 	releaseall
 	end
 Paradip_EventScript_DoorC_plain::
 	setspeaker NULL
-	msgbox Paradip_Text_43, MSGBOX_DEFAULT
+	msgbox Paradip_Text_49, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -353,20 +389,26 @@ Paradip_EventScript_DoorD::
 	lockall
 	goto_if_unset FLAG_CH_SHARE, Paradip_EventScript_DoorD_plain
 	setspeaker NULL
-	msgbox Paradip_Text_44, MSGBOX_DEFAULT
+	msgbox Paradip_Text_50, MSGBOX_DEFAULT
 	releaseall
 	end
 Paradip_EventScript_DoorD_plain::
 	setspeaker NULL
-	msgbox Paradip_Text_45, MSGBOX_DEFAULT
+	msgbox Paradip_Text_51, MSGBOX_DEFAULT
 	releaseall
 	end
 
 Paradip_EventScript_Light::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Light_c0
 	setspeaker NULL
-	msgbox Paradip_Text_46, MSGBOX_DEFAULT
+	msgbox Paradip_Text_52, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Light_c0::
+	setspeaker NULL
+	msgbox Paradip_Text_53, MSGBOX_DEFAULT
 	release
 	end
 
@@ -374,7 +416,7 @@ Paradip_EventScript_Ship1::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Paradip_Text_47, MSGBOX_DEFAULT
+	msgbox Paradip_Text_54, MSGBOX_DEFAULT
 	release
 	end
 
@@ -382,7 +424,7 @@ Paradip_EventScript_Ship2::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Paradip_Text_48, MSGBOX_DEFAULT
+	msgbox Paradip_Text_55, MSGBOX_DEFAULT
 	release
 	end
 
@@ -393,7 +435,7 @@ Paradip_EventScript_Glow::
 	playmoncry SPECIES_CHINCHOU, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Paradip_Text_49, MSGBOX_DEFAULT
+	msgbox Paradip_Text_56, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -403,12 +445,12 @@ Paradip_EventScript_Aunty::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Aunty_c0
 	setspeaker Name_Aunty
-	msgbox Paradip_Text_50, MSGBOX_DEFAULT
+	msgbox Paradip_Text_57, MSGBOX_DEFAULT
 	release
 	end
 Paradip_EventScript_Aunty_c0::
 	setspeaker Name_Aunty
-	msgbox Paradip_Text_51, MSGBOX_DEFAULT
+	msgbox Paradip_Text_58, MSGBOX_DEFAULT
 	release
 	end
 
@@ -419,7 +461,7 @@ Paradip_EventScript_Guard::
 	playmoncry SPECIES_SKITTY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Paradip_Text_52, MSGBOX_DEFAULT
+	msgbox Paradip_Text_59, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -429,20 +471,26 @@ Paradip_EventScript_Sailor::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Sailor_c0
 	setspeaker Name_Sailor
-	msgbox Paradip_Text_53, MSGBOX_DEFAULT
+	msgbox Paradip_Text_60, MSGBOX_DEFAULT
 	release
 	end
 Paradip_EventScript_Sailor_c0::
 	setspeaker Name_Sailor
-	msgbox Paradip_Text_54, MSGBOX_DEFAULT
+	msgbox Paradip_Text_61, MSGBOX_DEFAULT
 	release
 	end
 
 Paradip_EventScript_Painter::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Painter_c0
 	setspeaker Name_Painter
-	msgbox Paradip_Text_55, MSGBOX_DEFAULT
+	msgbox Paradip_Text_62, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Painter_c0::
+	setspeaker Name_Painter
+	msgbox Paradip_Text_63, MSGBOX_DEFAULT
 	release
 	end
 
@@ -453,24 +501,24 @@ Paradip_EventScript_Brush::
 	playmoncry SPECIES_SMEARGLE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Paradip_Text_56, MSGBOX_DEFAULT
+	msgbox Paradip_Text_64, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
 Paradip_EventScript_Sign8::
-	msgbox Paradip_Text_57, MSGBOX_SIGN
+	msgbox Paradip_Text_65, MSGBOX_SIGN
 	end
 
 Paradip_EventScript_Prasanta::
 	lock
 	faceplayer
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_58, MSGBOX_DEFAULT
+	msgbox Paradip_Text_66, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_59, MSGBOX_DEFAULT
+	msgbox Paradip_Text_67, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_60, MSGBOX_DEFAULT
+	msgbox Paradip_Text_68, MSGBOX_DEFAULT
 	release
 	end
 	end
@@ -483,13 +531,13 @@ Paradip_EventScript_Gyara::
 	setspeaker NULL
 	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, Paradip_EventScript_Gyara_c0
 	setspeaker NULL
-	msgbox Paradip_Text_61, MSGBOX_DEFAULT
+	msgbox Paradip_Text_69, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 Paradip_EventScript_Gyara_c0::
 	setspeaker NULL
-	msgbox Paradip_Text_62, MSGBOX_DEFAULT
+	msgbox Paradip_Text_70, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -498,7 +546,7 @@ Paradip_EventScript_Ambika2::
 	lock
 	faceplayer
 	setspeaker Name_Ambika
-	msgbox Paradip_Text_63, MSGBOX_DEFAULT
+	msgbox Paradip_Text_71, MSGBOX_DEFAULT
 	release
 	end
 
@@ -506,7 +554,7 @@ Paradip_EventScript_Sanjay::
 	lock
 	faceplayer
 	setspeaker Name_Sanjay
-	msgbox Paradip_Text_64, MSGBOX_DEFAULT
+	msgbox Paradip_Text_72, MSGBOX_DEFAULT
 	release
 	end
 
@@ -514,14 +562,14 @@ Paradip_EventScript_Juhi2::
 	lock
 	faceplayer
 	setspeaker Name_Juhi
-	msgbox Paradip_Text_65, MSGBOX_DEFAULT
+	msgbox Paradip_Text_73, MSGBOX_DEFAULT
 	release
 	end
 
 Paradip_EventScript_Dusk::
 	lockall
 	setspeaker NULL
-	msgbox Paradip_Text_66, MSGBOX_DEFAULT
+	msgbox Paradip_Text_74, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	delay 30
@@ -535,7 +583,7 @@ Paradip_EventScript_CrowdA::
 	lock
 	faceplayer
 	setspeaker Name_Ambika
-	msgbox Paradip_Text_67, MSGBOX_DEFAULT
+	msgbox Paradip_Text_75, MSGBOX_DEFAULT
 	release
 	end
 
@@ -543,7 +591,7 @@ Paradip_EventScript_CrowdB::
 	lock
 	faceplayer
 	setspeaker Name_Sanjay
-	msgbox Paradip_Text_68, MSGBOX_DEFAULT
+	msgbox Paradip_Text_76, MSGBOX_DEFAULT
 	release
 	end
 
@@ -551,7 +599,7 @@ Paradip_EventScript_CrowdC::
 	lock
 	faceplayer
 	setspeaker Name_Jhuna
-	msgbox Paradip_Text_69, MSGBOX_DEFAULT
+	msgbox Paradip_Text_77, MSGBOX_DEFAULT
 	release
 	end
 
@@ -559,7 +607,7 @@ Paradip_EventScript_CrowdD::
 	lock
 	faceplayer
 	setspeaker Name_Juhi
-	msgbox Paradip_Text_70, MSGBOX_DEFAULT
+	msgbox Paradip_Text_78, MSGBOX_DEFAULT
 	release
 	end
 
@@ -567,7 +615,7 @@ Paradip_EventScript_CrowdE::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Paradip_Text_71, MSGBOX_DEFAULT
+	msgbox Paradip_Text_79, MSGBOX_DEFAULT
 	release
 	end
 
@@ -575,7 +623,7 @@ Paradip_EventScript_CrowdF::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Paradip_Text_72, MSGBOX_DEFAULT
+	msgbox Paradip_Text_80, MSGBOX_DEFAULT
 	release
 	end
 
@@ -583,7 +631,7 @@ Paradip_EventScript_CrowdG::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Paradip_Text_73, MSGBOX_DEFAULT
+	msgbox Paradip_Text_81, MSGBOX_DEFAULT
 	release
 	end
 
@@ -591,7 +639,7 @@ Paradip_EventScript_CrowdH::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Paradip_Text_74, MSGBOX_DEFAULT
+	msgbox Paradip_Text_82, MSGBOX_DEFAULT
 	release
 	end
 
@@ -599,7 +647,7 @@ Paradip_EventScript_Speaker::
 	lock
 	faceplayer
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_75, MSGBOX_DEFAULT
+	msgbox Paradip_Text_83, MSGBOX_DEFAULT
 	release
 	end
 
@@ -607,143 +655,143 @@ Paradip_EventScript_Speech::
 	lockall
 	setvar VAR_0x8009, 0
 	playbgm MUS_MT_PYRE_EXTERIOR, FALSE
-	applymovement LOCALID_PLAYER, Paradip_Movement_76
+	applymovement LOCALID_PLAYER, Paradip_Movement_84
 	waitmovement 0
 	delay 40
 	setspeaker Name_Juhi
-	msgbox Paradip_Text_77, MSGBOX_DEFAULT
+	msgbox Paradip_Text_85, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_78, MSGBOX_DEFAULT
+	msgbox Paradip_Text_86, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_79, MSGBOX_DEFAULT
+	msgbox Paradip_Text_87, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_80, MSGBOX_DEFAULT
+	msgbox Paradip_Text_88, MSGBOX_DEFAULT
 	delay 30
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_81, MSGBOX_DEFAULT
+	msgbox Paradip_Text_89, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_82, MSGBOX_DEFAULT
+	msgbox Paradip_Text_90, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_83, MSGBOX_DEFAULT
+	msgbox Paradip_Text_91, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_84, MSGBOX_DEFAULT
+	msgbox Paradip_Text_92, MSGBOX_DEFAULT
 	closemessage
 	delay 70
-	applymovement LOCALID_PARADIP_CROWD_A, Paradip_Movement_85
+	applymovement LOCALID_PARADIP_CROWD_A, Paradip_Movement_93
 	waitmovement 0
 	setspeaker Name_Ambika
-	msgbox Paradip_Text_86, MSGBOX_DEFAULT
+	msgbox Paradip_Text_94, MSGBOX_DEFAULT
 	setspeaker Name_Sanjay
-	msgbox Paradip_Text_87, MSGBOX_DEFAULT
+	msgbox Paradip_Text_95, MSGBOX_DEFAULT
 	goto_if_set FLAG_CH_LIGHT, Paradip_EventScript_Speech_saw
 	setspeaker Name_Jhuna
-	msgbox Paradip_Text_88, MSGBOX_DEFAULT
+	msgbox Paradip_Text_96, MSGBOX_DEFAULT
 	goto Paradip_EventScript_Speech_all
 Paradip_EventScript_Speech_saw::
 	setspeaker Name_Jhuna
-	msgbox Paradip_Text_89, MSGBOX_DEFAULT
+	msgbox Paradip_Text_97, MSGBOX_DEFAULT
 Paradip_EventScript_Speech_all::
 	closemessage
 	delay 40
 	setspeaker NULL
-	msgbox Paradip_Text_90, MSGBOX_DEFAULT
+	msgbox Paradip_Text_98, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Paradip_Text_91, MSGBOX_DEFAULT
+	msgbox Paradip_Text_99, MSGBOX_DEFAULT
 	closemessage
 	delay 50
 	playse SE_SWITCH
 	setspeaker NULL
-	msgbox Paradip_Text_92, MSGBOX_DEFAULT
+	msgbox Paradip_Text_100, MSGBOX_DEFAULT
 	closemessage
 	delay 70
-	applymovement LOCALID_PARADIP_CROWD_E, Paradip_Movement_93
+	applymovement LOCALID_PARADIP_CROWD_E, Paradip_Movement_101
 	waitmovement 0
 	setspeaker NULL
-	msgbox Paradip_Text_94, MSGBOX_DEFAULT
+	msgbox Paradip_Text_102, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_95, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox Paradip_Text_96, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox Paradip_Text_97, MSGBOX_DEFAULT
-	closemessage
-	delay 40
-	setspeaker Name_Prasanta
-	msgbox Paradip_Text_98, MSGBOX_DEFAULT
-	closemessage
-	delay 90
-	setspeaker NULL
-	msgbox Paradip_Text_99, MSGBOX_DEFAULT
-	applymovement LOCALID_PARADIP_CROWD_B, Paradip_Movement_100
-	waitmovement 0
-	delay 30
-	applymovement LOCALID_PARADIP_CROWD_G, Paradip_Movement_101
-	waitmovement 0
-	applymovement LOCALID_PARADIP_CROWD_F, Paradip_Movement_102
-	waitmovement 0
-	delay 20
-	setspeaker NULL
 	msgbox Paradip_Text_103, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PARADIP_SPEAKER, Paradip_Movement_104
-	waitmovement 0
-	delay 50
+	setspeaker Name_Prasanta
+	msgbox Paradip_Text_104, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox Paradip_Text_105, MSGBOX_DEFAULT
 	closemessage
+	delay 40
+	setspeaker Name_Prasanta
+	msgbox Paradip_Text_106, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	setspeaker NULL
+	msgbox Paradip_Text_107, MSGBOX_DEFAULT
+	applymovement LOCALID_PARADIP_CROWD_B, Paradip_Movement_108
+	waitmovement 0
+	delay 30
+	applymovement LOCALID_PARADIP_CROWD_G, Paradip_Movement_109
+	waitmovement 0
+	applymovement LOCALID_PARADIP_CROWD_F, Paradip_Movement_110
+	waitmovement 0
+	delay 20
+	setspeaker NULL
+	msgbox Paradip_Text_111, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PARADIP_SPEAKER, Paradip_Movement_112
+	waitmovement 0
+	delay 50
+	setspeaker Name_Prasanta
+	msgbox Paradip_Text_113, MSGBOX_DEFAULT
+	closemessage
 	fadedefaultbgm
 	delay 50
-	applymovement LOCALID_PARADIP_SPEAKER, Paradip_Movement_106
+	applymovement LOCALID_PARADIP_SPEAKER, Paradip_Movement_114
 	waitmovement 0
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_107, MSGBOX_DEFAULT
+	msgbox Paradip_Text_115, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_108, MSGBOX_DEFAULT
+	msgbox Paradip_Text_116, MSGBOX_DEFAULT
 	setvar VAR_ACT1_STATE, ACT1_SPOKE
 	closemessage
 	delay 20
 	playse SE_RG_SS_ANNE_HORN
 	delay 60
 	setspeaker Name_Driver
-	msgbox Paradip_Text_109, MSGBOX_DEFAULT
+	msgbox Paradip_Text_117, MSGBOX_DEFAULT
 	setspeaker Name_Driver
-	msgbox Paradip_Text_110, MSGBOX_DEFAULT
+	msgbox Paradip_Text_118, MSGBOX_DEFAULT
 	closemessage
 	delay 60
-	applymovement LOCALID_PARADIP_SPEAKER, Paradip_Movement_111
+	applymovement LOCALID_PARADIP_SPEAKER, Paradip_Movement_119
 	waitmovement 0
 	setspeaker Name_Driver
-	msgbox Paradip_Text_112, MSGBOX_DEFAULT
+	msgbox Paradip_Text_120, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_113, MSGBOX_DEFAULT
+	msgbox Paradip_Text_121, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_114, MSGBOX_DEFAULT
+	msgbox Paradip_Text_122, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_115, MSGBOX_DEFAULT
+	msgbox Paradip_Text_123, MSGBOX_DEFAULT
 	setspeaker Name_Driver
-	msgbox Paradip_Text_116, MSGBOX_DEFAULT
+	msgbox Paradip_Text_124, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Prasanta
-	msgbox Paradip_Text_117, MSGBOX_DEFAULT
+	msgbox Paradip_Text_125, MSGBOX_DEFAULT
 	setvar VAR_ACT1_STATE, ACT1_CALLED
 	setflag FLAG_CH_SEEN_BALUGAON
 	setflag FLAG_CH_MA_OUT
 	closemessage
 	setspeaker Name_Driver
-	msgbox Paradip_Text_118, MSGBOX_DEFAULT
+	msgbox Paradip_Text_126, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -751,7 +799,7 @@ Paradip_EventScript_Left::
 	lock
 	faceplayer
 	setspeaker Name_Ambika
-	msgbox Paradip_Text_119, MSGBOX_DEFAULT
+	msgbox Paradip_Text_127, MSGBOX_DEFAULT
 	release
 	end
 
@@ -759,7 +807,7 @@ Paradip_EventScript_Juhi4::
 	lock
 	faceplayer
 	setspeaker Name_Juhi
-	msgbox Paradip_Text_120, MSGBOX_DEFAULT
+	msgbox Paradip_Text_128, MSGBOX_DEFAULT
 	release
 	end
 
@@ -807,29 +855,35 @@ Paradip_Text_7:
 	.string "I didn’t like it. No sea.$"
 
 Paradip_Text_8:
+	.string "I’ve put one box to the side. It hasn’t\n"
+	.string "got an address. It’s blankets.\p"
+	.string "Somebody’s going to need it before I’ve\n"
+	.string "found the right form.$"
+
+Paradip_Text_9:
 	.string "Wingull rides up on the crane’s hook\n"
 	.string "every morning and flies down. It’s the\l"
 	.string "only one here who gets a free ride.$"
 
-Paradip_Text_9:
+Paradip_Text_10:
 	.string "Stop there. Nobody buys yet. The first\n"
 	.string "share isn’t for sale.$"
 
-Paradip_Text_10:
+Paradip_Text_11:
 	.string "When the boats come in, the first three\n"
 	.string "baskets go to houses that have got no\l"
 	.string "boat out. It’s always been that way. One\l"
 	.string "year it’s them, another year it’s you.$"
 
-Paradip_Text_11:
+Paradip_Text_12:
 	.string "“I’ve got three baskets, and one good\n"
 	.string "knee. Will you carry?”$"
 
-Paradip_Text_12:
+Paradip_Text_13:
 	.string "Good. I don’t say NAMES on the quay, it\n"
 	.string "embarrasses people. So listen.$"
 
-Paradip_Text_13:
+Paradip_Text_14:
 	.string "One’s for the man who taught this whole\n"
 	.string "lane to spell. One’s for the twins whose\l"
 	.string "mother works the crane at night. And\l"
@@ -839,122 +893,148 @@ Paradip_Text_13:
 	.string "they’ll tell you. They’ll tell you all\l"
 	.string "about it.$"
 
-Paradip_Text_14:
+Paradip_Text_15:
 	.string "Then you can hold the scales. They’re\n"
 	.string "wrong, but they’re wrong for everybody.$"
 
-Paradip_Text_15:
+Paradip_Text_16:
 	.string "All three? And did he check your\n"
 	.string "spelling? Ha! He checked mine at my\l"
 	.string "wedding.$"
 
-Paradip_Text_16:
+Paradip_Text_17:
 	.string "Here. This was my husband’s. Good rod.\n"
 	.string "It never caught him a thing in eleven\l"
 	.string "years, so there’s a lot of luck still in\l"
 	.string "it.$"
 
-Paradip_Text_17:
+Paradip_Text_18:
 	.string "RIGHT! NOW you can buy! Who’s first?\n"
 	.string "Not you, Pati, you’re always first!$"
 
-Paradip_Text_18:
+Paradip_Text_19:
 	.string "Your bag’s full. I’m not surprised, the\n"
 	.string "way you say yes to people.$"
 
-Paradip_Text_19:
+Paradip_Text_20:
 	.string "Nobody’s written it down, you know, the\n"
 	.string "first share. There’s no rule. If there\l"
 	.string "was a rule, somebody’d find a way round\l"
 	.string "it.$"
 
-Paradip_Text_20:
+Paradip_Text_21:
 	.string "Four hundred. FOUR HUNDRED. For THAT?\n"
 	.string "It’s looking at me as if it’s insulted,\l"
 	.string "and I agree with it.$"
 
-Paradip_Text_21:
+Paradip_Text_22:
+	.string "Three seventy-five. We both said it at\n"
+	.string "the same time. Then we bought the whole\l"
+	.string "catch, and sent it down to the beach\l"
+	.string "for them.$"
+
+Paradip_Text_23:
 	.string "Three fifty. We’ve been stuck at three\n"
 	.string "fifty since my father’s time. Pati’s\l"
 	.string "father wouldn’t move either. Lovely man.\l"
 	.string "We’re having dinner later.$"
 
-Paradip_Text_22:
+Paradip_Text_24:
+	.string "Nobody in my family’s ever moved off a\n"
+	.string "price before. My father would be\l"
+	.string "furious. Then he’d ask if there was\l"
+	.string "enough rice.$"
+
+Paradip_Text_25:
 	.string "Pelipper’s beak is packed with ice and\n"
 	.string "eleven fish. It’s being incredibly brave\l"
 	.string "about the eleven fish.$"
 
-Paradip_Text_23:
+Paradip_Text_26:
 	.string "Purrloin is looking the other way. It’s\n"
 	.string "the best anybody has ever looked the\l"
 	.string "other way.$"
 
-Paradip_Text_24:
+Paradip_Text_27:
 	.string "A net’s only holes, tied together. My\n"
 	.string "father told me that. I’ve been trying to\l"
 	.string "work out if it’s clever for fifty years.$"
 
-Paradip_Text_25:
+Paradip_Text_28:
+	.string "I’ve got it. The holes are what you let\n"
+	.string "go. The knots are what you don’t.\p"
+	.string "…No. It’s gone again.$"
+
+Paradip_Text_29:
 	.string "Krabby snips off a loose end. Then\n"
 	.string "another one. Then one that wasn’t\l"
 	.string "loose.$"
 
-Paradip_Text_26:
+Paradip_Text_30:
 	.string "We’re ships! That’s the anchor. When you\n"
 	.string "touch it, you’re home. Chintu never\l"
 	.string "touches it. He just goes round and\l"
 	.string "round. He says he’s at SEA.$"
 
-Paradip_Text_27:
+Paradip_Text_31:
+	.string "Chintu touched the anchor. He ran all\n"
+	.string "the way in, and he held on to it. I didn’t\l"
+	.string "even tease him.$"
+
+Paradip_Text_32:
 	.string "I’m a TANKER. I can’t stop. It takes me\n"
 	.string "nine kilometres to stop.$"
 
-Paradip_Text_28:
+Paradip_Text_33:
+	.string "I stopped. When he was talking. It only\n"
+	.string "took me one step.$"
+
+Paradip_Text_34:
 	.string "This one goes up the coast, to the\n"
 	.string "forest side. When she goes. She’s having\l"
 	.string "her bottom scraped. We don’t stare.$"
 
-Paradip_Text_29:
+Paradip_Text_35:
 	.string "Simlipal? That’s me. Up the coast, and in\n"
 	.string "by the creek, to the forest side.\l"
 	.string "There’s a swell off the old village, but\l"
 	.string "we’ll be past it before it notices.$"
 
-Paradip_Text_30:
+Paradip_Text_36:
 	.string "What old village? …You’ll see it from the\n"
 	.string "boat. Just look straight ahead. I do.$"
 
-Paradip_Text_31:
+Paradip_Text_37:
 	.string "“Shall we go?”$"
 
-Paradip_Text_32:
+Paradip_Text_38:
 	.string "She’ll wait. She’s a very patient boat.\n"
 	.string "She’s had to be.$"
 
-Paradip_Text_33:
+Paradip_Text_39:
 	.string "“The creek’s still shut. I can put you in\n"
 	.string "at the old village again, if you’ve left\l"
 	.string "something. …HAVE you left something?”$"
 
-Paradip_Text_34:
+Paradip_Text_40:
 	.string "Simlipal creek’s still running too high.\n"
 	.string "I’ll sound the horn when it’s down. But I\l"
 	.string "go to Nua Dipajala twice a day, now. It’s\l"
 	.string "the curry.$"
 
-Paradip_Text_35:
+Paradip_Text_41:
 	.string "“Nua Dipajala?”$"
 
-Paradip_Text_36:
+Paradip_Text_42:
 	.string "“The old place, then?”$"
 
-Paradip_Text_37:
+Paradip_Text_43:
 	.string "I named my boat after my wife. Now when\n"
 	.string "I say “she’s slow this morning”, I have\l"
 	.string "to be very, very careful where I’m\l"
 	.string "standing.$"
 
-Paradip_Text_38:
+Paradip_Text_44:
 	.string "“Fish,” says somebody behind the door.\n"
 	.string "“F, I, S, H. You’d be surprised how many\l"
 	.string "people put a hook in it.” It opens. An\l"
@@ -965,12 +1045,12 @@ Paradip_Text_38:
 	.string "her name. She wrote it on my wall. It’s\l"
 	.string "still there.”$"
 
-Paradip_Text_39:
+Paradip_Text_45:
 	.string "A brass plate. “M. NAYAK, SCHOOLMASTER\n"
 	.string "(RETIRED). KNOCK ONCE. SPELLINGS\l"
 	.string "CORRECTED.”$"
 
-Paradip_Text_40:
+Paradip_Text_46:
 	.string "“Is it the FISH?” “It’s the FISH!”\n"
 	.string "“SHHH! Ma’s asleep!” The door opens the\l"
 	.string "width of one basket.\p"
@@ -978,76 +1058,81 @@ Paradip_Text_40:
 	.string "the biscuit in your pocket. The door\l"
 	.string "shuts, very, very quietly.$"
 
-Paradip_Text_41:
+Paradip_Text_47:
 	.string "A drawing’s pinned to the door. A crane,\n"
 	.string "a moon, and a very small person waving\l"
 	.string "from the top. “QUIET! SHE LIFTED A SHIP\l"
 	.string "LAST NIGHT.”$"
 
-Paradip_Text_42:
+Paradip_Text_48:
 	.string "“Not us! We’ve GOT a boat! It’s the\n"
 	.string "green one. No, that’s not moss, it’s\l"
 	.string "PAINT!”$"
 
-Paradip_Text_43:
+Paradip_Text_49:
 	.string "Somebody’s singing to a pot of rice, and\n"
 	.string "the pot’s nearly in tune.$"
 
-Paradip_Text_44:
+Paradip_Text_50:
 	.string "“We had first share last month, when he\n"
 	.string "broke his arm. It’s somebody else’s turn\l"
 	.string "now.” A pause. “…Is it the pomfret? No,\l"
 	.string "no. Go on. Take it.”$"
 
-Paradip_Text_45:
+Paradip_Text_51:
 	.string "A radio, a baby, and somebody shouting\n"
 	.string "the cricket score to somebody on the\l"
 	.string "roof.$"
 
-Paradip_Text_46:
+Paradip_Text_52:
 	.string "I’m the lighthouse! When I’m looking at\n"
 	.string "you, you’ve got to stand STILL. You’re\l"
 	.string "moving. I can SEE you moving.$"
 
-Paradip_Text_47:
+Paradip_Text_53:
+	.string "I looked at everybody last night, and\n"
+	.string "nobody moved at all. But that wasn’t\l"
+	.string "the game.$"
+
+Paradip_Text_54:
 	.string "…$"
 
-Paradip_Text_48:
+Paradip_Text_55:
 	.string "Shh! I’m a ship. He hasn’t seen me. If I\n"
 	.string "touch him, I’m home.$"
 
-Paradip_Text_49:
+Paradip_Text_56:
 	.string "Chinchou is the other lighthouse. It’s\n"
 	.string "much better at it, and it knows.$"
 
-Paradip_Text_50:
+Paradip_Text_57:
 	.string "Dry fish. You’ve got to turn it every\n"
 	.string "hour, and keep the cat off, and keep\l"
 	.string "your husband off. The cat’s easier.$"
 
-Paradip_Text_51:
+Paradip_Text_58:
 	.string "I said my sister’s name. I hadn’t said it\n"
 	.string "for forty years. It still fits in my\l"
 	.string "mouth.$"
 
-Paradip_Text_52:
+Paradip_Text_59:
 	.string "Skitty’s been given the job of guarding\n"
 	.string "the fish. It’s doing it with its eyes\l"
 	.string "shut.$"
 
-Paradip_Text_53:
+Paradip_Text_60:
 	.string "Forty years on ships. Osaka, Rotterdam,\n"
 	.string "Cape Town. Do you know what every\l"
 	.string "harbour’s got? One bench, and one old\l"
 	.string "fool who’ll tell you about Osaka.$"
 
-Paradip_Text_54:
+Paradip_Text_61:
 	.string "I’ve stood on this beach for a lot of\n"
 	.string "speeches. That’s the first one where\l"
 	.string "the man at the front was the most\l"
 	.string "frightened.$"
 
-Paradip_Text_55:
+Paradip_Text_62:
 	.string "Red, white, red, white. It takes me\n"
 	.string "eleven months to paint. By the time I\l"
 	.string "get to the bottom, the top needs doing.\p"
@@ -1055,27 +1140,32 @@ Paradip_Text_55:
 	.string "sad?” It’s a job that never runs out!\l"
 	.string "They should be so lucky.$"
 
-Paradip_Text_56:
+Paradip_Text_63:
+	.string "I came down the ladder to listen to him.\n"
+	.string "There’s one bit of white still not done,\l"
+	.string "up by the lamp. I think I’ll leave it.$"
+
+Paradip_Text_64:
 	.string "Smeargle has painted one very small red\n"
 	.string "stripe. On your shoe.$"
 
-Paradip_Text_57:
+Paradip_Text_65:
 	.string "PARADIP LIGHT. Thirty-one metres. Seen\n"
 	.string "at eighteen miles. Lit every night,\l"
 	.string "whether anybody’s out there or not.$"
 
-Paradip_Text_58:
+Paradip_Text_66:
 	.string "{PLAYER}. You found me. It isn’t hard,\n"
 	.string "these days. I just look for the tea.\l"
 	.string "I’ve had nineteen cups since morning.$"
 
-Paradip_Text_59:
+Paradip_Text_67:
 	.string "They walked here. Some of them walked\n"
 	.string "for a week. They want me to say\l"
 	.string "something. I mend nets, {PLAYER}. What\l"
 	.string "would I say?$"
 
-Paradip_Text_60:
+Paradip_Text_68:
 	.string "Go up and see Dipti at the light. She\n"
 	.string "kept it on, that night. I saw it from my\l"
 	.string "roof, once, very small. I’ve never\l"
@@ -1084,232 +1174,232 @@ Paradip_Text_60:
 	.string "gets dark. I’d be glad of one face I\l"
 	.string "know.$"
 
-Paradip_Text_61:
+Paradip_Text_69:
 	.string "Gyarados lies along the edge of the\n"
 	.string "beach like a second shore. Children\l"
 	.string "have put shells on it, all the way down,\l"
 	.string "very neatly. It’s holding quite still, so\l"
 	.string "they won’t fall off.$"
 
-Paradip_Text_62:
+Paradip_Text_70:
 	.string "Gyarados has turned round. It’s looking\n"
 	.string "north, up the coast.$"
 
-Paradip_Text_63:
+Paradip_Text_71:
 	.string "East! You were right, it WAS east. I\n"
 	.string "asked eleven people on the way, and\l"
 	.string "nine of them gave me lunch.\p"
 	.string "I saw him. I didn’t go up to him. I just\n"
 	.string "stood near. It was enough for one day.$"
 
-Paradip_Text_64:
+Paradip_Text_72:
 	.string "Four of us walked from Kendrapara, and\n"
 	.string "we didn’t know each other. Now I know\l"
 	.string "what all of them put in their tea.$"
 
-Paradip_Text_65:
+Paradip_Text_73:
 	.string "There’s no stage, no microphone, no\n"
 	.string "chairs. There’s a BOAT. I asked who’s\l"
 	.string "organising it and they said “organising\l"
 	.string "what?”$"
 
-Paradip_Text_66:
+Paradip_Text_74:
 	.string "The boats are in. People are coming down\n"
 	.string "out of the lanes in twos and threes, and\l"
 	.string "nobody’s talking much.$"
 
-Paradip_Text_67:
+Paradip_Text_75:
 	.string "I didn’t put my hand up. I thought I\n"
 	.string "would. I got it as far as here.$"
 
-Paradip_Text_68:
+Paradip_Text_76:
 	.string "I put mine up. I don’t know what I’ve\n"
 	.string "said yes to. It was just good to be\l"
 	.string "asked.$"
 
-Paradip_Text_69:
+Paradip_Text_77:
 	.string "He’s got no coat. Did you see? All those\n"
 	.string "people, and nobody’s told him to put a\l"
 	.string "coat on.$"
 
-Paradip_Text_70:
+Paradip_Text_78:
 	.string "I didn’t film the hands. I had the\n"
 	.string "camera up, and I… didn’t. Somebody else\l"
 	.string "will have.$"
 
-Paradip_Text_71:
+Paradip_Text_79:
 	.string "I only asked what comes next. Somebody\n"
 	.string "had to. I’ve got two daughters.$"
 
-Paradip_Text_72:
+Paradip_Text_80:
 	.string "I said my mother’s name so quietly I\n"
 	.string "don’t think it got past my teeth. The\l"
 	.string "next woman held my hand anyway.$"
 
-Paradip_Text_73:
+Paradip_Text_81:
 	.string "I’ve known him thirty years. He never\n"
 	.string "could tell a joke. He used to start\l"
 	.string "laughing before the end.$"
 
-Paradip_Text_74:
+Paradip_Text_82:
 	.string "Everyone’s crying, but nobody’s being\n"
 	.string "told off.$"
 
-Paradip_Text_75:
+Paradip_Text_83:
 	.string "You heard him. Go home, {PLAYER}. I’ll\n"
 	.string "stay a bit. They’re still saying names,\l"
 	.string "over there. Somebody ought to be here\l"
 	.string "for it.$"
 
-Paradip_Movement_76:
+Paradip_Movement_84:
 	walk_in_place_faster_up
 	step_end
 
-Paradip_Text_77:
+Paradip_Text_85:
 	.string "He’s standing on a boat. On the BEACH.\n"
 	.string "How’s anybody going to hear him from…\l"
 	.string "oh. They’ve all gone quiet.$"
 
-Paradip_Text_78:
+Paradip_Text_86:
 	.string "I’m not good at this. I mend nets.$"
 
-Paradip_Text_79:
+Paradip_Text_87:
 	.string "A man showed me my own face on his\n"
 	.string "phone. He said four hundred thousand\l"
 	.string "people had looked at it. I said, why? I\l"
 	.string "haven’t got anything to show them.$"
 
-Paradip_Text_80:
+Paradip_Text_88:
 	.string "Then the letters came. They’re all in\n"
 	.string "the boat here, behind me. I can’t put\l"
 	.string "them anywhere else. Every one of them’s\l"
 	.string "got a name in it.$"
 
-Paradip_Text_81:
+Paradip_Text_89:
 	.string "So I won’t make a speech. I’ll say three.\n"
 	.string "Then you say yours, as loud as you like.\l"
 	.string "The sea’s kept them long enough. It can\l"
 	.string "listen.$"
 
-Paradip_Text_82:
+Paradip_Text_90:
 	.string "Sujata.$"
 
-Paradip_Text_83:
+Paradip_Text_91:
 	.string "Mitu.$"
 
-Paradip_Text_84:
+Paradip_Text_92:
 	.string "Babuli.$"
 
-Paradip_Movement_85:
+Paradip_Movement_93:
 	emote_exclamation_mark
 	step_end
 
-Paradip_Text_86:
+Paradip_Text_94:
 	.string "…Rabindra. He went to move the boat.$"
 
-Paradip_Text_87:
+Paradip_Text_95:
 	.string "Arun and Tulu. My brothers. Both of\n"
 	.string "them.$"
 
-Paradip_Text_88:
+Paradip_Text_96:
 	.string "Biju.$"
 
-Paradip_Text_89:
+Paradip_Text_97:
 	.string "Biju! He could see the light!$"
 
-Paradip_Text_90:
+Paradip_Text_98:
 	.string "After that it’s everybody. Some of them\n"
 	.string "shout. Some of them you can’t hear at\l"
 	.string "all. It goes along the beach and comes\l"
 	.string "back.$"
 
-Paradip_Text_91:
+Paradip_Text_99:
 	.string "You find you’re counting. You get to\n"
 	.string "sixty before you make yourself stop.$"
 
-Paradip_Text_92:
+Paradip_Text_100:
 	.string "Out on the water, one of the trawlers\n"
 	.string "puts its lamp on. Then the next one\l"
 	.string "does. Then all of them.$"
 
-Paradip_Movement_93:
+Paradip_Movement_101:
 	walk_in_place_faster_up
 	step_end
 
-Paradip_Text_94:
+Paradip_Text_102:
 	.string "“And then what?” It’s a man from the\n"
 	.string "port. He isn’t being unkind. “We say the\l"
 	.string "names. Then it’s May, and it comes again.\l"
 	.string "Then what?”$"
 
-Paradip_Text_95:
+Paradip_Text_103:
 	.string "I know.$"
 
-Paradip_Text_96:
+Paradip_Text_104:
 	.string "I asked them to hold it. One night a\n"
 	.string "year. They said no, it brings the rain. It\l"
 	.string "does. I’ve fished in that rain all my\l"
 	.string "life. I’m not a stupid man.$"
 
-Paradip_Text_97:
+Paradip_Text_105:
 	.string "I don’t have a plan. I have a boat. I’m\n"
 	.string "going to go out there and look at it. I\l"
 	.string "think somebody ought to look at it, and\l"
 	.string "ASK.$"
 
-Paradip_Text_98:
+Paradip_Text_106:
 	.string "And if I ever find out how to stop it.\n"
 	.string "…If there was a way. Who’d come?$"
 
-Paradip_Text_99:
+Paradip_Text_107:
 	.string "Nobody says a word. Then somebody at\n"
 	.string "the front puts up a hand.$"
 
-Paradip_Movement_100:
+Paradip_Movement_108:
 	jump_in_place_up
 	step_end
 
-Paradip_Movement_101:
+Paradip_Movement_109:
 	jump_in_place_up
 	step_end
 
-Paradip_Movement_102:
+Paradip_Movement_110:
 	jump_in_place_up
 	step_end
 
-Paradip_Text_103:
+Paradip_Text_111:
 	.string "And then it’s all along the beach, as far\n"
 	.string "as you can see. Hands.$"
 
-Paradip_Movement_104:
+Paradip_Movement_112:
 	emote_exclamation_mark
 	step_end
 
-Paradip_Text_105:
+Paradip_Text_113:
 	.string "…No. No, put them down. Please. I was\n"
 	.string "only… It’s late. Go and eat something.\l"
 	.string "All of you, go and eat.$"
 
-Paradip_Movement_106:
+Paradip_Movement_114:
 	walk_in_place_faster_down
 	step_end
 
-Paradip_Text_107:
+Paradip_Text_115:
 	.string "{PLAYER}. You came. Is that four, now?\n"
 	.string "Show me. That’s Dipti’s lamp. That’s a\l"
 	.string "good one to have.$"
 
-Paradip_Text_108:
+Paradip_Text_116:
 	.string "You didn’t put your hand up. I looked.\n"
 	.string "…Good. Don’t. Somebody has to be at the\l"
 	.string "door when we all come back.$"
 
-Paradip_Text_109:
+Paradip_Text_117:
 	.string "{PLAYER}! {PLAYER}! Your mother’s rung\n"
 	.string "the harbour office! She rang them FOUR\l"
 	.string "TIMES! They thought it was a ship!$"
 
-Paradip_Text_110:
+Paradip_Text_118:
 	.string "She says the roof beam goes up\n"
 	.string "tomorrow. The whole village is doing it.\l"
 	.string "They need everybody’s hands. It’s the\l"
@@ -1317,40 +1407,40 @@ Paradip_Text_110:
 	.string "Prasanta’s house. She says, whatever\l"
 	.string "you do, don’t tell…$"
 
-Paradip_Movement_111:
+Paradip_Movement_119:
 	emote_exclamation_mark
 	step_end
 
-Paradip_Text_112:
+Paradip_Text_120:
 	.string "…He’s right there, isn’t he?$"
 
-Paradip_Text_113:
+Paradip_Text_121:
 	.string "My house?$"
 
-Paradip_Text_114:
+Paradip_Text_122:
 	.string "I swept that floor. I swept it, and then\n"
 	.string "I went to shut the door, and there\l"
 	.string "wasn’t a door.$"
 
-Paradip_Text_115:
+Paradip_Text_123:
 	.string "Who asked them to?$"
 
-Paradip_Text_116:
+Paradip_Text_124:
 	.string "Nobody asked them, Prasanta bhai.\n"
 	.string "That’s the whole… Nobody had to.$"
 
-Paradip_Text_117:
+Paradip_Text_125:
 	.string "Go home, {PLAYER}. Lift it straight. The\n"
 	.string "left side of that wall was always low.\l"
 	.string "…Tell them I’ll come and see it. Some\l"
 	.string "day. Tell them that.$"
 
-Paradip_Text_118:
+Paradip_Text_126:
 	.string "Bus is up on the road, by the Centre\n"
 	.string "side. She’s running. Well, she’s shaking.\l"
 	.string "Whenever you’re ready.$"
 
-Paradip_Text_119:
+Paradip_Text_127:
 	.string "He went at first light, north, in the\n"
 	.string "boat. Forty people went along the shore\l"
 	.string "beside him. He told them to go home.\l"
@@ -1359,7 +1449,7 @@ Paradip_Text_119:
 	.string "spare room, and somebody has to answer\l"
 	.string "all these letters.$"
 
-Paradip_Text_120:
+Paradip_Text_128:
 	.string "Eleven million. I didn’t post the hands.\n"
 	.string "Somebody did. It’s only nine seconds\l"
 	.string "long, and he looks as if he’s started a\l"

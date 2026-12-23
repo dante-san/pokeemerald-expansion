@@ -152,16 +152,28 @@ CuttackRoofs_EventScript_Kid1_c0::
 CuttackRoofs_EventScript_Kid2::
 	lock
 	faceplayer
+	goto_if_set FLAG_CH_KITES, CuttackRoofs_EventScript_Kid2_c0
 	setspeaker NULL
 	msgbox CuttackRoofs_Text_34, MSGBOX_DEFAULT
+	release
+	end
+CuttackRoofs_EventScript_Kid2_c0::
+	setspeaker NULL
+	msgbox CuttackRoofs_Text_35, MSGBOX_DEFAULT
 	release
 	end
 
 CuttackRoofs_EventScript_Pickle::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, CuttackRoofs_EventScript_Pickle_c0
 	setspeaker Name_Pickle
-	msgbox CuttackRoofs_Text_35, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_36, MSGBOX_DEFAULT
+	release
+	end
+CuttackRoofs_EventScript_Pickle_c0::
+	setspeaker Name_Pickle
+	msgbox CuttackRoofs_Text_37, MSGBOX_DEFAULT
 	release
 	end
 
@@ -172,7 +184,7 @@ CuttackRoofs_EventScript_Thief::
 	playmoncry SPECIES_SKWOVET, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_36, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_38, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -180,8 +192,14 @@ CuttackRoofs_EventScript_Thief::
 CuttackRoofs_EventScript_Dia::
 	lock
 	faceplayer
+	goto_if_set FLAG_CH_KITES, CuttackRoofs_EventScript_Dia_c0
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_37, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_39, MSGBOX_DEFAULT
+	release
+	end
+CuttackRoofs_EventScript_Dia_c0::
+	setspeaker NULL
+	msgbox CuttackRoofs_Text_40, MSGBOX_DEFAULT
 	release
 	end
 
@@ -192,7 +210,7 @@ CuttackRoofs_EventScript_Bud::
 	playmoncry SPECIES_BUDEW, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_38, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_41, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -201,7 +219,7 @@ CuttackRoofs_EventScript_Kaka::
 	lock
 	faceplayer
 	setspeaker Name_Kaka
-	msgbox CuttackRoofs_Text_39, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_42, MSGBOX_DEFAULT
 	release
 	end
 
@@ -212,7 +230,7 @@ CuttackRoofs_EventScript_Flit::
 	playmoncry SPECIES_FLETCHLING, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_40, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_43, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -220,16 +238,28 @@ CuttackRoofs_EventScript_Flit::
 CuttackRoofs_EventScript_Sky::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, CuttackRoofs_EventScript_Sky_c0
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_41, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_44, MSGBOX_DEFAULT
+	release
+	end
+CuttackRoofs_EventScript_Sky_c0::
+	setspeaker NULL
+	msgbox CuttackRoofs_Text_45, MSGBOX_DEFAULT
 	release
 	end
 
 CuttackRoofs_EventScript_Boy::
 	lock
 	faceplayer
+	goto_if_set FLAG_CH_KITES, CuttackRoofs_EventScript_Boy_c0
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_42, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_46, MSGBOX_DEFAULT
+	release
+	end
+CuttackRoofs_EventScript_Boy_c0::
+	setspeaker NULL
+	msgbox CuttackRoofs_Text_47, MSGBOX_DEFAULT
 	release
 	end
 
@@ -240,7 +270,7 @@ CuttackRoofs_EventScript_Pig::
 	playmoncry SPECIES_PIDOVE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_43, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_48, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -249,7 +279,7 @@ CuttackRoofs_EventScript_Sleeper::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_44, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_49, MSGBOX_DEFAULT
 	release
 	end
 
@@ -260,7 +290,7 @@ CuttackRoofs_EventScript_Fan::
 	playmoncry SPECIES_HOPPIP, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_45, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_50, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -270,25 +300,25 @@ CuttackRoofs_EventScript_Down::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, CuttackRoofs_EventScript_Down_c0
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_46, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_51, MSGBOX_DEFAULT
 	release
 	end
 CuttackRoofs_EventScript_Down_c0::
 	setspeaker NULL
-	msgbox CuttackRoofs_Text_47, MSGBOX_DEFAULT
+	msgbox CuttackRoofs_Text_52, MSGBOX_DEFAULT
 	release
 	end
 
 CuttackRoofs_EventScript_Sign1::
-	msgbox CuttackRoofs_Text_48, MSGBOX_SIGN
+	msgbox CuttackRoofs_Text_53, MSGBOX_SIGN
 	end
 
 CuttackRoofs_EventScript_Sign2::
-	msgbox CuttackRoofs_Text_49, MSGBOX_SIGN
+	msgbox CuttackRoofs_Text_54, MSGBOX_SIGN
 	end
 
 CuttackRoofs_EventScript_Sign3::
-	msgbox CuttackRoofs_Text_50, MSGBOX_SIGN
+	msgbox CuttackRoofs_Text_55, MSGBOX_SIGN
 	end
 
 CuttackRoofs_Text_1:
@@ -456,6 +486,10 @@ CuttackRoofs_Text_34:
 	.string "don’t look down, it’s just a floor.$"
 
 CuttackRoofs_Text_35:
+	.string "I looked down. It’s a REALLY long way! I\n"
+	.string "can’t stop looking now.$"
+
+CuttackRoofs_Text_36:
 	.string "Mango, lime, chilli, and this one’s just\n"
 	.string "called DON’T. They need sun for eleven\l"
 	.string "days and somebody watching for all of\l"
@@ -463,75 +497,95 @@ CuttackRoofs_Text_35:
 	.string "The somebody’s me. The somebody I’m\n"
 	.string "watching for is HIM.$"
 
-CuttackRoofs_Text_36:
+CuttackRoofs_Text_37:
+	.string "Day eleven, and not one piece missing. I\n"
+	.string "was so proud.\p"
+	.string "…There’s a small paper hat in the jar.$"
+
+CuttackRoofs_Text_38:
 	.string "Skwovet is wearing a small paper hat. It\n"
 	.string "thinks this is a disguise.$"
 
-CuttackRoofs_Text_37:
+CuttackRoofs_Text_39:
 	.string "I came up here as a bride, and I planted\n"
 	.string "one tulsi… no, that’s mint. My eyes! Now\l"
 	.string "it’s a farm. I’ve got forty kinds of\l"
 	.string "green and no stairs in my knees. So the\l"
 	.string "grandchildren come up.$"
 
-CuttackRoofs_Text_38:
+CuttackRoofs_Text_40:
+	.string "I saw you run past my pots. My husband\n"
+	.string "used to run like that up here. He never\l"
+	.string "once stepped on one, either.$"
+
+CuttackRoofs_Text_41:
 	.string "Budew has taken the sunniest pot. The\n"
 	.string "plant that was in it has been moved,\l"
 	.string "politely, to the side.$"
 
-CuttackRoofs_Text_39:
+CuttackRoofs_Text_42:
 	.string "Shh. Downstairs they think I’m too old\n"
 	.string "for this. My grandson thinks HE’s\l"
 	.string "teaching ME.\p"
 	.string "I cut Rafiq’s father’s line in 1961. I’ve\n"
 	.string "never told Rafiq. Don’t you, either.$"
 
-CuttackRoofs_Text_40:
+CuttackRoofs_Text_43:
 	.string "Fletchling is flying circles round the\n"
 	.string "kite, showing it how.$"
 
-CuttackRoofs_Text_41:
+CuttackRoofs_Text_44:
 	.string "You can see both rivers from here. You\n"
 	.string "can see the works, and the wall. And if\l"
 	.string "it’s clear, a tiny light at night, right\l"
 	.string "on the edge. That’s Paradip.$"
 
-CuttackRoofs_Text_42:
+CuttackRoofs_Text_45:
+	.string "Boats, going down to Paradip. All day\n"
+	.string "long. I started to count them, and then\l"
+	.string "I just waved.$"
+
+CuttackRoofs_Text_46:
 	.string "Mine’s the smallest kite up here. It’s\n"
 	.string "been cut nine times and it’s come home\l"
 	.string "nine times. It’s called Pigeon.$"
 
-CuttackRoofs_Text_43:
+CuttackRoofs_Text_47:
+	.string "Pigeon went up next to Salma’s big one!\n"
+	.string "They didn’t cut each other. They just\l"
+	.string "flew.$"
+
+CuttackRoofs_Text_48:
 	.string "This one’s called Kite.$"
 
-CuttackRoofs_Text_44:
+CuttackRoofs_Text_49:
 	.string "Zzz… it’s cooler up here… zzz… no, I’m\n"
 	.string "awake. I was checking the stars.\l"
 	.string "They’re not out yet. I’ll keep checking.$"
 
-CuttackRoofs_Text_45:
+CuttackRoofs_Text_50:
 	.string "Hoppip is tied to the bench with a very\n"
 	.string "long thread. It asked to be. It likes\l"
 	.string "coming back.$"
 
-CuttackRoofs_Text_46:
+CuttackRoofs_Text_51:
 	.string "Works? Down these stairs. Watch the\n"
 	.string "third step. It’s been “going to be\l"
 	.string "fixed” since I was a boy, and I’m the\l"
 	.string "one who fixes things.$"
 
-CuttackRoofs_Text_47:
+CuttackRoofs_Text_52:
 	.string "The gate’s open now, you know. …You like\n"
 	.string "it better up here. Everyone does.$"
 
-CuttackRoofs_Text_48:
+CuttackRoofs_Text_53:
 	.string "It’s a bridge now. But you can still read\n"
 	.string "the paint: RETURN TO JAGU.$"
 
-CuttackRoofs_Text_49:
+CuttackRoofs_Text_54:
 	.string "It’s a bridge now. But you can still read\n"
 	.string "the paint: RETURN TO JAGU.$"
 
-CuttackRoofs_Text_50:
+CuttackRoofs_Text_55:
 	.string "A string cot, a quilt, and one book, face\n"
 	.string "down, at the exciting part.$"

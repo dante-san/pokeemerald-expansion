@@ -77,8 +77,14 @@ BhubaneswarCentre_EventScript_Clinic_c0::
 BhubaneswarCentre_EventScript_Sitter::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, BhubaneswarCentre_EventScript_Sitter_c0
 	setspeaker NULL
 	msgbox BhubaneswarCentre_Text_9, MSGBOX_DEFAULT
+	release
+	end
+BhubaneswarCentre_EventScript_Sitter_c0::
+	setspeaker NULL
+	msgbox BhubaneswarCentre_Text_10, MSGBOX_DEFAULT
 	release
 	end
 
@@ -118,3 +124,7 @@ BhubaneswarCentre_Text_9:
 	.string "doesn’t sleep in October. None of them\l"
 	.string "do.\p"
 	.string "So we all sleep fine. I think about that.$"
+
+BhubaneswarCentre_Text_10:
+	.string "She SLEPT! Nine hours! Her whole shift\n"
+	.string "came to look.$"

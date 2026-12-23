@@ -87,8 +87,14 @@ ParadipCentre_EventScript_Nitu_ShelfSEAL4::
 ParadipCentre_EventScript_Cook::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, ParadipCentre_EventScript_Cook_c0
 	setspeaker NULL
 	msgbox ParadipCentre_Text_7, MSGBOX_DEFAULT
+	release
+	end
+ParadipCentre_EventScript_Cook_c0::
+	setspeaker NULL
+	msgbox ParadipCentre_Text_8, MSGBOX_DEFAULT
 	release
 	end
 
@@ -97,12 +103,12 @@ ParadipCentre_EventScript_Walker2::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, ParadipCentre_EventScript_Walker2_c0
 	setspeaker NULL
-	msgbox ParadipCentre_Text_8, MSGBOX_DEFAULT
+	msgbox ParadipCentre_Text_9, MSGBOX_DEFAULT
 	release
 	end
 ParadipCentre_EventScript_Walker2_c0::
 	setspeaker NULL
-	msgbox ParadipCentre_Text_9, MSGBOX_DEFAULT
+	msgbox ParadipCentre_Text_10, MSGBOX_DEFAULT
 	release
 	end
 
@@ -139,12 +145,17 @@ ParadipCentre_Text_7:
 	.string "here LONG.$"
 
 ParadipCentre_Text_8:
+	.string "I cooked for four hundred last night,\n"
+	.string "on the sand. I didn’t burn any of it. I\l"
+	.string "don’t think anybody would’ve said.$"
+
+ParadipCentre_Text_9:
 	.string "We came on the bus from Bhubaneswar,\n"
 	.string "the whole class. Nobody lost anybody.\l"
 	.string "We just thought there should be a lot\l"
 	.string "of people.$"
 
-ParadipCentre_Text_9:
+ParadipCentre_Text_10:
 	.string "I wrote my cousin’s name on a paper\n"
 	.string "boat, after. I didn’t know what else to\l"
 	.string "do with my hands.$"

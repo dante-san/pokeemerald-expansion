@@ -85,8 +85,14 @@ CuttackCentre_EventScript_Kundan_ShelfSEAL3::
 CuttackCentre_EventScript_Patient::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, CuttackCentre_EventScript_Patient_c0
 	setspeaker NULL
 	msgbox CuttackCentre_Text_7, MSGBOX_DEFAULT
+	release
+	end
+CuttackCentre_EventScript_Patient_c0::
+	setspeaker NULL
+	msgbox CuttackCentre_Text_8, MSGBOX_DEFAULT
 	release
 	end
 
@@ -95,12 +101,12 @@ CuttackCentre_EventScript_Waiting::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, CuttackCentre_EventScript_Waiting_c0
 	setspeaker NULL
-	msgbox CuttackCentre_Text_8, MSGBOX_DEFAULT
+	msgbox CuttackCentre_Text_9, MSGBOX_DEFAULT
 	release
 	end
 CuttackCentre_EventScript_Waiting_c0::
 	setspeaker NULL
-	msgbox CuttackCentre_Text_9, MSGBOX_DEFAULT
+	msgbox CuttackCentre_Text_10, MSGBOX_DEFAULT
 	release
 	end
 
@@ -133,10 +139,15 @@ CuttackCentre_Text_7:
 	.string "carried me here himself.$"
 
 CuttackCentre_Text_8:
+	.string "I can stand on it again. I’m back\n"
+	.string "tomorrow. That stone and I have got\l"
+	.string "something to finish.$"
+
+CuttackCentre_Text_9:
 	.string "I’m not ill. I just like the sound in here.\n"
 	.string "Somebody’s always getting better.$"
 
-CuttackCentre_Text_9:
+CuttackCentre_Text_10:
 	.string "I heard Ambika passed through. We’re\n"
 	.string "from the same district. I think I’ll\l"
 	.string "start walking, too.$"

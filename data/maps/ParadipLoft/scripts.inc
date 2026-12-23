@@ -27,8 +27,14 @@ ParadipLoft_EventScript_Radha2::
 ParadipLoft_EventScript_Mili::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SPOKE, ParadipLoft_EventScript_Mili_c0
 	setspeaker Name_Mili
 	msgbox ParadipLoft_Text_4, MSGBOX_DEFAULT
+	release
+	end
+ParadipLoft_EventScript_Mili_c0::
+	setspeaker Name_Mili
+	msgbox ParadipLoft_Text_5, MSGBOX_DEFAULT
 	release
 	end
 
@@ -39,7 +45,7 @@ ParadipLoft_EventScript_Thread::
 	playmoncry SPECIES_SPINARAK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox ParadipLoft_Text_5, MSGBOX_DEFAULT
+	msgbox ParadipLoft_Text_6, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -70,6 +76,11 @@ ParadipLoft_Text_4:
 	.string "WORLD at floats.$"
 
 ParadipLoft_Text_5:
+	.string "I wrote a name on a float. I don’t know\n"
+	.string "her. The man said there were some that\l"
+	.string "nobody had come to read out.$"
+
+ParadipLoft_Text_6:
 	.string "Spinarak does the very fine nets, for\n"
 	.string "the very small fish that have to be let\l"
 	.string "go. It does them in one piece, from the\l"

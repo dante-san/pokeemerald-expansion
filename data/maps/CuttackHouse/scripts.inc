@@ -47,8 +47,14 @@ CuttackHouse_EventScript_Badama_after::
 CuttackHouse_EventScript_Bapi::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, CuttackHouse_EventScript_Bapi_c0
 	setspeaker NULL
 	msgbox CuttackHouse_Text_9, MSGBOX_DEFAULT
+	release
+	end
+CuttackHouse_EventScript_Bapi_c0::
+	setspeaker NULL
+	msgbox CuttackHouse_Text_10, MSGBOX_DEFAULT
 	release
 	end
 
@@ -56,7 +62,7 @@ CuttackHouse_EventScript_Cousin::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox CuttackHouse_Text_10, MSGBOX_DEFAULT
+	msgbox CuttackHouse_Text_11, MSGBOX_DEFAULT
 	release
 	end
 
@@ -67,7 +73,7 @@ CuttackHouse_EventScript_Keys::
 	playmoncry SPECIES_KLEFKI, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CuttackHouse_Text_11, MSGBOX_DEFAULT
+	msgbox CuttackHouse_Text_12, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -107,11 +113,15 @@ CuttackHouse_Text_9:
 	.string "found it’s quicker to say hello.$"
 
 CuttackHouse_Text_10:
+	.string "I know who you are now! You’re… no.\n"
+	.string "Hello.$"
+
+CuttackHouse_Text_11:
 	.string "Twenty-two people, one bathroom. I’m\n"
 	.string "not late for college. I’m early for\l"
 	.string "tomorrow.$"
 
-CuttackHouse_Text_11:
+CuttackHouse_Text_12:
 	.string "Klefki has every key in the house. It\n"
 	.string "gives you the right one before you’ve\l"
 	.string "asked. If it doesn’t like you, it gives\l"

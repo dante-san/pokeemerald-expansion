@@ -28,8 +28,14 @@ BalugaonMend_EventScript_Timburr::
 BalugaonMend_EventScript_Runu::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, BalugaonMend_EventScript_Runu_c0
 	setspeaker Name_Runu
 	msgbox BalugaonMend_Text_4, MSGBOX_DEFAULT
+	release
+	end
+BalugaonMend_EventScript_Runu_c0::
+	setspeaker Name_Runu
+	msgbox BalugaonMend_Text_5, MSGBOX_DEFAULT
 	release
 	end
 
@@ -40,7 +46,7 @@ BalugaonMend_EventScript_Wooper::
 	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonMend_Text_5, MSGBOX_DEFAULT
+	msgbox BalugaonMend_Text_6, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -48,16 +54,28 @@ BalugaonMend_EventScript_Wooper::
 BalugaonMend_EventScript_Boatman::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, BalugaonMend_EventScript_Boatman_c0
 	setspeaker Name_Boatman
-	msgbox BalugaonMend_Text_6, MSGBOX_DEFAULT
+	msgbox BalugaonMend_Text_7, MSGBOX_DEFAULT
+	release
+	end
+BalugaonMend_EventScript_Boatman_c0::
+	setspeaker Name_Boatman
+	msgbox BalugaonMend_Text_8, MSGBOX_DEFAULT
 	release
 	end
 
 BalugaonMend_EventScript_Natha::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, BalugaonMend_EventScript_Natha_c0
 	setspeaker Name_Natha
-	msgbox BalugaonMend_Text_7, MSGBOX_DEFAULT
+	msgbox BalugaonMend_Text_9, MSGBOX_DEFAULT
+	release
+	end
+BalugaonMend_EventScript_Natha_c0::
+	setspeaker Name_Natha
+	msgbox BalugaonMend_Text_10, MSGBOX_DEFAULT
 	release
 	end
 
@@ -68,13 +86,13 @@ BalugaonMend_EventScript_Gull::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonMend_Text_8, MSGBOX_DEFAULT
+	msgbox BalugaonMend_Text_11, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
 BalugaonMend_EventScript_OurSign11::
-	msgbox BalugaonMend_Text_9, MSGBOX_SIGN
+	msgbox BalugaonMend_Text_12, MSGBOX_SIGN
 	end
 
 BalugaonMend_Text_1:
@@ -100,30 +118,46 @@ BalugaonMend_Text_4:
 	.string "eights on it, and it’s still wrong.$"
 
 BalugaonMend_Text_5:
+	.string "The school’s got half a roof! We all sit\n"
+	.string "under the half. When it rains, we all like\l"
+	.string "each other much more.$"
+
+BalugaonMend_Text_6:
 	.string "Wooper digs, and finds things, and gives\n"
 	.string "them back. There’s a whole row of them\l"
 	.string "on the wall: a cup, one bell, eleven left\l"
 	.string "shoes.$"
 
-BalugaonMend_Text_6:
+BalugaonMend_Text_7:
 	.string "She turned over twice and came home on\n"
 	.string "her own. You don’t scrap a boat like\l"
 	.string "that. You say thank you, and you get\l"
 	.string "the tar.$"
 
-BalugaonMend_Text_7:
+BalugaonMend_Text_8:
+	.string "She’s been out as far as the first\n"
+	.string "marker. She pulls a bit to the left. So\l"
+	.string "do I, these days.$"
+
+BalugaonMend_Text_9:
 	.string "Still here, the pair of us. Neither of us\n"
 	.string "did anything clever. We just didn’t let\l"
 	.string "go.\p"
 	.string "Kunti’s lost the board. She says that\n"
 	.string "means she won.$"
 
-BalugaonMend_Text_8:
+BalugaonMend_Text_10:
+	.string "It’s put out a new leaf. There, up by the\n"
+	.string "break. I’ve told everybody.\p"
+	.string "Kunti’s told everybody that I’ve told\n"
+	.string "everybody.$"
+
+BalugaonMend_Text_11:
 	.string "Wingull sat out the whole storm on the\n"
 	.string "shelter roof, shouting. People say it\l"
 	.string "helped.$"
 
-BalugaonMend_Text_9:
+BalugaonMend_Text_12:
 	.string "ROAD WASHED OUT.\p"
 	.string "Under it, in crayon: “but only a bit”.$"
 @ [/chakra life]
