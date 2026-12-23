@@ -52,17 +52,37 @@ DeltaRoad_EventScript_Sign2::
 	msgbox DeltaRoad_Text_20, MSGBOX_SIGN
 	end
 
+DeltaRoad_EventScript_ShrimpHut::
+	lockall
+	setspeaker NULL
+	msgbox DeltaRoad_Text_21, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+DeltaRoad_EventScript_LoneHut::
+	lockall
+	setspeaker NULL
+	msgbox DeltaRoad_Text_22, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+DeltaRoad_EventScript_Sign5::
+	msgbox DeltaRoad_Text_23, MSGBOX_SIGN
+	end
+
 DeltaRoad_EventScript_Tiki::
 	lock
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, DeltaRoad_EventScript_Tiki_c0
 	setspeaker Name_Tiki
-	msgbox DeltaRoad_Text_21, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_24, MSGBOX_DEFAULT
 	release
 	end
 DeltaRoad_EventScript_Tiki_c0::
 	setspeaker Name_Tiki
-	msgbox DeltaRoad_Text_22, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_25, MSGBOX_DEFAULT
 	release
 	end
 
@@ -73,7 +93,7 @@ DeltaRoad_EventScript_Blue::
 	playmoncry SPECIES_SHELLOS, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_23, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_26, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -83,12 +103,12 @@ DeltaRoad_EventScript_Bansi::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, DeltaRoad_EventScript_Bansi_c0
 	setspeaker Name_Bansi
-	msgbox DeltaRoad_Text_24, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_27, MSGBOX_DEFAULT
 	release
 	end
 DeltaRoad_EventScript_Bansi_c0::
 	setspeaker Name_Bansi
-	msgbox DeltaRoad_Text_25, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_28, MSGBOX_DEFAULT
 	release
 	end
 
@@ -99,7 +119,7 @@ DeltaRoad_EventScript_Slow::
 	playmoncry SPECIES_SLOWPOKE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_26, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_29, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -111,7 +131,7 @@ DeltaRoad_EventScript_Pinch::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_27, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_30, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -123,7 +143,7 @@ DeltaRoad_EventScript_Pinch2::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_28, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_31, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -135,7 +155,7 @@ DeltaRoad_EventScript_Pinch3::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_29, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_32, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -147,7 +167,7 @@ DeltaRoad_EventScript_Hop::
 	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_30, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_33, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -159,7 +179,7 @@ DeltaRoad_EventScript_Tern::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_31, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_34, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -171,7 +191,7 @@ DeltaRoad_EventScript_Tern2::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_32, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_35, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -179,19 +199,19 @@ DeltaRoad_EventScript_Tern2::
 DeltaRoad_EventScript_Float::
 	lockall
 	setspeaker NULL
-	msgbox DeltaRoad_Text_33, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_36, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox DeltaRoad_Text_34, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_37, MSGBOX_DEFAULT
 	setflag FLAG_CH_FLOAT
 	removeobject LOCALID_DELTA_ROAD_FLOAT
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_ITEM
-	message DeltaRoad_Text_35
+	message DeltaRoad_Text_38
 	waitfanfare
 	waitmessage
 	waitbuttonpress
 	setspeaker NULL
-	msgbox DeltaRoad_Text_36, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_39, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -291,79 +311,96 @@ DeltaRoad_Text_19:
 	.string "there. Only one has crabs.$"
 
 DeltaRoad_Text_20:
+	.string "INTO THE ROOTS. The boards go on,\n"
+	.string "south. It isn’t the quick way. It isn’t a\l"
+	.string "way at all, really, it’s a visit.$"
+
+DeltaRoad_Text_21:
+	.string "Somebody’s asleep up there, with one\n"
+	.string "arm hanging down, and a string tied to\l"
+	.string "his finger. The other end of the string\l"
+	.string "goes into the shrimp pond.$"
+
+DeltaRoad_Text_22:
+	.string "Two pairs of shoes at the bottom of the\n"
+	.string "ladder. One pair’s been there so long\l"
+	.string "that a crab’s moved in. Nobody’s asked\l"
+	.string "it to leave.$"
+
+DeltaRoad_Text_23:
 	.string "PARADIP, straight on.\p"
 	.string "If it’s dark, never mind the signs. Walk\n"
 	.string "towards the light.$"
 
-DeltaRoad_Text_21:
+DeltaRoad_Text_24:
 	.string "He’s the blue sort. The ones from across\n"
 	.string "the creek are pink. They’re the SAME,\l"
 	.string "though. I introduced them. It went\l"
 	.string "really well.$"
 
-DeltaRoad_Text_22:
+DeltaRoad_Text_25:
 	.string "There’s a purple one now! Nobody\n"
 	.string "introduced them. They did it all by\l"
 	.string "themselves.$"
 
-DeltaRoad_Text_23:
+DeltaRoad_Text_26:
 	.string "Shellos looks at you out of both ends\n"
 	.string "at once, as far as you can tell.$"
 
-DeltaRoad_Text_24:
+DeltaRoad_Text_27:
 	.string "I’m not lost. I’m having a sit. When\n"
 	.string "you’re lost, you walk FASTER. That’s how\l"
 	.string "you can tell.$"
 
-DeltaRoad_Text_25:
+DeltaRoad_Text_28:
 	.string "Still not lost. I went to have a look at\n"
 	.string "the sea. It’s that way. It was there the\l"
 	.string "whole time.$"
 
-DeltaRoad_Text_26:
+DeltaRoad_Text_29:
 	.string "Slowpoke has had its tail in the shrimp\n"
 	.string "pond since morning. Something’s been\l"
 	.string "holding it for an hour. They both seem\l"
 	.string "all right about it.$"
 
-DeltaRoad_Text_27:
-	.string "Krabby waves one claw. It’s either hello\n"
-	.string "or the other thing.$"
-
-DeltaRoad_Text_28:
-	.string "Krabby waves one claw. It’s either hello\n"
-	.string "or the other thing.$"
-
-DeltaRoad_Text_29:
-	.string "Krabby waves one claw. It’s either hello\n"
-	.string "or the other thing.$"
-
 DeltaRoad_Text_30:
+	.string "Krabby waves one claw. It’s either hello\n"
+	.string "or the other thing.$"
+
+DeltaRoad_Text_31:
+	.string "Krabby waves one claw. It’s either hello\n"
+	.string "or the other thing.$"
+
+DeltaRoad_Text_32:
+	.string "Krabby waves one claw. It’s either hello\n"
+	.string "or the other thing.$"
+
+DeltaRoad_Text_33:
 	.string "Wooper has found the exact edge of the\n"
 	.string "rain, and it’s jumping in and out of it.$"
 
-DeltaRoad_Text_31:
+DeltaRoad_Text_34:
 	.string "Wingull’s looking at the ponds the way\n"
 	.string "you’d look at a sweet shop.$"
 
-DeltaRoad_Text_32:
+DeltaRoad_Text_35:
 	.string "Wingull’s looking at the ponds the way\n"
 	.string "you’d look at a sweet shop.$"
 
-DeltaRoad_Text_33:
+DeltaRoad_Text_36:
 	.string "Something round, half in the sand, where\n"
 	.string "the last high tide stopped. It isn’t a\l"
 	.string "ball. It’s a net float, the old sort,\l"
 	.string "blown out of green glass.$"
 
-DeltaRoad_Text_34:
+DeltaRoad_Text_37:
 	.string "It’s been in the water a long time. The\n"
 	.string "rope on it has gone hard as wood. But\l"
 	.string "you can still read what somebody\l"
 	.string "painted round the middle: SAGARIKA.$"
 
-DeltaRoad_Text_35:
+DeltaRoad_Text_38:
 	.string "{PLAYER} picked up the old glass float.$"
 
-DeltaRoad_Text_36:
+DeltaRoad_Text_39:
 	.string "Somebody’ll know that name.$"

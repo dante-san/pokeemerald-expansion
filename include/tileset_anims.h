@@ -67,6 +67,8 @@ void InitTilesetAnim_RourkelaHot(void);
 void InitTilesetAnim_RourkelaTurf(void);
 void InitTilesetAnim_Rourkela(void);
 void InitTilesetAnim_BhubaneswarNew(void);
+void InitTilesetAnim_DeltaRoots(void);
+void InitTilesetAnim_ParadipSands(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

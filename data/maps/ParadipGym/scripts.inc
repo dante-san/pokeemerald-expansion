@@ -5,7 +5,16 @@ ParadipGym_MapScripts::
 	.byte 0
 
 ParadipGym_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_unset FLAG_CH_DIPTI_OUT, ParadipGym_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_set FLAG_CH_NOBODY_B, ParadipGym_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_set FLAG_CH_NOBODY_G, ParadipGym_EventScript_Show_TEMP_14
+	setflag FLAG_TEMP_15
+	call_if_set FLAG_CH_NOBODY_D, ParadipGym_EventScript_Show_TEMP_15
 	call ParadipGym_EventScript_Dark
+	call ParadipGym_EventScript_Shift
 	end
 
 ParadipGym_OnLoad:
@@ -15,6 +24,22 @@ ParadipGym_OnLoad:
 	call_if_set FLAG_CH_LAMP3, ParadipGym_EventScript_Alt_lit3
 	call_if_set FLAG_BADGE04_GET, ParadipGym_EventScript_Alt_lit4
 	end
+
+ParadipGym_EventScript_Show_TEMP_12::
+	clearflag FLAG_TEMP_12
+	return
+
+ParadipGym_EventScript_Show_TEMP_13::
+	clearflag FLAG_TEMP_13
+	return
+
+ParadipGym_EventScript_Show_TEMP_14::
+	clearflag FLAG_TEMP_14
+	return
+
+ParadipGym_EventScript_Show_TEMP_15::
+	clearflag FLAG_TEMP_15
+	return
 
 ParadipGym_EventScript_Dark::
 	getplayerxy VAR_TEMP_1, VAR_TEMP_2
@@ -326,8 +351,87 @@ ParadipGym_EventScript_Dipti_after::
 	release
 	end
 ParadipGym_EventScript_Dipti_late::
+	goto_if_set FLAG_CH_TURTLE_DONE, ParadipGym_EventScript_Dipti_walk
+	goto_if_lt VAR_ACT1_STATE, ACT1_MINI4, ParadipGym_EventScript_Dipti_hands
 	setspeaker Name_Dipti
 	msgbox ParadipGym_Text_46, MSGBOX_DEFAULT
+	setspeaker Name_Dipti
+	msgbox ParadipGym_Text_47, MSGBOX_DEFAULT
+	release
+	end
+ParadipGym_EventScript_Dipti_walk::
+	setspeaker Name_Dipti
+	msgbox ParadipGym_Text_48, MSGBOX_DEFAULT
+	release
+	end
+ParadipGym_EventScript_Dipti_hands::
+	setspeaker Name_Dipti
+	msgbox ParadipGym_Text_49, MSGBOX_DEFAULT
+	release
+	end
+
+ParadipGym_EventScript_Shift::
+	clearflag FLAG_CH_DIPTI_OUT
+	clearflag FLAG_TEMP_12
+	gettimeofday
+	goto_if_set FLAG_CH_EGG_CHOSEN, ParadipGym_EventScript_Shift_in
+	goto_if_set FLAG_CH_TURTLE_DONE, ParadipGym_EventScript_Shift_out
+	goto_if_ne VAR_0x8000, TIME_NIGHT, ParadipGym_EventScript_Shift_in
+	goto_if_lt VAR_ACT1_STATE, ACT1_MINI4, ParadipGym_EventScript_Shift_in
+ParadipGym_EventScript_Shift_out::
+	setflag FLAG_CH_DIPTI_OUT
+	setflag FLAG_TEMP_12
+ParadipGym_EventScript_Shift_in::
+	goto_if_unset FLAG_CH_EGG_CHOSEN, ParadipGym_EventScript_Shift_none
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL5, ParadipGym_EventScript_Shift_none
+	call_if_unset FLAG_CH_EGG_BLUE, ParadipGym_EventScript_Shift_blue
+	call_if_unset FLAG_CH_EGG_GREEN, ParadipGym_EventScript_Shift_green
+	call_if_unset FLAG_CH_EGG_RED, ParadipGym_EventScript_Shift_red
+ParadipGym_EventScript_Shift_none::
+	return
+ParadipGym_EventScript_Shift_blue::
+	clearflag FLAG_TEMP_13
+	return
+ParadipGym_EventScript_Shift_green::
+	clearflag FLAG_TEMP_14
+	return
+ParadipGym_EventScript_Shift_red::
+	clearflag FLAG_TEMP_15
+	return
+
+ParadipGym_EventScript_HatchB::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SQUIRTLE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ParadipGym_Text_50, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ParadipGym_EventScript_HatchG::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TURTWIG, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ParadipGym_Text_51, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+ParadipGym_EventScript_HatchD::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TORKOAL, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox ParadipGym_Text_52, MSGBOX_DEFAULT
+	waitmoncry
 	release
 	end
 
@@ -335,17 +439,17 @@ ParadipGym_EventScript_Lens::
 	lockall
 	goto_if_set FLAG_BADGE04_GET, ParadipGym_EventScript_Lens_lit
 	setspeaker NULL
-	msgbox ParadipGym_Text_47, MSGBOX_DEFAULT
+	msgbox ParadipGym_Text_53, MSGBOX_DEFAULT
 	releaseall
 	end
 ParadipGym_EventScript_Lens_lit::
 	setspeaker NULL
-	msgbox ParadipGym_Text_48, MSGBOX_DEFAULT
+	msgbox ParadipGym_Text_54, MSGBOX_DEFAULT
 	releaseall
 	end
 
 ParadipGym_EventScript_Sign7::
-	msgbox ParadipGym_Text_49, MSGBOX_SIGN
+	msgbox ParadipGym_Text_55, MSGBOX_SIGN
 	end
 
 ParadipGym_EventScript_Alt_lit0::
@@ -586,21 +690,55 @@ ParadipGym_Text_45:
 	.string "light on you.$"
 
 ParadipGym_Text_46:
+	.string "They’re coming in to lay. The big old\n"
+	.string "ones. They come in under the light. I’ve\l"
+	.string "watched them from up here since I was\l"
+	.string "six, and they look like stones that have\l"
+	.string "changed their minds.$"
+
+ParadipGym_Text_47:
+	.string "My grandmother used to go down and sit\n"
+	.string "with them. On the turtle sand, past the\l"
+	.string "end of the beach, once it was properly\l"
+	.string "dark. …I’ve been thinking that somebody\l"
+	.string "ought to.$"
+
+ParadipGym_Text_48:
+	.string "Four hundred and eleven. I go down on\n"
+	.string "Thursdays, now. Sandhya does the lamp.\l"
+	.string "She does it better than me, and I’m\l"
+	.string "being very good about it.$"
+
+ParadipGym_Text_49:
 	.string "All those hands went up. I saw them from\n"
 	.string "here. From up here they looked like\l"
 	.string "people drowning. I put the beam on them\l"
 	.string "till everyone had gone home.$"
 
-ParadipGym_Text_47:
+ParadipGym_Text_50:
+	.string "Squirtle’s standing right under the\n"
+	.string "lamp with its eyes shut, like somebody\l"
+	.string "in a warm bath.$"
+
+ParadipGym_Text_51:
+	.string "Turtwig’s leaf turns, very slowly, to\n"
+	.string "follow the light round. So does the rest\l"
+	.string "of Turtwig.$"
+
+ParadipGym_Text_52:
+	.string "Torkoal puffs. Dipti’s put a little hat\n"
+	.string "of tin foil over the smoke alarm.$"
+
+ParadipGym_Text_53:
 	.string "A lens taller than you are. Every ring of\n"
 	.string "glass leans in towards one small flame.$"
 
-ParadipGym_Text_48:
+ParadipGym_Text_54:
 	.string "One small flame, and eighteen miles of\n"
 	.string "light. The rest is only glass, all\l"
 	.string "pointing the same way.$"
 
-ParadipGym_Text_49:
+ParadipGym_Text_55:
 	.string "The keepers’ book. Every page has the\n"
 	.string "same two words, in a hundred and six\l"
 	.string "different hands: “Lit. Clear.”\p"

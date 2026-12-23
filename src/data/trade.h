@@ -1211,7 +1211,39 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_PONYTA
-    }
+    },
+    [INGAME_TRADE_KULFI] =
+    {
+        .nickname = _("KULFI"),
+        .species = SPECIES_SPHEAL,
+        .ivs = {25, 15, 20, 10, 20, 20},
+        .abilityNum = 0,
+        .otId = 21107,
+        .conditions = {5, 5, 30, 5, 5},
+        .personality = 0x84,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .mailNum = -1,
+        .otName = _("GOPI"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_KRABBY
+    },
+    [INGAME_TRADE_CAPTAIN] =
+    {
+        .nickname = _("CAPTAIN"),
+        .species = SPECIES_CLAUNCHER,
+        .ivs = {15, 15, 15, 20, 28, 20},
+        .abilityNum = 0,
+        .otId = 40512,
+        .conditions = {30, 5, 5, 5, 5},
+        .personality = 0x6F,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .mailNum = -1,
+        .otName = _("RUKMINI"),
+        .otGender = FEMALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_WINGULL
+    },
 };
 
 static const u16 sIngameTradeMail[][MAIL_WORDS_COUNT + 1] =

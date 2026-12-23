@@ -1,4 +1,5 @@
 #include "global.h"
+#include "chakra_delta.h"
 #include "data.h"
 #include "decompress.h"
 #include "event_data.h"
@@ -3373,6 +3374,13 @@ static void SurfFieldEffect_Init(struct Task *task)
 static void SurfFieldEffect_FieldMovePose(struct Task *task)
 {
     struct ObjectEvent *objectEvent;
+
+    // Dhira is already in the water, and doesn't need calling.
+    if (ChakraDelta_RidesDhira())
+    {
+        task->tState += 2;
+        return;
+    }
     objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     if (!ObjectEventIsMovementOverridden(objectEvent) || ObjectEventClearHeldMovementIfFinished(objectEvent))
     {

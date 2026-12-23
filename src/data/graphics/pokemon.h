@@ -6843,6 +6843,8 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 
 #if P_GEN_9_MEGA_EVOLUTIONS
     const u32 gMonFrontPic_FeraligatrMega[] = INCGFX_U32("graphics/pokemon/feraligatr/mega/front.png", ".4bpp.smol");
+    const u16 gMonPalette_FeraligatrPale[] = INCGFX_U16("graphics/pokemon/feraligatr/pale.pal", ".gbapal");
+    const u16 gOverworldPalette_FeraligatrPale[] = INCGFX_U16("graphics/pokemon/feraligatr/overworld_pale.pal", ".gbapal");
     const u16 gMonPalette_FeraligatrMega[] = INCGFX_U16("graphics/pokemon/feraligatr/mega/normal.pal", ".gbapal");
     const u32 gMonBackPic_FeraligatrMega[] = INCGFX_U32("graphics/pokemon/feraligatr/mega/back.png", ".4bpp.smol");
     const u16 gMonShinyPalette_FeraligatrMega[] = INCGFX_U16("graphics/pokemon/feraligatr/mega/shiny.pal", ".gbapal");

@@ -2479,5 +2479,53 @@ const struct Tileset gTileset_BhubaneswarNewB =
     .metatileAttributes = gMetatileAttributes_BhubaneswarNewB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_DeltaRoots =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DeltaRoots,
+    .palettes = gTilesetPalettes_DeltaRoots,
+    .metatiles = gMetatiles_DeltaRoots,
+    .metatileAttributes = gMetatileAttributes_DeltaRoots,
+    .callback = InitTilesetAnim_DeltaRoots,
+};
+
+const struct Tileset gTileset_DeltaRootsB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DeltaRootsB,
+    .palettes = gTilesetPalettes_DeltaRoots,
+    .metatiles = gMetatiles_DeltaRootsB,
+    .metatileAttributes = gMetatileAttributes_DeltaRootsB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ParadipSands =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ParadipSands,
+    .palettes = gTilesetPalettes_ParadipSands,
+    .metatiles = gMetatiles_ParadipSands,
+    .metatileAttributes = gMetatileAttributes_ParadipSands,
+    .callback = InitTilesetAnim_ParadipSands,
+};
+
+const struct Tileset gTileset_ParadipSandsB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ParadipSandsB,
+    .palettes = gTilesetPalettes_ParadipSands,
+    .metatiles = gMetatiles_ParadipSandsB,
+    .metatileAttributes = gMetatileAttributes_ParadipSandsB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

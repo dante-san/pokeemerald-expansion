@@ -1,0 +1,409 @@
+{
+  "id": "MAP_PARADIP_SANDS",
+  "name": "ParadipSands",
+  "layout": "LAYOUT_PARADIP_SANDS",
+  "music": "MUS_ROUTE119",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_PARADIP",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_BEACH",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_HADU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_RANGER",
+      "x": 47,
+      "y": 19,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Hadu",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_DIGGER",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(KRABBY)",
+      "x": 45,
+      "y": 21,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Digger",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_BABY1",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TIRTOUGA)",
+      "x": 31,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Baby1",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_BABY2",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TIRTOUGA)",
+      "x": 33,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Baby2",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_DIPTI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_DIPTI",
+      "x": 54,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Dipti",
+      "flag": "FLAG_TEMP_14"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_OLD",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(BLASTOISE)",
+      "x": 53,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_15"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_STUCK",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(BLASTOISE)",
+      "x": 45,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Stuck",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_DIPTI2",
+      "graphics_id": "OBJ_EVENT_GFX_CH_DIPTI",
+      "x": 44,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Dipti2",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_HABIBUL",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_M",
+      "x": 39,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "ParadipSands_EventScript_Habibul",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_IRA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_F",
+      "x": 27,
+      "y": 21,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "ParadipSands_EventScript_Ira",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_MOUSUMI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_MOUSUMI",
+      "x": 17,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Mousumi",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_LAY1",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(BLASTOISE)",
+      "x": 30,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_17"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_LAY2",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TORTERRA)",
+      "x": 26,
+      "y": 30,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_18"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_LAY3",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TORKOAL)",
+      "x": 23,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_19"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_LAY4",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(CARRACOSTA)",
+      "x": 33,
+      "y": 30,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_1A"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SANDS_DIPTI3",
+      "graphics_id": "OBJ_EVENT_GFX_CH_DIPTI",
+      "x": 34,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ParadipSands_EventScript_Dipti3",
+      "flag": "FLAG_TEMP_1B"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 64,
+      "y": 15,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 64,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 64,
+      "y": 17,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 64,
+      "y": 18,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 64,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 64,
+      "y": 20,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 64,
+      "y": 21,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 64,
+      "y": 22,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 64,
+      "y": 23,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 64,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 64,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "7"
+    },
+    {
+      "x": 64,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "7"
+    },
+    {
+      "x": 64,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 64,
+      "y": 28,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 64,
+      "y": 29,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP",
+      "dest_warp_id": "8"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 62,
+      "y": 13,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "ParadipSands_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 30,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "ParadipSands_EventScript_EggBlue"
+    },
+    {
+      "type": "sign",
+      "x": 30,
+      "y": 26,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "ParadipSands_EventScript_EggBlue"
+    },
+    {
+      "type": "sign",
+      "x": 32,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "ParadipSands_EventScript_EggGreen"
+    },
+    {
+      "type": "sign",
+      "x": 32,
+      "y": 26,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "ParadipSands_EventScript_EggGreen"
+    },
+    {
+      "type": "sign",
+      "x": 34,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "ParadipSands_EventScript_EggRed"
+    },
+    {
+      "type": "sign",
+      "x": 34,
+      "y": 26,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "ParadipSands_EventScript_EggRed"
+    }
+  ]
+}

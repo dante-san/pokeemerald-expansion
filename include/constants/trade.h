@@ -21,6 +21,9 @@ enum InGameTradeID
     INGAME_TRADE_ELECTRODE,
     INGAME_TRADE_TANGELA,
     INGAME_TRADE_SEEL,
+    // Paradip, at first light
+    INGAME_TRADE_KULFI,
+    INGAME_TRADE_CAPTAIN,
 };
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon

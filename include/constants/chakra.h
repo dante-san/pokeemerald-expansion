@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x035B      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xF0A7      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -287,6 +287,66 @@
 #define FLAG_CH_SONG_SIX                         0x4EC
 #define FLAG_CH_GUEST                            0x4ED
 #define FLAG_CH_LAMP                             0x4EE
+#define FLAG_CH_ITEM_DELTA_ROOTS_1               0x4EF
+#define FLAG_CH_ITEM_DELTA_ROOTS_2               0x4F9
+#define FLAG_CH_ITEM_DELTA_ROOTS_3               0x4FA
+#define FLAG_CH_ITEM_DELTA_ROOTS_4               0x4FF
+#define FLAG_CH_ITEM_DELTA_ROOTS_5               0x3E8
+#define FLAG_CH_ITEM_DELTA_ROOTS_6               0x3E9
+#define FLAG_CH_ITEM_DELTA_ROOTS_7               0x3EA
+#define FLAG_CH_ITEM_DELTA_ROOTS_8               0x3EB
+#define FLAG_CH_NEST_HATCHED                     0x3EC
+#define FLAG_CH_DHIRA                            0x3ED
+#define FLAG_CH_NEST_SEEN                        0x3EE
+#define FLAG_CH_PALE_AWAY                        0x3EF
+#define FLAG_CH_PALE_FREE                        0x3F0
+#define FLAG_CH_PALE_KEPT                        0x3F1
+#define FLAG_CH_THIRD                            0x3F2
+#define FLAG_CH_HATCH3                           0x3F3
+#define FLAG_CH_ARA_MET                          0x3F4
+#define FLAG_CH_ARA_TALE                         0x3F5
+#define FLAG_CH_ARA1                             0x3F6
+#define FLAG_CH_ARA2                             0x3F7
+#define FLAG_CH_ARA3                             0x3F8
+#define FLAG_CH_RAIKOU                           0x3F9
+#define FLAG_CH_WAITED                           0x3FA
+#define FLAG_CH_PALE_SIT                         0x3FB
+#define FLAG_CH_PALE_LETTER                      0x3FC
+#define FLAG_CH_PALE_GIVEN                       0x3FD
+#define FLAG_CH_ANW_MET                          0x3FE
+#define FLAG_CH_ANW_KNOWS                        0x3FF
+#define FLAG_CH_EVIOLITE                         0x400
+#define FLAG_CH_PALE_READ                        0x401
+#define FLAG_CH_PALE_OUT                         0x402
+#define FLAG_CH_NOBODY_W                         0x403
+#define FLAG_CH_NOBODY_E                         0x404
+#define FLAG_CH_NOBODY_R                         0x405
+#define FLAG_CH_NOBODY_A                         0x406
+#define FLAG_CH_SINGING                          0x407
+#define FLAG_CH_KULFI                            0x408
+#define FLAG_CH_KULFI_MET                        0x409
+#define FLAG_CH_JEMA                             0x40A
+#define FLAG_CH_SHIP                             0x40B
+#define FLAG_CH_CAPTAIN                          0x40C
+#define FLAG_CH_CAPTAIN_MET                      0x40D
+#define FLAG_CH_TURTLE_DONE                      0x40E
+#define FLAG_CH_DIPTI_OUT                        0x40F
+#define FLAG_CH_EGG_CHOSEN                       0x410
+#define FLAG_CH_EGG_BLUE                         0x411
+#define FLAG_CH_EGG_GREEN                        0x412
+#define FLAG_CH_EGG_RED                          0x413
+#define FLAG_CH_HADU                             0x414
+#define FLAG_CH_TURTLE_MET                       0x415
+#define FLAG_CH_NOBODY_B                         0x416
+#define FLAG_CH_NOBODY_G                         0x417
+#define FLAG_CH_NOBODY_D                         0x418
+#define FLAG_CH_NOBODY_H                         0x419
+#define FLAG_CH_NOBODY_T                         0x41A
+#define FLAG_CH_NOBODY_Lay1                      0x41B
+#define FLAG_CH_NOBODY_Lay2                      0x41C
+#define FLAG_CH_NOBODY_Lay3                      0x41D
+#define FLAG_CH_NOBODY_Lay4                      0x41E
+#define FLAG_CH_BISWA                            0x41F
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

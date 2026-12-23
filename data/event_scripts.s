@@ -560,6 +560,9 @@ gStdScripts_End::
 	.include "data/maps/RourkelaHall/scripts.inc"
 	.include "data/maps/RourkelaWorks/scripts.inc"
 	.include "data/maps/RourkelaCar/scripts.inc"
+	.include "data/maps/DeltaRoots/scripts.inc"
+	.include "data/maps/DeltaHut/scripts.inc"
+	.include "data/maps/ParadipSands/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

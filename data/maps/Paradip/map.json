@@ -394,7 +394,7 @@
       "flag": "FLAG_TEMP_13"
     },
     {
-      "local_id": "LOCALID_PARADIP_AMBIKA2",
+      "local_id": "LOCALID_PARADIP_CROWD_A",
       "graphics_id": "OBJ_EVENT_GFX_CH_GRIEVING_F",
       "x": 20,
       "y": 46,
@@ -404,11 +404,11 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_Ambika2",
-      "flag": "FLAG_TEMP_12"
+      "script": "Paradip_EventScript_CrowdA",
+      "flag": "FLAG_TEMP_13"
     },
     {
-      "local_id": "LOCALID_PARADIP_SANJAY",
+      "local_id": "LOCALID_PARADIP_CROWD_B",
       "graphics_id": "OBJ_EVENT_GFX_CH_GRIEVING_M",
       "x": 14,
       "y": 50,
@@ -418,8 +418,8 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_Sanjay",
-      "flag": "FLAG_TEMP_12"
+      "script": "Paradip_EventScript_CrowdB",
+      "flag": "FLAG_TEMP_13"
     },
     {
       "local_id": "LOCALID_PARADIP_JUHI2",
@@ -447,34 +447,6 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Paradip_EventScript_Speaker",
-      "flag": "FLAG_TEMP_14"
-    },
-    {
-      "local_id": "LOCALID_PARADIP_CROWD_A",
-      "graphics_id": "OBJ_EVENT_GFX_CH_GRIEVING_F",
-      "x": 18,
-      "y": 51,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_CrowdA",
-      "flag": "FLAG_TEMP_14"
-    },
-    {
-      "local_id": "LOCALID_PARADIP_CROWD_B",
-      "graphics_id": "OBJ_EVENT_GFX_CH_GRIEVING_M",
-      "x": 16,
-      "y": 50,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Paradip_EventScript_CrowdB",
       "flag": "FLAG_TEMP_14"
     },
     {
@@ -646,6 +618,188 @@
       "flag": "FLAG_CH_ITEM_PARADIP_4"
     },
     {
+      "local_id": "LOCALID_PARADIP_BOAT_A",
+      "graphics_id": "OBJ_EVENT_GFX_CH_FISHBOAT_A",
+      "x": 11,
+      "y": 56,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_BOAT_B",
+      "graphics_id": "OBJ_EVENT_GFX_CH_FISHBOAT_B",
+      "x": 16,
+      "y": 57,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_BOAT_C",
+      "graphics_id": "OBJ_EVENT_GFX_CH_FISHBOAT_A",
+      "x": 21,
+      "y": 56,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_BISWA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 18,
+      "y": 52,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paradip_EventScript_Biswa",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_POSTMAN",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PELIPPER)",
+      "x": 19,
+      "y": 52,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paradip_EventScript_Postman",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_GOPI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_BOATMAN",
+      "x": 13,
+      "y": 52,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paradip_EventScript_Gopi",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_KULFI",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SPHEAL)",
+      "x": 14,
+      "y": 52,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paradip_EventScript_Kulfi",
+      "flag": "FLAG_TEMP_17"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_JEMA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_WOMAN",
+      "x": 24,
+      "y": 52,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paradip_EventScript_Jema",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_NARAYAN",
+      "graphics_id": "OBJ_EVENT_GFX_LAKE_FISHER",
+      "x": 10,
+      "y": 52,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "Paradip_EventScript_Narayan",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_SUKANTI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_RUKMINI",
+      "x": 25,
+      "y": 50,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "Paradip_EventScript_Sukanti",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_GULL",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(WINGULL)",
+      "x": 15,
+      "y": 50,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paradip_EventScript_Gull",
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_RUKMINI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_RUKMINI",
+      "x": 44,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paradip_EventScript_Rukmini",
+      "flag": "FLAG_TEMP_18"
+    },
+    {
+      "local_id": "LOCALID_PARADIP_CAPTAIN",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(CLAUNCHER)",
+      "x": 43,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paradip_EventScript_Captain",
+      "flag": "FLAG_TEMP_19"
+    },
+    {
       "local_id": "LOCALID_PARADIP_RAGHAB",
       "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
       "x": 44,
@@ -685,7 +839,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_16"
+      "flag": "FLAG_TEMP_1A"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
@@ -769,6 +923,55 @@
       "dest_warp_id": "4"
     },
     {
+      "x": 7,
+      "y": 46,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP_SANDS",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 7,
+      "y": 47,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP_SANDS",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 7,
+      "y": 48,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP_SANDS",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 7,
+      "y": 49,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP_SANDS",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 7,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP_SANDS",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 7,
+      "y": 51,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP_SANDS",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 7,
+      "y": 52,
+      "elevation": 0,
+      "dest_map": "MAP_PARADIP_SANDS",
+      "dest_warp_id": "6"
+    },
+    {
       "x": 53,
       "y": 52,
       "elevation": 0,
@@ -810,15 +1013,6 @@
     {
       "type": "trigger",
       "x": 8,
-      "y": 45,
-      "elevation": 3,
-      "var": "VAR_ACT1_STATE",
-      "var_value": "ACT1_SEAL4",
-      "script": "Paradip_EventScript_Dusk"
-    },
-    {
-      "type": "trigger",
-      "x": 9,
       "y": 45,
       "elevation": 3,
       "var": "VAR_ACT1_STATE",
@@ -1148,6 +1342,348 @@
       "var": "VAR_ACT1_STATE",
       "var_value": "ACT1_SEAL4",
       "script": "Paradip_EventScript_Dusk"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 26,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 27,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 28,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 29,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 30,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 31,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 32,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 33,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 34,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 35,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 36,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 37,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 38,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 40,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 41,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 43,
+      "y": 45,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 43,
+      "y": 46,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
+    },
+    {
+      "type": "trigger",
+      "x": 43,
+      "y": 47,
+      "elevation": 3,
+      "var": "VAR_TEMP_3",
+      "var_value": "1",
+      "script": "Paradip_EventScript_Hear"
     }
   ],
   "bg_events": [
@@ -1214,6 +1750,38 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Paradip_EventScript_Sign8"
+    },
+    {
+      "type": "sign",
+      "x": 9,
+      "y": 45,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Paradip_EventScript_Sign9"
+    },
+    {
+      "type": "sign",
+      "x": 11,
+      "y": 49,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Paradip_EventScript_Cot"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 49,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Paradip_EventScript_Cot"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 49,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Paradip_EventScript_Cot"
     },
     {
       "type": "sign",

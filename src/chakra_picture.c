@@ -113,6 +113,11 @@ static const u32 sStarsTiles[] = INCGFX_U32("graphics/chakra/stars/tiles.png", "
 static const u32 sStarsMap[] = INCGFX_U32("graphics/chakra/stars/map.bin", ".smolTM");
 static const u16 sStarsPal[] = INCGFX_U16("graphics/chakra/stars/look.pal", ".gbapal");
 
+static const u32 sShipTiles[] = INCGFX_U32("graphics/chakra/ship/tiles.png", ".8bpp.smol");
+static const u32 sShipMap[] = INCGFX_U32("graphics/chakra/ship/map.bin", ".smolTM");
+static const u16 sShipPal[] = INCGFX_U16("graphics/chakra/ship/look.pal", ".gbapal");
+
+static const struct Picture sShip = {sShipTiles, sShipMap, sShipPal, {{0, 4, 20}, {4, 8, 9}, {12, 12, 26}}};
 static const struct Picture sStars = {sStarsTiles, sStarsMap, sStarsPal, {{0, 4, 16}, {4, 4, 22}, {8, 4, 13}}};
 static const struct Picture sGhats = {sGhatsTiles, sGhatsMap, sGhatsPal, {{0, 12, 8}}};
 static const struct Picture sAbove = {sAboveTiles, sAboveMap, sAbovePal, {{0, 12, 6}}};
@@ -153,6 +158,16 @@ static const struct Shot sStarsShots[] =
 };
 
 static const struct Film sStarsFilm = {sStarsShots, ARRAY_COUNT(sStarsShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic};
+
+// The Ship With No Lamps, from the top of Paradip's crane.
+static const struct Shot sShipShots[] =
+{
+    {.picture = &sShip, .frames = 200, .panFrom = 128, .panTo = 128, .music = MUS_ABNORMAL_WEATHER},
+    {.picture = &sShip, .frames = 480, .panFrom = 128, .panTo = 0},
+    {.picture = &sShip, .caption = COMPOUND_STRING("It goes along the edge of the sea with\nnot one lamp lit.$"), .frames = 60, .panFrom = 0, .panTo = 0, .fadeOut = RGB_BLACK},
+};
+
+static const struct Film sShipFilm = {sShipShots, ARRAY_COUNT(sShipShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic};
 
 static const struct Shot sCardShots[] =
 {
@@ -575,6 +590,13 @@ void ChakraPicture_Stars(void)
     LockPlayerFieldControls();
     CleanupOverworldWindowsAndTilemaps();
     StartFilm(&sStarsFilm);
+}
+
+void ChakraPicture_Ship(void)
+{
+    LockPlayerFieldControls();
+    CleanupOverworldWindowsAndTilemaps();
+    StartFilm(&sShipFilm);
 }
 
 void ShowChakraOpening(void)

@@ -1418,6 +1418,47 @@ enum NationalDexOrder
     F(NOIBAT) \
     F(NOIVERN) \
     F(CARBINK) \
+    F(RALTS) \
+    F(KIRLIA) \
+    F(GARDEVOIR) \
+    F(GALLADE) \
+    F(EEVEE) \
+    F(JOLTEON) \
+    F(VAPOREON) \
+    F(FLAREON) \
+    F(SYLVEON) \
+    F(ESPEON) \
+    F(UMBREON) \
+    F(LEAFEON) \
+    F(GLACEON) \
+    F(CASTFORM) \
+    F(NATU) \
+    F(XATU) \
+    F(ELGYEM) \
+    F(BEHEEYEM) \
+    F(ESPURR) \
+    F(MEOWSTIC) \
+    F(SPHEAL) \
+    F(SEALEO) \
+    F(WALREIN) \
+    F(REMORAID) \
+    F(OCTILLERY) \
+    F(LUVDISC) \
+    F(SEEL) \
+    F(DEWGONG) \
+    F(SQUIRTLE) \
+    F(WARTORTLE) \
+    F(BLASTOISE) \
+    F(CORSOLA) \
+    F(CURSOLA) \
+    F(BINACLE) \
+    F(BARBARACLE) \
+    F(TIRTOUGA) \
+    F(CARRACOSTA) \
+    F(LAPRAS) \
+    F(GOOMY) \
+    F(SLIGGOO) \
+    F(GOODRA) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

@@ -214,8 +214,8 @@
     {
       "local_id": "LOCALID_DELTA_ROAD_TERN",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(WINGULL)",
-      "x": 45,
-      "y": 10,
+      "x": 46,
+      "y": 9,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
       "movement_range_x": 0,
@@ -373,6 +373,34 @@
       "elevation": 0,
       "dest_map": "MAP_PARADIP",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 22,
+      "y": 44,
+      "elevation": 0,
+      "dest_map": "MAP_DELTA_ROOTS",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 23,
+      "y": 44,
+      "elevation": 0,
+      "dest_map": "MAP_DELTA_ROOTS",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 51,
+      "y": 44,
+      "elevation": 0,
+      "dest_map": "MAP_DELTA_ROOTS",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 52,
+      "y": 44,
+      "elevation": 0,
+      "dest_map": "MAP_DELTA_ROOTS",
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [
@@ -458,11 +486,35 @@
     },
     {
       "type": "sign",
+      "x": 20,
+      "y": 38,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DeltaRoad_EventScript_Sign2"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DeltaRoad_EventScript_ShrimpHut"
+    },
+    {
+      "type": "sign",
+      "x": 61,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DeltaRoad_EventScript_LoneHut"
+    },
+    {
+      "type": "sign",
       "x": 58,
       "y": 19,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "DeltaRoad_EventScript_Sign2"
+      "script": "DeltaRoad_EventScript_Sign5"
     }
   ]
 }

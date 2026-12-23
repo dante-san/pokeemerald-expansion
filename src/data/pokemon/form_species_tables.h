@@ -651,6 +651,7 @@ static const u16 sFeraligatrFormSpeciesIdTable[] = {
 #if P_GEN_9_MEGA_EVOLUTIONS
     SPECIES_FERALIGATR_MEGA,
 #endif
+    SPECIES_FERALIGATR_PALE,
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_TOTODILE

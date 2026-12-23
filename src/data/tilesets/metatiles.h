@@ -560,5 +560,13 @@ const u16 gMetatiles_BhubaneswarNew[] = INCBIN_U16("data/tilesets/primary/bhuban
 const u16 gMetatileAttributes_BhubaneswarNew[] = INCBIN_U16("data/tilesets/primary/bhubaneswar_new/metatile_attributes.bin");
 const u16 gMetatiles_BhubaneswarNewB[] = INCBIN_U16("data/tilesets/secondary/bhubaneswar_new_b/metatiles.bin");
 const u16 gMetatileAttributes_BhubaneswarNewB[] = INCBIN_U16("data/tilesets/secondary/bhubaneswar_new_b/metatile_attributes.bin");
+const u16 gMetatiles_DeltaRoots[] = INCBIN_U16("data/tilesets/primary/delta_roots/metatiles.bin");
+const u16 gMetatileAttributes_DeltaRoots[] = INCBIN_U16("data/tilesets/primary/delta_roots/metatile_attributes.bin");
+const u16 gMetatiles_DeltaRootsB[] = INCBIN_U16("data/tilesets/secondary/delta_roots_b/metatiles.bin");
+const u16 gMetatileAttributes_DeltaRootsB[] = INCBIN_U16("data/tilesets/secondary/delta_roots_b/metatile_attributes.bin");
+const u16 gMetatiles_ParadipSands[] = INCBIN_U16("data/tilesets/primary/paradip_sands/metatiles.bin");
+const u16 gMetatileAttributes_ParadipSands[] = INCBIN_U16("data/tilesets/primary/paradip_sands/metatile_attributes.bin");
+const u16 gMetatiles_ParadipSandsB[] = INCBIN_U16("data/tilesets/secondary/paradip_sands_b/metatiles.bin");
+const u16 gMetatileAttributes_ParadipSandsB[] = INCBIN_U16("data/tilesets/secondary/paradip_sands_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

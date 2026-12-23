@@ -1,4 +1,5 @@
 #include "global.h"
+#include "chakra_delta.h"
 #include "chakra_life.h"
 #include "event_object_movement.h"
 #include "field_camera.h"
@@ -1219,6 +1220,8 @@ u32 FldEff_SurfBlob(void)
         sprite->sPlayerObjId = gFieldEffectArguments[2];
         // Can use either gender's palette, so try to use the one that should be loaded
         sprite->oam.paletteNum = LoadPlayerObjectEventPalette(gSaveBlock2Ptr->playerGender);
+        if (ChakraDelta_RidesDhira())
+            ChakraDelta_DressAsDhira(sprite);
         sprite->sVelocity = -1;
         sprite->sPrevX = -1;
         sprite->sPrevY = -1;

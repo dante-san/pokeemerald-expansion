@@ -311,6 +311,16 @@ Name_Mili::
 	.string "Mili$"
 Name_Sailor::
 	.string "Joseph$"
+Name_Jema::
+	.string "Jema$"
+Name_Narayan::
+	.string "Narayan$"
+Name_Sukanti::
+	.string "Sukanti$"
+Name_Biswa::
+	.string "Biswa$"
+Name_Rukmini::
+	.string "Rukmini$"
 Name_Haladhar::
 	.string "Haladhar$"
 Name_Sulochana::
@@ -521,6 +531,24 @@ Name_Salome7::
 	.string "Salome$"
 Name_Anand7::
 	.string "Anand$"
+Name_Chandu::
+	.string "Chandu$"
+Name_Arakhita::
+	.string "Arakhita$"
+Name_Anwesha::
+	.string "Dr. Anwesha$"
+Name_Binapani::
+	.string "Binapani$"
+Name_Jhumi::
+	.string "Jhumi$"
+Name_Damodar::
+	.string "Damodar$"
+Name_Habibul::
+	.string "Habibul$"
+Name_Ira::
+	.string "Ira$"
+Name_Mousumi::
+	.string "Mousumi$"
 Name_Dasa::
 	.string "Dasa$"
 Name_Guddu::
@@ -535,7 +563,5 @@ Name_Madhia::
 	.string "Madhia$"
 Name_Saroj::
 	.string "Saroj$"
-Name_Jema::
-	.string "Jema$"
 Name_Birsa::
 	.string "Birsa$"

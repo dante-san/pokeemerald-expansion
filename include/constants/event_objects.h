@@ -494,6 +494,13 @@ enum
     OBJ_EVENT_GFX_CH_COOK_B,
     OBJ_EVENT_GFX_CH_TARA,
     OBJ_EVENT_GFX_CH_MASTER,
+    OBJ_EVENT_GFX_CH_CHANDU,
+    OBJ_EVENT_GFX_CH_ARAKHITA,
+    OBJ_EVENT_GFX_CH_ANWESHA,
+    OBJ_EVENT_GFX_CH_ANSWER_M,
+    OBJ_EVENT_GFX_CH_ANSWER_F,
+    OBJ_EVENT_GFX_CH_MOUSUMI,
+    OBJ_EVENT_GFX_CH_RUKMINI,
 // [/chakra cast]
 // [chakra sleepers] written by world/build.py
     OBJ_EVENT_GFX_CH_SLEEP_SNORLAX,
@@ -520,6 +527,11 @@ enum
 // [chakra ball] written by world/build.py
     OBJ_EVENT_GFX_CH_BALL,
 // [/chakra ball]
+// [chakra things] written by world/build.py
+    OBJ_EVENT_GFX_CH_ROWBOAT,
+    OBJ_EVENT_GFX_CH_FISHBOAT_A,
+    OBJ_EVENT_GFX_CH_FISHBOAT_B,
+// [/chakra things]
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -678,6 +690,9 @@ enum
 #define OBJ_EVENT_PAL_TAG_ODIA_1                  0x1134
 #define OBJ_EVENT_PAL_TAG_ODIA_2                  0x1135
 #define OBJ_EVENT_PAL_TAG_ODIA_3                  0x1136
+// [chakra things-tag] written by world/build.py
+#define OBJ_EVENT_PAL_TAG_CH_BOAT 0x91D2
+// [/chakra things-tag]
 // [chakra train-tag] written by world/build.py
 #define OBJ_EVENT_PAL_TAG_CH_TRAIN 0x91D1
 // [/chakra train-tag]

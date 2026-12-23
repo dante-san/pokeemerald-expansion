@@ -10104,6 +10104,39 @@
       "border_filepath": "data/layouts/BhubaneswarLoom/border.bin",
       "blockdata_filepath": "data/layouts/BhubaneswarLoom/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DELTA_ROOTS",
+      "name": "DeltaRoots_Layout",
+      "width": 86,
+      "height": 58,
+      "primary_tileset": "gTileset_DeltaRoots",
+      "secondary_tileset": "gTileset_DeltaRootsB",
+      "border_filepath": "data/layouts/DeltaRoots/border.bin",
+      "blockdata_filepath": "data/layouts/DeltaRoots/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DELTA_HUT",
+      "name": "DeltaHut_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_ParadipIn",
+      "secondary_tileset": "gTileset_ParadipInB",
+      "border_filepath": "data/layouts/DeltaHut/border.bin",
+      "blockdata_filepath": "data/layouts/DeltaHut/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PARADIP_SANDS",
+      "name": "ParadipSands_Layout",
+      "width": 72,
+      "height": 46,
+      "primary_tileset": "gTileset_ParadipSands",
+      "secondary_tileset": "gTileset_ParadipSandsB",
+      "border_filepath": "data/layouts/ParadipSands/border.bin",
+      "blockdata_filepath": "data/layouts/ParadipSands/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

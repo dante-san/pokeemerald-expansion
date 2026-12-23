@@ -2623,6 +2623,20 @@ static const struct SpriteFrameImage sPicTable_Marigold[] = {
 static const struct SpriteFrameImage sPicTable_College[] = {
     overworld_ascending_frames(gObjectEventPic_College, 2, 4),
 };
+// [chakra things] written by world/build.py
+static const struct SpriteFrameImage sPicTable_ChRowboat[] = {
+    overworld_frame(gObjectEventPic_ChRowboat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChRowboat, 8, 8, 1),
+};
+static const struct SpriteFrameImage sPicTable_ChFishboatA[] = {
+    overworld_frame(gObjectEventPic_ChFishboatA, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChFishboatA, 8, 8, 1),
+};
+static const struct SpriteFrameImage sPicTable_ChFishboatB[] = {
+    overworld_frame(gObjectEventPic_ChFishboatB, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChFishboatB, 8, 8, 1),
+};
+// [/chakra things]
 // [chakra ball] written by world/build.py
 static const struct SpriteFrameImage sPicTable_ChBall[] = {
     overworld_frame(gObjectEventPic_ChBall, 2, 4, 0),
@@ -2843,5 +2857,26 @@ static const struct SpriteFrameImage sPicTable_ChTara[] = {
 };
 static const struct SpriteFrameImage sPicTable_ChMaster[] = {
     overworld_ascending_frames(gObjectEventPic_ChMaster, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChChandu[] = {
+    overworld_ascending_frames(gObjectEventPic_ChChandu, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChArakhita[] = {
+    overworld_ascending_frames(gObjectEventPic_ChArakhita, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChAnwesha[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAnwesha, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChAnswerM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAnswerM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChAnswerF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAnswerF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMousumi[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMousumi, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChRukmini[] = {
+    overworld_ascending_frames(gObjectEventPic_ChRukmini, 2, 4),
 };
 // [/chakra cast]
