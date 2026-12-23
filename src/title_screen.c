@@ -15,6 +15,7 @@
 #include "palette.h"
 #include "reset_rtc_screen.h"
 #include "berry_fix_program.h"
+#include "chakra_picture.h"
 #include "sound.h"
 #include "sprite.h"
 #include "task.h"
@@ -566,6 +567,11 @@ void CB2_InitTitleScreen(void)
     if (IS_FRLG)
     {
         CB2_InitTitleScreenFrlg();
+        return;
+    }
+    if (CHAKRA_TITLE_SCREEN)
+    {
+        CB2_InitChakraTitle();
         return;
     }
     switch (gMain.state)

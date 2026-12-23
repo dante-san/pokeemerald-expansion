@@ -1,0 +1,630 @@
+#include "global.h"
+#include "berry_fix_program.h"
+#include "bg.h"
+#include "chakra_picture.h"
+#include "clear_save_data_menu.h"
+#include "config/quickstart.h"
+#include "decompress.h"
+#include "event_data.h"
+#include "gpu_regs.h"
+#include "graphics.h"
+#include "intro.h"
+#include "m4a.h"
+#include "gba/m4a_internal.h"
+#include "main.h"
+#include "main_menu.h"
+#include "malloc.h"
+#include "menu.h"
+#include "overworld.h"
+#include "palette.h"
+#include "quickstart.h"
+#include "random.h"
+#include "reset_rtc_screen.h"
+#include "scanline_effect.h"
+#include "script.h"
+#include "sound.h"
+#include "sprite.h"
+#include "string_util.h"
+#include "task.h"
+#include "text.h"
+#include "text_window.h"
+#include "title_screen.h"
+#include "trig.h"
+#include "window.h"
+#include "constants/rgb.h"
+#include "constants/songs.h"
+#include "constants/sound.h"
+
+// Full-screen painted pictures: the first minute of the game, the view that opens the story, and the title.
+// A film is a row of shots. A shot is one picture, a slow camera, colours that turn in their palette, and a caption.
+// The pictures come from art/tools/ghats.py, nightpics.py and titlepic.py. Palette slots 192-223 are the turning ones.
+
+#define CYCLE_BASE 192
+#define CAPTION_TILE 128 // counted from character block 3, just past the largest picture
+#define CAPTION_WINDOW_TILE (CAPTION_TILE + 16)
+#define TAG_RAIN 0x5A20
+#define TAG_START 0x5A21
+#define RAINDROPS 32
+#define CLEAR_SAVE_BUTTON_COMBO (B_BUTTON | SELECT_BUTTON | DPAD_UP)
+#define RESET_RTC_BUTTON_COMBO (B_BUTTON | SELECT_BUTTON | DPAD_LEFT)
+#define BERRY_UPDATE_BUTTON_COMBO (B_BUTTON | SELECT_BUTTON)
+
+struct Cycle
+{
+    u8 start;
+    u8 count;
+    u8 speed; // frames for each step; 0 ends the list
+};
+
+struct Picture
+{
+    const u32 *tiles;
+    const u32 *map;
+    const u16 *palette;
+    struct Cycle cycles[4];
+};
+
+struct Shot
+{
+    const struct Picture *picture; // NULL is black
+    const u8 *caption;             // waits for the player
+    const u16 *paletteTo;          // the picture's colours move to these
+    u16 frames;
+    s16 panFrom, panTo;            // for tall pictures
+    u16 zoom;                      // 0, or how close the camera ends, in 256ths; the picture is then one screen, without caption
+    s16 zoomX, zoomY;              // the point it closes in on, from the middle of the screen
+    u16 fadeOut;                   // colour
+    u16 music;
+    u16 sound;
+    u16 lightning;                 // frame of the flash, or 0
+    bool8 rain;
+    bool8 cry;
+};
+
+struct Film
+{
+    const struct Shot *shots;
+    u8 count;
+    bool8 skip;                    // any button ends it
+    MainCallback end;
+};
+
+static const u32 sGhatsTiles[] = INCGFX_U32("graphics/chakra/ghats/tiles.png", ".8bpp.smol");
+static const u32 sGhatsMap[] = INCGFX_U32("graphics/chakra/ghats/map.bin", ".smolTM");
+static const u16 sGhatsPal[] = INCGFX_U16("graphics/chakra/ghats/look.pal", ".gbapal");
+static const u32 sAboveTiles[] = INCGFX_U32("graphics/chakra/above/tiles.png", ".8bpp.smol");
+static const u32 sAboveMap[] = INCGFX_U32("graphics/chakra/above/map.bin", ".smolTM");
+static const u16 sAbovePal[] = INCGFX_U16("graphics/chakra/above/look.pal", ".gbapal");
+static const u32 sNightTiles[] = INCGFX_U32("graphics/chakra/night/tiles.png", ".8bpp.smol");
+static const u32 sNightMap[] = INCGFX_U32("graphics/chakra/night/map.bin", ".smolTM");
+static const u16 sNightPal[] = INCGFX_U16("graphics/chakra/night/look.pal", ".gbapal");
+static const u32 sTitleTiles[] = INCGFX_U32("graphics/chakra/title/tiles.png", ".8bpp.smol");
+static const u32 sTitleMap[] = INCGFX_U32("graphics/chakra/title/map.bin", ".smolTM");
+static const u16 sTitlePal[] = INCGFX_U16("graphics/chakra/title/look.pal", ".gbapal");
+static const u32 sKyogreTiles[] = INCGFX_U32("graphics/chakra/kyogre/tiles.png", ".8bpp.smol");
+static const u32 sKyogreMap[] = INCGFX_U32("graphics/chakra/kyogre/map.bin", ".smolTM");
+static const u16 sKyogreDark[] = INCGFX_U16("graphics/chakra/kyogre/dark.pal", ".gbapal");
+static const u16 sKyogreEyes[] = INCGFX_U16("graphics/chakra/kyogre/eyes.pal", ".gbapal");
+static const u32 sRainTiles[] = INCGFX_U32("graphics/chakra/kyogre/rain.png", ".4bpp.smol");
+static const u16 sRainPal[] = INCGFX_U16("graphics/chakra/kyogre/rain.png", ".gbapal");
+
+static const struct Picture sGhats = {sGhatsTiles, sGhatsMap, sGhatsPal, {{0, 12, 8}}};
+static const struct Picture sAbove = {sAboveTiles, sAboveMap, sAbovePal, {{0, 12, 6}}};
+static const struct Picture sNight = {sNightTiles, sNightMap, sNightPal, {{0, 12, 5}, {12, 4, 7}}};
+static const struct Picture sTitle = {sTitleTiles, sTitleMap, sTitlePal, {{0, 12, 14}, {12, 12, 8}, {24, 4, 12}}};
+static const struct Picture sKyogre = {sKyogreTiles, sKyogreMap, sKyogreDark};
+
+static void CB2_InitShot(void);
+static void CB2_Film(void);
+static void Task_Film(u8 taskId);
+static void SpriteCB_Rain(struct Sprite *sprite);
+static void SpriteCB_Start(struct Sprite *sprite);
+
+static const struct Shot sIntroShots[] =
+{
+    {.picture = &sGhats, .frames = 330, .panFrom = 128, .panTo = 0, .fadeOut = RGB_WHITE, .music = MUS_ROUTE122},
+    {.picture = &sAbove, .frames = 330, .zoom = 640, .zoomX = 38, .zoomY = 8, .fadeOut = RGB_BLACK, .music = MUS_ABNORMAL_WEATHER},
+    {.picture = &sNight, .frames = 330, .zoom = 416, .zoomX = -4, .zoomY = 10, .fadeOut = RGB_BLACK, .sound = SE_THUNDER2, .lightning = 150, .rain = TRUE},
+    {.picture = &sKyogre, .paletteTo = sKyogreEyes, .frames = 150, .panFrom = 38, .panTo = 38, .fadeOut = RGB_WHITE, .rain = TRUE, .cry = TRUE},
+};
+
+static const struct Film sIntroFilm = {sIntroShots, ARRAY_COUNT(sIntroShots), TRUE, CB2_InitChakraTitle};
+
+static const struct Shot sOpeningShots[] =
+{
+    {.picture = &sGhats, .caption = COMPOUND_STRING("Where the Eastern Ghats run out of\nhills, the lake begins.$"), .frames = 90, .panFrom = 0, .panTo = 0},
+    {.picture = &sGhats, .caption = COMPOUND_STRING("Chilika, who feeds them all.$"), .frames = 300, .panFrom = 0, .panTo = 128, .fadeOut = RGB_BLACK},
+};
+
+static const struct Film sOpeningFilm = {sOpeningShots, ARRAY_COUNT(sOpeningShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic};
+
+static const struct Shot sCardShots[] =
+{
+    {.picture = &sTitle, .frames = 420, .fadeOut = RGB_BLACK, .music = MUS_TITLE},
+    {.caption = COMPOUND_STRING("Three weeks later.$"), .fadeOut = RGB_BLACK},
+};
+
+static const struct Film sCardFilm = {sCardShots, ARRAY_COUNT(sCardShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic};
+
+static const struct Shot sTitleShot = {.picture = &sTitle, .music = MUS_TITLE, .fadeOut = RGB_WHITE};
+
+static EWRAM_DATA const struct Film *sFilm = NULL;
+static EWRAM_DATA const struct Shot *sShot = NULL;
+static EWRAM_DATA u8 sShotId = 0;
+static EWRAM_DATA u16 sClock = 0;
+
+static const struct BgTemplate sBgTemplates[] =
+{
+    {.bg = 0, .charBaseIndex = 3, .mapBaseIndex = 31, .screenSize = 0, .paletteMode = 0, .priority = 0, .baseTile = 0},
+    {.bg = 1, .charBaseIndex = 0, .mapBaseIndex = 28, .screenSize = 2, .paletteMode = 1, .priority = 3, .baseTile = 0},
+};
+
+static const struct WindowTemplate sCaptionWindow[] =
+{
+    {.bg = 0, .tilemapLeft = 2, .tilemapTop = 15, .width = 27, .height = 4, .paletteNum = 15, .baseBlock = CAPTION_WINDOW_TILE},
+    DUMMY_WIN_TEMPLATE,
+};
+
+static const struct CompressedSpriteSheet sRainSheet = {sRainTiles, 8 * 32 / 2, TAG_RAIN};
+static const struct SpritePalette sRainPalette = {sRainPal, TAG_RAIN};
+static const struct CompressedSpriteSheet sStartSheet = {gTitleScreenPressStartGfx, 0x520, TAG_START};
+static const struct SpritePalette sStartPalette = {gTitleScreenPressStartPal, TAG_START};
+
+static const struct OamData sRainOam =
+{
+    .objMode = ST_OAM_OBJ_BLEND,
+    .shape = SPRITE_SHAPE(8x32),
+    .size = SPRITE_SIZE(8x32),
+    .priority = 2,
+};
+
+static const struct SpriteTemplate sRainTemplate =
+{
+    .tileTag = TAG_RAIN,
+    .paletteTag = TAG_RAIN,
+    .oam = &sRainOam,
+    .callback = SpriteCB_Rain,
+};
+
+static const struct OamData sStartOam =
+{
+    .shape = SPRITE_SHAPE(32x8),
+    .size = SPRITE_SIZE(32x8),
+};
+
+static const struct SpriteTemplate sStartTemplate =
+{
+    .tileTag = TAG_START,
+    .paletteTag = TAG_START,
+    .oam = &sStartOam,
+    .callback = SpriteCB_Start,
+};
+
+static void VBlankCB_Picture(void)
+{
+    LoadOam();
+    ProcessSpriteCopyRequests();
+    TransferPlttBuffer();
+}
+
+static void SpriteCB_Rain(struct Sprite *sprite)
+{
+    sprite->x -= 3;
+    sprite->y += 12 + sprite->data[0];
+    if (sprite->y > DISPLAY_HEIGHT + 20)
+    {
+        sprite->y = -20 - (Random() & 31);
+        sprite->x = Random() % (DISPLAY_WIDTH + 40);
+        sprite->data[0] = Random() & 3;
+    }
+}
+
+static void SpriteCB_Start(struct Sprite *sprite)
+{
+    sprite->invisible = (++sprite->data[0] & 32) != 0;
+}
+
+// Every turning group moves its colours one place along. The pixels never change.
+static void TurnColors(const struct Picture *picture)
+{
+    if (picture == NULL)
+        return;
+    for (u32 i = 0; i < ARRAY_COUNT(picture->cycles); i++)
+    {
+        const struct Cycle *cycle = &picture->cycles[i];
+        u16 *color = &gPlttBufferUnfaded[CYCLE_BASE + cycle->start];
+        u16 last;
+
+        if (cycle->speed == 0 || sClock % cycle->speed != 0)
+            continue;
+        last = color[cycle->count - 1];
+        for (u32 j = cycle->count - 1; j > 0; j--)
+            color[j] = color[j - 1];
+        color[0] = last;
+        if (!gPaletteFade.active)
+            CpuCopy16(color, &gPlttBufferFaded[CYCLE_BASE + cycle->start], cycle->count * 2);
+    }
+}
+
+static void CB2_Film(void)
+{
+    sClock++;
+    RunTasks();
+    TurnColors(sShot->picture);
+    AnimateSprites();
+    BuildOamBuffer();
+    UpdatePaletteFade();
+}
+
+// The tiles are laid out as a plain 240x160 bitmap, which the GBA can scale.
+static void DrawPictureAsBitmap(const struct Picture *picture)
+{
+    u8 *tiles = Alloc(0x10000);
+    u16 *map = Alloc(0x1000);
+    u16 *dest = (u16 *)VRAM;
+
+    if (tiles != NULL && map != NULL)
+    {
+        DecompressDataWithHeaderWram(picture->tiles, tiles);
+        DecompressDataWithHeaderWram(picture->map, map);
+        for (u32 y = 0; y < DISPLAY_HEIGHT; y++)
+        {
+            for (u32 x = 0; x < DISPLAY_TILE_WIDTH; x++)
+            {
+                u32 entry = map[y / 8 * 32 + x];
+                const u8 *row = &tiles[(entry & 0x3FF) * 64 + ((entry & 0x800) ? 7 - y % 8 : y % 8) * 8];
+
+                for (u32 i = 0; i < 8; i += 2)
+                {
+                    if (entry & 0x400)
+                        *dest++ = row[7 - i] | row[6 - i] << 8;
+                    else
+                        *dest++ = row[i] | row[i + 1] << 8;
+                }
+            }
+        }
+    }
+    Free(map);
+    Free(tiles);
+}
+
+// step: 0-256
+static void SetZoom(const struct Shot *shot, u32 step)
+{
+    u32 zoom = 256 + (shot->zoom - 256) * step / 256;
+    s32 size = 65536 / zoom; // a screen pixel, in 256ths of a picture pixel
+    s32 way = (256 - size) * 256 / (256 - 65536 / shot->zoom);
+    s32 x = (DISPLAY_WIDTH / 2) * 256 + shot->zoomX * way - (DISPLAY_WIDTH / 2) * size;
+    s32 y = (DISPLAY_HEIGHT / 2) * 256 + shot->zoomY * way - (DISPLAY_HEIGHT / 2) * size;
+
+    SetGpuReg(REG_OFFSET_BG2PA, size);
+    SetGpuReg(REG_OFFSET_BG2PB, 0);
+    SetGpuReg(REG_OFFSET_BG2PC, 0);
+    SetGpuReg(REG_OFFSET_BG2PD, size);
+    SetGpuReg(REG_OFFSET_BG2X_L, x);
+    SetGpuReg(REG_OFFSET_BG2X_H, x >> 16);
+    SetGpuReg(REG_OFFSET_BG2Y_L, y);
+    SetGpuReg(REG_OFFSET_BG2Y_H, y >> 16);
+}
+
+static void MixPicturePalettes(const u16 *from, const u16 *to, u32 step, u32 steps)
+{
+    for (u32 i = 1; i < CYCLE_BASE + 32; i++)
+    {
+        s32 a = from[i], b = to[i];
+        s32 r = GET_R(a) + (GET_R(b) - GET_R(a)) * (s32)step / (s32)steps;
+        s32 g = GET_G(a) + (GET_G(b) - GET_G(a)) * (s32)step / (s32)steps;
+        s32 l = GET_B(a) + (GET_B(b) - GET_B(a)) * (s32)step / (s32)steps;
+
+        gPlttBufferUnfaded[i] = gPlttBufferFaded[i] = RGB(r, g, l);
+    }
+}
+
+static void DrawShot(const struct Shot *shot)
+{
+    SetVBlankCallback(NULL);
+    SetGpuReg(REG_OFFSET_DISPCNT, 0);
+    ScanlineEffect_Stop();
+    ResetTasks();
+    ResetSpriteData();
+    FreeAllSpritePalettes();
+    ResetPaletteFade();
+    FreeAllWindowBuffers();
+    DmaClearLarge16(3, (void *)VRAM, VRAM_SIZE, 0x1000);
+    SetGpuReg(REG_OFFSET_WIN0H, 0);
+    SetGpuReg(REG_OFFSET_WIN1H, 0);
+    SetGpuReg(REG_OFFSET_MOSAIC, 0);
+    SetGpuReg(REG_OFFSET_BLDCNT, 0);
+    SetGpuReg(REG_OFFSET_BLDY, 0);
+    ResetBgsAndClearDma3BusyFlags(0);
+    InitBgsFromTemplates(0, sBgTemplates, ARRAY_COUNT(sBgTemplates));
+    CpuFill16(RGB_BLACK, gPlttBufferUnfaded, PLTT_SIZE);
+    CpuFill16(RGB_BLACK, gPlttBufferFaded, PLTT_SIZE);
+    if (shot->picture != NULL)
+    {
+        LoadPalette(shot->picture->palette, 0, (CYCLE_BASE + 32) * 2);
+        if (shot->zoom != 0)
+        {
+            DrawPictureAsBitmap(shot->picture);
+            gReservedSpriteTileCount = 512; // the bitmap covers the first half of the sprite tiles
+            SetZoom(shot, 0);
+        }
+        else
+        {
+            DecompressDataWithHeaderVram(shot->picture->tiles, (void *)BG_CHAR_ADDR(0));
+            DecompressDataWithHeaderVram(shot->picture->map, (void *)BG_SCREEN_ADDR(28));
+        }
+    }
+    if (shot->rain)
+    {
+        LoadCompressedSpriteSheet(&sRainSheet);
+        LoadSpritePalette(&sRainPalette);
+        for (u32 i = 0; i < RAINDROPS; i++)
+        {
+            u32 id = CreateSprite(&sRainTemplate, Random() % (DISPLAY_WIDTH + 40), Random() % DISPLAY_HEIGHT, 0);
+
+            if (id != MAX_SPRITES)
+                gSprites[id].data[0] = Random() & 3;
+        }
+        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT2_BG1 | BLDCNT_TGT2_BG2);
+        SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(6, 14));
+    }
+}
+
+static void OpenShot(const struct Shot *shot)
+{
+    SetGpuReg(REG_OFFSET_BG0HOFS, 0);
+    SetGpuReg(REG_OFFSET_BG0VOFS, 0);
+    SetGpuReg(REG_OFFSET_BG1HOFS, 0);
+    SetGpuReg(REG_OFFSET_BG1VOFS, shot->panFrom);
+    SetVBlankCallback(VBlankCB_Picture);
+    if (shot->zoom != 0)
+    {
+        SetGpuReg(REG_OFFSET_BG2CNT, BGCNT_PRIORITY(3));
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_4 | DISPCNT_OBJ_1D_MAP | DISPCNT_BG2_ON | DISPCNT_OBJ_ON);
+    }
+    else
+    {
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_0 | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
+        if (shot->picture != NULL)
+            ShowBg(1);
+    }
+}
+
+enum
+{
+    STATE_FADE_IN,
+    STATE_MOVE,
+    STATE_CAPTION,
+    STATE_READ,
+    STATE_FADE_OUT,
+    STATE_NEXT,
+};
+
+#define tState  data[0]
+#define tTimer  data[1]
+
+// The same picture goes on: only the camera moves.
+static bool32 IsSameView(u32 id)
+{
+    return id + 1 < sFilm->count && sFilm->shots[id].fadeOut == 0 && sFilm->shots[id + 1].picture == sFilm->shots[id].picture;
+}
+
+static void ShowCaption(const u8 *text)
+{
+    InitWindows(sCaptionWindow);
+    DeactivateAllTextPrinters();
+    LoadMessageBoxGfx(0, CAPTION_TILE, BG_PLTT_ID(15));
+    DrawDialogFrameWithCustomTile(0, FALSE, CAPTION_TILE);
+    StringExpandPlaceholders(gStringVar4, text);
+    AddTextPrinterForMessage(TRUE);
+    CopyWindowToVram(0, COPYWIN_FULL);
+    ShowBg(0);
+}
+
+static void HideCaption(void)
+{
+    HideBg(0);
+    FreeAllWindowBuffers();
+}
+
+static void Task_Film(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    const struct Shot *shot = sShot;
+
+    if (sFilm->skip && JOY_NEW(A_BUTTON | B_BUTTON | START_BUTTON) && tState < STATE_FADE_OUT)
+    {
+        sShotId = sFilm->count - 1;
+        FadeOutBGM(4);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_WHITE);
+        tState = STATE_NEXT;
+        return;
+    }
+
+    switch (tState)
+    {
+    case STATE_FADE_IN:
+        if (!gPaletteFade.active)
+        {
+            if (shot->sound != 0)
+                PlaySE(shot->sound);
+            if (shot->cry)
+                PlayCry_ByMode(SPECIES_KYOGRE, 0, CRY_MODE_ROAR_1);
+            tTimer = 0;
+            tState = STATE_MOVE;
+        }
+        break;
+    case STATE_MOVE:
+        if (tTimer < shot->frames)
+        {
+            u32 step;
+
+            tTimer++;
+            step = (256 - Cos(128 * tTimer / shot->frames, 256)) / 2; // slow at both ends
+            if (shot->zoom != 0)
+                SetZoom(shot, step);
+            else
+                SetGpuReg(REG_OFFSET_BG1VOFS, shot->panFrom + (shot->panTo - shot->panFrom) * (s32)step / 256);
+            if (shot->paletteTo != NULL && tTimer <= 32)
+                MixPicturePalettes(shot->picture->palette, shot->paletteTo, tTimer, 32);
+            if (shot->lightning != 0 && tTimer >= shot->lightning && tTimer <= shot->lightning + 16)
+            {
+                if (tTimer == shot->lightning)
+                    PlaySE(SE_THUNDER);
+                BlendPalettes(PALETTES_BG, 14 - (tTimer - shot->lightning) * 14 / 16, RGB(24, 26, 31));
+            }
+        }
+        else if (shot->caption != NULL)
+        {
+            ShowCaption(shot->caption);
+            tState = STATE_READ;
+        }
+        else
+        {
+            tState = STATE_FADE_OUT;
+        }
+        break;
+    case STATE_READ:
+        RunTextPrinters();
+        if (!IsTextPrinterActiveOnWindow(0) && JOY_NEW(A_BUTTON | B_BUTTON))
+        {
+            PlaySE(SE_SELECT);
+            HideCaption();
+            tState = STATE_FADE_OUT;
+        }
+        break;
+    case STATE_FADE_OUT:
+        if (IsSameView(sShotId))
+        {
+            sShot = &sFilm->shots[++sShotId];
+            tTimer = 0;
+            tState = STATE_MOVE;
+            break;
+        }
+        BeginNormalPaletteFade(PALETTES_ALL, 1, 0, 16, shot->fadeOut);
+        if (sShotId + 1 == sFilm->count || sFilm->shots[sShotId + 1].music != 0)
+            FadeOutBGM(3);
+        tState = STATE_NEXT;
+        break;
+    case STATE_NEXT:
+        if (gPaletteFade.active)
+            break;
+        DestroyTask(taskId);
+        ResetSpriteData();
+        FreeAllSpritePalettes();
+        FreeAllWindowBuffers();
+        SetGpuReg(REG_OFFSET_BLDCNT, 0);
+        SetGpuReg(REG_OFFSET_BLDALPHA, 0);
+        if (++sShotId < sFilm->count)
+            SetMainCallback2(CB2_InitShot);
+        else
+            SetMainCallback2(sFilm->end);
+        break;
+    }
+}
+
+static void CB2_InitShot(void)
+{
+    u32 before = sShotId > 0 ? sFilm->shots[sShotId - 1].fadeOut : RGB_BLACK;
+
+    sShot = &sFilm->shots[sShotId];
+    sClock = 0;
+    DrawShot(sShot);
+    BeginNormalPaletteFade(PALETTES_ALL, 1, 16, 0, before);
+    CreateTask(Task_Film, 0);
+    OpenShot(sShot);
+    if (sShot->music != 0)
+        PlayBGM(sShot->music);
+    SetMainCallback2(CB2_Film);
+}
+
+static void StartFilm(const struct Film *film)
+{
+    sFilm = film;
+    sShotId = 0;
+    SetMainCallback2(CB2_InitShot);
+}
+
+void CB2_InitChakraIntro(void)
+{
+    StartFilm(&sIntroFilm);
+}
+
+// Specials. The screen must already be black; the script goes on when the film is over.
+void ShowChakraOpening(void)
+{
+    LockPlayerFieldControls();
+    CleanupOverworldWindowsAndTilemaps();
+    StartFilm(&sOpeningFilm);
+}
+
+void ShowChakraTitleCard(void)
+{
+    LockPlayerFieldControls();
+    CleanupOverworldWindowsAndTilemaps();
+    StartFilm(&sCardFilm);
+}
+
+// The title screen of the game.
+static void CB2_LeaveTitle(void)
+{
+    AnimateSprites();
+    BuildOamBuffer();
+    if (!UpdatePaletteFade())
+        SetMainCallback2(gMain.savedCallback);
+}
+
+static void LeaveTitle(MainCallback next, u32 color)
+{
+    FadeOutBGM(4);
+    BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, color);
+    gMain.savedCallback = next;
+    SetMainCallback2(CB2_LeaveTitle);
+}
+
+static void CB2_StopMusicForBerryFix(void)
+{
+    m4aMPlayAllStop();
+    SetMainCallback2(CB2_InitBerryFixProgram);
+}
+
+static void Task_Title(u8 taskId)
+{
+    if (gPaletteFade.active)
+        return;
+    if (QUICKSTART && JOY_NEW(SELECT_BUTTON))
+        Quickstart();
+
+    if (JOY_NEW(A_BUTTON | START_BUTTON))
+        LeaveTitle(CB2_InitMainMenu, RGB_WHITE);
+    else if (JOY_HELD(CLEAR_SAVE_BUTTON_COMBO) == CLEAR_SAVE_BUTTON_COMBO)
+        SetMainCallback2(CB2_InitClearSaveDataScreen);
+    else if (JOY_HELD(RESET_RTC_BUTTON_COMBO) == RESET_RTC_BUTTON_COMBO && CanResetRTC() == TRUE)
+        LeaveTitle(CB2_InitResetRtcScreen, RGB_BLACK);
+    else if (JOY_HELD(BERRY_UPDATE_BUTTON_COMBO) == BERRY_UPDATE_BUTTON_COMBO)
+        LeaveTitle(CB2_StopMusicForBerryFix, RGB_BLACK);
+    else if ((gMPlayInfo_BGM.status & 0xFFFF) == 0)
+        LeaveTitle(CB2_InitCopyrightScreenAfterTitleScreen, RGB_WHITE);
+}
+
+void CB2_InitChakraTitle(void)
+{
+    sShot = &sTitleShot;
+    sClock = 0;
+    DrawShot(sShot);
+    LoadCompressedSpriteSheet(&sStartSheet);
+    LoadSpritePalette(&sStartPalette);
+    for (u32 i = 0; i < 5; i++)
+    {
+        u32 id = CreateSprite(&sStartTemplate, 56 + i * 32, 154, 0);
+
+        if (id != MAX_SPRITES)
+            gSprites[id].oam.tileNum += 1 + i * 4;
+    }
+    BeginNormalPaletteFade(PALETTES_ALL, 1, 16, 0, RGB_WHITE);
+    CreateTask(Task_Title, 0);
+    OpenShot(sShot);
+    m4aSongNumStart(MUS_TITLE);
+    SetMainCallback2(CB2_Film);
+}

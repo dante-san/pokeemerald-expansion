@@ -24,11 +24,12 @@ Balugaon_OnFrame:
 	map_script_2 VAR_BALUGAON_STATE, 0, Balugaon_EventScript_Opening
 	.2byte 0
 
-@ The camera drifts from the Eastern Ghats down to the lake.
+@ A painted view of the Ghats and the lake (src/chakra_picture.c), then the camera walks through the village to the water.
 Balugaon_EventScript_Opening::
 	lockall
-	msgbox Balugaon_Text_Opening1, MSGBOX_DEFAULT
-	closemessage
+	fadescreen FADE_TO_BLACK
+	special ShowChakraOpening
+	waitstate
 	applymovement LOCALID_PLAYER, Balugaon_Movement_PanToRoad
 	waitmovement 0
 	msgbox Balugaon_Text_Opening2, MSGBOX_DEFAULT
@@ -49,16 +50,10 @@ Balugaon_Movement_PanToRoad:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
-	walk_slow_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
 	step_end
 
 Balugaon_Movement_PanToLake:
-	walk_down
+	walk_slow_down
 	walk_down
 	walk_down
 	walk_down
@@ -258,16 +253,11 @@ Name_Marigold::
 Name_College::
 	.string "Arup$"
 
-Balugaon_Text_Opening1:
-	.string "Where the Eastern Ghats run out of\n"
-	.string "hills, the lake begins.$"
-
 Balugaon_Text_Opening2:
 	.string "Balugaon. Two hundred and fourteen\n"
 	.string "people, one road, one gym.$"
 
 Balugaon_Text_Opening3:
-	.string "And Chilika, who feeds them all.\p"
 	.string "It is the last bright afternoon\n"
 	.string "before the storm.$"
 

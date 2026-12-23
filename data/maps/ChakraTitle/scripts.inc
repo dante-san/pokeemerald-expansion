@@ -17,19 +17,14 @@ ChakraTitle_OnFrame:
 
 ChakraTitle_EventScript_Card::
 	lockall
-	delay 120
-	waitbuttonpress
-	goto Act1_EventScript_ThreeWeeksLater
+	fadescreen FADE_TO_BLACK
+	special ShowChakraTitleCard
 	waitstate
-	releaseall
-	end
+	goto Act1_EventScript_ThreeWeeksLater
 
 @ Old saves stopped at dawn with the prologue finished; BalugaonDawn sends them here too.
 Act1_EventScript_ThreeWeeksLater::
 	fadescreen FADE_TO_BLACK
-	setspeaker NULL
-	msgbox Act1_Text_ThreeWeeksLater, MSGBOX_DEFAULT
-	closemessage
 	setvar VAR_BALUGAON_STATE, 9
 	setvar VAR_ACT1_STATE, ACT1_HOME
 	setflag FLAG_HIDE_MEND_MA
@@ -39,6 +34,3 @@ Act1_EventScript_ThreeWeeksLater::
 	waitstate
 	releaseall
 	end
-
-Act1_Text_ThreeWeeksLater:
-	.string "Three weeks later.$"

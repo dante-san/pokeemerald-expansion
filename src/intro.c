@@ -19,6 +19,7 @@
 #include "intro_credits_graphics.h"
 #include "trig.h"
 #include "intro.h"
+#include "chakra_picture.h"
 #include "graphics.h"
 #include "sound.h"
 #include "util.h"
@@ -1105,7 +1106,9 @@ static u8 SetUpCopyrightScreen(void)
     case COPYRIGHT_START_INTRO:
         if (UpdatePaletteFade())
             break;
-#if EXPANSION_INTRO == TRUE
+#if CHAKRA_TITLE_SCREEN == TRUE
+        SetMainCallback2(CB2_InitChakraIntro);
+#elif EXPANSION_INTRO == TRUE
         SetMainCallback2(CB2_ExpansionIntro);
         CreateTask(Task_HandleExpansionIntro, 0);
 #else
