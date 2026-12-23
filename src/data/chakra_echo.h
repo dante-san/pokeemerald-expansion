@@ -15,4 +15,10 @@ static const struct EchoSpot sEchoSpots[] =
     {MAP_PARADIP, 41, 37, 3},
     {MAP_SIMLIPAL, 18, 25, 3},
     {MAP_ROURKELA, 39, 37, 3},
+    {MAP_CUTTACK_WALL, 48, 7, 1},
+    {MAP_CUTTACK_WALL, 48, 21, 1},
+    {MAP_CUTTACK_WALL, 29, 21, 1},
+    {MAP_CUTTACK_WALL, 29, 34, 1},
+    {MAP_CUTTACK_WALL, 9, 34, 1},
+    {MAP_CUTTACK_HALL, 18, 16, 2},
 };

@@ -220,6 +220,7 @@ enum __attribute__((packed)) TrainerPicID
     TRAINER_PIC_CHAKRA_MOUSUMI,
     TRAINER_PIC_CHAKRA_ANSWERER,
     TRAINER_PIC_CHAKRA_ANSWERER_F,
+    TRAINER_PIC_CHAKRA_NILIM,
 // [/chakra pics]
     TRAINER_PIC_COUNT,
 };

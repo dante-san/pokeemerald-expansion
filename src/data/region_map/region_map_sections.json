@@ -1802,6 +1802,18 @@
     {
       "id": "MAPSEC_JHARANA_CAVE",
       "name": "Jharana Cave"
+    },
+    {
+      "id": "MAPSEC_RUPA_SAHI",
+      "name": "Rupa Sahi"
+    },
+    {
+      "id": "MAPSEC_THE_LISTENERS__WALK",
+      "name": "The Listeners’ Walk"
+    },
+    {
+      "id": "MAPSEC_THE_DROWNED_HALL",
+      "name": "The Drowned Hall"
     }
   ]
 }

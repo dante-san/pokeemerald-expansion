@@ -501,6 +501,7 @@ enum
     OBJ_EVENT_GFX_CH_ANSWER_F,
     OBJ_EVENT_GFX_CH_MOUSUMI,
     OBJ_EVENT_GFX_CH_RUKMINI,
+    OBJ_EVENT_GFX_CH_NILIM,
 // [/chakra cast]
 // [chakra sleepers] written by world/build.py
     OBJ_EVENT_GFX_CH_SLEEP_SNORLAX,

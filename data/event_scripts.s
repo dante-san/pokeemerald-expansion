@@ -563,6 +563,11 @@ gStdScripts_End::
 	.include "data/maps/DeltaRoots/scripts.inc"
 	.include "data/maps/DeltaHut/scripts.inc"
 	.include "data/maps/ParadipSands/scripts.inc"
+	.include "data/maps/CuttackRupa/scripts.inc"
+	.include "data/maps/RupaSmithy/scripts.inc"
+	.include "data/maps/RupaListener/scripts.inc"
+	.include "data/maps/CuttackWall/scripts.inc"
+	.include "data/maps/CuttackHall/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

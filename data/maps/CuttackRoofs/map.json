@@ -368,14 +368,14 @@
       "y": 31,
       "elevation": 0,
       "dest_map": "MAP_CUTTACK",
-      "dest_warp_id": "10"
+      "dest_warp_id": "13"
     },
     {
       "x": 43,
       "y": 18,
       "elevation": 0,
       "dest_map": "MAP_CUTTACK",
-      "dest_warp_id": "11"
+      "dest_warp_id": "14"
     }
   ],
   "coord_events": [],

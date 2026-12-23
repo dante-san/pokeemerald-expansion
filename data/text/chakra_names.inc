@@ -549,6 +549,56 @@ Name_Ira::
 	.string "Ira$"
 Name_Mousumi::
 	.string "Mousumi$"
+Name_Kanhei::
+	.string "Kanhei$"
+Name_Rupali::
+	.string "Rupali$"
+Name_Sarat::
+	.string "Sarat$"
+Name_Bhagi::
+	.string "Bhagi$"
+Name_Suresh::
+	.string "Suresh$"
+Name_Pramoda::
+	.string "Pramoda$"
+Name_Faruk::
+	.string "Faruk$"
+Name_Madhab::
+	.string "Madhab$"
+Name_Fatik::
+	.string "Fatik$"
+Name_Annada::
+	.string "Annada$"
+Name_Jhili::
+	.string "Jhili$"
+Name_Papa::
+	.string "Jhili’s father$"
+Name_Tutul::
+	.string "Tutul$"
+Name_Sumitra::
+	.string "Sumitra$"
+Name_Lulu::
+	.string "Lulu$"
+Name_Bapuni::
+	.string "Bapuni$"
+Name_Gopabandhu::
+	.string "Gopabandhu$"
+Name_Dhiren::
+	.string "Dhiren$"
+Name_Mehrun::
+	.string "Mehrun$"
+Name_Niranjan::
+	.string "Niranjan$"
+Name_Kabita::
+	.string "Kabita$"
+Name_Golap::
+	.string "Golap$"
+Name_Jonali::
+	.string "Jonali$"
+Name_Dhon::
+	.string "Dhon$"
+Name_Nilim::
+	.string "Nilim$"
 Name_Dasa::
 	.string "Dasa$"
 Name_Guddu::

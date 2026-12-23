@@ -1459,6 +1459,28 @@ enum NationalDexOrder
     F(GOOMY) \
     F(SLIGGOO) \
     F(GOODRA) \
+    F(RHYHORN) \
+    F(RHYDON) \
+    F(RHYPERIOR) \
+    F(GIMMIGHOUL) \
+    F(GHOLDENGO) \
+    F(MINCCINO) \
+    F(CINCCINO) \
+    F(TINKATINK) \
+    F(TINKATUFF) \
+    F(TINKATON) \
+    F(DUNSPARCE) \
+    F(DUDUNSPARCE) \
+    F(BUNEARY) \
+    F(LOPUNNY) \
+    F(WOOBAT) \
+    F(SWOOBAT) \
+    F(CHINGLING) \
+    F(CHIMECHO) \
+    F(GOLETT) \
+    F(GOLURK) \
+    F(SNEASEL) \
+    F(SNEASLER) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

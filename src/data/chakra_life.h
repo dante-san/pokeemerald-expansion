@@ -390,6 +390,35 @@ static const u8 sSteps_ParadipSands_Hadu[] = {13, 21, 14, 14, 3, 13, 21, 8, 8, 2
 static const u8 sSteps_ParadipSands_Digger[] = {16, 21, 6, 6, 3, 21, 4, 4, 22, 0, 21, 8, 8, 4, 21, 10, 10, 0};
 static const u8 sSteps_ParadipSands_Baby1[] = {9, 21, 6, 6, 15, 21, 4, 4, 13, 21, 8, 8, 22, 7, 21, 6, 6, 10, 21, 10, 10, 0};
 static const u8 sSteps_ParadipSands_Baby2[] = {9, 9, 21, 8, 8, 22, 0, 21, 4, 4, 10, 10, 21, 10, 10, 0};
+static const u8 sSteps_CuttackRupa_Kanhei[] = {34, 0};
+static const u8 sSteps_CuttackRupa_Rupali[] = {16, 21, 14, 14, 13, 21, 6, 6, 22, 9, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Ear[] = {36, 0};
+static const u8 sSteps_CuttackRupa_Bhagi[] = {34, 0};
+static const u8 sSteps_CuttackRupa_Suresh[] = {34, 0};
+static const u8 sSteps_CuttackRupa_Filings[] = {16, 21, 10, 10, 22, 5, 21, 8, 8, 13, 21, 8, 8, 17, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Pramoda[] = {13, 21, 14, 14, 22, 0, 21, 8, 8, 15, 21, 8, 8, 0};
+static const u8 sSteps_CuttackRupa_Faruk[] = {13, 21, 16, 16, 22, 1, 21, 10, 10, 16, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Madhab[] = {15, 21, 12, 12, 16, 21, 10, 10, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_CuttackRupa_Fatik[] = {13, 21, 10, 10, 17, 21, 4, 4, 22, 0, 21, 8, 8, 15, 21, 8, 8, 0};
+static const u8 sSteps_CuttackRupa_Coin[] = {15, 21, 10, 10, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_CuttackRupa_Moth[] = {31, 23, 29, 26, 26, 26, 28, 28, 28, 28, 28, 28, 25, 25, 27, 27, 27, 27, 27, 27, 25, 30, 21, 5, 9, 0};
+static const u8 sSteps_CuttackRupa_Annada[] = {13, 21, 6, 6, 4, 4, 13, 21, 6, 6, 3, 3, 13, 21, 6, 6, 3, 3, 13, 21, 6, 6, 4, 4, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Sweep[] = {4, 21, 4, 4, 22, 0, 21, 6, 6, 3, 21, 8, 8, 0};
+static const u8 sSteps_CuttackRupa_Tutul[] = {15, 21, 8, 8, 7, 7, 7, 7, 7, 7, 15, 21, 4, 4, 22, 0, 21, 6, 6, 8, 8, 8, 8, 8, 8, 15, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Watch[] = {16, 21, 16, 16, 13, 21, 10, 10, 22, 5, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Jhili[] = {16, 21, 6, 6, 20, 21, 2, 2, 16, 21, 8, 8, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Batsman[] = {15, 21, 6, 6, 19, 21, 2, 2, 15, 21, 8, 8, 22, 7, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Fielder[] = {14, 21, 4, 4, 7, 7, 7, 21, 2, 2, 22, 0, 8, 8, 8, 14, 21, 8, 8, 23, 21, 6, 6, 0};
+static const u8 sSteps_CuttackRupa_Papa[] = {15, 21, 16, 16, 13, 21, 12, 12, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_CuttackRupa_Moat[] = {14, 21, 12, 12, 10, 21, 8, 8, 22, 0, 21, 4, 4, 9, 21, 10, 10, 0};
+static const u8 sSteps_CuttackRupa_Tink[] = {13, 21, 12, 12, 22, 5, 21, 8, 8, 17, 21, 6, 6, 15, 21, 8, 8, 0};
+static const u8 sSteps_CuttackRupa_Tink2[] = {35, 0};
+static const u8 sSteps_CuttackRupa_SaratO[] = {34, 0};
+static const u8 sSteps_CuttackRupa_Prasanta[] = {14, 21, 20, 20, 15, 21, 10, 10, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_RupaSmithy_Kanhei[] = {15, 21, 12, 12, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_RupaSmithy_Rupali[] = {14, 21, 14, 14, 22, 9, 21, 8, 8, 16, 21, 6, 6, 0};
+static const u8 sSteps_RupaListener_Sumitra[] = {16, 21, 14, 14, 14, 21, 8, 8, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_CuttackWall_Tink[] = {14, 21, 10, 10, 17, 21, 4, 4, 22, 9, 21, 8, 8, 0};
 
 static const struct Life sLives[] =
 {
@@ -795,4 +824,33 @@ static const struct Life sLives[] =
     {MAP_PARADIP_SANDS, LOCALID_PARADIP_SANDS_DIGGER, 0, 0, 4, sSteps_ParadipSands_Digger},
     {MAP_PARADIP_SANDS, LOCALID_PARADIP_SANDS_BABY1, 0, 0, 1, sSteps_ParadipSands_Baby1},
     {MAP_PARADIP_SANDS, LOCALID_PARADIP_SANDS_BABY2, 0, 0, 1, sSteps_ParadipSands_Baby2},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_KANHEI, 0, 0, 1, sSteps_CuttackRupa_Kanhei},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_RUPALI, 0, 0, 4, sSteps_CuttackRupa_Rupali},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_EAR, 0, 0, 1, sSteps_CuttackRupa_Ear},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_BHAGI, 0, 0, 1, sSteps_CuttackRupa_Bhagi},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_SURESH, 0, 0, 1, sSteps_CuttackRupa_Suresh},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_FILINGS, 0, 0, 4, sSteps_CuttackRupa_Filings},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_PRAMODA, 0, 0, 1, sSteps_CuttackRupa_Pramoda},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_FARUK, 0, 0, 1, sSteps_CuttackRupa_Faruk},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_MADHAB, 0, 0, 3, sSteps_CuttackRupa_Madhab},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_FATIK, 0, 0, 1, sSteps_CuttackRupa_Fatik},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_COIN, 0, 8, 3, sSteps_CuttackRupa_Coin},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_MOTH, 0, 0, 4, sSteps_CuttackRupa_Moth},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_ANNADA, 0, 0, 1, sSteps_CuttackRupa_Annada},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_SWEEP, 0, 0, 4, sSteps_CuttackRupa_Sweep},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_TUTUL, 0, 0, 3, sSteps_CuttackRupa_Tutul},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_WATCH, 0, 0, 4, sSteps_CuttackRupa_Watch},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_JHILI, 0, 0, 4, sSteps_CuttackRupa_Jhili},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_BATSMAN, 0, 0, 3, sSteps_CuttackRupa_Batsman},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_FIELDER, 0, 0, 2, sSteps_CuttackRupa_Fielder},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_PAPA, 0, 0, 3, sSteps_CuttackRupa_Papa},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_MOAT, 0, 0, 2, sSteps_CuttackRupa_Moat},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_TINK, 0, 0, 1, sSteps_CuttackRupa_Tink},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_TINK2, 0, 0, 1, sSteps_CuttackRupa_Tink2},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_SARAT_O, 0, 0, 1, sSteps_CuttackRupa_SaratO},
+    {MAP_CUTTACK_RUPA, LOCALID_CUTTACK_RUPA_PRASANTA, 0, 0, 2, sSteps_CuttackRupa_Prasanta},
+    {MAP_RUPA_SMITHY, LOCALID_RUPA_SMITHY_KANHEI, 0, 0, 3, sSteps_RupaSmithy_Kanhei},
+    {MAP_RUPA_SMITHY, LOCALID_RUPA_SMITHY_RUPALI, 0, 0, 2, sSteps_RupaSmithy_Rupali},
+    {MAP_RUPA_LISTENER, LOCALID_RUPA_LISTENER_SUMITRA, 0, 0, 4, sSteps_RupaListener_Sumitra},
+    {MAP_CUTTACK_WALL, LOCALID_CUTTACK_WALL_TINK, 0, 0, 2, sSteps_CuttackWall_Tink},
 };

@@ -171,15 +171,15 @@ CuttackGym_EventScript_Dibakar_rope::
 	end
 
 CuttackGym_EventScript_Alt_bank17::
-	setmetatile 8, 17, 394, 0
+	setmetatile 8, 17, 389, 0
 	return
 
 CuttackGym_EventScript_Alt_bank11::
-	setmetatile 4, 11, 394, 0
+	setmetatile 4, 11, 389, 0
 	return
 
 CuttackGym_EventScript_Alt_bank6::
-	setmetatile 11, 6, 394, 0
+	setmetatile 11, 6, 389, 0
 	return
 
 CuttackGym_Text_1:

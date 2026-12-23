@@ -50,8 +50,12 @@ enum
     OP_PERCH,              // sit until somebody comes close, or something startles the whole flock
     OP_LOOK,               // a watcher on Budhan's path opens its eyes...
     OP_REST,               // ...and shuts them again
+    OP_HAMMER,             // the silver market: everybody strikes one, two, three together...
+    OP_FOURTH,             // ...and leaves the fourth beat empty, for this
+    OP_KNOCK,              // now and then something in the ground answers there
 };
 
+#define BEAT          32   // frames between two hammers
 #define LOOK_GRACE    40   // frames between the eyes opening and the first step that counts, so a step already begun is forgiven
 #define FLY_HEIGHT    20
 #define FLY_ELEVATION 14   // no ground has it, so nobody bumps into a bird or talks to one overhead
@@ -82,6 +86,7 @@ struct LifeState
 };
 
 static EWRAM_DATA struct LifeState sLife[OBJECT_EVENTS_COUNT] = {0};
+static EWRAM_DATA u32 sLastBeat = 0;
 static EWRAM_DATA u32 sStartled = 0;   // until when every perched bird takes off
 
 static u32 Away(s32 a, s32 b)
@@ -250,6 +255,24 @@ static bool32 PetInTheWay(struct ObjectEvent *obj, u32 dir)
     return FALSE;
 }
 
+// Every smith reads the same clock, so a whole market stays in time however late you walk in.
+static bool32 Hammer(struct ObjectEvent *obj, struct Sprite *sprite, struct LifeState *s, u32 op)
+{
+    u32 beat = gMain.vblankCounter1 / BEAT, place = beat % 4;
+
+    if (s->since == beat || (op == OP_HAMMER) != (place != 3) || (op == OP_KNOCK && beat % 16 != 15))
+        return FALSE;
+    s->since = beat;
+    if (sLastBeat != beat && ToPlayer(obj) < 12)
+    {
+        sLastBeat = beat;
+        PlaySE(op == OP_KNOCK ? SE_WALL_HIT : op == OP_FOURTH ? SE_NOTE_C_HIGH : SE_NOTE_G);
+    }
+    if (op == OP_KNOCK)
+        ObjectEventEmote(obj, FOLLOWER_EMOTION_SURPRISE);
+    return Act(obj, sprite, GetWalkInPlaceFastMovementAction(obj->facingDirection));
+}
+
 static bool32 RunSteps(struct ObjectEvent *obj, struct Sprite *sprite, struct LifeState *s)
 {
     const u8 *steps = s->life->steps;
@@ -273,6 +296,8 @@ static bool32 RunSteps(struct ObjectEvent *obj, struct Sprite *sprite, struct Li
             s->pc = 0;
             return FALSE;
         }
+        if (op >= OP_HAMMER)                                      // for good: these never move on
+            return Hammer(obj, sprite, s, op);
         if (op < OP_FACE)
         {
             dir = (op - 1) % 4 + 1;

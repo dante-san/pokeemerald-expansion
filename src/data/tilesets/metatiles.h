@@ -568,5 +568,17 @@ const u16 gMetatiles_ParadipSands[] = INCBIN_U16("data/tilesets/primary/paradip_
 const u16 gMetatileAttributes_ParadipSands[] = INCBIN_U16("data/tilesets/primary/paradip_sands/metatile_attributes.bin");
 const u16 gMetatiles_ParadipSandsB[] = INCBIN_U16("data/tilesets/secondary/paradip_sands_b/metatiles.bin");
 const u16 gMetatileAttributes_ParadipSandsB[] = INCBIN_U16("data/tilesets/secondary/paradip_sands_b/metatile_attributes.bin");
+const u16 gMetatiles_CuttackRupa[] = INCBIN_U16("data/tilesets/primary/cuttack_rupa/metatiles.bin");
+const u16 gMetatileAttributes_CuttackRupa[] = INCBIN_U16("data/tilesets/primary/cuttack_rupa/metatile_attributes.bin");
+const u16 gMetatiles_CuttackRupaB[] = INCBIN_U16("data/tilesets/secondary/cuttack_rupa_b/metatiles.bin");
+const u16 gMetatileAttributes_CuttackRupaB[] = INCBIN_U16("data/tilesets/secondary/cuttack_rupa_b/metatile_attributes.bin");
+const u16 gMetatiles_CuttackWall[] = INCBIN_U16("data/tilesets/primary/cuttack_wall/metatiles.bin");
+const u16 gMetatileAttributes_CuttackWall[] = INCBIN_U16("data/tilesets/primary/cuttack_wall/metatile_attributes.bin");
+const u16 gMetatiles_CuttackWallB[] = INCBIN_U16("data/tilesets/secondary/cuttack_wall_b/metatiles.bin");
+const u16 gMetatileAttributes_CuttackWallB[] = INCBIN_U16("data/tilesets/secondary/cuttack_wall_b/metatile_attributes.bin");
+const u16 gMetatiles_CuttackHall[] = INCBIN_U16("data/tilesets/primary/cuttack_hall/metatiles.bin");
+const u16 gMetatileAttributes_CuttackHall[] = INCBIN_U16("data/tilesets/primary/cuttack_hall/metatile_attributes.bin");
+const u16 gMetatiles_CuttackHallB[] = INCBIN_U16("data/tilesets/secondary/cuttack_hall_b/metatiles.bin");
+const u16 gMetatileAttributes_CuttackHallB[] = INCBIN_U16("data/tilesets/secondary/cuttack_hall_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

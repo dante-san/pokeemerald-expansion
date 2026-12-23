@@ -2879,4 +2879,7 @@ static const struct SpriteFrameImage sPicTable_ChMousumi[] = {
 static const struct SpriteFrameImage sPicTable_ChRukmini[] = {
     overworld_ascending_frames(gObjectEventPic_ChRukmini, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_ChNilim[] = {
+    overworld_ascending_frames(gObjectEventPic_ChNilim, 2, 4),
+};
 // [/chakra cast]

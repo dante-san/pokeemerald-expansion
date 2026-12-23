@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0xF0A7      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xEBA1      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -347,6 +347,36 @@
 #define FLAG_CH_NOBODY_Lay3                      0x41D
 #define FLAG_CH_NOBODY_Lay4                      0x41E
 #define FLAG_CH_BISWA                            0x41F
+#define FLAG_CH_TINK                             0x420
+#define FLAG_CH_HATCH                            0x421
+#define FLAG_CH_HALL                             0x422
+#define FLAG_CH_FOUR                             0x423
+#define FLAG_CH_KANHEI                           0x424
+#define FLAG_CH_RUPALI                           0x425
+#define FLAG_CH_ITEM_CUTTACK_RUPA_1              0x426
+#define FLAG_CH_ITEM_CUTTACK_RUPA_2              0x427
+#define FLAG_CH_ITEM_CUTTACK_RUPA_3              0x428
+#define FLAG_CH_ITEM_CUTTACK_RUPA_4              0x429
+#define FLAG_CH_TINKMINE                         0x42A
+#define FLAG_CH_PTOLD                            0x42B
+#define FLAG_CH_PRAS_RUPA                        0x42C
+#define FLAG_CH_SUMITRA                          0x42D
+#define FLAG_CH_WALK_A                           0x42E
+#define FLAG_CH_WALK_B                           0x42F
+#define FLAG_CH_WALK_C                           0x430
+#define FLAG_CH_WALK_D                           0x431
+#define FLAG_CH_WALK_E                           0x432
+#define FLAG_CH_POSTERN                          0x433
+#define FLAG_CH_ITEM_CUTTACK_WALL_1              0x434
+#define FLAG_CH_ITEM_CUTTACK_WALL_2              0x435
+#define FLAG_CH_ITEM_CUTTACK_WALL_3              0x436
+#define FLAG_CH_ITEM_CUTTACK_WALL_4              0x437
+#define FLAG_CH_ITEM_CUTTACK_WALL_5              0x438
+#define FLAG_CH_ITEM_CUTTACK_WALL_6              0x439
+#define FLAG_CH_ITEM_CUTTACK_WALL_7              0x43A
+#define FLAG_CH_NILIM                            0x43B
+#define FLAG_CH_HELD                             0x43C
+#define FLAG_CH_HALLICE                          0x43D
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

@@ -10137,6 +10137,61 @@
       "border_filepath": "data/layouts/ParadipSands/border.bin",
       "blockdata_filepath": "data/layouts/ParadipSands/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_RUPA",
+      "name": "CuttackRupa_Layout",
+      "width": 76,
+      "height": 62,
+      "primary_tileset": "gTileset_CuttackRupa",
+      "secondary_tileset": "gTileset_CuttackRupaB",
+      "border_filepath": "data/layouts/CuttackRupa/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackRupa/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_WALL",
+      "name": "CuttackWall_Layout",
+      "width": 75,
+      "height": 43,
+      "primary_tileset": "gTileset_CuttackWall",
+      "secondary_tileset": "gTileset_CuttackWallB",
+      "border_filepath": "data/layouts/CuttackWall/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackWall/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_HALL",
+      "name": "CuttackHall_Layout",
+      "width": 37,
+      "height": 40,
+      "primary_tileset": "gTileset_CuttackHall",
+      "secondary_tileset": "gTileset_CuttackHallB",
+      "border_filepath": "data/layouts/CuttackHall/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackHall/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_RUPA_SMITHY",
+      "name": "RupaSmithy_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_CuttackIn",
+      "secondary_tileset": "gTileset_CuttackInB",
+      "border_filepath": "data/layouts/RupaSmithy/border.bin",
+      "blockdata_filepath": "data/layouts/RupaSmithy/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_RUPA_LISTENER",
+      "name": "RupaListener_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_CuttackIn",
+      "secondary_tileset": "gTileset_CuttackInB",
+      "border_filepath": "data/layouts/RupaListener/border.bin",
+      "blockdata_filepath": "data/layouts/RupaListener/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

@@ -118,6 +118,11 @@ static const u32 sShipMap[] = INCGFX_U32("graphics/chakra/ship/map.bin", ".smolT
 static const u16 sShipPal[] = INCGFX_U16("graphics/chakra/ship/look.pal", ".gbapal");
 
 static const struct Picture sShip = {sShipTiles, sShipMap, sShipPal, {{0, 4, 20}, {4, 8, 9}, {12, 12, 26}}};
+static const u32 sHeldTiles[] = INCGFX_U32("graphics/chakra/held/tiles.png", ".8bpp.smol");
+static const u32 sHeldMap[] = INCGFX_U32("graphics/chakra/held/map.bin", ".smolTM");
+static const u16 sHeldPal[] = INCGFX_U16("graphics/chakra/held/look.pal", ".gbapal");
+
+static const struct Picture sHeld = {sHeldTiles, sHeldMap, sHeldPal, {{0, 4, 20}, {4, 8, 7}, {12, 8, 26}}};
 static const struct Picture sStars = {sStarsTiles, sStarsMap, sStarsPal, {{0, 4, 16}, {4, 4, 22}, {8, 4, 13}}};
 static const struct Picture sGhats = {sGhatsTiles, sGhatsMap, sGhatsPal, {{0, 12, 8}}};
 static const struct Picture sAbove = {sAboveTiles, sAboveMap, sAbovePal, {{0, 12, 6}}};
@@ -168,6 +173,16 @@ static const struct Shot sShipShots[] =
 };
 
 static const struct Film sShipFilm = {sShipShots, ARRAY_COUNT(sShipShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic};
+
+// What the hall under Cuttack remembers: the night two rivers stood up, and what stood in front of them.
+static const struct Shot sHeldShots[] =
+{
+    {.picture = &sHeld, .frames = 200, .panFrom = 128, .panTo = 128, .music = MUS_ABNORMAL_WEATHER},
+    {.picture = &sHeld, .frames = 520, .panFrom = 128, .panTo = 0},
+    {.picture = &sHeld, .caption = COMPOUND_STRING("Not one lamp went out.$"), .frames = 60, .panFrom = 0, .panTo = 0, .fadeOut = RGB_WHITE},
+};
+
+static const struct Film sHeldFilm = {sHeldShots, ARRAY_COUNT(sHeldShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic};
 
 static const struct Shot sCardShots[] =
 {
@@ -597,6 +612,13 @@ void ChakraPicture_Ship(void)
     LockPlayerFieldControls();
     CleanupOverworldWindowsAndTilemaps();
     StartFilm(&sShipFilm);
+}
+
+void ChakraPicture_Held(void)
+{
+    LockPlayerFieldControls();
+    CleanupOverworldWindowsAndTilemaps();
+    StartFilm(&sHeldFilm);
 }
 
 void ShowChakraOpening(void)

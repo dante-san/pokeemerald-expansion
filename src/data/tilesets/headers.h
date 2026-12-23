@@ -2527,5 +2527,77 @@ const struct Tileset gTileset_ParadipSandsB =
     .metatileAttributes = gMetatileAttributes_ParadipSandsB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_CuttackRupa =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CuttackRupa,
+    .palettes = gTilesetPalettes_CuttackRupa,
+    .metatiles = gMetatiles_CuttackRupa,
+    .metatileAttributes = gMetatileAttributes_CuttackRupa,
+    .callback = InitTilesetAnim_CuttackRupa,
+};
+
+const struct Tileset gTileset_CuttackRupaB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CuttackRupaB,
+    .palettes = gTilesetPalettes_CuttackRupa,
+    .metatiles = gMetatiles_CuttackRupaB,
+    .metatileAttributes = gMetatileAttributes_CuttackRupaB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CuttackWall =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CuttackWall,
+    .palettes = gTilesetPalettes_CuttackWall,
+    .metatiles = gMetatiles_CuttackWall,
+    .metatileAttributes = gMetatileAttributes_CuttackWall,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CuttackWallB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CuttackWallB,
+    .palettes = gTilesetPalettes_CuttackWall,
+    .metatiles = gMetatiles_CuttackWallB,
+    .metatileAttributes = gMetatileAttributes_CuttackWallB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CuttackHall =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CuttackHall,
+    .palettes = gTilesetPalettes_CuttackHall,
+    .metatiles = gMetatiles_CuttackHall,
+    .metatileAttributes = gMetatileAttributes_CuttackHall,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CuttackHallB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CuttackHallB,
+    .palettes = gTilesetPalettes_CuttackHall,
+    .metatiles = gMetatiles_CuttackHallB,
+    .metatileAttributes = gMetatileAttributes_CuttackHallB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]
