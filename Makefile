@@ -175,6 +175,11 @@ ifneq ($(LTO),0)
   endif
 endif
 
+# One section for each function and table, so that --gc-sections leaves out what nothing uses (the LTO build already did this)
+ifneq ($(TEST),1)
+  override CFLAGS += -ffunction-sections -fdata-sections
+endif
+
 ifeq ($(ANALYZE),1)
   override CFLAGS += -fanalyzer
 endif

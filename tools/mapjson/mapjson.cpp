@@ -471,7 +471,28 @@ void process_event_constants(const vector<string> &map_filepaths, string output_
     write_text_file(output_ids_file, ids_file_text.str());
 }
 
+// Maps and layouts that no player can reach any more. They keep their number, because saves hold numbers, but all of them
+// share one empty room so that their data stays out of the ROM. The list is written by world/build.py in the poke-chakra repository.
+static vector<string> closed_list(const string &key) {
+    static const string path = "data/maps/closed_maps.json";
+    vector<string> v;
+    if (version != "emerald" || !std::filesystem::exists(path))
+        return v;
+    string err;
+    Json data = Json::parse(read_text_file(path), err);
+    if (data == Json())
+        FATAL_ERROR("%s: %s\n", path.c_str(), err.c_str());
+    for (auto &name : data[key].array_items())
+        v.push_back(json_to_string(name));
+    return v;
+}
+
+static bool is_closed(const vector<string> &closed, const string &name) {
+    return find(closed.begin(), closed.end(), name) != closed.end();
+}
+
 string generate_groups_text(Json groups_data, vector<string> &invalid_maps) {
+    const vector<string> closed = closed_list("maps");
     ostringstream text;
 
     text << get_generated_warning("data/maps/map_groups.json", true);
@@ -492,7 +513,7 @@ string generate_groups_text(Json groups_data, vector<string> &invalid_maps) {
         if (valid_maps.size() > 0) {
             text << group << "::\n";
             for (string map : valid_maps)
-                text << "\t.4byte " << map << "\n";
+                text << "\t.4byte " << (is_closed(closed, map) ? "ChakraClosedMap" : map) << "\n";
             text << "\n";
             valid_groups.push_back(group);
         }
@@ -760,6 +781,8 @@ void process_groups(string groups_filepath, vector<string> &map_filepaths, strin
         FATAL_ERROR("%s\n", err.c_str());
 
     string groups_text = generate_groups_text(groups_data, invalid_maps);
+    for (const string &name : closed_list("maps"))
+        invalid_maps.push_back(name);
     string connections_text = generate_connections_text(groups_data, invalid_maps, output_asm);
     string headers_text = generate_headers_text(groups_data, invalid_maps, output_asm);
     string events_text = generate_events_text(groups_data, invalid_maps, output_asm);
@@ -775,6 +798,7 @@ void process_groups(string groups_filepath, vector<string> &map_filepaths, strin
 
 string generate_layout_headers_text(Json layouts_data) {
     ostringstream text;
+    const vector<string> closed = closed_list("layouts");
 
     text << get_generated_warning("data/layouts/layouts.json", true);
 
@@ -794,6 +818,8 @@ string generate_layout_headers_text(Json layouts_data) {
          || (version == "firered" && layout_version != "frlg"))
             continue;
         string layoutName = json_to_string(layout, "name");
+        if (is_closed(closed, layoutName))
+            continue;
         string border_label = layoutName + "_Border";
         string blockdata_label = layoutName + "_Blockdata";
         text << border_label << "::\n"
@@ -832,6 +858,7 @@ string generate_layout_headers_text(Json layouts_data) {
 
 string generate_layouts_table_text(Json layouts_data) {
     ostringstream text;
+    const vector<string> closed = closed_list("layouts");
 
     text << get_generated_warning("data/layouts/layouts.json", true);
 
@@ -853,6 +880,7 @@ string generate_layouts_table_text(Json layouts_data) {
         } else {
             string layout_name = json_to_string(layout, "name", true);
             if (layout_name.empty()) layout_name = "NULL";
+            if (is_closed(closed, layout_name)) layout_name = "ChakraClosedLayout";
             text << "\t.4byte " << layout_name << "\n";
         }
     }

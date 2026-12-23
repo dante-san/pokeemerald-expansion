@@ -1434,50 +1434,61 @@ void InitTilesetAnim_CeladonGym(void)
 
 // Chakra
 // Wind and water. The moving tiles of a tileset sit together right after its blank tile, and wind.png holds
-// WIND_FRAMES pictures of all of them, one under another. A frame goes out over WIND_PARTS vblanks to keep each copy small.
+// WIND_FRAMES pictures of all of them, one under another. Most of those tiles are the same few leaves again and again, so
+// world/build.py keeps every different tile once for the whole game (sWindTiles) and each tileset only lists which ones it
+// shows (gTilesetAnims_*_Wind). A frame goes out over WIND_PARTS vblanks to keep each copy small.
 #define WIND_FRAMES 16
 #define WIND_PARTS  8
 #define WIND_BREEZE 16 // ticks per frame
 #define WIND_GALE   8
+#define WIND_PART_TILES 64 // most tiles one part may have
 
-const u16 gTilesetAnims_Balugaon_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_BalugaonStorm_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_storm/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_BalugaonDawn_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_dawn/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_BalugaonMend_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_mend/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_BalugaonGrown_Wind[] = INCGFX_U16("data/tilesets/primary/balugaon_grown/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_KhordhaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/khordha_road/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_Khordha_Wind[] = INCGFX_U16("data/tilesets/primary/khordha/anim/wind.png", ".4bpp");
+static EWRAM_DATA u32 sWindPart[WIND_PART_TILES * TILE_SIZE_4BPP / sizeof(u32)] = {0};
+
 // [chakra wind] written by world/build.py
-const u16 gTilesetAnims_ChandakaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/chandaka/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_Bhubaneswar_Wind[] = INCGFX_U16("data/tilesets/primary/bhubaneswar/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_KathajodiRoad_Wind[] = INCGFX_U16("data/tilesets/primary/kathajodi/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_Cuttack_Wind[] = INCGFX_U16("data/tilesets/primary/cuttack/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_NeemSahi_Wind[] = INCGFX_U16("data/tilesets/primary/neem_sahi/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_CuttackRoofs_Wind[] = INCGFX_U16("data/tilesets/primary/cuttack_roofs/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_Paradip_Wind[] = INCGFX_U16("data/tilesets/primary/paradip/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_DeltaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/delta/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_Dipajala_Wind[] = INCGFX_U16("data/tilesets/primary/dipajala/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_NuaDipajala_Wind[] = INCGFX_U16("data/tilesets/primary/nua_dipajala/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_SimlipalRoad_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal_road/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_SimlipalGym_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal_gym/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_Simlipal_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_RourkelaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_road/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_RourkelaGym_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_gym/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_RourkelaHot_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_hot/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_RourkelaTurf_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_turf/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_Rourkela_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela/anim/wind.png", ".4bpp");
-const u16 gTilesetAnims_BhubaneswarNew_Wind[] = INCGFX_U16("data/tilesets/primary/bhubaneswar_new/anim/wind.png", ".4bpp");
+static const u32 sWindTiles[] = INCBIN_U32("data/tilesets/chakra_wind_tiles.bin");
+static const u16 gTilesetAnims_Balugaon_Wind[] = INCBIN_U16("data/tilesets/primary/balugaon/anim/wind.bin");
+static const u16 gTilesetAnims_BalugaonStorm_Wind[] = INCBIN_U16("data/tilesets/primary/balugaon_storm/anim/wind.bin");
+static const u16 gTilesetAnims_BalugaonDawn_Wind[] = INCBIN_U16("data/tilesets/primary/balugaon_dawn/anim/wind.bin");
+static const u16 gTilesetAnims_BalugaonMend_Wind[] = INCBIN_U16("data/tilesets/primary/balugaon_mend/anim/wind.bin");
+static const u16 gTilesetAnims_BalugaonGrown_Wind[] = INCBIN_U16("data/tilesets/primary/balugaon_grown/anim/wind.bin");
+static const u16 gTilesetAnims_KhordhaRoad_Wind[] = INCBIN_U16("data/tilesets/primary/khordha_road/anim/wind.bin");
+static const u16 gTilesetAnims_Khordha_Wind[] = INCBIN_U16("data/tilesets/primary/khordha/anim/wind.bin");
+static const u16 gTilesetAnims_ChandakaRoad_Wind[] = INCBIN_U16("data/tilesets/primary/chandaka/anim/wind.bin");
+static const u16 gTilesetAnims_Bhubaneswar_Wind[] = INCBIN_U16("data/tilesets/primary/bhubaneswar/anim/wind.bin");
+static const u16 gTilesetAnims_KathajodiRoad_Wind[] = INCBIN_U16("data/tilesets/primary/kathajodi/anim/wind.bin");
+static const u16 gTilesetAnims_Cuttack_Wind[] = INCBIN_U16("data/tilesets/primary/cuttack/anim/wind.bin");
+static const u16 gTilesetAnims_NeemSahi_Wind[] = INCBIN_U16("data/tilesets/primary/neem_sahi/anim/wind.bin");
+static const u16 gTilesetAnims_CuttackRoofs_Wind[] = INCBIN_U16("data/tilesets/primary/cuttack_roofs/anim/wind.bin");
+static const u16 gTilesetAnims_Paradip_Wind[] = INCBIN_U16("data/tilesets/primary/paradip/anim/wind.bin");
+static const u16 gTilesetAnims_DeltaRoad_Wind[] = INCBIN_U16("data/tilesets/primary/delta/anim/wind.bin");
+static const u16 gTilesetAnims_Dipajala_Wind[] = INCBIN_U16("data/tilesets/primary/dipajala/anim/wind.bin");
+static const u16 gTilesetAnims_NuaDipajala_Wind[] = INCBIN_U16("data/tilesets/primary/nua_dipajala/anim/wind.bin");
+static const u16 gTilesetAnims_SimlipalRoad_Wind[] = INCBIN_U16("data/tilesets/primary/simlipal_road/anim/wind.bin");
+static const u16 gTilesetAnims_SimlipalGym_Wind[] = INCBIN_U16("data/tilesets/primary/simlipal_gym/anim/wind.bin");
+static const u16 gTilesetAnims_Simlipal_Wind[] = INCBIN_U16("data/tilesets/primary/simlipal/anim/wind.bin");
+static const u16 gTilesetAnims_RourkelaRoad_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_road/anim/wind.bin");
+static const u16 gTilesetAnims_RourkelaGym_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_gym/anim/wind.bin");
+static const u16 gTilesetAnims_RourkelaHot_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_hot/anim/wind.bin");
+static const u16 gTilesetAnims_RourkelaTurf_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_turf/anim/wind.bin");
+static const u16 gTilesetAnims_Rourkela_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela/anim/wind.bin");
+static const u16 gTilesetAnims_BhubaneswarNew_Wind[] = INCBIN_U16("data/tilesets/primary/bhubaneswar_new/anim/wind.bin");
 // [/chakra wind]
 
-static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
+static void QueueAnimTiles_Wind(const u16 *frames, u32 tileCount, u32 ticks, u32 timer)
 {
     u32 part = timer % ticks;
-    u32 frameSize = sheetSize / WIND_FRAMES;
+    u32 frameSize = tileCount / WIND_FRAMES;
     u32 partSize = frameSize / WIND_PARTS;
     u32 offset = part * partSize;
 
-    if (part < WIND_PARTS)
-        AppendTilesetAnimToBuffer(frames + ((timer / ticks) % WIND_FRAMES * frameSize + offset) / sizeof(u16), (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(1) + offset), partSize);
+    if (part >= WIND_PARTS)
+        return;
+
+    frames += (timer / ticks) % WIND_FRAMES * frameSize + offset;
+    for (u32 i = 0; i < partSize; i++)
+        CpuFastCopy(&sWindTiles[frames[i] * (TILE_SIZE_4BPP / sizeof(u32))], &sWindPart[i * (TILE_SIZE_4BPP / sizeof(u32))], TILE_SIZE_4BPP);
+    AppendTilesetAnimToBuffer((const u16 *)sWindPart, (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(1 + offset)), partSize * TILE_SIZE_4BPP);
 }
 
 // Running water and leaning grass cost no tiles: colours 8-15 of two palettes walk round one place at a time, and the
@@ -1519,10 +1530,11 @@ static void UpdateWalkingColors(u32 ticks)
 #define WIND_ANIM(name, ticks)  WIND_ANIM_(name, ticks, )
 #define WIND_ANIM_WALK(name, ticks) WIND_ANIM_(name, ticks, UpdateWalkingColors(ticks);) // tileset has the two walking palettes
 #define WIND_ANIM_(name, ticks, walk)                                                                                       \
-    STATIC_ASSERT(sizeof(gTilesetAnims_##name##_Wind) % (WIND_FRAMES * WIND_PARTS * TILE_SIZE_4BPP) == 0, WindSheetSize_##name) \
+    STATIC_ASSERT(ARRAY_COUNT(gTilesetAnims_##name##_Wind) % (WIND_FRAMES * WIND_PARTS) == 0, WindSheetSize_##name)          \
+    STATIC_ASSERT(ARRAY_COUNT(gTilesetAnims_##name##_Wind) <= WIND_FRAMES * WIND_PARTS * WIND_PART_TILES, WindPartSize_##name) \
     static void TilesetAnim_##name(u16 timer)                                                                        \
     {                                                                                                                \
-        QueueAnimTiles_Wind(gTilesetAnims_##name##_Wind, sizeof(gTilesetAnims_##name##_Wind), ticks, timer);         \
+        QueueAnimTiles_Wind(gTilesetAnims_##name##_Wind, ARRAY_COUNT(gTilesetAnims_##name##_Wind), ticks, timer);   \
         walk                                                                                                         \
     }                                                                                                                \
     void InitTilesetAnim_##name(void)                                                                                \
