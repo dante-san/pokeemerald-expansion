@@ -31,6 +31,7 @@
 #include "title_screen.h"
 #include "trig.h"
 #include "window.h"
+#include "constants/chakra.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
 #include "constants/sound.h"
@@ -45,6 +46,7 @@
 #define CAPTION_BLANK_TILE 255
 #define TAG_RAIN 0x5A20
 #define TAG_START 0x5A21
+#define TAG_PARADE 0x5A30 // to 0x5A33
 #define RAINDROPS 32
 #define CLEAR_SAVE_BUTTON_COMBO (B_BUTTON | SELECT_BUTTON | DPAD_UP)
 #define RESET_RTC_BUTTON_COMBO (B_BUTTON | SELECT_BUTTON | DPAD_LEFT)
@@ -65,6 +67,28 @@ struct Picture
     struct Cycle cycles[4];
 };
 
+// A slice of the picture that slides sideways by itself. The picture has to be 256 wide and meet itself at the edges.
+struct Band
+{
+    u8 top;                        // from this line down to the next band
+    s16 speed;                     // sixteenths of a pixel for each frame
+};
+
+// A row of the same small picture, walking past one behind the other.
+struct Parade
+{
+    const u32 *tiles;              // frames one above the other
+    const u16 *palette;
+    u8 size;                       // 32 or 64
+    u8 frames;
+    u8 step;                       // game frames for each frame of the walk
+    u8 count;                      // 0 ends the list
+    s16 y;
+    s16 gap;
+    s16 speed;                     // sixteenths of a pixel for each frame; below 0 goes left
+    u8 sway;                       // how far they are out of line
+};
+
 struct Shot
 {
     const struct Picture *picture; // NULL is black
@@ -80,6 +104,8 @@ struct Shot
     u16 lightning;                 // frame of the flash, or 0
     bool8 rain;
     bool8 cry;
+    const struct Band *bands;      // these two leave no room for a panning camera
+    const struct Parade *parade;
 };
 
 struct Film
@@ -194,10 +220,13 @@ static const struct Film sCardFilm = {sCardShots, ARRAY_COUNT(sCardShots), FALSE
 
 static const struct Shot sTitleShot = {.picture = &sTitle, .music = MUS_TITLE, .fadeOut = RGB_WHITE};
 
+#include "data/chakra_films.h"
+
 static EWRAM_DATA const struct Film *sFilm = NULL;
 static EWRAM_DATA const struct Shot *sShot = NULL;
 static EWRAM_DATA u8 sShotId = 0;
 static EWRAM_DATA u16 sClock = 0;
+static EWRAM_DATA u32 sBandClock = 0; // goes on when the shot changes and the view does not
 
 static const struct BgTemplate sBgTemplates[] =
 {
@@ -251,6 +280,7 @@ static void VBlankCB_Picture(void)
     LoadOam();
     ProcessSpriteCopyRequests();
     TransferPlttBuffer();
+    ScanlineEffect_InitHBlankDmaTransfer();
 }
 
 static void SpriteCB_Rain(struct Sprite *sprite)
@@ -262,6 +292,91 @@ static void SpriteCB_Rain(struct Sprite *sprite)
         sprite->y = -20 - (Random() & 31);
         sprite->x = Random() % (DISPLAY_WIDTH + 40);
         sprite->data[0] = Random() & 3;
+    }
+}
+
+#define sWhere data[0] // sixteenths of a pixel
+#define sSpan  data[1]
+#define sSpeed data[2]
+#define sStep  data[3]
+#define sPhase data[4]
+#define sTiles data[5]
+#define sFirst data[6]
+#define sSteps data[7]
+
+static void SpriteCB_Parade(struct Sprite *sprite)
+{
+    s32 where = sprite->sWhere + sprite->sSpeed;
+    s32 span = sprite->sSpan * 16;
+
+    if (where >= span)
+        where -= span;
+    else if (where < 0)
+        where += span;
+    sprite->sWhere = where;
+    sprite->x = where / 16 - 40;
+    if (sprite->sSteps > 1)
+        sprite->oam.tileNum = sprite->sFirst + ((sClock / sprite->sStep + sprite->sPhase) % sprite->sSteps) * sprite->sTiles;
+}
+
+static const struct OamData sParadeOam[] =
+{
+    {.shape = SPRITE_SHAPE(32x32), .size = SPRITE_SIZE(32x32), .priority = 2},
+    {.shape = SPRITE_SHAPE(64x64), .size = SPRITE_SIZE(64x64), .priority = 2},
+};
+
+static void StartParade(const struct Parade *parade)
+{
+    for (u32 n = 0; parade[n].count != 0; n++)
+    {
+        const struct Parade *row = &parade[n];
+        bool32 isLarge = row->size == 64;
+        u32 tiles = isLarge ? 64 : 16;
+        struct CompressedSpriteSheet sheet = {row->tiles, tiles * TILE_SIZE_4BPP * row->frames, TAG_PARADE + n};
+        struct SpritePalette palette = {row->palette, TAG_PARADE + n};
+        struct SpriteTemplate template =
+        {
+            .tileTag = TAG_PARADE + n,
+            .paletteTag = TAG_PARADE + n,
+            .oam = &sParadeOam[isLarge],
+            .callback = SpriteCB_Parade,
+        };
+        s32 span = max(row->count * row->gap, DISPLAY_WIDTH + 80);
+
+        LoadCompressedSpriteSheet(&sheet);
+        LoadSpritePalette(&palette);
+        for (u32 i = 0; i < row->count; i++)
+        {
+            s32 sway = row->sway != 0 ? (i * 7 + i * i * 3) % row->sway : 0;
+            u32 id = CreateSprite(&template, 0, row->y + sway, n * 8 + 7 - sway * 7 / max(1, row->sway));
+
+            if (id == MAX_SPRITES)
+                continue;
+            gSprites[id].sWhere = (i * row->gap + sway * 2) % span * 16;
+            gSprites[id].sSpan = span;
+            gSprites[id].sSpeed = row->speed;
+            gSprites[id].sStep = row->step;
+            gSprites[id].sPhase = i;
+            gSprites[id].sTiles = tiles;
+            gSprites[id].sFirst = gSprites[id].oam.tileNum;
+            gSprites[id].sSteps = row->frames;
+            gSprites[id].oam.matrixNum = 0;
+            SpriteCB_Parade(&gSprites[id]);
+        }
+    }
+}
+
+// Every line of the screen gets its own place in the picture, so that near things pass faster than far ones.
+static void SlideBands(const struct Band *bands)
+{
+    u16 *line = gScanlineEffectRegBuffers[gScanlineEffect.srcBuffer];
+    u32 n = 0;
+
+    for (u32 y = 0; y < DISPLAY_HEIGHT; y++)
+    {
+        if (bands[n + 1].top != 0 && bands[n + 1].top <= y)
+            n++;
+        line[y] = (u32)(sBandClock * bands[n].speed / 16) & 0xFF;
     }
 }
 
@@ -297,6 +412,11 @@ static void CB2_Film(void)
     sClock++;
     RunTasks();
     TurnColors(sShot->picture);
+    if (sShot->bands != NULL)
+    {
+        sBandClock++;
+        SlideBands(sShot->bands);
+    }
     AnimateSprites();
     BuildOamBuffer();
     UpdatePaletteFade();
@@ -419,6 +539,17 @@ static void DrawShot(const struct Shot *shot)
 
 static void OpenShot(const struct Shot *shot)
 {
+    if (shot->parade != NULL)
+        StartParade(shot->parade);
+    if (shot->bands != NULL)
+    {
+        struct ScanlineEffectParams params = {.dmaDest = &REG_BG1HOFS, .dmaControl = SCANLINE_EFFECT_DMACNT_16BIT, .initState = 1};
+
+        ScanlineEffect_Clear();
+        SlideBands(shot->bands);
+        CpuCopy16(gScanlineEffectRegBuffers[0], gScanlineEffectRegBuffers[1], DISPLAY_HEIGHT * 2);
+        ScanlineEffect_SetParams(params);
+    }
     SetGpuReg(REG_OFFSET_BG0HOFS, 0);
     SetGpuReg(REG_OFFSET_BG0VOFS, 0);
     SetGpuReg(REG_OFFSET_BG1HOFS, 0);
@@ -453,7 +584,11 @@ enum
 // The same picture goes on: only the camera moves.
 static bool32 IsSameView(u32 id)
 {
-    return id + 1 < sFilm->count && sFilm->shots[id].fadeOut == 0 && sFilm->shots[id + 1].picture == sFilm->shots[id].picture;
+    const struct Picture *a = sFilm->shots[id].picture;
+    const struct Picture *b = id + 1 < sFilm->count ? sFilm->shots[id + 1].picture : NULL;
+
+    return a != NULL && b != NULL && sFilm->shots[id].fadeOut == 0 && a->tiles == b->tiles
+        && sFilm->shots[id + 1].parade == sFilm->shots[id].parade;
 }
 
 static void ShowCaption(const u8 *text)
@@ -546,6 +681,8 @@ static void Task_Film(u8 taskId)
         if (IsSameView(sShotId))
         {
             sShot = &sFilm->shots[++sShotId];
+            if (sShot->sound != 0)
+                PlaySE(sShot->sound);
             tTimer = 0;
             tState = STATE_MOVE;
             break;
@@ -559,6 +696,7 @@ static void Task_Film(u8 taskId)
         if (gPaletteFade.active)
             break;
         DestroyTask(taskId);
+        ScanlineEffect_Stop();
         ResetSpriteData();
         FreeAllSpritePalettes();
         FreeAllWindowBuffers();
@@ -612,6 +750,15 @@ void ChakraPicture_Ship(void)
     LockPlayerFieldControls();
     CleanupOverworldWindowsAndTilemaps();
     StartFilm(&sShipFilm);
+}
+
+// Which one is in VAR_0x8004.
+void ChakraPicture_Show(void)
+{
+    LockPlayerFieldControls();
+    CleanupOverworldWindowsAndTilemaps();
+    sBandClock = 0;
+    StartFilm(&sFieldFilms[gSpecialVar_0x8004]);
 }
 
 void ChakraPicture_Held(void)

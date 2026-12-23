@@ -977,6 +977,12 @@
 #define TRAINER_CH_SUKUMARI                  TRAINER_MIGUEL_2
 #define TRAINER_CH_LIPSA                     TRAINER_MIGUEL_3
 #define TRAINER_CH_JOGI                      TRAINER_MIGUEL_4
+#define TRAINER_CH_PHAGUA                    TRAINER_MIGUEL_5
+#define TRAINER_CH_LODRO                     TRAINER_ISABEL_2
+#define TRAINER_CH_JOSEF                     TRAINER_ISABEL_3
+#define TRAINER_CH_RAHIM                     TRAINER_ISABEL_4
+#define TRAINER_CH_KARMA                     TRAINER_ISABEL_5
+#define TRAINER_CH_SAJI                      TRAINER_TIMOTHY_2
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

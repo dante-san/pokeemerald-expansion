@@ -75,6 +75,9 @@ void InitTilesetAnim_DipajalaLow(void);
 void InitTilesetAnim_NuaDipajalaWater(void);
 void InitTilesetAnim_NuaDipajalaWood(void);
 void InitTilesetAnim_SimlipalThen(void);
+void InitTilesetAnim_LastHalt(void);
+void InitTilesetAnim_RourkelaRoof(void);
+void InitTilesetAnim_MineHead(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

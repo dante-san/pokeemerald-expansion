@@ -1532,6 +1532,12 @@ enum NationalDexOrder
     F(SLAKOTH) \
     F(VIGOROTH) \
     F(SLAKING) \
+    F(LITTEN) \
+    F(TORRACAT) \
+    F(INCINEROAR) \
+    F(GRUBBIN) \
+    F(CHARJABUG) \
+    F(VIKAVOLT) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

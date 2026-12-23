@@ -1830,6 +1830,14 @@
     {
       "id": "MAPSEC_BEHIND_THE_FALLS",
       "name": "Behind the Falls"
+    },
+    {
+      "id": "MAPSEC_PALASH_NO__1",
+      "name": "Palash No. 1"
+    },
+    {
+      "id": "MAPSEC_THE_LAST_HALT",
+      "name": "The Last Halt"
     }
   ]
 }

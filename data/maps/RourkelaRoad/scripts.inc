@@ -18,6 +18,7 @@ RourkelaRoad_OnTransition:
 
 RourkelaRoad_OnFrame:
 	map_script_2 VAR_0x8009, 98, RourkelaRoad_EventScript_Hill
+	map_script_2 VAR_0x8009, 153, RourkelaRoad_EventScript_After
 	.2byte 0
 
 RourkelaRoad_EventScript_Show_TEMP_12::
@@ -520,6 +521,99 @@ RourkelaRoad_EventScript_Hill_home::
 	releaseall
 	end
 
+RourkelaRoad_EventScript_Sign9::
+	msgbox RourkelaRoad_Text_102, MSGBOX_SIGN
+	end
+
+RourkelaRoad_EventScript_Herd::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_DONPHAN, CRY_MODE_NORMAL
+	waitmoncry
+	goto_if_set FLAG_CH_HERD, RourkelaRoad_EventScript_Herd_again
+	goto_if_set FLAG_CH_CALF, RourkelaRoad_EventScript_Herd_calf
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_103, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_104, MSGBOX_DEFAULT
+	release
+	end
+RourkelaRoad_EventScript_Herd_calf::
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_105, MSGBOX_DEFAULT
+	closemessage
+	playmoncry SPECIES_PHANPY, CRY_MODE_NORMAL
+	waitmoncry
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_106, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_107, MSGBOX_DEFAULT
+	setflag FLAG_CH_HERD
+	setspeaker Name_Tutu
+	msgbox RourkelaRoad_Text_108, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_109, MSGBOX_DEFAULT
+	setspeaker Name_Tutu
+	msgbox RourkelaRoad_Text_110, MSGBOX_DEFAULT
+RourkelaRoad_EventScript_Herd_ask::
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_111, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RourkelaRoad_EventScript_Herd_no
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 40
+	setvar VAR_0x8004, 18
+	callnative ChakraLife_WaitFor
+	setvar VAR_0x8009, 0
+	setvar VAR_0x8004, FILM_HERD
+	callnative ChakraPicture_Show
+	waitstate
+	setvar VAR_0x8009, 153
+	warp MAP_ROURKELA_ROAD, 26, 87
+	waitstate
+	releaseall
+	end
+RourkelaRoad_EventScript_Herd_no::
+	release
+	end
+RourkelaRoad_EventScript_Herd_again::
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_112, MSGBOX_DEFAULT
+	goto RourkelaRoad_EventScript_Herd_ask
+
+RourkelaRoad_EventScript_After::
+	lockall
+	setvar VAR_0x8009, 0
+	goto_if_set FLAG_CH_HERD_SEEN, RourkelaRoad_EventScript_After_again
+	setspeaker Name_Tutu
+	msgbox RourkelaRoad_Text_113, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	setspeaker Name_Tutu
+	msgbox RourkelaRoad_Text_114, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_115, MSGBOX_DEFAULT
+	setspeaker Name_Tutu
+	msgbox RourkelaRoad_Text_116, MSGBOX_DEFAULT
+	setspeaker NULL
+	giveitem ITEM_SOFT_SAND
+	goto_if_eq VAR_RESULT, FALSE, RourkelaRoad_EventScript_After_bagfull
+	setflag FLAG_CH_HERD_SEEN
+	releaseall
+	end
+RourkelaRoad_EventScript_After_again::
+	setspeaker Name_Tutu
+	msgbox RourkelaRoad_Text_117, MSGBOX_DEFAULT
+	releaseall
+	end
+RourkelaRoad_EventScript_After_bagfull::
+	setflag FLAG_CH_HERD_SEEN
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_118, MSGBOX_DEFAULT
+	releaseall
+	end
+
 RourkelaRoad_Text_1:
 	.string "YOU ARE LEAVING THE FOREST. The forest\n"
 	.string "thanks you.\p"
@@ -560,9 +654,7 @@ RourkelaRoad_Text_7:
 	.string "window’s broken.”$"
 
 RourkelaRoad_Text_8:
-	.string "Donphan looks you over, from the shoes\n"
-	.string "up. You’ve passed. She couldn’t say at\l"
-	.string "what.$"
+	.string "Donphan.$"
 
 RourkelaRoad_Text_9:
 	.string "It’s fired a trunkful of pond over its\n"
@@ -587,11 +679,13 @@ RourkelaRoad_Text_13:
 	.string "A hundred and… no. It’s gone.$"
 
 RourkelaRoad_Text_14:
-	.string "It’s for the forest office. Two hundred\n"
-	.string "Donphan went over the road, and I’ve\l"
-	.string "got to say how many. I’ve started again\l"
-	.string "four times. The calves keep going back\l"
-	.string "for another turn.$"
+	.string "It’s for the forest office. Two hundred,\n"
+	.string "it says here. That’s what came up the\l"
+	.string "hill. I’ve done it four times, and I get a\l"
+	.string "hundred and ninety-nine.\p"
+	.string "And they won’t cross. They stand there,\n"
+	.string "every night, looking at the road. It’s my\l"
+	.string "adding up. It’s always my adding up.$"
 
 RourkelaRoad_Text_15:
 	.string "I dug this. I was nineteen. It’s in your\n"
@@ -1352,3 +1446,84 @@ RourkelaRoad_Text_100:
 RourkelaRoad_Text_101:
 	.string "A Sentret holds out both hands. It’s\n"
 	.string "had a good year.$"
+
+RourkelaRoad_Text_102:
+	.string "PALASH No. 1. An arrow, pointing west.\p"
+	.string "Under it, in new paint: “It isn’t scary.\n"
+	.string "You can come and see. ETWARI, class 6.”$"
+
+RourkelaRoad_Text_103:
+	.string "Donphan looks at you, from the shoes\n"
+	.string "up. Then she looks past you, up the hill.\l"
+	.string "She’s facing the road, but she hasn’t\l"
+	.string "put a foot on it. None of them have.$"
+
+RourkelaRoad_Text_104:
+	.string "She counts the calves. You can see her\n"
+	.string "do it. She gets to the end, and she\l"
+	.string "starts again.$"
+
+RourkelaRoad_Text_105:
+	.string "There’s a trunk down the back of your\n"
+	.string "shirt. It’s just gone very stiff.$"
+
+RourkelaRoad_Text_106:
+	.string "Donphan doesn’t make a sound. She\n"
+	.string "comes over, and she puts her forehead\l"
+	.string "down against the top of your head, and\l"
+	.string "it’s like being leaned on by a house.$"
+
+RourkelaRoad_Text_107:
+	.string "Phanpy goes from your shoulder to her\n"
+	.string "back without touching the ground. It’s\l"
+	.string "telling her EVERYTHING.$"
+
+RourkelaRoad_Text_108:
+	.string "…a hundred and ninety-nine. A hundred\n"
+	.string "and ninety-nine! It’s been a hundred\l"
+	.string "and ninety-nine for a WEEK, and there’s\l"
+	.string "two hundred on the form, and I thought\l"
+	.string "it was ME!$"
+
+RourkelaRoad_Text_109:
+	.string "They’ve all got up. All of them, all at\n"
+	.string "once. The pond’s gone quiet.$"
+
+RourkelaRoad_Text_110:
+	.string "That’s what they were waiting for! They\n"
+	.string "wouldn’t go without it! …They’re going.\l"
+	.string "They’ll go at sundown. D’you want to-$"
+
+RourkelaRoad_Text_111:
+	.string "Wait for sundown, with Tutu?$"
+
+RourkelaRoad_Text_112:
+	.string "She knows your shoes. She moves over.\n"
+	.string "There’s a dent beside her in the mud\l"
+	.string "that’s just about the size of you.$"
+
+RourkelaRoad_Text_113:
+	.string "Two hundred.$"
+
+RourkelaRoad_Text_114:
+	.string "I wrote it down. I got it right. There\n"
+	.string "was a gap, about halfway, and I thought,\l"
+	.string "oh no. And then there it was. It was\l"
+	.string "walking UNDERNEATH her.$"
+
+RourkelaRoad_Text_115:
+	.string "His pencil’s snapped. He’s been holding\n"
+	.string "it with both hands.$"
+
+RourkelaRoad_Text_116:
+	.string "Here. They leave these, where they’ve\n"
+	.string "slept. I was going to put it on the form.\l"
+	.string "You have it.$"
+
+RourkelaRoad_Text_117:
+	.string "Two hundred. EVERY time. I just like to\n"
+	.string "check.$"
+
+RourkelaRoad_Text_118:
+	.string "You haven’t got a pocket left. He puts\n"
+	.string "it down by the milestone, and pats it.$"

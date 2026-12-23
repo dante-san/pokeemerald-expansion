@@ -175,6 +175,12 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPema;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChDebu;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPunam;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBaha;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChShade;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSukanti;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNaba;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChEtwari;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBina;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSaji;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -655,6 +661,12 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_DEBU] = &gObjectEventGraphicsInfo_ChDebu,
     [OBJ_EVENT_GFX_CH_PUNAM] = &gObjectEventGraphicsInfo_ChPunam,
     [OBJ_EVENT_GFX_CH_BAHA] = &gObjectEventGraphicsInfo_ChBaha,
+    [OBJ_EVENT_GFX_CH_SHADE] = &gObjectEventGraphicsInfo_ChShade,
+    [OBJ_EVENT_GFX_CH_SUKANTI] = &gObjectEventGraphicsInfo_ChSukanti,
+    [OBJ_EVENT_GFX_CH_NABA] = &gObjectEventGraphicsInfo_ChNaba,
+    [OBJ_EVENT_GFX_CH_ETWARI] = &gObjectEventGraphicsInfo_ChEtwari,
+    [OBJ_EVENT_GFX_CH_BINA] = &gObjectEventGraphicsInfo_ChBina,
+    [OBJ_EVENT_GFX_CH_SAJI] = &gObjectEventGraphicsInfo_ChSaji,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

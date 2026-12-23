@@ -423,12 +423,40 @@ static const u8 sSteps_RourkelaWorks_Film2[] = {13, 21, 22, 22, 22, 5, 21, 8, 8,
 static const u8 sSteps_RourkelaWorks_Tea[] = {13, 21, 12, 12, 15, 21, 6, 6, 22, 0, 21, 6, 6, 0};
 static const u8 sSteps_RourkelaWorks_Warm[] = {14, 21, 18, 18, 22, 6, 21, 8, 8, 0};
 static const u8 sSteps_RourkelaWorks_Lift[] = {15, 21, 8, 8, 18, 21, 3, 3, 22, 0, 21, 5, 5, 0};
+static const u8 sSteps_RourkelaWorks_Ladler[] = {15, 21, 12, 12, 22, 0, 21, 5, 5, 13, 21, 8, 8, 0};
 static const u8 sSteps_RourkelaCar_S1[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
 static const u8 sSteps_RourkelaCar_S2[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
 static const u8 sSteps_RourkelaCar_S3[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
 static const u8 sSteps_RourkelaCar_S4[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
 static const u8 sSteps_RourkelaCar_S5[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
 static const u8 sSteps_RourkelaCar_S6[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
+static const u8 sSteps_MineHead_Sukanti[] = {14, 21, 20, 20, 22, 1, 21, 8, 8, 13, 21, 10, 10, 0};
+static const u8 sSteps_MineHead_Naba[] = {15, 21, 18, 18, 22, 5, 21, 8, 8, 13, 21, 12, 12, 0};
+static const u8 sSteps_MineHead_Etwari[] = {13, 21, 12, 12, 4, 4, 13, 21, 12, 12, 3, 3, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_MineHead_Conveyor[] = {14, 21, 16, 16, 15, 21, 6, 6, 14, 21, 10, 10, 0};
+static const u8 sSteps_MineHead_Belt[] = {15, 21, 2, 2, 14, 21, 2, 2, 16, 21, 2, 2, 15, 21, 2, 2, 22, 8, 21, 3, 3, 0};
+static const u8 sSteps_MineHead_Hound[] = {21, 30, 30, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_MineHead_Pup1[] = {7, 7, 21, 4, 4, 22, 0, 21, 4, 4, 8, 8, 21, 6, 6, 0};
+static const u8 sSteps_MineHead_Mansid[] = {15, 21, 14, 14, 13, 21, 8, 8, 22, 0, 21, 5, 5, 0};
+static const u8 sSteps_MineHead_Left[] = {13, 21, 8, 8, 22, 0, 21, 5, 5, 15, 21, 6, 6, 16, 21, 6, 6, 0};
+static const u8 sSteps_MineOne_Wick[] = {13, 21, 10, 10, 15, 21, 6, 6, 13, 21, 8, 8, 0};
+static const u8 sSteps_MineOne_Nanku[] = {15, 21, 10, 10, 22, 5, 21, 8, 8, 13, 21, 5, 5, 0};
+static const u8 sSteps_MineOne_Dog1[] = {15, 21, 8, 8, 22, 0, 21, 5, 5, 16, 21, 3, 3, 15, 21, 6, 6, 0};
+static const u8 sSteps_MineOne_Calf[] = {13, 21, 10, 10, 22, 2, 21, 6, 6, 15, 21, 6, 6, 16, 21, 6, 6, 0};
+static const u8 sSteps_MineTwo_Karma[] = {15, 21, 12, 12, 14, 21, 10, 10, 22, 5, 21, 6, 6, 0};
+static const u8 sSteps_LastHalt_Tin[] = {15, 21, 16, 16, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_LastHalt_Old[] = {13, 21, 14, 14, 22, 0, 21, 6, 6, 15, 21, 8, 8, 0};
+static const u8 sSteps_LastHalt_Owl[] = {16, 21, 12, 12, 15, 21, 12, 12, 22, 1, 21, 6, 6, 0};
+static const u8 sSteps_LastHalt_Moth[] = {4, 4, 21, 6, 6, 3, 3, 21, 6, 6, 22, 9, 21, 4, 4, 0};
+static const u8 sSteps_LastHalt_Prasanta[] = {16, 21, 16, 16, 14, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaRoof_Boiler[] = {16, 21, 16, 16, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaRoof_Newly[] = {14, 21, 20, 20, 22, 6, 21, 6, 6, 14, 21, 12, 12, 0};
+static const u8 sSteps_RourkelaRoof_Dilu[] = {14, 21, 8, 8, 18, 21, 3, 3, 13, 21, 8, 8, 22, 5, 21, 5, 5, 0};
+static const u8 sSteps_RourkelaRoof_Pot[] = {13, 21, 10, 10, 4, 4, 13, 21, 8, 8, 3, 3, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_RourkelaRoof_Purr[] = {21, 24, 24, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_RourkelaRoof_Fuse[] = {14, 21, 16, 16, 22, 1, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaRoof_Dry[] = {13, 21, 10, 10, 3, 3, 14, 21, 8, 8, 4, 4, 22, 9, 21, 4, 4, 0};
+static const u8 sSteps_RourkelaRoof_Bina[] = {14, 21, 18, 18, 22, 1, 21, 8, 8, 16, 21, 8, 8, 0};
 static const u8 sSteps_DeltaRoots_Peli[] = {31, 29, 27, 27, 27, 27, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 27, 27, 27, 27, 30, 21, 5, 9, 0};
 static const u8 sSteps_DeltaRoots_Peli2[] = {31, 29, 26, 26, 28, 28, 28, 28, 28, 28, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 5, 9, 0};
 static const u8 sSteps_DeltaRoots_Peli3[] = {31, 29, 27, 27, 27, 27, 27, 27, 25, 25, 25, 28, 28, 28, 28, 28, 28, 26, 26, 26, 30, 21, 5, 9, 0};
@@ -1008,12 +1036,40 @@ static const struct Life sLives[] =
     {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_TEA, 0, 0, 1, sSteps_RourkelaWorks_Tea},
     {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_WARM, 0, 0, 2, sSteps_RourkelaWorks_Warm},
     {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_LIFT, 0, 0, 3, sSteps_RourkelaWorks_Lift},
+    {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_LADLER, 0, 0, 3, sSteps_RourkelaWorks_Ladler},
     {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S1, 0, 0, 4, sSteps_RourkelaCar_S1},
     {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S2, 0, 0, 3, sSteps_RourkelaCar_S2},
     {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S3, 0, 0, 1, sSteps_RourkelaCar_S3},
     {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S4, 0, 0, 1, sSteps_RourkelaCar_S4},
     {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S5, 0, 0, 3, sSteps_RourkelaCar_S5},
     {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S6, 0, 0, 3, sSteps_RourkelaCar_S6},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_SUKANTI, 0, 0, 2, sSteps_MineHead_Sukanti},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_NABA, 0, 0, 3, sSteps_MineHead_Naba},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_ETWARI, 0, 0, 1, sSteps_MineHead_Etwari},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_CONVEYOR, 0, 0, 2, sSteps_MineHead_Conveyor},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_BELT, 0, 0, 2, sSteps_MineHead_Belt},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_HOUND, 0, 0, 4, sSteps_MineHead_Hound},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_PUP1, 0, 0, 3, sSteps_MineHead_Pup1},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_MANSID, 0, 0, 3, sSteps_MineHead_Mansid},
+    {MAP_MINE_HEAD, LOCALID_MINE_HEAD_LEFT, 0, 0, 1, sSteps_MineHead_Left},
+    {MAP_MINE_ONE, LOCALID_MINE_ONE_WICK, 0, 0, 1, sSteps_MineOne_Wick},
+    {MAP_MINE_ONE, LOCALID_MINE_ONE_NANKU, 0, 0, 3, sSteps_MineOne_Nanku},
+    {MAP_MINE_ONE, LOCALID_MINE_ONE_DOG1, 0, 0, 3, sSteps_MineOne_Dog1},
+    {MAP_MINE_ONE, LOCALID_MINE_ONE_CALF, 0, 0, 1, sSteps_MineOne_Calf},
+    {MAP_MINE_TWO, LOCALID_MINE_TWO_KARMA, 0, 0, 3, sSteps_MineTwo_Karma},
+    {MAP_LAST_HALT, LOCALID_LAST_HALT_TIN, 0, 0, 3, sSteps_LastHalt_Tin},
+    {MAP_LAST_HALT, LOCALID_LAST_HALT_OLD, 0, 0, 1, sSteps_LastHalt_Old},
+    {MAP_LAST_HALT, LOCALID_LAST_HALT_OWL, 0, 0, 4, sSteps_LastHalt_Owl},
+    {MAP_LAST_HALT, LOCALID_LAST_HALT_MOTH, 0, 0, 4, sSteps_LastHalt_Moth},
+    {MAP_LAST_HALT, LOCALID_LAST_HALT_PRASANTA, 0, 0, 4, sSteps_LastHalt_Prasanta},
+    {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_BOILER, 0, 0, 4, sSteps_RourkelaRoof_Boiler},
+    {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_NEWLY, 0, 0, 2, sSteps_RourkelaRoof_Newly},
+    {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_DILU, 0, 0, 2, sSteps_RourkelaRoof_Dilu},
+    {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_POT, 0, 0, 1, sSteps_RourkelaRoof_Pot},
+    {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_PURR, 0, 0, 3, sSteps_RourkelaRoof_Purr},
+    {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_FUSE, 0, 0, 2, sSteps_RourkelaRoof_Fuse},
+    {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_DRY, 0, 0, 1, sSteps_RourkelaRoof_Dry},
+    {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_BINA, 0, 0, 2, sSteps_RourkelaRoof_Bina},
     {MAP_DELTA_ROOTS, LOCALID_DELTA_ROOTS_PELI, 0, 0, 3, sSteps_DeltaRoots_Peli},
     {MAP_DELTA_ROOTS, LOCALID_DELTA_ROOTS_PELI2, 0, 0, 4, sSteps_DeltaRoots_Peli2},
     {MAP_DELTA_ROOTS, LOCALID_DELTA_ROOTS_PELI3, 0, 0, 3, sSteps_DeltaRoots_Peli3},

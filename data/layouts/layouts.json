@@ -10423,6 +10423,61 @@
       "border_filepath": "data/layouts/SimlipalThen/border.bin",
       "blockdata_filepath": "data/layouts/SimlipalThen/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MINE_TWO",
+      "name": "MineTwo_Layout",
+      "width": 48,
+      "height": 42,
+      "primary_tileset": "gTileset_MineTwo",
+      "secondary_tileset": "gTileset_MineTwoB",
+      "border_filepath": "data/layouts/MineTwo/border.bin",
+      "blockdata_filepath": "data/layouts/MineTwo/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MINE_ONE",
+      "name": "MineOne_Layout",
+      "width": 58,
+      "height": 48,
+      "primary_tileset": "gTileset_MineOne",
+      "secondary_tileset": "gTileset_MineOneB",
+      "border_filepath": "data/layouts/MineOne/border.bin",
+      "blockdata_filepath": "data/layouts/MineOne/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LAST_HALT",
+      "name": "LastHalt_Layout",
+      "width": 52,
+      "height": 42,
+      "primary_tileset": "gTileset_LastHalt",
+      "secondary_tileset": "gTileset_LastHaltB",
+      "border_filepath": "data/layouts/LastHalt/border.bin",
+      "blockdata_filepath": "data/layouts/LastHalt/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROURKELA_ROOF",
+      "name": "RourkelaRoof_Layout",
+      "width": 52,
+      "height": 46,
+      "primary_tileset": "gTileset_RourkelaRoof",
+      "secondary_tileset": "gTileset_RourkelaRoofB",
+      "border_filepath": "data/layouts/RourkelaRoof/border.bin",
+      "blockdata_filepath": "data/layouts/RourkelaRoof/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MINE_HEAD",
+      "name": "MineHead_Layout",
+      "width": 62,
+      "height": 52,
+      "primary_tileset": "gTileset_MineHead",
+      "secondary_tileset": "gTileset_MineHeadB",
+      "border_filepath": "data/layouts/MineHead/border.bin",
+      "blockdata_filepath": "data/layouts/MineHead/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

@@ -615,6 +615,40 @@ Name_Salome7::
 	.string "Salome$"
 Name_Anand7::
 	.string "Anand$"
+Name_Naba::
+	.string "Nabakishore$"
+Name_Etwari::
+	.string "Etwari$"
+Name_Karma::
+	.string "Karma$"
+Name_Phagua::
+	.string "Phagua$"
+Name_Lodro::
+	.string "Lodro$"
+Name_Josef::
+	.string "Patras$"
+Name_Rahim::
+	.string "Rahim$"
+Name_Nanku::
+	.string "Nanku$"
+Name_Mansid::
+	.string "Somebody$"
+Name_Shift::
+	.string "The night shift$"
+Name_Far::
+	.string "The other side$"
+Name_Bina::
+	.string "Bina$"
+Name_Saji::
+	.string "Saji$"
+Name_Boiler::
+	.string "Tikaram$"
+Name_Newly::
+	.string "Jhumri$"
+Name_Dilu::
+	.string "Dilu$"
+Name_Conveyor::
+	.string "Ramesh$"
 Name_Chandu::
 	.string "Chandu$"
 Name_Arakhita::

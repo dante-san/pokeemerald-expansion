@@ -1481,6 +1481,9 @@ static const u16 gTilesetAnims_DipajalaLow_Wind[] = INCBIN_U16("data/tilesets/pr
 static const u16 gTilesetAnims_NuaDipajalaWater_Wind[] = INCBIN_U16("data/tilesets/primary/pheriba_water/anim/wind.bin");
 static const u16 gTilesetAnims_NuaDipajalaWood_Wind[] = INCBIN_U16("data/tilesets/primary/pheriba_wood/anim/wind.bin");
 static const u16 gTilesetAnims_SimlipalThen_Wind[] = INCBIN_U16("data/tilesets/primary/simlipal_then/anim/wind.bin");
+static const u16 gTilesetAnims_LastHalt_Wind[] = INCBIN_U16("data/tilesets/primary/last_halt/anim/wind.bin");
+static const u16 gTilesetAnims_RourkelaRoof_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_roof/anim/wind.bin");
+static const u16 gTilesetAnims_MineHead_Wind[] = INCBIN_U16("data/tilesets/primary/mine_head/anim/wind.bin");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 tileCount, u32 ticks, u32 timer)
@@ -1587,4 +1590,7 @@ WIND_ANIM_WALK(DipajalaLow, WIND_BREEZE)
 WIND_ANIM_WALK(NuaDipajalaWater, WIND_BREEZE)
 WIND_ANIM_WALK(NuaDipajalaWood, WIND_BREEZE)
 WIND_ANIM_WALK(SimlipalThen, WIND_BREEZE)
+WIND_ANIM_WALK(LastHalt, WIND_BREEZE)
+WIND_ANIM(RourkelaRoof, WIND_BREEZE)
+WIND_ANIM_WALK(MineHead, WIND_BREEZE)
 // [/chakra windanims]

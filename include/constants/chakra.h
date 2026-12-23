@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x9B83      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x62DF      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -476,6 +476,47 @@
 #define FLAG_CH_ITEM_SIMLIPAL_GROVE_1            0x073
 #define FLAG_CH_ITEM_SIMLIPAL_GROVE_2            0x076
 #define FLAG_CH_ITEM_SIMLIPAL_GROVE_3            0x079
+#define FLAG_CH_MINE_HOME                        0x07A
+#define FLAG_CH_MINE_TIN                         0x07B
+#define FLAG_CH_MINE_SHELF                       0x07C
+#define FLAG_CH_MINE_THREE                       0x07D
+#define FLAG_CH_MINE_KARMA                       0x07F
+#define FLAG_CH_MINE_ETW                         0x082
+#define FLAG_CH_ITEM_MINE_HEAD_1                 0x083
+#define FLAG_CH_ITEM_MINE_HEAD_2                 0x084
+#define FLAG_CH_ITEM_MINE_HEAD_3                 0x087
+#define FLAG_CH_MINE_WICK                        0x089
+#define FLAG_CH_MINE_DRY                         0x08C
+#define FLAG_CH_MINE_WINCH                       0x08D
+#define FLAG_CH_MINE_CRANK                       0x08E
+#define FLAG_CH_ITEM_MINE_ONE_1                  0x08F
+#define FLAG_CH_ITEM_MINE_ONE_2                  0x090
+#define FLAG_CH_ITEM_MINE_ONE_3                  0x093
+#define FLAG_CH_ITEM_MINE_ONE_4                  0x094
+#define FLAG_CH_ITEM_MINE_ONE_5                  0x096
+#define FLAG_CH_NOFAR                            0x098
+#define FLAG_CH_MINE_OPEN                        0x099
+#define FLAG_CH_ITEM_MINE_TWO_1                  0x09A
+#define FLAG_CH_ITEM_MINE_TWO_2                  0x09B
+#define FLAG_CH_ITEM_MINE_TWO_3                  0x09C
+#define FLAG_CH_NOTAGS                           0x09E
+#define FLAG_CH_NOGOING                          0x09F
+#define FLAG_CH_MINE_PUP                         0x0A0
+#define FLAG_CH_HALT                             0x0A1
+#define FLAG_CH_NOARRIVE                         0x0A2
+#define FLAG_CH_HALT_P                           0x0A3
+#define FLAG_CH_ITEM_LAST_HALT_1                 0x0A4
+#define FLAG_CH_ITEM_LAST_HALT_2                 0x0A5
+#define FLAG_CH_HERD_SEEN                        0x0A6
+#define FLAG_CH_POUR                             0x0A7
+#define FLAG_CH_ITEM_ROURKELA_ROOF_1             0x0A8
+#define FLAG_CH_MINE_GONE                        0x0A9
 // [/chakra states]
+
+// Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.
+#define FILM_HERD   0
+#define FILM_WINDOW 1
+#define FILM_YARD   2
+#define FILM_POUR   3
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

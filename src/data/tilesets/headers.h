@@ -2911,5 +2911,125 @@ const struct Tileset gTileset_SimlipalThenB =
     .metatileAttributes = gMetatileAttributes_SimlipalThenB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_MineTwo =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MineTwo,
+    .palettes = gTilesetPalettes_MineTwo,
+    .metatiles = gMetatiles_MineTwo,
+    .metatileAttributes = gMetatileAttributes_MineTwo,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MineTwoB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MineTwoB,
+    .palettes = gTilesetPalettes_MineTwo,
+    .metatiles = gMetatiles_MineTwoB,
+    .metatileAttributes = gMetatileAttributes_MineTwoB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MineOne =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MineOne,
+    .palettes = gTilesetPalettes_MineOne,
+    .metatiles = gMetatiles_MineOne,
+    .metatileAttributes = gMetatileAttributes_MineOne,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MineOneB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MineOneB,
+    .palettes = gTilesetPalettes_MineOne,
+    .metatiles = gMetatiles_MineOneB,
+    .metatileAttributes = gMetatileAttributes_MineOneB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_LastHalt =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_LastHalt,
+    .palettes = gTilesetPalettes_LastHalt,
+    .metatiles = gMetatiles_LastHalt,
+    .metatileAttributes = gMetatileAttributes_LastHalt,
+    .callback = InitTilesetAnim_LastHalt,
+};
+
+const struct Tileset gTileset_LastHaltB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_LastHaltB,
+    .palettes = gTilesetPalettes_LastHalt,
+    .metatiles = gMetatiles_LastHaltB,
+    .metatileAttributes = gMetatileAttributes_LastHaltB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RourkelaRoof =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaRoof,
+    .palettes = gTilesetPalettes_RourkelaRoof,
+    .metatiles = gMetatiles_RourkelaRoof,
+    .metatileAttributes = gMetatileAttributes_RourkelaRoof,
+    .callback = InitTilesetAnim_RourkelaRoof,
+};
+
+const struct Tileset gTileset_RourkelaRoofB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaRoofB,
+    .palettes = gTilesetPalettes_RourkelaRoof,
+    .metatiles = gMetatiles_RourkelaRoofB,
+    .metatileAttributes = gMetatileAttributes_RourkelaRoofB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MineHead =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MineHead,
+    .palettes = gTilesetPalettes_MineHead,
+    .metatiles = gMetatiles_MineHead,
+    .metatileAttributes = gMetatileAttributes_MineHead,
+    .callback = InitTilesetAnim_MineHead,
+};
+
+const struct Tileset gTileset_MineHeadB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MineHeadB,
+    .palettes = gTilesetPalettes_MineHead,
+    .metatiles = gMetatiles_MineHeadB,
+    .metatileAttributes = gMetatileAttributes_MineHeadB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

@@ -440,6 +440,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_ANSWERER] = { _("ANSWERER"), 10 },
     [TRAINER_CLASS_CALLER] = { _("CALLER"), 18 },
     [TRAINER_CLASS_STAIR_KEEPER] = { _("STAIR KEEPER"), 20 },
+    [TRAINER_CLASS_NIGHT_SHIFT] = { _("NIGHT SHIFT"), 6 },
 // [/chakra classes]
 };
 

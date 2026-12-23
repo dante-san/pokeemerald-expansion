@@ -1,0 +1,512 @@
+{
+  "id": "MAP_MINE_ONE",
+  "name": "MineOne",
+  "layout": "LAYOUT_MINE_ONE",
+  "music": "MUS_RG_POKE_TOWER",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_PALASH_NO__1",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_CAVE",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_MINE_ONE_WICK",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(LITWICK)",
+      "x": 14,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MineOne_EventScript_Wick",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_STAMP",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(GOLETT)",
+      "x": 15,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MineOne_EventScript_Stamp",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_NANKU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SHADE",
+      "x": 16,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MineOne_EventScript_Nanku",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_DOG1",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(GREAVARD)",
+      "x": 17,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MineOne_EventScript_Dog1",
+      "flag": "FLAG_TEMP_14"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_PHAGUA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SHADE",
+      "x": 46,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "MineOne_EventScript_Phagua",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_LODRO",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SHADE",
+      "x": 34,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "MineOne_EventScript_Lodro",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_CALF",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PHANPY)",
+      "x": 46,
+      "y": 21,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MineOne_EventScript_Calf",
+      "flag": "FLAG_TEMP_15"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 45,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_FIRE_STONE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MINE_ONE_1"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_ITEM2",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 38,
+      "y": 13,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_MAX_POTION",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MINE_ONE_2"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_ITEM3",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 48,
+      "y": 32,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_SPELL_TAG",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MINE_ONE_3"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_ITEM4",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 10,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_REVIVE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MINE_ONE_4"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_ITEM5",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 24,
+      "y": 41,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_HARD_STONE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MINE_ONE_5"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_T1",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SHADE",
+      "x": 16,
+      "y": 37,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOTAGS"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_T2",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SHADE",
+      "x": 17,
+      "y": 37,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOTAGS"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_T3",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SHADE",
+      "x": 18,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOTAGS"
+    },
+    {
+      "local_id": "LOCALID_MINE_ONE_T4",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SHADE",
+      "x": 16,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOTAGS"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 27,
+      "y": 42,
+      "elevation": 0,
+      "dest_map": "MAP_MINE_HEAD",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 28,
+      "y": 42,
+      "elevation": 0,
+      "dest_map": "MAP_MINE_HEAD",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 29,
+      "y": 42,
+      "elevation": 0,
+      "dest_map": "MAP_MINE_HEAD",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 30,
+      "y": 42,
+      "elevation": 0,
+      "dest_map": "MAP_MINE_HEAD",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 27,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_MINE_TWO",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 28,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_MINE_TWO",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 29,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_MINE_TWO",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 30,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_MINE_TWO",
+      "dest_warp_id": "3"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 10,
+      "y": 35,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Tags"
+    },
+    {
+      "type": "sign",
+      "x": 11,
+      "y": 35,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Tags"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 35,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Tags"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 35,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Tags"
+    },
+    {
+      "type": "sign",
+      "x": 14,
+      "y": 35,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Tags"
+    },
+    {
+      "type": "sign",
+      "x": 15,
+      "y": 35,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Tags"
+    },
+    {
+      "type": "sign",
+      "x": 10,
+      "y": 41,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 11,
+      "y": 41,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 41,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 15,
+      "y": 41,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 16,
+      "y": 41,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 17,
+      "y": 41,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 10,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Pump"
+    },
+    {
+      "type": "sign",
+      "x": 11,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Pump"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Pump"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Pump"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Winch"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Winch"
+    },
+    {
+      "type": "sign",
+      "x": 14,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Winch"
+    },
+    {
+      "type": "sign",
+      "x": 15,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Winch"
+    },
+    {
+      "type": "sign",
+      "x": 18,
+      "y": 20,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Dig1"
+    },
+    {
+      "type": "sign",
+      "x": 50,
+      "y": 23,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Dig2"
+    },
+    {
+      "type": "sign",
+      "x": 37,
+      "y": 33,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Dig3"
+    },
+    {
+      "type": "sign",
+      "x": 40,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Sign24"
+    },
+    {
+      "type": "sign",
+      "x": 45,
+      "y": 36,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Sign25"
+    },
+    {
+      "type": "sign",
+      "x": 44,
+      "y": 34,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MineOne_EventScript_Sign26"
+    }
+  ]
+}

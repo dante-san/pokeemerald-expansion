@@ -632,5 +632,25 @@ const u16 gMetatiles_SimlipalThen[] = INCBIN_U16("data/tilesets/primary/simlipal
 const u16 gMetatileAttributes_SimlipalThen[] = INCBIN_U16("data/tilesets/primary/simlipal_then/metatile_attributes.bin");
 const u16 gMetatiles_SimlipalThenB[] = INCBIN_U16("data/tilesets/secondary/simlipal_then_b/metatiles.bin");
 const u16 gMetatileAttributes_SimlipalThenB[] = INCBIN_U16("data/tilesets/secondary/simlipal_then_b/metatile_attributes.bin");
+const u16 gMetatiles_MineTwo[] = INCBIN_U16("data/tilesets/primary/mine_two/metatiles.bin");
+const u16 gMetatileAttributes_MineTwo[] = INCBIN_U16("data/tilesets/primary/mine_two/metatile_attributes.bin");
+const u16 gMetatiles_MineTwoB[] = INCBIN_U16("data/tilesets/secondary/mine_two_b/metatiles.bin");
+const u16 gMetatileAttributes_MineTwoB[] = INCBIN_U16("data/tilesets/secondary/mine_two_b/metatile_attributes.bin");
+const u16 gMetatiles_MineOne[] = INCBIN_U16("data/tilesets/primary/mine_one/metatiles.bin");
+const u16 gMetatileAttributes_MineOne[] = INCBIN_U16("data/tilesets/primary/mine_one/metatile_attributes.bin");
+const u16 gMetatiles_MineOneB[] = INCBIN_U16("data/tilesets/secondary/mine_one_b/metatiles.bin");
+const u16 gMetatileAttributes_MineOneB[] = INCBIN_U16("data/tilesets/secondary/mine_one_b/metatile_attributes.bin");
+const u16 gMetatiles_LastHalt[] = INCBIN_U16("data/tilesets/primary/last_halt/metatiles.bin");
+const u16 gMetatileAttributes_LastHalt[] = INCBIN_U16("data/tilesets/primary/last_halt/metatile_attributes.bin");
+const u16 gMetatiles_LastHaltB[] = INCBIN_U16("data/tilesets/secondary/last_halt_b/metatiles.bin");
+const u16 gMetatileAttributes_LastHaltB[] = INCBIN_U16("data/tilesets/secondary/last_halt_b/metatile_attributes.bin");
+const u16 gMetatiles_RourkelaRoof[] = INCBIN_U16("data/tilesets/primary/rourkela_roof/metatiles.bin");
+const u16 gMetatileAttributes_RourkelaRoof[] = INCBIN_U16("data/tilesets/primary/rourkela_roof/metatile_attributes.bin");
+const u16 gMetatiles_RourkelaRoofB[] = INCBIN_U16("data/tilesets/secondary/rourkela_roof_b/metatiles.bin");
+const u16 gMetatileAttributes_RourkelaRoofB[] = INCBIN_U16("data/tilesets/secondary/rourkela_roof_b/metatile_attributes.bin");
+const u16 gMetatiles_MineHead[] = INCBIN_U16("data/tilesets/primary/mine_head/metatiles.bin");
+const u16 gMetatileAttributes_MineHead[] = INCBIN_U16("data/tilesets/primary/mine_head/metatile_attributes.bin");
+const u16 gMetatiles_MineHeadB[] = INCBIN_U16("data/tilesets/secondary/mine_head_b/metatiles.bin");
+const u16 gMetatileAttributes_MineHeadB[] = INCBIN_U16("data/tilesets/secondary/mine_head_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

@@ -1746,7 +1746,8 @@ static bool32 KeepsHour(void)
 {
     u32 sec = gMapHeader.regionMapSectionId;
     return sec == MAPSEC_SIMLIPAL || sec == MAPSEC_SIMLIPAL_HILLS || sec == MAPSEC_ROURKELA || sec == MAPSEC_PALASH_PLATEAU
-     || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD || sec == MAPSEC_PHERIBA || sec == MAPSEC_DALAGAON || sec == MAPSEC_BEHIND_THE_FALLS;
+     || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD || sec == MAPSEC_PHERIBA || sec == MAPSEC_DALAGAON || sec == MAPSEC_BEHIND_THE_FALLS
+     || sec == MAPSEC_PALASH_NO__1 || sec == MAPSEC_THE_LAST_HALT;
 }
 
 #define DEFAULT_WEIGHT 256

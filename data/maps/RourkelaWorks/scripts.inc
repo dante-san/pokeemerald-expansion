@@ -147,6 +147,29 @@ RourkelaWorks_EventScript_Sign6::
 	msgbox RourkelaWorks_Text_23, MSGBOX_SIGN
 	end
 
+RourkelaWorks_EventScript_Ladler::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox RourkelaWorks_Text_24, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RourkelaWorks_EventScript_Ladler_no
+	closemessage
+	playse SE_TRUCK_DOOR
+	fadescreen FADE_TO_BLACK
+	delay 30
+	setvar VAR_0x8004, FILM_YARD
+	callnative ChakraPicture_Show
+	waitstate
+	warp MAP_ROURKELA_ROOF, 12, 16
+	waitstate
+	releaseall
+	end
+RourkelaWorks_EventScript_Ladler_no::
+	setspeaker NULL
+	msgbox RourkelaWorks_Text_25, MSGBOX_DEFAULT
+	release
+	end
+
 RourkelaWorks_Text_1:
 	.string "That’s two hundred tons, and it’s\n"
 	.string "fourteen hundred degrees, and I can\l"
@@ -277,3 +300,14 @@ RourkelaWorks_Text_23:
 	.string "was in a hurry. You can feel it on your\l"
 	.string "teeth. Everybody here’s got one\l"
 	.string "eyebrow a bit shorter than the other.$"
+
+RourkelaWorks_Text_24:
+	.string "“Five full ladles going round the yard,\n"
+	.string "and I’ve only got a Machoke for\l"
+	.string "company. There’s a seat in the cab. I\l"
+	.string "drop off at the hostel, by the ladder.\l"
+	.string "D’you want to see it from the inside?”$"
+
+RourkelaWorks_Text_25:
+	.string "“Suit yourself. It’s only the best thing\n"
+	.string "in Odisha.”$"

@@ -9,6 +9,7 @@ void ShowChakraOpening(void);
 void ChakraPicture_Stars(void);
 void ChakraPicture_Ship(void);
 void ChakraPicture_Held(void);
+void ChakraPicture_Show(void);
 void ShowChakraTitleCard(void);
 
 #endif // GUARD_CHAKRA_PICTURE_H

@@ -125,6 +125,20 @@ RourkelaMess_EventScript_Sign2::
 	msgbox RourkelaMess_Text_10, MSGBOX_SIGN
 	end
 
+RourkelaMess_EventScript_Ladder::
+	lockall
+	setspeaker NULL
+	msgbox RourkelaMess_Text_11, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RourkelaMess_EventScript_Ladder_no
+	closemessage
+	playse SE_EXIT
+	fadescreen FADE_TO_BLACK
+	warp MAP_ROURKELA_ROOF, 12, 16
+	waitstate
+RourkelaMess_EventScript_Ladder_no::
+	releaseall
+	end
+
 RourkelaMess_Text_1:
 	.string "…You haven’t seen this. It’s rice. It’s\n"
 	.string "hers AND mine. If Shampa finds out\l"
@@ -172,3 +186,8 @@ RourkelaMess_Text_9:
 RourkelaMess_Text_10:
 	.string "Rice. It’s the only thing they all agree\n"
 	.string "on.$"
+
+RourkelaMess_Text_11:
+	.string "A ladder, and a hatch with some sky in\n"
+	.string "it. There’s a smell of tea coming down.\l"
+	.string "Go up?$"
