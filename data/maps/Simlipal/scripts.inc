@@ -1370,8 +1370,8 @@ Simlipal_Text_74:
 
 Simlipal_Text_75:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_76:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1395,8 +1395,8 @@ Simlipal_Text_80:
 
 Simlipal_Text_81:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_82:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1420,8 +1420,8 @@ Simlipal_Text_86:
 
 Simlipal_Text_87:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_88:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1445,8 +1445,8 @@ Simlipal_Text_92:
 
 Simlipal_Text_93:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_94:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1470,8 +1470,8 @@ Simlipal_Text_98:
 
 Simlipal_Text_99:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_100:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1495,8 +1495,8 @@ Simlipal_Text_104:
 
 Simlipal_Text_105:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_106:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1520,8 +1520,8 @@ Simlipal_Text_110:
 
 Simlipal_Text_111:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_112:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1545,8 +1545,8 @@ Simlipal_Text_116:
 
 Simlipal_Text_117:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_118:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1570,8 +1570,8 @@ Simlipal_Text_122:
 
 Simlipal_Text_123:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_124:
 	.string "You’ve got five handfuls. The basket\n"
@@ -1595,8 +1595,8 @@ Simlipal_Text_128:
 
 Simlipal_Text_129:
 	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins. That’s\l"
-	.string "{STR_VAR_1}.$"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_130:
 	.string "You’ve got five handfuls. The basket\n"

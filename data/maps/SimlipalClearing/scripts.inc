@@ -397,8 +397,8 @@ SimlipalClearing_Text_16:
 
 SimlipalClearing_Text_17:
 	.string "Seven pictures, drawn in chalk by\n"
-	.string "several children. You’ve met {STR_VAR_1}\l"
-	.string "of them.$"
+	.string "several children. {STR_VAR_1} of them\l"
+	.string "you’ve met.$"
 
 SimlipalClearing_Text_18:
 	.string "You’ve met all seven. There’s a hook\n"
