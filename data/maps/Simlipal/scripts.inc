@@ -32,6 +32,8 @@ Simlipal_OnTransition:
 	call_if_eq VAR_0x8000, TIME_NIGHT, Simlipal_EventScript_Show_TEMP_1B
 	setflag FLAG_TEMP_1C
 	call_if_eq VAR_0x8000, TIME_MORNING, Simlipal_EventScript_Show_TEMP_1C
+	setflag FLAG_TEMP_1D
+	call_if_set FLAG_CH_GUEST, Simlipal_EventScript_Show_TEMP_1D
 	setflag FLAG_CH_SEEN_SIMLIPAL
 	call_if_eq VAR_ACT1_STATE, ACT1_MINI4, Simlipal_EventScript_Arrive
 	end
@@ -82,6 +84,10 @@ Simlipal_EventScript_Show_TEMP_1B::
 
 Simlipal_EventScript_Show_TEMP_1C::
 	clearflag FLAG_TEMP_1C
+	return
+
+Simlipal_EventScript_Show_TEMP_1D::
+	clearflag FLAG_TEMP_1D
 	return
 
 Simlipal_EventScript_Arrive::
@@ -999,6 +1005,101 @@ Simlipal_EventScript_Picker2::
 	release
 	end
 
+Simlipal_EventScript_Song::
+	goto_if_set FLAG_CH_SONG_SIMLIPAL, Simlipal_EventScript_Song_had
+	setflag FLAG_CH_SONG_SIMLIPAL
+	closemessage
+	delay 20
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	setspeaker NULL
+	msgbox Simlipal_Text_139, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 0
+	call_if_set FLAG_CH_SONG_KHORDHA, Simlipal_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_BBSR, Simlipal_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_CUTTACK, Simlipal_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_PARADIP, Simlipal_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_SIMLIPAL, Simlipal_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_ROURKELA, Simlipal_EventScript_Song_one
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	goto_if_eq VAR_0x8004, 1, Simlipal_EventScript_Song_first
+	setspeaker NULL
+	msgbox Simlipal_Text_140, MSGBOX_DEFAULT
+	return
+Simlipal_EventScript_Song_first::
+	setspeaker NULL
+	msgbox Simlipal_Text_141, MSGBOX_DEFAULT
+	return
+Simlipal_EventScript_Song_one::
+	addvar VAR_0x8004, 1
+	return
+Simlipal_EventScript_Song_had::
+	setspeaker NULL
+	msgbox Simlipal_Text_142, MSGBOX_DEFAULT
+	return
+
+Simlipal_EventScript_Jema::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_SONG_SIMLIPAL, Simlipal_EventScript_Jema_c0
+	setspeaker Name_Jema
+	msgbox Simlipal_Text_143, MSGBOX_DEFAULT
+	release
+	end
+Simlipal_EventScript_Jema_c0::
+	setspeaker Name_Jema
+	msgbox Simlipal_Text_144, MSGBOX_DEFAULT
+	release
+	end
+
+Simlipal_EventScript_Sit::
+	lockall
+	fadeoutbgm 4
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, Simlipal_Movement_145
+	waitmovement 0
+	delay 90
+	setspeaker NULL
+	msgbox Simlipal_Text_146, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	random 3
+	goto_if_ne VAR_RESULT, 0, Simlipal_EventScript_Sit_alone
+	addobject LOCALID_SIMLIPAL_GUEST
+	applymovement LOCALID_SIMLIPAL_GUEST, Simlipal_Movement_147
+	waitmovement 0
+	waitse
+	playmoncry SPECIES_GOOMY, CRY_MODE_FAINT
+	waitmoncry
+	delay 40
+	setspeaker NULL
+	msgbox Simlipal_Text_148, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Sit_still
+	closemessage
+	removeobject LOCALID_SIMLIPAL_GUEST
+	applymovement LOCALID_CAMERA, Simlipal_Movement_149
+	waitmovement 0
+	special RemoveCameraObject
+	fadeinbgm 4
+	setwildbattle SPECIES_GOOMY, 25
+	dowildbattle
+	releaseall
+	end
+Simlipal_EventScript_Sit_still::
+	setspeaker NULL
+	msgbox Simlipal_Text_150, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	removeobject LOCALID_SIMLIPAL_GUEST
+Simlipal_EventScript_Sit_alone::
+	applymovement LOCALID_CAMERA, Simlipal_Movement_151
+	waitmovement 0
+	special RemoveCameraObject
+	special HealPlayerParty
+	fadeinbgm 4
+	releaseall
+	end
+
 Simlipal_Text_1:
 	.string "SIMLIPAL VILLAGE\p"
 	.string "Forty-one houses, one tree. The tree\n"
@@ -1666,3 +1767,73 @@ Simlipal_Text_138:
 	.string "My grandmother picked under this one.\n"
 	.string "That one there’s younger. That one’s\l"
 	.string "only two hundred.$"
+
+Simlipal_Text_139:
+	.string "The old sal lets go of its leaves, only a\n"
+	.string "few, in a ring. Up on the hill, one after\l"
+	.string "another, the elephants stand still with\l"
+	.string "one foot off the ground.$"
+
+Simlipal_Text_140:
+	.string "It fits on to the end of what you’ve\n"
+	.string "already got. Pieces of the song:\l"
+	.string "{STR_VAR_1}.$"
+
+Simlipal_Text_141:
+	.string "It’s a scrap of a tune. It begins in the\n"
+	.string "middle, and it stops before the end.$"
+
+Simlipal_Text_142:
+	.string "It hums the piece it gave you. It seems\n"
+	.string "glad to have told somebody.$"
+
+Simlipal_Text_143:
+	.string "The elephants hear it before us. It\n"
+	.string "comes up through their feet. So we call\l"
+	.string "it the Elephant With No Feet.\p"
+	.string "I’ve never seen the sea. I know what\n"
+	.string "day it is, though.$"
+
+Simlipal_Text_144:
+	.string "There. They’ve put their feet down\n"
+	.string "again. They only wanted to know that\l"
+	.string "somebody else had noticed.$"
+
+Simlipal_Movement_145:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+Simlipal_Text_146:
+	.string "Something calls, a long way in. After a\n"
+	.string "time, something else says yes.$"
+
+Simlipal_Movement_147:
+	walk_slow_down
+	step_end
+
+Simlipal_Text_148:
+	.string "Goomy. It hasn’t seen you. Move?$"
+
+Simlipal_Movement_149:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	step_end
+
+Simlipal_Text_150:
+	.string "You keep still. So does it. For a while\n"
+	.string "there are two of you.$"
+
+Simlipal_Movement_151:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	step_end

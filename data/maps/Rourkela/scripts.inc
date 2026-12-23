@@ -19,6 +19,8 @@ Rourkela_OnTransition:
 	call_if_eq VAR_0x8000, TIME_EVENING, Rourkela_EventScript_Show_TEMP_15
 	setflag FLAG_TEMP_16
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL6, Rourkela_EventScript_Show_TEMP_16
+	setflag FLAG_TEMP_17
+	call_if_set FLAG_CH_GUEST, Rourkela_EventScript_Show_TEMP_17
 	setflag FLAG_CH_SEEN_ROURKELA
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL5, Rourkela_EventScript_Arrive
 	setvar VAR_TEMP_7, 0
@@ -55,6 +57,10 @@ Rourkela_EventScript_Show_TEMP_16::
 	return
 
 Rourkela_EventScript_Show_TEMP_16No::
+	return
+
+Rourkela_EventScript_Show_TEMP_17::
+	clearflag FLAG_TEMP_17
 	return
 
 Rourkela_EventScript_Arrive::
@@ -1150,6 +1156,101 @@ Rourkela_EventScript_Mini::
 	releaseall
 	end
 
+Rourkela_EventScript_Song::
+	goto_if_set FLAG_CH_SONG_ROURKELA, Rourkela_EventScript_Song_had
+	setflag FLAG_CH_SONG_ROURKELA
+	closemessage
+	delay 20
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	setspeaker NULL
+	msgbox Rourkela_Text_224, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 0
+	call_if_set FLAG_CH_SONG_KHORDHA, Rourkela_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_BBSR, Rourkela_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_CUTTACK, Rourkela_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_PARADIP, Rourkela_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_SIMLIPAL, Rourkela_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_ROURKELA, Rourkela_EventScript_Song_one
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	goto_if_eq VAR_0x8004, 1, Rourkela_EventScript_Song_first
+	setspeaker NULL
+	msgbox Rourkela_Text_225, MSGBOX_DEFAULT
+	return
+Rourkela_EventScript_Song_first::
+	setspeaker NULL
+	msgbox Rourkela_Text_226, MSGBOX_DEFAULT
+	return
+Rourkela_EventScript_Song_one::
+	addvar VAR_0x8004, 1
+	return
+Rourkela_EventScript_Song_had::
+	setspeaker NULL
+	msgbox Rourkela_Text_227, MSGBOX_DEFAULT
+	return
+
+Rourkela_EventScript_Birsa::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_SONG_ROURKELA, Rourkela_EventScript_Birsa_c0
+	setspeaker Name_Birsa
+	msgbox Rourkela_Text_228, MSGBOX_DEFAULT
+	release
+	end
+Rourkela_EventScript_Birsa_c0::
+	setspeaker Name_Birsa
+	msgbox Rourkela_Text_229, MSGBOX_DEFAULT
+	release
+	end
+
+Rourkela_EventScript_Sit::
+	lockall
+	fadeoutbgm 4
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, Rourkela_Movement_230
+	waitmovement 0
+	delay 90
+	setspeaker NULL
+	msgbox Rourkela_Text_231, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	random 3
+	goto_if_ne VAR_RESULT, 0, Rourkela_EventScript_Sit_alone
+	addobject LOCALID_ROURKELA_GUEST
+	applymovement LOCALID_ROURKELA_GUEST, Rourkela_Movement_232
+	waitmovement 0
+	waitse
+	playmoncry SPECIES_BELDUM, CRY_MODE_FAINT
+	waitmoncry
+	delay 40
+	setspeaker NULL
+	msgbox Rourkela_Text_233, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Rourkela_EventScript_Sit_still
+	closemessage
+	removeobject LOCALID_ROURKELA_GUEST
+	applymovement LOCALID_CAMERA, Rourkela_Movement_234
+	waitmovement 0
+	special RemoveCameraObject
+	fadeinbgm 4
+	setwildbattle SPECIES_BELDUM, 28
+	dowildbattle
+	releaseall
+	end
+Rourkela_EventScript_Sit_still::
+	setspeaker NULL
+	msgbox Rourkela_Text_235, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	removeobject LOCALID_ROURKELA_GUEST
+Rourkela_EventScript_Sit_alone::
+	applymovement LOCALID_CAMERA, Rourkela_Movement_236
+	waitmovement 0
+	special RemoveCameraObject
+	special HealPlayerParty
+	fadeinbgm 4
+	releaseall
+	end
+
 Rourkela_Text_1:
 	.string "ROURKELA\p"
 	.string "A SHIFT: 6 to 2. B SHIFT: 2 to 10. C\n"
@@ -2241,4 +2342,75 @@ Rourkela_Movement_223:
 	walk_left
 	walk_left
 	walk_left
+	step_end
+
+Rourkela_Text_224:
+	.string "Every hooter in the works goes off,\n"
+	.string "very softly, all on one note. Nobody’s\l"
+	.string "touched them. In the window under the\l"
+	.string "clock, where it says A, B, C, there’s a D.$"
+
+Rourkela_Text_225:
+	.string "It fits on to the end of what you’ve\n"
+	.string "already got. Pieces of the song:\l"
+	.string "{STR_VAR_1}.$"
+
+Rourkela_Text_226:
+	.string "It’s a scrap of a tune. It begins in the\n"
+	.string "middle, and it stops before the end.$"
+
+Rourkela_Text_227:
+	.string "It hums the piece it gave you. It seems\n"
+	.string "glad to have told somebody.$"
+
+Rourkela_Text_228:
+	.string "Every twelfth night there’s a fourth\n"
+	.string "hooter. Four hundred kilometres from\l"
+	.string "the sea, and it sounds like the sea. We\l"
+	.string "call it the D shift.\p"
+	.string "I go in for it. There’s nothing to do. I\n"
+	.string "just don’t like to think of it working\l"
+	.string "alone.$"
+
+Rourkela_Text_229:
+	.string "There’s a D shift. I TOLD them there was\n"
+	.string "a D shift. …Who’s ON it?$"
+
+Rourkela_Movement_230:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+Rourkela_Text_231:
+	.string "The hum’s so big you’d stopped hearing\n"
+	.string "it. Now you can hear it, it’s got a tune.$"
+
+Rourkela_Movement_232:
+	walk_slow_left
+	step_end
+
+Rourkela_Text_233:
+	.string "Beldum. It hasn’t seen you. Move?$"
+
+Rourkela_Movement_234:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	step_end
+
+Rourkela_Text_235:
+	.string "You keep still. So does it. For a while\n"
+	.string "there are two of you.$"
+
+Rourkela_Movement_236:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
 	step_end

@@ -159,6 +159,7 @@ bool32 IsOverworldLinkActive(void);
 void CB1_Overworld(void);
 void CB2_OverworldBasic(void);
 void ChakraLights(void);
+void ChakraAir_Start(void); // chakra_air.c
 void UpdateTimeOfDay(bool32 updateBlend);
 bool32 MapHasNaturalLight(enum MapType mapType);
 bool32 CurrentMapHasShadows(void);

@@ -511,3 +511,13 @@ Name_Bubu::
 	.string "Bubu$"
 Name_Raghab::
 	.string "Raghab$"
+Name_Lina::
+	.string "Lina$"
+Name_Madhia::
+	.string "Madhia$"
+Name_Saroj::
+	.string "Saroj$"
+Name_Jema::
+	.string "Jema$"
+Name_Birsa::
+	.string "Birsa$"

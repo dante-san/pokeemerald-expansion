@@ -9,8 +9,11 @@ ChandakaRoad_OnTransition:
 	call_if_unset FLAG_CH_EXP_SHARE, ChandakaRoad_EventScript_Show_TEMP_12
 	setflag FLAG_TEMP_13
 	call_if_eq VAR_0x8000, TIME_EVENING, ChandakaRoad_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_set FLAG_CH_GUEST, ChandakaRoad_EventScript_Show_TEMP_14
 	setflag FLAG_CH_SEEN_KHORDHA
 	call_if_eq VAR_ACT1_STATE, ACT1_REGISTERED, ChandakaRoad_EventScript_Leave
+	call_if_set FLAG_CH_HERD, ChandakaRoad_EventScript_Gone
 	end
 
 ChandakaRoad_EventScript_Show_TEMP_12::
@@ -19,6 +22,10 @@ ChandakaRoad_EventScript_Show_TEMP_12::
 
 ChandakaRoad_EventScript_Show_TEMP_13::
 	clearflag FLAG_TEMP_13
+	return
+
+ChandakaRoad_EventScript_Show_TEMP_14::
+	clearflag FLAG_TEMP_14
 	return
 
 ChandakaRoad_EventScript_Leave::
@@ -217,6 +224,176 @@ ChandakaRoad_EventScript_Herder::
 	release
 	end
 
+ChandakaRoad_EventScript_Gone::
+	setflag FLAG_TEMP_13
+	return
+
+ChandakaRoad_EventScript_Herd::
+	lockall
+	waitse
+	playmoncry SPECIES_DONPHAN, CRY_MODE_NORMAL
+	waitmoncry
+	goto_if_set FLAG_CH_CALF, ChandakaRoad_EventScript_Herd_found
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_39, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_40, MSGBOX_DEFAULT
+	releaseall
+	end
+ChandakaRoad_EventScript_Herd_found::
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_41, MSGBOX_DEFAULT
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	setflag FLAG_CH_HERD
+	removeobject LOCALID_CHANDAKA_ROAD_LOST
+	delay 30
+	fadescreenswapbuffers FADE_FROM_BLACK
+	applymovement LOCALID_CHANDAKA_ROAD_OLD, ChandakaRoad_Movement_42
+	applymovement LOCALID_CHANDAKA_ROAD_AUNT, ChandakaRoad_Movement_43
+	applymovement LOCALID_CHANDAKA_ROAD_SMALL, ChandakaRoad_Movement_44
+	waitmovement 0
+	playmoncry SPECIES_PHANPY, CRY_MODE_NORMAL
+	waitmoncry
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_45, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_CHANDAKA_ROAD_OLD, ChandakaRoad_Movement_46
+	applymovement LOCALID_CHANDAKA_ROAD_AUNT, ChandakaRoad_Movement_47
+	applymovement LOCALID_CHANDAKA_ROAD_SMALL, ChandakaRoad_Movement_48
+	waitmovement 0
+	delay 40
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_49, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_CHANDAKA_ROAD_OLD, ChandakaRoad_Movement_50
+	waitmovement 0
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_51, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_52, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ChandakaRoad_EventScript_Herd_no
+	givemon SPECIES_PHANPY, 12, ITEM_SOFT_SAND
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, ChandakaRoad_EventScript_Herd_no
+	closemessage
+	setspeaker NULL
+	playfanfare MUS_LEVEL_UP
+	message ChandakaRoad_Text_53
+	waitfanfare
+	waitmessage
+	waitbuttonpress
+	goto ChandakaRoad_EventScript_Herd_end
+ChandakaRoad_EventScript_Herd_no::
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_54, MSGBOX_DEFAULT
+ChandakaRoad_EventScript_Herd_end::
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_CHANDAKA_ROAD_OLD
+	removeobject LOCALID_CHANDAKA_ROAD_AUNT
+	removeobject LOCALID_CHANDAKA_ROAD_SMALL
+	delay 30
+	fadescreenswapbuffers FADE_FROM_BLACK
+	releaseall
+	end
+
+ChandakaRoad_EventScript_Lost::
+	lockall
+	waitse
+	playmoncry SPECIES_PHANPY, CRY_MODE_FAINT
+	waitmoncry
+	goto_if_set FLAG_CH_CALF, ChandakaRoad_EventScript_Lost_with
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_55, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_56, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ChandakaRoad_EventScript_Lost_no
+	closemessage
+	applymovement LOCALID_PLAYER, ChandakaRoad_Movement_57
+	waitmovement 0
+	applymovement LOCALID_CHANDAKA_ROAD_LOST, ChandakaRoad_Movement_58
+	waitmovement 0
+	playse SE_M_BUBBLE
+	delay 20
+	applymovement LOCALID_PLAYER, ChandakaRoad_Movement_59
+	waitmovement 0
+	applymovement LOCALID_CHANDAKA_ROAD_LOST, ChandakaRoad_Movement_60
+	waitmovement 0
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_61, MSGBOX_DEFAULT
+	setflag FLAG_CH_CALF
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_62, MSGBOX_DEFAULT
+	releaseall
+	end
+ChandakaRoad_EventScript_Lost_with::
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_63, MSGBOX_DEFAULT
+ChandakaRoad_EventScript_Lost_no::
+	releaseall
+	end
+
+ChandakaRoad_EventScript_Herd2::
+	goto_if_set FLAG_CH_HERD, ChandakaRoad_EventScript_Herd2_yes
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_64, MSGBOX_DEFAULT
+	return
+ChandakaRoad_EventScript_Herd2_yes::
+	playmoncry SPECIES_DONPHAN, CRY_MODE_NORMAL
+	waitmoncry
+	special HealPlayerParty
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_65, MSGBOX_DEFAULT
+	return
+
+ChandakaRoad_EventScript_Sit::
+	lockall
+	fadeoutbgm 4
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_66
+	waitmovement 0
+	delay 90
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_67, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	random 3
+	goto_if_ne VAR_RESULT, 0, ChandakaRoad_EventScript_Sit_alone
+	addobject LOCALID_CHANDAKA_ROAD_GUEST
+	applymovement LOCALID_CHANDAKA_ROAD_GUEST, ChandakaRoad_Movement_68
+	waitmovement 0
+	waitse
+	playmoncry SPECIES_DRATINI, CRY_MODE_FAINT
+	waitmoncry
+	delay 40
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_69, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ChandakaRoad_EventScript_Sit_still
+	closemessage
+	removeobject LOCALID_CHANDAKA_ROAD_GUEST
+	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_70
+	waitmovement 0
+	special RemoveCameraObject
+	fadeinbgm 4
+	setwildbattle SPECIES_DRATINI, 12
+	dowildbattle
+	releaseall
+	end
+ChandakaRoad_EventScript_Sit_still::
+	setspeaker NULL
+	msgbox ChandakaRoad_Text_71, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	removeobject LOCALID_CHANDAKA_ROAD_GUEST
+ChandakaRoad_EventScript_Sit_alone::
+	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_72
+	waitmovement 0
+	special RemoveCameraObject
+	special HealPlayerParty
+	fadeinbgm 4
+	releaseall
+	end
+
 ChandakaRoad_Text_1:
 	.string "Walk with everyone in the shade when it\n"
 	.string "gets hot. That isn’t a rule. That’s just\l"
@@ -388,3 +565,173 @@ ChandakaRoad_Text_38:
 	.string "them. Lorries, buses, a minister once.\l"
 	.string "The big one always looks at the\l"
 	.string "minister’s car the longest.$"
+
+ChandakaRoad_Text_39:
+	.string "The herd’s standing at the edge of the\n"
+	.string "road. The lorries have stopped. The bus\l"
+	.string "has stopped. Nobody’s crossing.$"
+
+ChandakaRoad_Text_40:
+	.string "The old one looks down the line, one,\n"
+	.string "two. She looks at the gap where three\l"
+	.string "goes. Then she looks at you.$"
+
+ChandakaRoad_Text_41:
+	.string "The old one puts her trunk on your head,\n"
+	.string "and leaves it there. It weighs about as\l"
+	.string "much as a school bag.$"
+
+ChandakaRoad_Movement_42:
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+ChandakaRoad_Movement_43:
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+ChandakaRoad_Movement_44:
+	walk_right
+	walk_right
+	step_end
+
+ChandakaRoad_Text_45:
+	.string "They go over the road in a line, holding\n"
+	.string "tails. A lorry driver takes his cap off.\l"
+	.string "He couldn’t have told you why.$"
+
+ChandakaRoad_Movement_46:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+ChandakaRoad_Movement_47:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+ChandakaRoad_Movement_48:
+	walk_in_place_faster_left
+	step_end
+
+ChandakaRoad_Text_49:
+	.string "One of them’s stopped. It looks at the\n"
+	.string "herd. It looks at you.$"
+
+ChandakaRoad_Movement_50:
+	walk_in_place_faster_left
+	step_end
+
+ChandakaRoad_Text_51:
+	.string "The old one blows, once, through her\n"
+	.string "nose. It’s what your mother does when\l"
+	.string "you’ve already got your shoes on.$"
+
+ChandakaRoad_Text_52:
+	.string "Let the little Phanpy come with you?$"
+
+ChandakaRoad_Text_53:
+	.string "Phanpy joined {PLAYER}! It’s holding on\n"
+	.string "to your bag by the strap.$"
+
+ChandakaRoad_Text_54:
+	.string "You turn it round by the shoulders. It\n"
+	.string "goes, and it looks back all the way to\l"
+	.string "the trees.$"
+
+ChandakaRoad_Text_55:
+	.string "A very small Phanpy. It’s found the one\n"
+	.string "drain on this road that’s its own size,\l"
+	.string "and it’s sat in it, and now it’s part of\l"
+	.string "the drain.$"
+
+ChandakaRoad_Text_56:
+	.string "Get in and push?$"
+
+ChandakaRoad_Movement_57:
+	jump_in_place_down
+	step_end
+
+ChandakaRoad_Movement_58:
+	jump_in_place_down
+	step_end
+
+ChandakaRoad_Movement_59:
+	jump_in_place_down
+	step_end
+
+ChandakaRoad_Movement_60:
+	jump_in_place_down
+	jump_in_place_down
+	step_end
+
+ChandakaRoad_Text_61:
+	.string "Nothing. …Nothing. …Then all of it at\n"
+	.string "once. You’re both covered in it.$"
+
+ChandakaRoad_Text_62:
+	.string "From the west, over the trees, somebody\n"
+	.string "very large calls a name. The little one’s\l"
+	.string "ears go up like flags.$"
+
+ChandakaRoad_Text_63:
+	.string "It’s listening. They’re where the road\n"
+	.string "bends. It wants you to go first and say\l"
+	.string "sorry for it.$"
+
+ChandakaRoad_Text_64:
+	.string "Something heavy shifts its feet in the\n"
+	.string "bamboo, and decides not to come out.$"
+
+ChandakaRoad_Text_65:
+	.string "From a long way into the bamboo, she\n"
+	.string "answers. All your Pokémon stand up a\l"
+	.string "little straighter.$"
+
+ChandakaRoad_Movement_66:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_right
+	walk_slow_right
+	step_end
+
+ChandakaRoad_Text_67:
+	.string "Bamboo makes a noise like somebody\n"
+	.string "turning over a page. Then the next one.\l"
+	.string "Then the next one.$"
+
+ChandakaRoad_Movement_68:
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+ChandakaRoad_Text_69:
+	.string "Dratini. It hasn’t seen you. Move?$"
+
+ChandakaRoad_Movement_70:
+	walk_slow_left
+	walk_slow_left
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+ChandakaRoad_Text_71:
+	.string "You keep still. So does it. For a while\n"
+	.string "there are two of you.$"
+
+ChandakaRoad_Movement_72:
+	walk_slow_left
+	walk_slow_left
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end

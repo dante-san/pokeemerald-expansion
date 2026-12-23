@@ -9,4 +9,10 @@ static const struct EchoSpot sEchoSpots[] =
     {MAP_KHORDHA_CAVE, 27, 13, 2},
     {MAP_KHORDHA_CAVE, 5, 13, 2},
     {MAP_KHORDHA_CAVE, 11, 5, 2},
+    {MAP_CHANDAKA_ROAD, 23, 19, 5},
+    {MAP_BHUBANESWAR, 36, 24, 3},
+    {MAP_CUTTACK, 30, 47, 3},
+    {MAP_PARADIP, 41, 37, 3},
+    {MAP_SIMLIPAL, 18, 25, 3},
+    {MAP_ROURKELA, 39, 37, 3},
 };

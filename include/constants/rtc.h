@@ -85,9 +85,9 @@
     #define MORNING_HOUR_END   10
 
     #define DAY_HOUR_BEGIN     10
-    #define DAY_HOUR_END       19
+    #define DAY_HOUR_END       17
 
-    #define EVENING_HOUR_BEGIN 19
+    #define EVENING_HOUR_BEGIN 17 // the sun goes down early in Odisha, and dusk is long enough to be somewhere
     #define EVENING_HOUR_END   20
 
     #define NIGHT_HOUR_BEGIN   20

@@ -24,6 +24,12 @@ Chakra_EventScript_DhwaniLit::
 	call_if_eq VAR_0x8009, 5, KhordhaCave_EventScript_RingB
 	call_if_eq VAR_0x8009, 6, KhordhaCave_EventScript_RingC
 	call_if_eq VAR_0x8009, 7, KhordhaCave_EventScript_Horn
+	call_if_eq VAR_0x8009, 8, ChandakaRoad_EventScript_Herd2
+	call_if_eq VAR_0x8009, 9, Bhubaneswar_EventScript_Song
+	call_if_eq VAR_0x8009, 10, Cuttack_EventScript_Song
+	call_if_eq VAR_0x8009, 11, Paradip_EventScript_Song
+	call_if_eq VAR_0x8009, 12, Simlipal_EventScript_Song
+	call_if_eq VAR_0x8009, 13, Rourkela_EventScript_Song
 	goto Chakra_EventScript_DhwaniEnd
 Chakra_EventScript_DhwaniQuiet::
 	goto_if_ge VAR_0x8008, 2, Chakra_EventScript_DhwaniEnd

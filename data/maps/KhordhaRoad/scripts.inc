@@ -219,12 +219,63 @@ KhordhaRoad_EventScript_Drip::
 	release
 	end
 
-KhordhaRoad_EventScript_OurSign22::
+KhordhaRoad_EventScript_OurSign24::
 	msgbox KhordhaRoad_Text_26, MSGBOX_SIGN
 	end
 
-KhordhaRoad_EventScript_OurSign23::
+KhordhaRoad_EventScript_OurSign25::
 	msgbox KhordhaRoad_Text_27, MSGBOX_SIGN
+	end
+
+KhordhaRoad_EventScript_Sit::
+	lockall
+	fadeoutbgm 4
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_28
+	waitmovement 0
+	delay 90
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_29, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	random 3
+	goto_if_ne VAR_RESULT, 0, KhordhaRoad_EventScript_Sit_alone
+	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_30
+	waitmovement 0
+	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_31
+	waitmovement 0
+	waitse
+	playmoncry SPECIES_RALTS, CRY_MODE_FAINT
+	waitmoncry
+	delay 40
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_32, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, KhordhaRoad_EventScript_Sit_still
+	closemessage
+	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_33
+	waitmovement 0
+	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_34
+	waitmovement 0
+	special RemoveCameraObject
+	fadeinbgm 4
+	setwildbattle SPECIES_RALTS, 9
+	dowildbattle
+	releaseall
+	end
+KhordhaRoad_EventScript_Sit_still::
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_35, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_36
+	waitmovement 0
+KhordhaRoad_EventScript_Sit_alone::
+	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_37
+	waitmovement 0
+	special RemoveCameraObject
+	special HealPlayerParty
+	fadeinbgm 4
+	releaseall
 	end
 
 KhordhaRoad_Text_1:
@@ -381,6 +432,57 @@ KhordhaRoad_Text_27:
 	.string "A line of little sal seeds on the step,\n"
 	.string "sorted by size. Somebody small is very\l"
 	.string "serious about this.$"
+
+KhordhaRoad_Movement_28:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_left
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+KhordhaRoad_Text_29:
+	.string "Under all the other sounds, the spring.\n"
+	.string "It’s been talking the whole time.$"
+
+KhordhaRoad_Movement_30:
+	set_visible
+	step_end
+
+KhordhaRoad_Movement_31:
+	walk_slow_down
+	step_end
+
+KhordhaRoad_Text_32:
+	.string "Ralts. It hasn’t seen you. Move?$"
+
+KhordhaRoad_Movement_33:
+	set_invisible
+	step_end
+
+KhordhaRoad_Movement_34:
+	walk_slow_right
+	walk_slow_right
+	walk_slow_right
+	walk_slow_down
+	walk_slow_down
+	step_end
+
+KhordhaRoad_Text_35:
+	.string "You keep still. So does it. For a while\n"
+	.string "there are two of you.$"
+
+KhordhaRoad_Movement_36:
+	set_invisible
+	step_end
+
+KhordhaRoad_Movement_37:
+	walk_slow_right
+	walk_slow_right
+	walk_slow_right
+	walk_slow_down
+	walk_slow_down
+	step_end
 @ [/chakra life]
 KhordhaRoad_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, KhordhaRoad_OnTransition

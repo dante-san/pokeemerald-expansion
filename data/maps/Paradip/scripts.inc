@@ -13,6 +13,8 @@ Paradip_OnTransition:
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL4, Paradip_EventScript_Show_TEMP_14
 	setflag FLAG_TEMP_15
 	call_if_ge VAR_ACT1_STATE, ACT1_VISITED, Paradip_EventScript_Show_TEMP_15
+	setflag FLAG_TEMP_16
+	call_if_set FLAG_CH_GUEST, Paradip_EventScript_Show_TEMP_16
 	setflag FLAG_CH_SEEN_PARADIP
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL3, Paradip_EventScript_Arrive
 	end
@@ -47,6 +49,10 @@ Paradip_EventScript_Show_TEMP_14No::
 
 Paradip_EventScript_Show_TEMP_15::
 	clearflag FLAG_TEMP_15
+	return
+
+Paradip_EventScript_Show_TEMP_16::
+	clearflag FLAG_TEMP_16
 	return
 
 Paradip_EventScript_Arrive::
@@ -871,6 +877,101 @@ Paradip_EventScript_Raghab_still::
 	release
 	end
 
+Paradip_EventScript_Song::
+	goto_if_set FLAG_CH_SONG_PARADIP, Paradip_EventScript_Song_had
+	setflag FLAG_CH_SONG_PARADIP
+	closemessage
+	delay 20
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	setspeaker NULL
+	msgbox Paradip_Text_138, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 0
+	call_if_set FLAG_CH_SONG_KHORDHA, Paradip_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_BBSR, Paradip_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_CUTTACK, Paradip_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_PARADIP, Paradip_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_SIMLIPAL, Paradip_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_ROURKELA, Paradip_EventScript_Song_one
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	goto_if_eq VAR_0x8004, 1, Paradip_EventScript_Song_first
+	setspeaker NULL
+	msgbox Paradip_Text_139, MSGBOX_DEFAULT
+	return
+Paradip_EventScript_Song_first::
+	setspeaker NULL
+	msgbox Paradip_Text_140, MSGBOX_DEFAULT
+	return
+Paradip_EventScript_Song_one::
+	addvar VAR_0x8004, 1
+	return
+Paradip_EventScript_Song_had::
+	setspeaker NULL
+	msgbox Paradip_Text_141, MSGBOX_DEFAULT
+	return
+
+Paradip_EventScript_Saroj::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_SONG_PARADIP, Paradip_EventScript_Saroj_c0
+	setspeaker Name_Saroj
+	msgbox Paradip_Text_142, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Saroj_c0::
+	setspeaker Name_Saroj
+	msgbox Paradip_Text_143, MSGBOX_DEFAULT
+	release
+	end
+
+Paradip_EventScript_Sit::
+	lockall
+	fadeoutbgm 4
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, Paradip_Movement_144
+	waitmovement 0
+	delay 90
+	setspeaker NULL
+	msgbox Paradip_Text_145, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	random 3
+	goto_if_ne VAR_RESULT, 0, Paradip_EventScript_Sit_alone
+	addobject LOCALID_PARADIP_GUEST
+	applymovement LOCALID_PARADIP_GUEST, Paradip_Movement_146
+	waitmovement 0
+	waitse
+	playmoncry SPECIES_FRILLISH, CRY_MODE_FAINT
+	waitmoncry
+	delay 40
+	setspeaker NULL
+	msgbox Paradip_Text_147, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Sit_still
+	closemessage
+	removeobject LOCALID_PARADIP_GUEST
+	applymovement LOCALID_CAMERA, Paradip_Movement_148
+	waitmovement 0
+	special RemoveCameraObject
+	fadeinbgm 4
+	setwildbattle SPECIES_FRILLISH, 21
+	dowildbattle
+	releaseall
+	end
+Paradip_EventScript_Sit_still::
+	setspeaker NULL
+	msgbox Paradip_Text_149, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	removeobject LOCALID_PARADIP_GUEST
+Paradip_EventScript_Sit_alone::
+	applymovement LOCALID_CAMERA, Paradip_Movement_150
+	waitmovement 0
+	special RemoveCameraObject
+	special HealPlayerParty
+	fadeinbgm 4
+	releaseall
+	end
+
 Paradip_Text_1:
 	.string "PARADIP\p"
 	.string "Ships to the left, boats to the right,\n"
@@ -1555,3 +1656,68 @@ Paradip_Text_136:
 Paradip_Text_137:
 	.string "Are they comfortable? Have they had\n"
 	.string "their tea?$"
+
+Paradip_Text_138:
+	.string "The old anchor rings, all the way down\n"
+	.string "into the ground. It’s forty years since\l"
+	.string "there was a chain on it. Something,\l"
+	.string "somewhere, pulls it tight.$"
+
+Paradip_Text_139:
+	.string "It fits on to the end of what you’ve\n"
+	.string "already got. Pieces of the song:\l"
+	.string "{STR_VAR_1}.$"
+
+Paradip_Text_140:
+	.string "It’s a scrap of a tune. It begins in the\n"
+	.string "middle, and it stops before the end.$"
+
+Paradip_Text_141:
+	.string "It hums the piece it gave you. It seems\n"
+	.string "glad to have told somebody.$"
+
+Paradip_Text_142:
+	.string "The Ship With No Lamps. My mother lit\n"
+	.string "for it, and her father did. It’s never\l"
+	.string "once come in.\p"
+	.string "It slows down, though. When it gets to\n"
+	.string "us. It always slows down.$"
+
+Paradip_Text_143:
+	.string "You heard it, didn’t you? You’ve got the\n"
+	.string "face. My mother had that face at\l"
+	.string "breakfast.$"
+
+Paradip_Movement_144:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	step_end
+
+Paradip_Text_145:
+	.string "The light goes round. You don’t notice\n"
+	.string "you’re breathing with it till you stop.$"
+
+Paradip_Movement_146:
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+Paradip_Text_147:
+	.string "Frillish. It hasn’t seen you. Move?$"
+
+Paradip_Movement_148:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+Paradip_Text_149:
+	.string "You keep still. So does it. For a while\n"
+	.string "there are two of you.$"
+
+Paradip_Movement_150:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end

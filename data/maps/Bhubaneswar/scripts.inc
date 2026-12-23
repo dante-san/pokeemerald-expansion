@@ -10,6 +10,8 @@ Bhubaneswar_OnTransition:
 	setflag FLAG_TEMP_13
 	call_if_eq VAR_0x8000, TIME_MORNING, Bhubaneswar_EventScript_Show_TEMP_13
 	call_if_eq VAR_0x8000, TIME_DAY, Bhubaneswar_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_set FLAG_CH_GUEST, Bhubaneswar_EventScript_Show_TEMP_14
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	end
 
@@ -23,6 +25,10 @@ Bhubaneswar_EventScript_Show_TEMP_12No::
 
 Bhubaneswar_EventScript_Show_TEMP_13::
 	clearflag FLAG_TEMP_13
+	return
+
+Bhubaneswar_EventScript_Show_TEMP_14::
+	clearflag FLAG_TEMP_14
 	return
 
 Bhubaneswar_EventScript_Dhruba2::
@@ -509,6 +515,101 @@ Bhubaneswar_EventScript_Guddu_still::
 	release
 	end
 
+Bhubaneswar_EventScript_Song::
+	goto_if_set FLAG_CH_SONG_BBSR, Bhubaneswar_EventScript_Song_had
+	setflag FLAG_CH_SONG_BBSR
+	closemessage
+	delay 20
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_80, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 0
+	call_if_set FLAG_CH_SONG_KHORDHA, Bhubaneswar_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_BBSR, Bhubaneswar_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_CUTTACK, Bhubaneswar_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_PARADIP, Bhubaneswar_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_SIMLIPAL, Bhubaneswar_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_ROURKELA, Bhubaneswar_EventScript_Song_one
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	goto_if_eq VAR_0x8004, 1, Bhubaneswar_EventScript_Song_first
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_81, MSGBOX_DEFAULT
+	return
+Bhubaneswar_EventScript_Song_first::
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_82, MSGBOX_DEFAULT
+	return
+Bhubaneswar_EventScript_Song_one::
+	addvar VAR_0x8004, 1
+	return
+Bhubaneswar_EventScript_Song_had::
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_83, MSGBOX_DEFAULT
+	return
+
+Bhubaneswar_EventScript_Lina::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_SONG_BBSR, Bhubaneswar_EventScript_Lina_c0
+	setspeaker Name_Lina
+	msgbox Bhubaneswar_Text_84, MSGBOX_DEFAULT
+	release
+	end
+Bhubaneswar_EventScript_Lina_c0::
+	setspeaker Name_Lina
+	msgbox Bhubaneswar_Text_85, MSGBOX_DEFAULT
+	release
+	end
+
+Bhubaneswar_EventScript_Sit::
+	lockall
+	fadeoutbgm 4
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_86
+	waitmovement 0
+	delay 90
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_87, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	random 3
+	goto_if_ne VAR_RESULT, 0, Bhubaneswar_EventScript_Sit_alone
+	addobject LOCALID_BHUBANESWAR_GUEST
+	applymovement LOCALID_BHUBANESWAR_GUEST, Bhubaneswar_Movement_88
+	waitmovement 0
+	waitse
+	playmoncry SPECIES_EEVEE, CRY_MODE_FAINT
+	waitmoncry
+	delay 40
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_89, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Bhubaneswar_EventScript_Sit_still
+	closemessage
+	removeobject LOCALID_BHUBANESWAR_GUEST
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_90
+	waitmovement 0
+	special RemoveCameraObject
+	fadeinbgm 4
+	setwildbattle SPECIES_EEVEE, 15
+	dowildbattle
+	releaseall
+	end
+Bhubaneswar_EventScript_Sit_still::
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_91, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	removeobject LOCALID_BHUBANESWAR_GUEST
+Bhubaneswar_EventScript_Sit_alone::
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_92
+	waitmovement 0
+	special RemoveCameraObject
+	special HealPlayerParty
+	fadeinbgm 4
+	releaseall
+	end
+
 Bhubaneswar_Text_1:
 	.string "River mist. You can’t see your own shoes\n"
 	.string "on the Kathajodi road.\p"
@@ -930,3 +1031,70 @@ Bhubaneswar_Text_78:
 Bhubaneswar_Text_79:
 	.string "Well? Was I? …You can’t tell either, can\n"
 	.string "you.$"
+
+Bhubaneswar_Text_80:
+	.string "Every pinwheel in the street stops.\n"
+	.string "Then, all together, they start to turn\l"
+	.string "the other way. There isn’t any wind.$"
+
+Bhubaneswar_Text_81:
+	.string "It fits on to the end of what you’ve\n"
+	.string "already got. Pieces of the song:\l"
+	.string "{STR_VAR_1}.$"
+
+Bhubaneswar_Text_82:
+	.string "It’s a scrap of a tune. It begins in the\n"
+	.string "middle, and it stops before the end.$"
+
+Bhubaneswar_Text_83:
+	.string "It hums the piece it gave you. It seems\n"
+	.string "glad to have told somebody.$"
+
+Bhubaneswar_Text_84:
+	.string "We call it Number Twelve. It isn’t a\n"
+	.string "number, it’s only that it’s always the\l"
+	.string "twelfth day. Something goes past, out\l"
+	.string "in the Bay, and every pinwheel in the\l"
+	.string "city holds its breath.\p"
+	.string "I bring biscuits. It seemed polite.$"
+
+Bhubaneswar_Text_85:
+	.string "They all went BACKWARDS. I’ve written it\n"
+	.string "down. Under “wind” I’ve put “no”.$"
+
+Bhubaneswar_Movement_86:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	step_end
+
+Bhubaneswar_Text_87:
+	.string "If you sit low enough, you can’t see any\n"
+	.string "roads at all.$"
+
+Bhubaneswar_Movement_88:
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+Bhubaneswar_Text_89:
+	.string "Eevee. It hasn’t seen you. Move?$"
+
+Bhubaneswar_Movement_90:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+Bhubaneswar_Text_91:
+	.string "You keep still. So does it. For a while\n"
+	.string "there are two of you.$"
+
+Bhubaneswar_Movement_92:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end

@@ -215,6 +215,7 @@ KhordhaCave_EventScript_Horn::
 	delay 40
 	setspeaker NULL
 	msgbox KhordhaCave_Text_28, MSGBOX_DEFAULT
+	setflag FLAG_CH_SONG_KHORDHA
 	return
 KhordhaCave_EventScript_Horn_hush::
 	setspeaker NULL

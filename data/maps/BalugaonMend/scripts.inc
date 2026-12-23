@@ -120,8 +120,30 @@ BalugaonMend_EventScript_Whale::
 	msgbox BalugaonMend_Text_15, MSGBOX_DEFAULT
 	goto BalugaonMend_EventScript_Whale_down
 BalugaonMend_EventScript_Whale_more::
+	goto_if_unset FLAG_CH_SONG_KHORDHA, BalugaonMend_EventScript_Whale_few
+	goto_if_unset FLAG_CH_SONG_BBSR, BalugaonMend_EventScript_Whale_few
+	goto_if_unset FLAG_CH_SONG_CUTTACK, BalugaonMend_EventScript_Whale_few
+	goto_if_unset FLAG_CH_SONG_PARADIP, BalugaonMend_EventScript_Whale_few
+	goto_if_unset FLAG_CH_SONG_SIMLIPAL, BalugaonMend_EventScript_Whale_few
+	goto_if_unset FLAG_CH_SONG_ROURKELA, BalugaonMend_EventScript_Whale_few
+	goto_if_set FLAG_CH_SONG_SIX, BalugaonMend_EventScript_Whale_few
+	setflag FLAG_CH_SONG_SIX
 	setspeaker NULL
 	msgbox BalugaonMend_Text_16, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonMend_Text_17, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	playmoncry SPECIES_WAILORD, CRY_MODE_NORMAL
+	waitmoncry
+	setspeaker NULL
+	msgbox BalugaonMend_Text_18, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonMend_Text_19, MSGBOX_DEFAULT
+	goto BalugaonMend_EventScript_Whale_down
+BalugaonMend_EventScript_Whale_few::
+	setspeaker NULL
+	msgbox BalugaonMend_Text_20, MSGBOX_DEFAULT
 BalugaonMend_EventScript_Whale_down::
 	closemessage
 	delay 40
@@ -131,7 +153,7 @@ BalugaonMend_EventScript_Whale_down::
 	return
 BalugaonMend_EventScript_Whale_day::
 	setspeaker NULL
-	msgbox BalugaonMend_Text_17, MSGBOX_DEFAULT
+	msgbox BalugaonMend_Text_21, MSGBOX_DEFAULT
 	return
 
 BalugaonMend_Text_1:
@@ -218,9 +240,28 @@ BalugaonMend_Text_15:
 
 BalugaonMend_Text_16:
 	.string "It came. It sings its line, and leaves\n"
-	.string "the gap, and waits.$"
+	.string "the gap.$"
 
 BalugaonMend_Text_17:
+	.string "You put the drum to the water, and give\n"
+	.string "it what you’ve got. A street of\l"
+	.string "pinwheels. A wall. An anchor. A tree, a\l"
+	.string "hooter, a hill.$"
+
+BalugaonMend_Text_18:
+	.string "It holds completely still. Nobody’s ever\n"
+	.string "sung it that before.$"
+
+BalugaonMend_Text_19:
+	.string "It isn’t all of it. You both know it isn’t.\n"
+	.string "But when it goes down it goes slowly,\l"
+	.string "and it looks back.$"
+
+BalugaonMend_Text_20:
+	.string "It came. It sings its line, and leaves\n"
+	.string "the gap, and waits.$"
+
+BalugaonMend_Text_21:
 	.string "The note goes out along the top of the\n"
 	.string "water, a long way. A Wingull looks round.\l"
 	.string "Nothing else does. Not in this light.$"

@@ -18,6 +18,8 @@ Cuttack_OnTransition:
 	call_if_ge VAR_ACT1_STATE, ACT1_HOME, Cuttack_EventScript_Show_TEMP_16
 	setflag FLAG_TEMP_17
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Show_TEMP_17
+	setflag FLAG_TEMP_18
+	call_if_set FLAG_CH_GUEST, Cuttack_EventScript_Show_TEMP_18
 	setflag FLAG_CH_SEEN_CUTTACK
 	call_if_eq VAR_ACT1_STATE, ACT1_MINI2, Cuttack_EventScript_Arrive
 	end
@@ -48,6 +50,10 @@ Cuttack_EventScript_Show_TEMP_16No::
 
 Cuttack_EventScript_Show_TEMP_17::
 	clearflag FLAG_TEMP_17
+	return
+
+Cuttack_EventScript_Show_TEMP_18::
+	clearflag FLAG_TEMP_18
 	return
 
 Cuttack_EventScript_Arrive::
@@ -759,6 +765,101 @@ Cuttack_EventScript_Bubu_still::
 	release
 	end
 
+Cuttack_EventScript_Song::
+	goto_if_set FLAG_CH_SONG_CUTTACK, Cuttack_EventScript_Song_had
+	setflag FLAG_CH_SONG_CUTTACK
+	closemessage
+	delay 20
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	setspeaker NULL
+	msgbox Cuttack_Text_119, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 0
+	call_if_set FLAG_CH_SONG_KHORDHA, Cuttack_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_BBSR, Cuttack_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_CUTTACK, Cuttack_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_PARADIP, Cuttack_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_SIMLIPAL, Cuttack_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_ROURKELA, Cuttack_EventScript_Song_one
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	goto_if_eq VAR_0x8004, 1, Cuttack_EventScript_Song_first
+	setspeaker NULL
+	msgbox Cuttack_Text_120, MSGBOX_DEFAULT
+	return
+Cuttack_EventScript_Song_first::
+	setspeaker NULL
+	msgbox Cuttack_Text_121, MSGBOX_DEFAULT
+	return
+Cuttack_EventScript_Song_one::
+	addvar VAR_0x8004, 1
+	return
+Cuttack_EventScript_Song_had::
+	setspeaker NULL
+	msgbox Cuttack_Text_122, MSGBOX_DEFAULT
+	return
+
+Cuttack_EventScript_Madhia::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_SONG_CUTTACK, Cuttack_EventScript_Madhia_c0
+	setspeaker Name_Madhia
+	msgbox Cuttack_Text_123, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Madhia_c0::
+	setspeaker Name_Madhia
+	msgbox Cuttack_Text_124, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_Sit::
+	lockall
+	fadeoutbgm 4
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, Cuttack_Movement_125
+	waitmovement 0
+	delay 90
+	setspeaker NULL
+	msgbox Cuttack_Text_126, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	random 3
+	goto_if_ne VAR_RESULT, 0, Cuttack_EventScript_Sit_alone
+	addobject LOCALID_CUTTACK_GUEST
+	applymovement LOCALID_CUTTACK_GUEST, Cuttack_Movement_127
+	waitmovement 0
+	waitse
+	playmoncry SPECIES_ESPURR, CRY_MODE_FAINT
+	waitmoncry
+	delay 40
+	setspeaker NULL
+	msgbox Cuttack_Text_128, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Cuttack_EventScript_Sit_still
+	closemessage
+	removeobject LOCALID_CUTTACK_GUEST
+	applymovement LOCALID_CAMERA, Cuttack_Movement_129
+	waitmovement 0
+	special RemoveCameraObject
+	fadeinbgm 4
+	setwildbattle SPECIES_ESPURR, 17
+	dowildbattle
+	releaseall
+	end
+Cuttack_EventScript_Sit_still::
+	setspeaker NULL
+	msgbox Cuttack_Text_130, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	removeobject LOCALID_CUTTACK_GUEST
+Cuttack_EventScript_Sit_alone::
+	applymovement LOCALID_CAMERA, Cuttack_Movement_131
+	waitmovement 0
+	special RemoveCameraObject
+	special HealPlayerParty
+	fadeinbgm 4
+	releaseall
+	end
+
 Cuttack_Movement_1:
 	walk_in_place_faster_right
 	step_end
@@ -1354,3 +1455,72 @@ Cuttack_Text_118:
 	.string "And the DOORS. Half of them only ever\n"
 	.string "say what it smells like inside. Try one.\l"
 	.string "Go on.$"
+
+Cuttack_Text_119:
+	.string "From inside the south wall, somebody\n"
+	.string "hums it back. You walk along it and\l"
+	.string "knock. It’s solid. It’s solid. It’s solid.\l"
+	.string "It isn’t.$"
+
+Cuttack_Text_120:
+	.string "It fits on to the end of what you’ve\n"
+	.string "already got. Pieces of the song:\l"
+	.string "{STR_VAR_1}.$"
+
+Cuttack_Text_121:
+	.string "It’s a scrap of a tune. It begins in the\n"
+	.string "middle, and it stops before the end.$"
+
+Cuttack_Text_122:
+	.string "It hums the piece it gave you. It seems\n"
+	.string "glad to have told somebody.$"
+
+Cuttack_Text_123:
+	.string "The Ferryman. That’s our name for him.\n"
+	.string "He goes by in the night, and he never\l"
+	.string "ties up. My grandfather used to shout\l"
+	.string "the fare at him.\p"
+	.string "And some nights I’d swear he’s UNDER\n"
+	.string "this wall.$"
+
+Cuttack_Text_124:
+	.string "So it isn’t only me. I told my wife it was\n"
+	.string "only me. Now I’ll have to tell her the\l"
+	.string "other thing.$"
+
+Cuttack_Movement_125:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	step_end
+
+Cuttack_Text_126:
+	.string "Nine hundred years of people have\n"
+	.string "looked at the river from here. It’s\l"
+	.string "never once looked back.$"
+
+Cuttack_Movement_127:
+	walk_slow_left
+	step_end
+
+Cuttack_Text_128:
+	.string "Espurr. It hasn’t seen you. Move?$"
+
+Cuttack_Movement_129:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+Cuttack_Text_130:
+	.string "You keep still. So does it. For a while\n"
+	.string "there are two of you.$"
+
+Cuttack_Movement_131:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end

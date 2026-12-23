@@ -946,6 +946,15 @@
     },
     {
       "type": "trigger",
+      "x": 43,
+      "y": 19,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_MINI4",
+      "script": "Dipajala_EventScript_Yard1"
+    },
+    {
+      "type": "trigger",
       "x": 27,
       "y": 8,
       "elevation": 3,

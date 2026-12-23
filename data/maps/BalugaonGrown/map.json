@@ -478,6 +478,20 @@
       "flag": "FLAG_TEMP_12"
     },
     {
+      "local_id": "LOCALID_BALUGAON_GROWN_GUEST",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MANTYKE)",
+      "x": 26,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_15"
+    },
+    {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 13,
       "y": 18,
@@ -640,6 +654,22 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "BalugaonMend_EventScript_TubeWell"
+    },
+    {
+      "type": "sign",
+      "x": 23,
+      "y": 35,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "BalugaonGrown_EventScript_Sit"
+    },
+    {
+      "type": "sign",
+      "x": 24,
+      "y": 35,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "BalugaonGrown_EventScript_Sit"
     }
   ]
 }
