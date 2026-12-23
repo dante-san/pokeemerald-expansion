@@ -10071,6 +10071,39 @@
       "border_filepath": "data/layouts/KhordhaCave/border.bin",
       "blockdata_filepath": "data/layouts/KhordhaCave/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_NEW",
+      "name": "BhubaneswarNew_Layout",
+      "width": 92,
+      "height": 64,
+      "primary_tileset": "gTileset_BhubaneswarNew",
+      "secondary_tileset": "gTileset_BhubaneswarNewB",
+      "border_filepath": "data/layouts/BhubaneswarNew/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarNew/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_LOFT",
+      "name": "BhubaneswarLoft_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/BhubaneswarLoft/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarLoft/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_LOOM",
+      "name": "BhubaneswarLoom_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_BhubaneswarIn",
+      "secondary_tileset": "gTileset_BhubaneswarInB",
+      "border_filepath": "data/layouts/BhubaneswarLoom/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarLoom/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

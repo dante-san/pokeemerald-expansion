@@ -109,6 +109,24 @@ Name_Debasis::
 	.string "Debasis$"
 Name_Mini2::
 	.string "Mini$"
+Name_Babru::
+	.string "Babru$"
+Name_Phula::
+	.string "Phula$"
+Name_Marta::
+	.string "Marta$"
+Name_Lopa::
+	.string "Lopa$"
+Name_Kuni2::
+	.string "Kuntola$"
+Name_Ipsita::
+	.string "Ipsita$"
+Name_Ayush::
+	.string "Ayush$"
+Name_Sourav::
+	.string "Sourav$"
+Name_Dhira::
+	.string "Dhira$"
 Name_Tutu::
 	.string "Tutu$"
 Name_Kunal::

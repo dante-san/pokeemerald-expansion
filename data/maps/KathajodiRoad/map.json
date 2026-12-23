@@ -301,15 +301,15 @@
       "x": 7,
       "y": 38,
       "elevation": 0,
-      "dest_map": "MAP_BHUBANESWAR",
-      "dest_warp_id": "4"
+      "dest_map": "MAP_BHUBANESWAR_NEW",
+      "dest_warp_id": "2"
     },
     {
       "x": 7,
       "y": 39,
       "elevation": 0,
-      "dest_map": "MAP_BHUBANESWAR",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_BHUBANESWAR_NEW",
+      "dest_warp_id": "3"
     },
     {
       "x": 48,

@@ -83,6 +83,11 @@ static const u8 sSteps_Bhubaneswar_Duck1[] = {21, 8, 8, 9, 9, 9, 21, 6, 12, 22, 
 static const u8 sSteps_Bhubaneswar_Duck2[] = {21, 6, 6, 12, 12, 12, 21, 8, 8, 22, 0, 21, 6, 12, 11, 11, 11, 20, 21, 8, 8, 0};
 static const u8 sSteps_Bhubaneswar_Guddu[] = {13, 21, 10, 10, 14, 21, 6, 6, 13, 21, 8, 8, 22, 8, 21, 12, 12, 0};
 static const u8 sSteps_Bhubaneswar_Lina[] = {15, 21, 12, 18, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_BhubaneswarNew_Shoe[] = {21, 6, 6, 22, 0, 21, 6, 6, 15, 21, 4, 4, 16, 21, 6, 6, 0};
+static const u8 sSteps_BhubaneswarNew_Clerk2[] = {21, 6, 6, 3, 3, 3, 3, 21, 8, 8, 4, 4, 4, 4, 0};
+static const u8 sSteps_BhubaneswarNew_Runner[] = {8, 8, 8, 8, 8, 8, 8, 8, 21, 3, 3, 22, 0, 7, 7, 7, 7, 7, 7, 7, 7, 21, 4, 4, 0};
+static const u8 sSteps_BhubaneswarNew_Volt[] = {21, 4, 4, 4, 4, 4, 4, 4, 4, 21, 6, 6, 3, 3, 3, 3, 3, 3, 0};
+static const u8 sSteps_BhubaneswarNew_Cast[] = {21, 8, 8, 22, 5, 21, 10, 10, 0};
 static const u8 sSteps_NeemSahi_Natabar[] = {21, 6, 6, 12, 12, 12, 12, 12, 12, 14, 21, 6, 10, 11, 11, 11, 11, 11, 11, 13, 21, 4, 4, 0};
 static const u8 sSteps_NeemSahi_Gopi[] = {21, 4, 4, 4, 4, 4, 4, 14, 21, 8, 8, 22, 9, 21, 4, 4, 3, 3, 3, 3, 13, 21, 8, 8, 0};
 static const u8 sSteps_NeemSahi_Kite[] = {14, 21, 8, 12, 22, 2, 21, 4, 4, 18, 21, 3, 3, 18, 21, 8, 8, 16, 21, 4, 4, 0};
@@ -448,6 +453,11 @@ static const struct Life sLives[] =
     {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_DUCK2, 0, 0, 4, sSteps_Bhubaneswar_Duck2},
     {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_GUDDU, 0, 0, 1, sSteps_Bhubaneswar_Guddu},
     {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_LINA, 0, 0, 3, sSteps_Bhubaneswar_Lina},
+    {MAP_BHUBANESWAR_NEW, LOCALID_BHUBANESWAR_NEW_SHOE, 0, 8, 3, sSteps_BhubaneswarNew_Shoe},
+    {MAP_BHUBANESWAR_NEW, LOCALID_BHUBANESWAR_NEW_CLERK2, 0, 0, 3, sSteps_BhubaneswarNew_Clerk2},
+    {MAP_BHUBANESWAR_NEW, LOCALID_BHUBANESWAR_NEW_RUNNER, 0, 0, 4, sSteps_BhubaneswarNew_Runner},
+    {MAP_BHUBANESWAR_NEW, LOCALID_BHUBANESWAR_NEW_VOLT, 0, 0, 4, sSteps_BhubaneswarNew_Volt},
+    {MAP_BHUBANESWAR_NEW, LOCALID_BHUBANESWAR_NEW_CAST, 0, 0, 1, sSteps_BhubaneswarNew_Cast},
     {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_NATABAR, 0, 0, 4, sSteps_NeemSahi_Natabar},
     {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_PARCEL, LOCALID_NEEM_SAHI_NATABAR, 0, 4, NULL},
     {MAP_NEEM_SAHI, LOCALID_NEEM_SAHI_GOPI, 0, 0, 4, sSteps_NeemSahi_Gopi},

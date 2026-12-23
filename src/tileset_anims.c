@@ -1466,6 +1466,7 @@ const u16 gTilesetAnims_RourkelaGym_Wind[] = INCGFX_U16("data/tilesets/primary/r
 const u16 gTilesetAnims_RourkelaHot_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_hot/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_RourkelaTurf_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_turf/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_Rourkela_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_BhubaneswarNew_Wind[] = INCGFX_U16("data/tilesets/primary/bhubaneswar_new/anim/wind.png", ".4bpp");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
@@ -1557,4 +1558,5 @@ WIND_ANIM(RourkelaGym, WIND_BREEZE)
 WIND_ANIM(RourkelaHot, WIND_BREEZE)
 WIND_ANIM_WALK(RourkelaTurf, WIND_BREEZE)
 WIND_ANIM_WALK(Rourkela, WIND_BREEZE)
+WIND_ANIM_WALK(BhubaneswarNew, WIND_BREEZE)
 // [/chakra windanims]

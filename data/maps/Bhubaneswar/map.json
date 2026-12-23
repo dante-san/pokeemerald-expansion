@@ -30,32 +30,18 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_BHUBANESWAR_DHRUBA2",
-      "graphics_id": "OBJ_EVENT_GFX_CH_RANGER",
-      "x": 61,
-      "y": 23,
+      "local_id": "LOCALID_BHUBANESWAR_DHIRA",
+      "graphics_id": "OBJ_EVENT_GFX_DRIVER",
+      "x": 35,
+      "y": 21,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Bhubaneswar_EventScript_Dhruba2",
+      "script": "Bhubaneswar_EventScript_Dhira",
       "flag": "0"
-    },
-    {
-      "local_id": "LOCALID_BHUBANESWAR_MINI",
-      "graphics_id": "OBJ_EVENT_GFX_MINI",
-      "x": 61,
-      "y": 26,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Bhubaneswar_EventScript_Mini",
-      "flag": "FLAG_TEMP_12"
     },
     {
       "local_id": "LOCALID_BHUBANESWAR_SABY",
@@ -377,7 +363,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Bhubaneswar_EventScript_Teacher",
-      "flag": "FLAG_TEMP_13"
+      "flag": "FLAG_TEMP_12"
     },
     {
       "local_id": "LOCALID_BHUBANESWAR_PUPIL",
@@ -391,7 +377,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Bhubaneswar_EventScript_Pupil",
-      "flag": "FLAG_TEMP_13"
+      "flag": "FLAG_TEMP_12"
     },
     {
       "local_id": "LOCALID_BHUBANESWAR_FLOWER",
@@ -475,7 +461,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_14"
+      "flag": "FLAG_TEMP_13"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
@@ -576,14 +562,14 @@
       "x": 62,
       "y": 24,
       "elevation": 0,
-      "dest_map": "MAP_KATHAJODI_ROAD",
+      "dest_map": "MAP_BHUBANESWAR_NEW",
       "dest_warp_id": "0"
     },
     {
       "x": 62,
       "y": 25,
       "elevation": 0,
-      "dest_map": "MAP_KATHAJODI_ROAD",
+      "dest_map": "MAP_BHUBANESWAR_NEW",
       "dest_warp_id": "1"
     },
     {
@@ -636,44 +622,7 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [
-    {
-      "type": "trigger",
-      "x": 62,
-      "y": 24,
-      "elevation": 3,
-      "var": "VAR_ACT1_STATE",
-      "var_value": "ACT1_BBSR",
-      "script": "Bhubaneswar_EventScript_Mist"
-    },
-    {
-      "type": "trigger",
-      "x": 62,
-      "y": 25,
-      "elevation": 3,
-      "var": "VAR_ACT1_STATE",
-      "var_value": "ACT1_BBSR",
-      "script": "Bhubaneswar_EventScript_Mist"
-    },
-    {
-      "type": "trigger",
-      "x": 62,
-      "y": 24,
-      "elevation": 3,
-      "var": "VAR_ACT1_STATE",
-      "var_value": "ACT1_SEAL2",
-      "script": "Bhubaneswar_EventScript_Mini"
-    },
-    {
-      "type": "trigger",
-      "x": 62,
-      "y": 25,
-      "elevation": 3,
-      "var": "VAR_ACT1_STATE",
-      "var_value": "ACT1_SEAL2",
-      "script": "Bhubaneswar_EventScript_Mini"
-    }
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "sign",

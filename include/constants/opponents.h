@@ -944,6 +944,9 @@
 #define TRAINER_CH_ANAND7                    TRAINER_BERNIE_5
 #define TRAINER_CH_RITU                      TRAINER_ETHAN_2
 #define TRAINER_CH_JAGU                      TRAINER_ETHAN_3
+#define TRAINER_CH_SOURAV                    TRAINER_ETHAN_4
+#define TRAINER_CH_AYUSH                     TRAINER_ETHAN_5
+#define TRAINER_CH_IPSITA                    TRAINER_JEFFREY_2
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

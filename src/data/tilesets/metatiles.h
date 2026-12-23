@@ -556,5 +556,9 @@ const u16 gMetatiles_KhordhaCave[] = INCBIN_U16("data/tilesets/primary/khordha_c
 const u16 gMetatileAttributes_KhordhaCave[] = INCBIN_U16("data/tilesets/primary/khordha_cave/metatile_attributes.bin");
 const u16 gMetatiles_KhordhaCaveB[] = INCBIN_U16("data/tilesets/secondary/khordha_cave_b/metatiles.bin");
 const u16 gMetatileAttributes_KhordhaCaveB[] = INCBIN_U16("data/tilesets/secondary/khordha_cave_b/metatile_attributes.bin");
+const u16 gMetatiles_BhubaneswarNew[] = INCBIN_U16("data/tilesets/primary/bhubaneswar_new/metatiles.bin");
+const u16 gMetatileAttributes_BhubaneswarNew[] = INCBIN_U16("data/tilesets/primary/bhubaneswar_new/metatile_attributes.bin");
+const u16 gMetatiles_BhubaneswarNewB[] = INCBIN_U16("data/tilesets/secondary/bhubaneswar_new_b/metatiles.bin");
+const u16 gMetatileAttributes_BhubaneswarNewB[] = INCBIN_U16("data/tilesets/secondary/bhubaneswar_new_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

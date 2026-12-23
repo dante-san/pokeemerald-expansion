@@ -80,6 +80,8 @@ extern const struct Tileset gTileset_Rourkela;
 extern const struct Tileset gTileset_RourkelaB;
 extern const struct Tileset gTileset_KhordhaCave;
 extern const struct Tileset gTileset_KhordhaCaveB;
+extern const struct Tileset gTileset_BhubaneswarNew;
+extern const struct Tileset gTileset_BhubaneswarNewB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;
