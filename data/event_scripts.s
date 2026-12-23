@@ -568,6 +568,14 @@ gStdScripts_End::
 	.include "data/maps/RupaListener/scripts.inc"
 	.include "data/maps/CuttackWall/scripts.inc"
 	.include "data/maps/CuttackHall/scripts.inc"
+	.include "data/maps/DipajalaLow/scripts.inc"
+	.include "data/maps/DipajalaClass/scripts.inc"
+	.include "data/maps/DipajalaInfants/scripts.inc"
+	.include "data/maps/DipajalaParlour/scripts.inc"
+	.include "data/maps/DipajalaTea/scripts.inc"
+	.include "data/maps/DipajalaThen/scripts.inc"
+	.include "data/maps/NuaDipajalaWater/scripts.inc"
+	.include "data/maps/NuaDipajalaWood/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

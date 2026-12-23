@@ -1241,6 +1241,14 @@
     "RupaSmithy",
     "RupaListener",
     "CuttackWall",
-    "CuttackHall"
+    "CuttackHall",
+    "DipajalaLow",
+    "DipajalaClass",
+    "DipajalaInfants",
+    "DipajalaParlour",
+    "DipajalaTea",
+    "DipajalaThen",
+    "NuaDipajalaWater",
+    "NuaDipajalaWood"
   ]
 }

@@ -200,8 +200,8 @@ ParadipHouse_Text_16:
 	.string "sand.$"
 
 ParadipHouse_Text_17:
-	.string "…At Dipajala? She’s at DIPAJALA? With\n"
-	.string "her lamp on?$"
+	.string "…At Sanjabati? She’s at SANJABATI?\n"
+	.string "With her lamp on?$"
 
 ParadipHouse_Movement_18:
 	walk_in_place_faster_up

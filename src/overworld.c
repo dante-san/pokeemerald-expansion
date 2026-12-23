@@ -1746,7 +1746,7 @@ static bool32 KeepsHour(void)
 {
     u32 sec = gMapHeader.regionMapSectionId;
     return sec == MAPSEC_SIMLIPAL || sec == MAPSEC_SIMLIPAL_HILLS || sec == MAPSEC_ROURKELA || sec == MAPSEC_PALASH_PLATEAU
-     || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD;
+     || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD || sec == MAPSEC_PHERIBA;
 }
 
 #define DEFAULT_WEIGHT 256
@@ -1768,13 +1768,21 @@ void UpdateTimeOfDay(bool32 updateBlend)
         hours = NIGHT_HOUR_BEGIN;
         minutes = VarGet(VAR_ACT1_STATE) == ACT1_SEAL4 ? 0 : 25;
     }
-    // In the drowned village it's dusk when you land and night from the bell on, until everybody is home.
-    if (((gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_DIPAJALA) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_DIPAJALA))
-      || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_NUA_DIPAJALA) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_NUA_DIPAJALA)))
-     && !FlagGet(FLAG_CH_V_HOME))
+    // In the drowned village it's dusk when you land and night from the bell on. Nua Sanjabati is dark with it, until everybody is home.
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_DIPAJALA))
     {
-        hours = NIGHT_HOUR_BEGIN;
-        minutes = FlagGet(FLAG_CH_V_BELL) ? 55 : 10;
+        u32 num = gSaveBlock1Ptr->location.mapNum;
+
+        if (num == MAP_NUM(MAP_DIPAJALA) || num == MAP_NUM(MAP_DIPAJALA_LOW) || (num == MAP_NUM(MAP_NUA_DIPAJALA) && !FlagGet(FLAG_CH_V_HOME)))
+        {
+            hours = NIGHT_HOUR_BEGIN;
+            minutes = FlagGet(FLAG_CH_V_BELL) ? 55 : 10;
+        }
+        else if (num == MAP_NUM(MAP_DIPAJALA_THEN)) // the day before: always nearly four
+        {
+            hours = 15;
+            minutes = 50;
+        }
     }
 
     if (IsBetweenHours(hours, MORNING_HOUR_BEGIN, MORNING_HOUR_MIDDLE)) // night->morning
@@ -2183,6 +2191,32 @@ static void FieldCB_FadeTryShowMapPopup(void)
     FieldCB_WarpExitFadeFromBlack();
 }
 
+// A house or a pond may stand now where somebody saved. They wake on the nearest open ground instead.
+static void ChakraFirmGround(s16 *px, s16 *py)
+{
+    const struct MapLayout *map = gMapHeader.mapLayout;
+    s32 r, i, j, best = 0x7FFF, bx = *px, by = *py;
+
+    if (map == NULL)
+        return;
+    for (r = 0; r < 16 && best == 0x7FFF; r++)
+    {
+        for (j = *py - r; j <= *py + r; j++)
+        {
+            for (i = *px - r; i <= *px + r; i++)
+            {
+                u32 block, d = abs(i - *px) + abs(j - *py);
+                if (i < 0 || j < 0 || i >= map->width || j >= map->height)
+                    continue;
+                block = map->map[i + j * map->width];
+                if (d < best && !(block & MAPGRID_COLLISION_MASK) && UNPACK_ELEVATION(block) != 1)
+                    best = d, bx = i, by = j;
+            }
+        }
+    }
+    *px = bx, *py = by;
+}
+
 void CB2_ContinueSavedGame(void)
 {
     u8 trainerHillMapId;
@@ -2224,7 +2258,9 @@ void CB2_ContinueSavedGame(void)
     // Maps redrawn since this save was made: walk in afresh, so people and doors are where they are now.
     if (VarGet(VAR_CHAKRA_MAP_ART) != CHAKRA_MAP_ART && !UseContinueGameWarp())
     {
-        SetWarpData(&gSaveBlock1Ptr->continueGameWarp, gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, WARP_ID_NONE, gSaveBlock1Ptr->pos.x, gSaveBlock1Ptr->pos.y);
+        s16 x = gSaveBlock1Ptr->pos.x, y = gSaveBlock1Ptr->pos.y;
+        ChakraFirmGround(&x, &y);
+        SetWarpData(&gSaveBlock1Ptr->continueGameWarp, gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, WARP_ID_NONE, x, y);
         SetContinueGameWarpStatus();
     }
     if (UseContinueGameWarp() == TRUE)

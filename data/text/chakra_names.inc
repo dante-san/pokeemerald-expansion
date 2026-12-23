@@ -329,6 +329,14 @@ Name_Rasmi::
 	.string "Rasmi$"
 Name_Bhabani::
 	.string "Bhabani$"
+Name_Bidyadhar::
+	.string "Bidyadhar$"
+Name_Kumudini::
+	.string "Kumudini$"
+Name_Debu::
+	.string "Debu$"
+Name_Punam::
+	.string "Punam$"
 Name_Nilima::
 	.string "Nilima$"
 Name_Gura::
@@ -599,6 +607,34 @@ Name_Dhon::
 	.string "Dhon$"
 Name_Nilim::
 	.string "Nilim$"
+Name_Phuli::
+	.string "Phuli$"
+Name_Nau::
+	.string "Nau$"
+Name_Gadadhar::
+	.string "Gadadhar$"
+Name_Small::
+	.string "Somebody small$"
+Name_Narana::
+	.string "Narana$"
+Name_Sanatan::
+	.string "Sanatan$"
+Name_Swagata::
+	.string "Swagata$"
+Name_Jitu::
+	.string "Jitu$"
+Name_Binodini::
+	.string "Binodini$"
+Name_Meghji::
+	.string "Meghji$"
+Name_Dawa::
+	.string "Dawa$"
+Name_Kanji::
+	.string "Kanji$"
+Name_Jivan::
+	.string "Jivan$"
+Name_Pema::
+	.string "Pema$"
 Name_Dasa::
 	.string "Dasa$"
 Name_Guddu::

@@ -10192,6 +10192,94 @@
       "border_filepath": "data/layouts/RupaListener/border.bin",
       "blockdata_filepath": "data/layouts/RupaListener/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIPAJALA_THEN",
+      "name": "DipajalaThen_Layout",
+      "width": 62,
+      "height": 68,
+      "primary_tileset": "gTileset_DipajalaThen",
+      "secondary_tileset": "gTileset_DipajalaThenB",
+      "border_filepath": "data/layouts/DipajalaThen/border.bin",
+      "blockdata_filepath": "data/layouts/DipajalaThen/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIPAJALA_CLASS",
+      "name": "DipajalaClass_Layout",
+      "width": 20,
+      "height": 14,
+      "primary_tileset": "gTileset_DipajalaLowIn",
+      "secondary_tileset": "gTileset_DipajalaLowInB",
+      "border_filepath": "data/layouts/DipajalaClass/border.bin",
+      "blockdata_filepath": "data/layouts/DipajalaClass/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIPAJALA_INFANTS",
+      "name": "DipajalaInfants_Layout",
+      "width": 15,
+      "height": 13,
+      "primary_tileset": "gTileset_DipajalaLowIn",
+      "secondary_tileset": "gTileset_DipajalaLowInB",
+      "border_filepath": "data/layouts/DipajalaInfants/border.bin",
+      "blockdata_filepath": "data/layouts/DipajalaInfants/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIPAJALA_PARLOUR",
+      "name": "DipajalaParlour_Layout",
+      "width": 14,
+      "height": 11,
+      "primary_tileset": "gTileset_DipajalaLowIn",
+      "secondary_tileset": "gTileset_DipajalaLowInB",
+      "border_filepath": "data/layouts/DipajalaParlour/border.bin",
+      "blockdata_filepath": "data/layouts/DipajalaParlour/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIPAJALA_TEA",
+      "name": "DipajalaTea_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_DipajalaLowIn",
+      "secondary_tileset": "gTileset_DipajalaLowInB",
+      "border_filepath": "data/layouts/DipajalaTea/border.bin",
+      "blockdata_filepath": "data/layouts/DipajalaTea/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DIPAJALA_LOW",
+      "name": "DipajalaLow_Layout",
+      "width": 72,
+      "height": 66,
+      "primary_tileset": "gTileset_DipajalaLow",
+      "secondary_tileset": "gTileset_DipajalaLowB",
+      "border_filepath": "data/layouts/DipajalaLow/border.bin",
+      "blockdata_filepath": "data/layouts/DipajalaLow/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NUA_DIPAJALA_WATER",
+      "name": "NuaDipajalaWater_Layout",
+      "width": 77,
+      "height": 66,
+      "primary_tileset": "gTileset_NuaDipajalaWater",
+      "secondary_tileset": "gTileset_NuaDipajalaWaterB",
+      "border_filepath": "data/layouts/NuaDipajalaWater/border.bin",
+      "blockdata_filepath": "data/layouts/NuaDipajalaWater/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NUA_DIPAJALA_WOOD",
+      "name": "NuaDipajalaWood_Layout",
+      "width": 76,
+      "height": 70,
+      "primary_tileset": "gTileset_NuaDipajalaWood",
+      "secondary_tileset": "gTileset_NuaDipajalaWoodB",
+      "border_filepath": "data/layouts/NuaDipajalaWood/border.bin",
+      "blockdata_filepath": "data/layouts/NuaDipajalaWood/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

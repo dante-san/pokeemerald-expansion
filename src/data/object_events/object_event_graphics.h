@@ -771,4 +771,10 @@ const u32 gObjectEventPic_ChAnswerF[] = INCGFX_U32("graphics/object_events/pics/
 const u32 gObjectEventPic_ChMousumi[] = INCGFX_U32("graphics/object_events/pics/people/chakra/mousumi.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChRukmini[] = INCGFX_U32("graphics/object_events/pics/people/chakra/rukmini.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChNilim[] = INCGFX_U32("graphics/object_events/pics/people/chakra/nilim.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChKumudini[] = INCGFX_U32("graphics/object_events/pics/people/chakra/kumudini.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChNobody[] = INCGFX_U32("graphics/object_events/pics/people/chakra/nobody.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChJivan[] = INCGFX_U32("graphics/object_events/pics/people/chakra/jivan.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChPema[] = INCGFX_U32("graphics/object_events/pics/people/chakra/pema.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChDebu[] = INCGFX_U32("graphics/object_events/pics/people/chakra/debu.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChPunam[] = INCGFX_U32("graphics/object_events/pics/people/chakra/punam.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

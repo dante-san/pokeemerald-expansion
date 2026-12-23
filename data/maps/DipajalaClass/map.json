@@ -1,0 +1,228 @@
+{
+  "id": "MAP_DIPAJALA_CLASS",
+  "name": "DipajalaClass",
+  "layout": "LAYOUT_DIPAJALA_CLASS",
+  "music": "MUS_RG_SLOW_PALLET",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_BOTTOM_STREET",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_GOLDIE",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(GOLDEEN)",
+      "x": 9,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_Goldie",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_GOLDIE2",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(GOLDEEN)",
+      "x": 6,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_Goldie2",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_SIR",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SEAKING)",
+      "x": 10,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_Sir",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_FRY1",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FINNEON)",
+      "x": 11,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_Fry1",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_FRY2",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FINNEON)",
+      "x": 14,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_Fry2",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_FRY3",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FINNEON)",
+      "x": 11,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_Fry3",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_MILO",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MILOTIC)",
+      "x": 15,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_Milo",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_FEEB2",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FEEBAS)",
+      "x": 12,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_Feeb2",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_DIPAJALA_CLASS_FEEB_W",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FEEBAS)",
+      "x": 4,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DipajalaClass_EventScript_FeebW",
+      "flag": "FLAG_TEMP_14"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 3,
+      "y": 3,
+      "elevation": 0,
+      "dest_map": "MAP_DIPAJALA_LOW",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "elevation": 0,
+      "dest_map": "MAP_DIPAJALA_INFANTS",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 8,
+      "y": 3,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DipajalaClass_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 4,
+      "y": 6,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DipajalaClass_EventScript_Sign2"
+    },
+    {
+      "type": "sign",
+      "x": 17,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DipajalaClass_EventScript_Sign3"
+    },
+    {
+      "type": "sign",
+      "x": 15,
+      "y": 4,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DipajalaClass_EventScript_Sign4"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DipajalaClass_EventScript_Nest"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DipajalaClass_EventScript_Nest"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DipajalaClass_EventScript_Nest"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DipajalaClass_EventScript_Nest"
+    }
+  ]
+}

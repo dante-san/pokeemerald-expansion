@@ -580,5 +580,25 @@ const u16 gMetatiles_CuttackHall[] = INCBIN_U16("data/tilesets/primary/cuttack_h
 const u16 gMetatileAttributes_CuttackHall[] = INCBIN_U16("data/tilesets/primary/cuttack_hall/metatile_attributes.bin");
 const u16 gMetatiles_CuttackHallB[] = INCBIN_U16("data/tilesets/secondary/cuttack_hall_b/metatiles.bin");
 const u16 gMetatileAttributes_CuttackHallB[] = INCBIN_U16("data/tilesets/secondary/cuttack_hall_b/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaThen[] = INCBIN_U16("data/tilesets/primary/dipajala_then/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaThen[] = INCBIN_U16("data/tilesets/primary/dipajala_then/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaThenB[] = INCBIN_U16("data/tilesets/secondary/dipajala_then_b/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaThenB[] = INCBIN_U16("data/tilesets/secondary/dipajala_then_b/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaLowIn[] = INCBIN_U16("data/tilesets/primary/dipajala_low_in/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaLowIn[] = INCBIN_U16("data/tilesets/primary/dipajala_low_in/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaLowInB[] = INCBIN_U16("data/tilesets/secondary/dipajala_low_in_b/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaLowInB[] = INCBIN_U16("data/tilesets/secondary/dipajala_low_in_b/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaLow[] = INCBIN_U16("data/tilesets/primary/dipajala_low/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaLow[] = INCBIN_U16("data/tilesets/primary/dipajala_low/metatile_attributes.bin");
+const u16 gMetatiles_DipajalaLowB[] = INCBIN_U16("data/tilesets/secondary/dipajala_low_b/metatiles.bin");
+const u16 gMetatileAttributes_DipajalaLowB[] = INCBIN_U16("data/tilesets/secondary/dipajala_low_b/metatile_attributes.bin");
+const u16 gMetatiles_NuaDipajalaWater[] = INCBIN_U16("data/tilesets/primary/pheriba_water/metatiles.bin");
+const u16 gMetatileAttributes_NuaDipajalaWater[] = INCBIN_U16("data/tilesets/primary/pheriba_water/metatile_attributes.bin");
+const u16 gMetatiles_NuaDipajalaWaterB[] = INCBIN_U16("data/tilesets/secondary/pheriba_water_b/metatiles.bin");
+const u16 gMetatileAttributes_NuaDipajalaWaterB[] = INCBIN_U16("data/tilesets/secondary/pheriba_water_b/metatile_attributes.bin");
+const u16 gMetatiles_NuaDipajalaWood[] = INCBIN_U16("data/tilesets/primary/pheriba_wood/metatiles.bin");
+const u16 gMetatileAttributes_NuaDipajalaWood[] = INCBIN_U16("data/tilesets/primary/pheriba_wood/metatile_attributes.bin");
+const u16 gMetatiles_NuaDipajalaWoodB[] = INCBIN_U16("data/tilesets/secondary/pheriba_wood_b/metatiles.bin");
+const u16 gMetatileAttributes_NuaDipajalaWoodB[] = INCBIN_U16("data/tilesets/secondary/pheriba_wood_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

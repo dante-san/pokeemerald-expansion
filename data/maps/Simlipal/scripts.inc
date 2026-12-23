@@ -9,14 +9,14 @@ Simlipal_OnTransition:
 	call_if_eq VAR_0x8000, TIME_DAY, Simlipal_EventScript_Show_TEMP_12
 	call_if_eq VAR_0x8000, TIME_EVENING, Simlipal_EventScript_Show_TEMP_12
 	setflag FLAG_TEMP_13
-	call_if_eq VAR_0x8000, TIME_DAY, Simlipal_EventScript_Show_TEMP_13
 	call_if_eq VAR_0x8000, TIME_EVENING, Simlipal_EventScript_Show_TEMP_13
-	call_if_eq VAR_0x8000, TIME_NIGHT, Simlipal_EventScript_Show_TEMP_13
 	setflag FLAG_TEMP_14
+	call_if_eq VAR_0x8000, TIME_DAY, Simlipal_EventScript_Show_TEMP_14
 	call_if_eq VAR_0x8000, TIME_EVENING, Simlipal_EventScript_Show_TEMP_14
 	call_if_eq VAR_0x8000, TIME_NIGHT, Simlipal_EventScript_Show_TEMP_14
 	setflag FLAG_TEMP_15
 	call_if_eq VAR_0x8000, TIME_EVENING, Simlipal_EventScript_Show_TEMP_15
+	call_if_eq VAR_0x8000, TIME_NIGHT, Simlipal_EventScript_Show_TEMP_15
 	setflag FLAG_TEMP_16
 	call_if_eq VAR_0x8000, TIME_MORNING, Simlipal_EventScript_Show_TEMP_16
 	call_if_eq VAR_0x8000, TIME_DAY, Simlipal_EventScript_Show_TEMP_16

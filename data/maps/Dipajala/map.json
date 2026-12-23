@@ -275,6 +275,20 @@
       "elevation": 0,
       "dest_map": "MAP_DIPAJALA_SCHOOL",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 7,
+      "y": 35,
+      "elevation": 0,
+      "dest_map": "MAP_DIPAJALA_LOW",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 7,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_DIPAJALA_LOW",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [

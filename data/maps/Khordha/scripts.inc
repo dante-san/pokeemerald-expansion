@@ -14,26 +14,30 @@ Khordha_OnTransition:
 	call_if_eq VAR_0x8000, TIME_DAY, Khordha_EventScript_Show_TEMP_13
 	call_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_13
 	setflag FLAG_TEMP_14
-	call_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_14
+	call Khordha_EventScript_Show_TEMP_14
 	setflag FLAG_TEMP_15
-	call_if_eq VAR_0x8000, TIME_MORNING, Khordha_EventScript_Show_TEMP_15
-	call_if_eq VAR_0x8000, TIME_DAY, Khordha_EventScript_Show_TEMP_15
+	call_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_15
 	setflag FLAG_TEMP_16
 	call_if_eq VAR_0x8000, TIME_MORNING, Khordha_EventScript_Show_TEMP_16
+	call_if_eq VAR_0x8000, TIME_DAY, Khordha_EventScript_Show_TEMP_16
 	setflag FLAG_TEMP_17
-	call_if_eq VAR_0x8000, TIME_DAY, Khordha_EventScript_Show_TEMP_17
-	call_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_17
+	call_if_eq VAR_0x8000, TIME_MORNING, Khordha_EventScript_Show_TEMP_17
 	setflag FLAG_TEMP_18
-	call_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_18
-	call_if_eq VAR_0x8000, TIME_NIGHT, Khordha_EventScript_Show_TEMP_18
+	call Khordha_EventScript_Show_TEMP_18
 	setflag FLAG_TEMP_19
+	call_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_19
 	call_if_eq VAR_0x8000, TIME_NIGHT, Khordha_EventScript_Show_TEMP_19
 	setflag FLAG_TEMP_1A
-	call_if_set FLAG_CH_HILL_WATER, Khordha_EventScript_Show_TEMP_1A
+	call_if_eq VAR_0x8000, TIME_NIGHT, Khordha_EventScript_Show_TEMP_1A
 	setflag FLAG_TEMP_1B
-	call_if_set FLAG_CH_WAITS, Khordha_EventScript_Show_TEMP_1B
+	call_if_eq VAR_0x8000, TIME_DAY, Khordha_EventScript_Show_TEMP_1B
+	call_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_1B
 	setflag FLAG_TEMP_1C
-	call_if_set FLAG_CH_GUEST, Khordha_EventScript_Show_TEMP_1C
+	call_if_set FLAG_CH_HILL_WATER, Khordha_EventScript_Show_TEMP_1C
+	setflag FLAG_TEMP_1D
+	call_if_set FLAG_CH_WAITS, Khordha_EventScript_Show_TEMP_1D
+	setflag FLAG_TEMP_1E
+	call_if_set FLAG_CH_GUEST, Khordha_EventScript_Show_TEMP_1E
 	call_if_set FLAG_CH_HILL_WATER, Khordha_EventScript_Come
 	end
 
@@ -55,7 +59,14 @@ Khordha_EventScript_Show_TEMP_13::
 	return
 
 Khordha_EventScript_Show_TEMP_14::
+	goto_if_eq VAR_0x8000, TIME_MORNING, Khordha_EventScript_Show_TEMP_140
+	goto_if_eq VAR_0x8000, TIME_DAY, Khordha_EventScript_Show_TEMP_140
+	goto_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_140
+	goto Khordha_EventScript_Show_TEMP_14No
+Khordha_EventScript_Show_TEMP_140:
+	goto_if_set FLAG_CH_HILL_WATER, Khordha_EventScript_Show_TEMP_14No
 	clearflag FLAG_TEMP_14
+Khordha_EventScript_Show_TEMP_14No:
 	return
 
 Khordha_EventScript_Show_TEMP_15::
@@ -71,7 +82,13 @@ Khordha_EventScript_Show_TEMP_17::
 	return
 
 Khordha_EventScript_Show_TEMP_18::
+	goto_if_eq VAR_0x8000, TIME_DAY, Khordha_EventScript_Show_TEMP_180
+	goto_if_eq VAR_0x8000, TIME_EVENING, Khordha_EventScript_Show_TEMP_180
+	goto Khordha_EventScript_Show_TEMP_18No
+Khordha_EventScript_Show_TEMP_180:
+	goto_if_set FLAG_CH_HILL_WATER, Khordha_EventScript_Show_TEMP_18No
 	clearflag FLAG_TEMP_18
+Khordha_EventScript_Show_TEMP_18No:
 	return
 
 Khordha_EventScript_Show_TEMP_19::
@@ -88,6 +105,14 @@ Khordha_EventScript_Show_TEMP_1B::
 
 Khordha_EventScript_Show_TEMP_1C::
 	clearflag FLAG_TEMP_1C
+	return
+
+Khordha_EventScript_Show_TEMP_1D::
+	clearflag FLAG_TEMP_1D
+	return
+
+Khordha_EventScript_Show_TEMP_1E::
+	clearflag FLAG_TEMP_1E
 	return
 
 Khordha_EventScript_Aai::
@@ -570,7 +595,7 @@ Khordha_EventScript_Sign22::
 
 Khordha_EventScript_Come::
 	setvar VAR_TEMP_1, 1
-	setflag FLAG_TEMP_17
+	setflag FLAG_TEMP_1B
 	return
 
 Khordha_EventScript_Water::

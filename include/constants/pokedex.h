@@ -1481,6 +1481,42 @@ enum NationalDexOrder
     F(GOLURK) \
     F(SNEASEL) \
     F(SNEASLER) \
+    F(WIGLETT) \
+    F(WUGTRIO) \
+    F(CRAMORANT) \
+    F(BULBASAUR) \
+    F(IVYSAUR) \
+    F(VENUSAUR) \
+    F(SNORUNT) \
+    F(GLALIE) \
+    F(FROSLASS) \
+    F(SWIRLIX) \
+    F(SLURPUFF) \
+    F(FOMANTIS) \
+    F(LURANTIS) \
+    F(MORELULL) \
+    F(SHIINOTIC) \
+    F(CATERPIE) \
+    F(METAPOD) \
+    F(BUTTERFREE) \
+    F(TOGEPI) \
+    F(TOGETIC) \
+    F(TOGEKISS) \
+    F(HAPPINY) \
+    F(CHANSEY) \
+    F(BLISSEY) \
+    F(NUMEL) \
+    F(CAMERUPT) \
+    F(DELIBIRD) \
+    F(CRYOGONAL) \
+    F(STONJOURNER) \
+    F(NACLI) \
+    F(NACLSTACK) \
+    F(GARGANACL) \
+    F(CUFANT) \
+    F(COPPERAJAH) \
+    F(SINISTEA) \
+    F(POLTEAGEIST) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

@@ -228,13 +228,19 @@ static const u8 sSteps_NuaDipajala_Ten[] = {14, 21, 14, 14, 22, 0, 17, 21, 3, 3,
 static const u8 sSteps_NuaDipajala_Gugu[] = {15, 21, 8, 8, 13, 21, 3, 3, 22, 7, 21, 8, 8, 0};
 static const u8 sSteps_NuaDipajala_Dhruba[] = {15, 21, 16, 16, 22, 5, 21, 8, 8, 0};
 static const u8 sSteps_NuaDipajala_Shirt2[] = {13, 21, 4, 4, 17, 18, 21, 6, 6, 22, 0, 21, 8, 8, 0};
-static const u8 sSteps_NuaDipajala_Bell[] = {15, 21, 8, 8, 14, 21, 6, 6, 22, 9, 21, 8, 8, 0};
-static const u8 sSteps_NuaDipajala_Bhabani[] = {16, 21, 12, 12, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajala_Bell[] = {14, 21, 12, 12, 16, 21, 6, 6, 22, 9, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Bhabani[] = {15, 21, 12, 12, 22, 1, 21, 10, 10, 0};
 static const u8 sSteps_NuaDipajala_Nilima[] = {13, 21, 14, 14, 22, 5, 21, 8, 8, 13, 21, 10, 10, 22, 0, 21, 6, 6, 0};
-static const u8 sSteps_NuaDipajala_Reader[] = {15, 21, 10, 10, 22, 9, 21, 8, 8, 15, 21, 6, 6, 19, 20, 0};
+static const u8 sSteps_NuaDipajala_Reader[] = {16, 21, 10, 10, 22, 9, 21, 8, 8, 16, 21, 6, 6, 19, 20, 0};
 static const u8 sSteps_NuaDipajala_Netman[] = {14, 21, 16, 16, 22, 2, 21, 8, 8, 14, 21, 8, 8, 0};
 static const u8 sSteps_NuaDipajala_Mala[] = {14, 21, 12, 12, 15, 21, 4, 4, 22, 6, 21, 8, 8, 0};
 static const u8 sSteps_NuaDipajala_Bloom[] = {14, 21, 16, 16, 22, 0, 21, 12, 12, 0};
+static const u8 sSteps_NuaDipajala_Bidyadhar[] = {14, 21, 20, 20, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_NuaDipajala_Kumudini[] = {14, 21, 20, 20, 16, 21, 6, 6, 22, 2, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Debu[] = {13, 21, 12, 12, 15, 21, 6, 6, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Lean[] = {16, 21, 16, 16, 22, 6, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajala_Punam[] = {16, 21, 12, 12, 13, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Wing[] = {16, 21, 14, 14, 22, 9, 21, 10, 10, 16, 21, 8, 8, 0};
 static const u8 sSteps_NuaDipajalaHouse_Sit[] = {13, 21, 10, 10, 22, 6, 21, 8, 8, 13, 21, 12, 12, 0};
 static const u8 sSteps_SimlipalRoad_Haladhar[] = {16, 21, 20, 20, 22, 1, 21, 16, 16, 13, 21, 6, 6, 0};
 static const u8 sSteps_SimlipalRoad_Splash[] = {16, 21, 10, 10, 20, 19, 21, 6, 6, 22, 0, 21, 8, 8, 0};
@@ -419,6 +425,99 @@ static const u8 sSteps_RupaSmithy_Kanhei[] = {15, 21, 12, 12, 22, 5, 21, 8, 8, 1
 static const u8 sSteps_RupaSmithy_Rupali[] = {14, 21, 14, 14, 22, 9, 21, 8, 8, 16, 21, 6, 6, 0};
 static const u8 sSteps_RupaListener_Sumitra[] = {16, 21, 14, 14, 14, 21, 8, 8, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_CuttackWall_Tink[] = {14, 21, 10, 10, 17, 21, 4, 4, 22, 9, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaLow_Post0[] = {13, 21, 14, 14, 15, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaLow_Post1[] = {16, 21, 12, 12, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaLow_Post2[] = {13, 21, 10, 10, 22, 0, 21, 8, 8, 13, 21, 12, 12, 0};
+static const u8 sSteps_DipajalaLow_Post3[] = {13, 21, 14, 14, 15, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaLow_Post4[] = {16, 21, 12, 12, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaLow_Post5[] = {13, 21, 10, 10, 22, 0, 21, 8, 8, 13, 21, 12, 12, 0};
+static const u8 sSteps_DipajalaLow_Post6[] = {13, 21, 14, 14, 15, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaLow_Post7[] = {16, 21, 12, 12, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaLow_Coral0[] = {13, 21, 16, 16, 22, 0, 21, 12, 12, 0};
+static const u8 sSteps_DipajalaLow_Coral1[] = {13, 21, 16, 16, 22, 0, 21, 12, 12, 0};
+static const u8 sSteps_DipajalaLow_Coral2[] = {13, 21, 16, 16, 22, 0, 21, 12, 12, 0};
+static const u8 sSteps_DipajalaLow_Coral3[] = {13, 21, 16, 16, 22, 0, 21, 12, 12, 0};
+static const u8 sSteps_DipajalaLow_Coral4[] = {13, 21, 16, 16, 22, 0, 21, 12, 12, 0};
+static const u8 sSteps_DipajalaLow_Guest[] = {15, 21, 6, 6, 11, 21, 8, 8, 14, 21, 8, 8, 22, 9, 21, 6, 6, 12, 13, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaLow_Heron1[] = {15, 21, 16, 16, 13, 21, 10, 10, 15, 21, 12, 12, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaLow_Heron2[] = {15, 21, 20, 20, 14, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaLow_Wings[] = {13, 21, 10, 10, 22, 0, 21, 8, 8, 15, 21, 6, 6, 0};
+static const u8 sSteps_DipajalaLow_Nau[] = {13, 21, 14, 14, 15, 21, 10, 10, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaLow_Phuli[] = {14, 21, 14, 14, 13, 21, 6, 6, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaLow_Gadadhar[] = {15, 21, 20, 20, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaClass_Goldie[] = {15, 21, 10, 10, 22, 6, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaClass_Goldie2[] = {16, 21, 8, 8, 12, 21, 6, 6, 11, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaClass_Sir[] = {13, 21, 6, 6, 11, 11, 11, 13, 21, 8, 8, 12, 12, 12, 13, 21, 6, 6, 22, 5, 21, 4, 4, 0};
+static const u8 sSteps_DipajalaClass_Fry1[] = {14, 21, 12, 12, 15, 21, 3, 3, 14, 21, 10, 10, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_DipajalaClass_Fry2[] = {14, 21, 12, 12, 15, 21, 3, 3, 14, 21, 10, 10, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_DipajalaClass_Fry3[] = {14, 21, 12, 12, 15, 21, 3, 3, 14, 21, 10, 10, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_DipajalaClass_Milo[] = {15, 21, 14, 14, 22, 1, 21, 10, 10, 14, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaClass_Feeb2[] = {14, 21, 10, 10, 22, 0, 21, 10, 10, 17, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaInfants_Rem1[] = {16, 21, 8, 8, 22, 4, 21, 6, 6, 16, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaInfants_Luv1[] = {13, 21, 4, 4, 11, 22, 6, 21, 6, 6, 12, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaInfants_Luv2[] = {13, 21, 4, 4, 12, 22, 6, 21, 6, 6, 11, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaParlour_Lady[] = {13, 21, 8, 8, 11, 11, 14, 21, 8, 8, 12, 12, 16, 21, 8, 8, 22, 9, 21, 6, 6, 0};
+static const u8 sSteps_DipajalaThen_Narana[] = {13, 21, 12, 12, 22, 0, 21, 8, 8, 16, 21, 6, 6, 0};
+static const u8 sSteps_DipajalaThen_HaladharT[] = {14, 21, 10, 10, 22, 5, 21, 6, 6, 14, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaThen_SulochanaT[] = {14, 21, 8, 8, 3, 14, 21, 8, 8, 4, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaThen_BhabaniT[] = {13, 21, 14, 14, 15, 21, 6, 6, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaThen_RasmiT[] = {15, 21, 10, 10, 14, 21, 6, 6, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaThen_CountT[] = {13, 21, 20, 20, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaThen_KumudiniT[] = {16, 21, 4, 4, 20, 19, 16, 21, 4, 4, 22, 9, 16, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaThen_Dancer[] = {15, 21, 6, 6, 19, 20, 15, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaThen_Peep[] = {14, 21, 8, 8, 18, 21, 8, 8, 14, 21, 12, 12, 0};
+static const u8 sSteps_DipajalaThen_BidyadharT[] = {16, 21, 12, 12, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaThen_Ladder[] = {15, 21, 12, 12, 22, 2, 21, 6, 6, 15, 21, 10, 10, 0};
+static const u8 sSteps_DipajalaThen_Sanatan[] = {14, 21, 10, 10, 15, 21, 8, 8, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_DipajalaThen_StarT[] = {14, 21, 20, 20, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_DipajalaThen_Small[] = {13, 21, 20, 20, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_NuaDipajalaWater_Binodini[] = {13, 21, 10, 10, 15, 21, 8, 8, 22, 5, 21, 6, 6, 16, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWater_Karp0[] = {14, 21, 3, 3, 18, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Karp1[] = {14, 21, 4, 4, 18, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Karp2[] = {14, 21, 5, 5, 18, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Karp3[] = {14, 21, 3, 3, 18, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Karp4[] = {13, 21, 4, 4, 17, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Karp5[] = {13, 21, 5, 5, 17, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Karp6[] = {13, 21, 3, 3, 17, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Karp7[] = {13, 21, 4, 4, 17, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Small[] = {14, 21, 3, 3, 13, 21, 6, 6, 14, 21, 3, 3, 0};
+static const u8 sSteps_NuaDipajalaWater_Gyar[] = {16, 21, 20, 20, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_NuaDipajalaWater_Dra0[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWater_Dra1[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWater_Dra2[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWater_Dra3[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWater_Stuck[] = {14, 21, 4, 4, 15, 21, 2, 2, 16, 21, 2, 2, 22, 2, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWater_Drag[] = {14, 21, 14, 14, 22, 9, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWater_Rio0[] = {16, 21, 10, 10, 20, 19, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWater_Rio1[] = {16, 21, 10, 10, 20, 19, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWater_Rio2[] = {16, 21, 10, 10, 20, 19, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWater_Blind[] = {16, 21, 14, 14, 22, 5, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWater_Luca[] = {15, 21, 20, 20, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWood_Bulb0[] = {14, 21, 12, 12, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWood_Bulb1[] = {14, 21, 12, 12, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWood_Bulb2[] = {14, 21, 12, 12, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWood_Bulb3[] = {14, 21, 12, 12, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWood_Bulb4[] = {14, 21, 12, 12, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWood_Grey[] = {16, 21, 16, 16, 22, 2, 21, 8, 8, 15, 21, 4, 4, 0};
+static const u8 sSteps_NuaDipajalaWood_Ivy[] = {15, 21, 14, 14, 22, 0, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWood_Vaporeon[] = {16, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWood_Jolteon[] = {15, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWood_Flareon[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWood_Umbreon[] = {14, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWood_Espeon[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWood_Leafeon[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWood_Glaceon[] = {14, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWood_Sylveon[] = {14, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaDipajalaWood_Vee[] = {13, 21, 8, 8, 15, 21, 6, 6, 14, 21, 8, 8, 16, 21, 6, 6, 22, 5, 21, 6, 6, 0};
+static const u8 sSteps_NuaDipajalaWood_Kir0[] = {15, 21, 2, 2, 16, 21, 2, 2, 19, 20, 13, 21, 2, 2, 18, 17, 21, 3, 3, 14, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWood_Kir1[] = {15, 21, 2, 2, 16, 21, 2, 2, 19, 20, 13, 21, 2, 2, 18, 17, 21, 3, 3, 14, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWood_Kir2[] = {15, 21, 2, 2, 16, 21, 2, 2, 19, 20, 13, 21, 2, 2, 18, 17, 21, 3, 3, 14, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWood_Kir3[] = {15, 21, 2, 2, 16, 21, 2, 2, 19, 20, 13, 21, 2, 2, 18, 17, 21, 3, 3, 14, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWood_Kir4[] = {15, 21, 2, 2, 16, 21, 2, 2, 19, 20, 13, 21, 2, 2, 18, 17, 21, 3, 3, 14, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWood_Last[] = {15, 21, 2, 2, 16, 21, 2, 2, 13, 21, 2, 2, 14, 21, 16, 16, 0};
+static const u8 sSteps_NuaDipajalaWood_Gard[] = {13, 21, 10, 10, 19, 20, 22, 9, 21, 10, 10, 0};
+static const u8 sSteps_NuaDipajalaWood_Last2[] = {16, 21, 4, 4, 18, 17, 21, 8, 8, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajalaWood_X3[] = {17, 21, 6, 6, 13, 21, 10, 10, 17, 21, 12, 12, 0};
 
 static const struct Life sLives[] =
 {
@@ -661,13 +760,19 @@ static const struct Life sLives[] =
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_GUGU, 0, 0, 3, sSteps_NuaDipajala_Gugu},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_DHRUBA, 0, 0, 3, sSteps_NuaDipajala_Dhruba},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_SHIRT2, 0, 0, 1, sSteps_NuaDipajala_Shirt2},
-    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BELL, 0, 0, 3, sSteps_NuaDipajala_Bell},
-    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BHABANI, 0, 0, 4, sSteps_NuaDipajala_Bhabani},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BELL, 0, 0, 2, sSteps_NuaDipajala_Bell},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BHABANI, 0, 0, 3, sSteps_NuaDipajala_Bhabani},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_NILIMA, 0, 0, 1, sSteps_NuaDipajala_Nilima},
-    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_READER, 0, 0, 3, sSteps_NuaDipajala_Reader},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_READER, 0, 0, 4, sSteps_NuaDipajala_Reader},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_NETMAN, 0, 0, 2, sSteps_NuaDipajala_Netman},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_MALA, 0, 0, 2, sSteps_NuaDipajala_Mala},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BLOOM, 0, 0, 2, sSteps_NuaDipajala_Bloom},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BIDYADHAR, 0, 0, 2, sSteps_NuaDipajala_Bidyadhar},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_KUMUDINI, 0, 0, 2, sSteps_NuaDipajala_Kumudini},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_DEBU, 0, 0, 1, sSteps_NuaDipajala_Debu},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_LEAN, 0, 0, 4, sSteps_NuaDipajala_Lean},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_PUNAM, 0, 0, 4, sSteps_NuaDipajala_Punam},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_WING, 0, 0, 4, sSteps_NuaDipajala_Wing},
     {MAP_NUA_DIPAJALA_HOUSE, LOCALID_NUA_DIPAJALA_HOUSE_SIT, 0, 0, 1, sSteps_NuaDipajalaHouse_Sit},
     {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_HALADHAR, 0, 0, 4, sSteps_SimlipalRoad_Haladhar},
     {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_SPLASH, 0, 0, 4, sSteps_SimlipalRoad_Splash},
@@ -853,4 +958,97 @@ static const struct Life sLives[] =
     {MAP_RUPA_SMITHY, LOCALID_RUPA_SMITHY_RUPALI, 0, 0, 2, sSteps_RupaSmithy_Rupali},
     {MAP_RUPA_LISTENER, LOCALID_RUPA_LISTENER_SUMITRA, 0, 0, 4, sSteps_RupaListener_Sumitra},
     {MAP_CUTTACK_WALL, LOCALID_CUTTACK_WALL_TINK, 0, 0, 2, sSteps_CuttackWall_Tink},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_POST0, 0, 0, 3, sSteps_DipajalaLow_Post0},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_POST1, 0, 0, 4, sSteps_DipajalaLow_Post1},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_POST2, 0, 0, 4, sSteps_DipajalaLow_Post2},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_POST3, 0, 0, 1, sSteps_DipajalaLow_Post3},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_POST4, 0, 0, 3, sSteps_DipajalaLow_Post4},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_POST5, 0, 0, 3, sSteps_DipajalaLow_Post5},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_POST6, 0, 0, 3, sSteps_DipajalaLow_Post6},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_POST7, 0, 0, 1, sSteps_DipajalaLow_Post7},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_CORAL0, 0, 0, 1, sSteps_DipajalaLow_Coral0},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_CORAL1, 0, 0, 1, sSteps_DipajalaLow_Coral1},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_CORAL2, 0, 0, 1, sSteps_DipajalaLow_Coral2},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_CORAL3, 0, 0, 1, sSteps_DipajalaLow_Coral3},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_CORAL4, 0, 0, 1, sSteps_DipajalaLow_Coral4},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_GUEST, 0, 0, 3, sSteps_DipajalaLow_Guest},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_HERON1, 0, 0, 3, sSteps_DipajalaLow_Heron1},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_HERON2, 0, 0, 3, sSteps_DipajalaLow_Heron2},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_WINGS, 0, 0, 1, sSteps_DipajalaLow_Wings},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_NAU, 0, 0, 1, sSteps_DipajalaLow_Nau},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_PHULI, 0, 0, 2, sSteps_DipajalaLow_Phuli},
+    {MAP_DIPAJALA_LOW, LOCALID_DIPAJALA_LOW_GADADHAR, 0, 0, 3, sSteps_DipajalaLow_Gadadhar},
+    {MAP_DIPAJALA_CLASS, LOCALID_DIPAJALA_CLASS_GOLDIE, 0, 0, 3, sSteps_DipajalaClass_Goldie},
+    {MAP_DIPAJALA_CLASS, LOCALID_DIPAJALA_CLASS_GOLDIE2, 0, 0, 4, sSteps_DipajalaClass_Goldie2},
+    {MAP_DIPAJALA_CLASS, LOCALID_DIPAJALA_CLASS_SIR, 0, 0, 1, sSteps_DipajalaClass_Sir},
+    {MAP_DIPAJALA_CLASS, LOCALID_DIPAJALA_CLASS_FRY1, 0, 0, 2, sSteps_DipajalaClass_Fry1},
+    {MAP_DIPAJALA_CLASS, LOCALID_DIPAJALA_CLASS_FRY2, 0, 0, 2, sSteps_DipajalaClass_Fry2},
+    {MAP_DIPAJALA_CLASS, LOCALID_DIPAJALA_CLASS_FRY3, 0, 0, 2, sSteps_DipajalaClass_Fry3},
+    {MAP_DIPAJALA_CLASS, LOCALID_DIPAJALA_CLASS_MILO, 0, 0, 3, sSteps_DipajalaClass_Milo},
+    {MAP_DIPAJALA_CLASS, LOCALID_DIPAJALA_CLASS_FEEB2, 0, 0, 2, sSteps_DipajalaClass_Feeb2},
+    {MAP_DIPAJALA_INFANTS, LOCALID_DIPAJALA_INFANTS_REM1, 0, 0, 4, sSteps_DipajalaInfants_Rem1},
+    {MAP_DIPAJALA_INFANTS, LOCALID_DIPAJALA_INFANTS_LUV1, 0, 0, 1, sSteps_DipajalaInfants_Luv1},
+    {MAP_DIPAJALA_INFANTS, LOCALID_DIPAJALA_INFANTS_LUV2, 0, 0, 1, sSteps_DipajalaInfants_Luv2},
+    {MAP_DIPAJALA_PARLOUR, LOCALID_DIPAJALA_PARLOUR_LADY, 0, 0, 1, sSteps_DipajalaParlour_Lady},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_NARANA, 0, 0, 1, sSteps_DipajalaThen_Narana},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_HALADHAR_T, 0, 0, 2, sSteps_DipajalaThen_HaladharT},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_SULOCHANA_T, 0, 0, 2, sSteps_DipajalaThen_SulochanaT},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_BHABANI_T, 0, 0, 1, sSteps_DipajalaThen_BhabaniT},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_RASMI_T, 0, 0, 3, sSteps_DipajalaThen_RasmiT},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_COUNT_T, 0, 0, 1, sSteps_DipajalaThen_CountT},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_KUMUDINI_T, 0, 0, 4, sSteps_DipajalaThen_KumudiniT},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_DANCER, 0, 0, 3, sSteps_DipajalaThen_Dancer},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_PEEP, 0, 0, 2, sSteps_DipajalaThen_Peep},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_BIDYADHAR_T, 0, 0, 4, sSteps_DipajalaThen_BidyadharT},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_LADDER, 0, 0, 3, sSteps_DipajalaThen_Ladder},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_SANATAN, 0, 0, 2, sSteps_DipajalaThen_Sanatan},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_STAR_T, 0, 0, 2, sSteps_DipajalaThen_StarT},
+    {MAP_DIPAJALA_THEN, LOCALID_DIPAJALA_THEN_SMALL, 0, 0, 1, sSteps_DipajalaThen_Small},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_BINODINI, 0, 0, 1, sSteps_NuaDipajalaWater_Binodini},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_KARP0, 0, 0, 2, sSteps_NuaDipajalaWater_Karp0},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_KARP1, 0, 0, 2, sSteps_NuaDipajalaWater_Karp1},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_KARP2, 0, 0, 2, sSteps_NuaDipajalaWater_Karp2},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_KARP3, 0, 0, 2, sSteps_NuaDipajalaWater_Karp3},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_KARP4, 0, 0, 1, sSteps_NuaDipajalaWater_Karp4},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_KARP5, 0, 0, 1, sSteps_NuaDipajalaWater_Karp5},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_KARP6, 0, 0, 1, sSteps_NuaDipajalaWater_Karp6},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_KARP7, 0, 0, 1, sSteps_NuaDipajalaWater_Karp7},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_SMALL, 0, 0, 2, sSteps_NuaDipajalaWater_Small},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_GYAR, 0, 0, 4, sSteps_NuaDipajalaWater_Gyar},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_DRA0, 0, 0, 1, sSteps_NuaDipajalaWater_Dra0},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_DRA1, 0, 0, 1, sSteps_NuaDipajalaWater_Dra1},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_DRA2, 0, 0, 1, sSteps_NuaDipajalaWater_Dra2},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_DRA3, 0, 0, 1, sSteps_NuaDipajalaWater_Dra3},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_STUCK, 0, 0, 2, sSteps_NuaDipajalaWater_Stuck},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_DRAG, 0, 0, 2, sSteps_NuaDipajalaWater_Drag},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_RIO0, 0, 0, 4, sSteps_NuaDipajalaWater_Rio0},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_RIO1, 0, 0, 4, sSteps_NuaDipajalaWater_Rio1},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_RIO2, 0, 0, 4, sSteps_NuaDipajalaWater_Rio2},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_BLIND, 0, 0, 4, sSteps_NuaDipajalaWater_Blind},
+    {MAP_NUA_DIPAJALA_WATER, LOCALID_NUA_DIPAJALA_WATER_LUCA, 0, 0, 3, sSteps_NuaDipajalaWater_Luca},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_BULB0, 0, 0, 2, sSteps_NuaDipajalaWood_Bulb0},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_BULB1, 0, 0, 2, sSteps_NuaDipajalaWood_Bulb1},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_BULB2, 0, 0, 2, sSteps_NuaDipajalaWood_Bulb2},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_BULB3, 0, 0, 2, sSteps_NuaDipajalaWood_Bulb3},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_BULB4, 0, 0, 2, sSteps_NuaDipajalaWood_Bulb4},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_GREY, 0, 0, 4, sSteps_NuaDipajalaWood_Grey},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_IVY, 0, 0, 3, sSteps_NuaDipajalaWood_Ivy},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_VAPOREON, 0, 0, 4, sSteps_NuaDipajalaWood_Vaporeon},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_JOLTEON, 0, 0, 3, sSteps_NuaDipajalaWood_Jolteon},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_FLAREON, 0, 0, 1, sSteps_NuaDipajalaWood_Flareon},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_UMBREON, 0, 0, 2, sSteps_NuaDipajalaWood_Umbreon},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_ESPEON, 0, 0, 1, sSteps_NuaDipajalaWood_Espeon},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_LEAFEON, 0, 0, 1, sSteps_NuaDipajalaWood_Leafeon},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_GLACEON, 0, 0, 2, sSteps_NuaDipajalaWood_Glaceon},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_SYLVEON, 0, 0, 2, sSteps_NuaDipajalaWood_Sylveon},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_VEE, 0, 0, 1, sSteps_NuaDipajalaWood_Vee},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_KIR0, 0, 0, 1, sSteps_NuaDipajalaWood_Kir0},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_KIR1, 0, 0, 1, sSteps_NuaDipajalaWood_Kir1},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_KIR2, 0, 0, 1, sSteps_NuaDipajalaWood_Kir2},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_KIR3, 0, 0, 1, sSteps_NuaDipajalaWood_Kir3},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_KIR4, 0, 0, 1, sSteps_NuaDipajalaWood_Kir4},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_LAST, 0, 0, 1, sSteps_NuaDipajalaWood_Last},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_GARD, 0, 0, 1, sSteps_NuaDipajalaWood_Gard},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_LAST2, 0, 0, 4, sSteps_NuaDipajalaWood_Last2},
+    {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_X3, 0, 0, 1, sSteps_NuaDipajalaWood_X3},
 };

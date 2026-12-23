@@ -2882,4 +2882,22 @@ static const struct SpriteFrameImage sPicTable_ChRukmini[] = {
 static const struct SpriteFrameImage sPicTable_ChNilim[] = {
     overworld_ascending_frames(gObjectEventPic_ChNilim, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_ChKumudini[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKumudini, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChNobody[] = {
+    overworld_ascending_frames(gObjectEventPic_ChNobody, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChJivan[] = {
+    overworld_ascending_frames(gObjectEventPic_ChJivan, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChPema[] = {
+    overworld_ascending_frames(gObjectEventPic_ChPema, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChDebu[] = {
+    overworld_ascending_frames(gObjectEventPic_ChDebu, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChPunam[] = {
+    overworld_ascending_frames(gObjectEventPic_ChPunam, 2, 4),
+};
 // [/chakra cast]

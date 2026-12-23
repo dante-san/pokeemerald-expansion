@@ -2599,5 +2599,125 @@ const struct Tileset gTileset_CuttackHallB =
     .metatileAttributes = gMetatileAttributes_CuttackHallB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_DipajalaThen =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaThen,
+    .palettes = gTilesetPalettes_DipajalaThen,
+    .metatiles = gMetatiles_DipajalaThen,
+    .metatileAttributes = gMetatileAttributes_DipajalaThen,
+    .callback = InitTilesetAnim_DipajalaThen,
+};
+
+const struct Tileset gTileset_DipajalaThenB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaThenB,
+    .palettes = gTilesetPalettes_DipajalaThen,
+    .metatiles = gMetatiles_DipajalaThenB,
+    .metatileAttributes = gMetatileAttributes_DipajalaThenB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DipajalaLowIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaLowIn,
+    .palettes = gTilesetPalettes_DipajalaLowIn,
+    .metatiles = gMetatiles_DipajalaLowIn,
+    .metatileAttributes = gMetatileAttributes_DipajalaLowIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DipajalaLowInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaLowInB,
+    .palettes = gTilesetPalettes_DipajalaLowIn,
+    .metatiles = gMetatiles_DipajalaLowInB,
+    .metatileAttributes = gMetatileAttributes_DipajalaLowInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DipajalaLow =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaLow,
+    .palettes = gTilesetPalettes_DipajalaLow,
+    .metatiles = gMetatiles_DipajalaLow,
+    .metatileAttributes = gMetatileAttributes_DipajalaLow,
+    .callback = InitTilesetAnim_DipajalaLow,
+};
+
+const struct Tileset gTileset_DipajalaLowB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DipajalaLowB,
+    .palettes = gTilesetPalettes_DipajalaLow,
+    .metatiles = gMetatiles_DipajalaLowB,
+    .metatileAttributes = gMetatileAttributes_DipajalaLowB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NuaDipajalaWater =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaDipajalaWater,
+    .palettes = gTilesetPalettes_NuaDipajalaWater,
+    .metatiles = gMetatiles_NuaDipajalaWater,
+    .metatileAttributes = gMetatileAttributes_NuaDipajalaWater,
+    .callback = InitTilesetAnim_NuaDipajalaWater,
+};
+
+const struct Tileset gTileset_NuaDipajalaWaterB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaDipajalaWaterB,
+    .palettes = gTilesetPalettes_NuaDipajalaWater,
+    .metatiles = gMetatiles_NuaDipajalaWaterB,
+    .metatileAttributes = gMetatileAttributes_NuaDipajalaWaterB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NuaDipajalaWood =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaDipajalaWood,
+    .palettes = gTilesetPalettes_NuaDipajalaWood,
+    .metatiles = gMetatiles_NuaDipajalaWood,
+    .metatileAttributes = gMetatileAttributes_NuaDipajalaWood,
+    .callback = InitTilesetAnim_NuaDipajalaWood,
+};
+
+const struct Tileset gTileset_NuaDipajalaWoodB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaDipajalaWoodB,
+    .palettes = gTilesetPalettes_NuaDipajalaWood,
+    .metatiles = gMetatiles_NuaDipajalaWoodB,
+    .metatileAttributes = gMetatileAttributes_NuaDipajalaWoodB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

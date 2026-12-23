@@ -1728,7 +1728,7 @@ Paradip_Text_41:
 	.string "under the trees?”$"
 
 Paradip_Text_42:
-	.string "“Nua Dipajala?”$"
+	.string "“Nua Sanjabati?”$"
 
 Paradip_Text_43:
 	.string "“The old place, then?”$"

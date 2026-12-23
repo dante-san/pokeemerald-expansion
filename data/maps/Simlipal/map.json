@@ -125,7 +125,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Judge",
-      "flag": "FLAG_TEMP_12"
+      "flag": "FLAG_TEMP_13"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_PHULMANI2",
@@ -139,7 +139,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Phulmani2",
-      "flag": "FLAG_TEMP_13"
+      "flag": "FLAG_TEMP_14"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_MANGAL",
@@ -153,7 +153,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Mangal",
-      "flag": "FLAG_TEMP_14"
+      "flag": "FLAG_TEMP_15"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_KRICKE",
@@ -167,7 +167,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Kricke",
-      "flag": "FLAG_TEMP_14"
+      "flag": "FLAG_TEMP_15"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_LISTENER",
@@ -181,7 +181,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Listener",
-      "flag": "FLAG_TEMP_15"
+      "flag": "FLAG_TEMP_13"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_MANGAL2",

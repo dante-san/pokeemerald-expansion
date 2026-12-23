@@ -1769,7 +1769,7 @@
     },
     {
       "id": "MAPSEC_DIPAJALA",
-      "name": "Dipajala",
+      "name": "Sanjabati",
       "x": 22,
       "y": 5,
       "width": 1,
@@ -1777,7 +1777,7 @@
     },
     {
       "id": "MAPSEC_NUA_DIPAJALA",
-      "name": "Nua Dipajala",
+      "name": "Nua Sanjabati",
       "x": 21,
       "y": 5,
       "width": 1,
@@ -1814,6 +1814,14 @@
     {
       "id": "MAPSEC_THE_DROWNED_HALL",
       "name": "The Drowned Hall"
+    },
+    {
+      "id": "MAPSEC_BOTTOM_STREET",
+      "name": "Bottom Street"
+    },
+    {
+      "id": "MAPSEC_PHERIBA",
+      "name": "Pheriba"
     }
   ]
 }

@@ -965,6 +965,13 @@
 #define TRAINER_CH_JONALI                    TRAINER_JERRY_2
 #define TRAINER_CH_DHON                      TRAINER_JERRY_3
 #define TRAINER_CH_NILIM                     TRAINER_JERRY_4
+#define TRAINER_CH_SWAGATA                   TRAINER_JERRY_5
+#define TRAINER_CH_JITU                      TRAINER_KAREN_2
+#define TRAINER_CH_MEGHJI                    TRAINER_KAREN_3
+#define TRAINER_CH_DAWA                      TRAINER_KAREN_4
+#define TRAINER_CH_KANJI                     TRAINER_KAREN_5
+#define TRAINER_CH_PEMA                      TRAINER_ANNA_AND_MEG_2
+#define TRAINER_CH_JIVAN                     TRAINER_ANNA_AND_MEG_3
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

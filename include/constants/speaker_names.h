@@ -74,6 +74,11 @@ enum SpeakerNames {
     SP_NAME_GOLAP,
     SP_NAME_DHON,
     SP_NAME_JONALI,
+    SP_NAME_SWAGATA,
+    SP_NAME_JITU,
+    SP_NAME_MEGHJI,
+    SP_NAME_DAWA,
+    SP_NAME_KANJI,
 // [/chakra names]
     SP_NAME_COUNT
 };

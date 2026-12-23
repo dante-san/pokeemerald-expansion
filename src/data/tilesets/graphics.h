@@ -3962,5 +3962,110 @@ const u16 gTilesetPalettes_CuttackHall[][16] =
     INCGFX_U16("data/tilesets/primary/cuttack_hall/palettes_day/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/primary/cuttack_hall/palettes_day/15.pal", ".gbapal"),
 };
+const u32 gTilesetTiles_DipajalaThen[] = INCGFX_U32("data/tilesets/primary/dipajala_then/tiles.png", ".4bpp");
+const u32 gTilesetTiles_DipajalaThenB[] = INCGFX_U32("data/tilesets/secondary/dipajala_then_b/tiles.png", ".4bpp");
+const u16 gTilesetPalettes_DipajalaThen[][16] =
+{
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_then/palettes_day/15.pal", ".gbapal"),
+};
+const u32 gTilesetTiles_DipajalaLowIn[] = INCGFX_U32("data/tilesets/primary/dipajala_low_in/tiles.png", ".4bpp");
+const u32 gTilesetTiles_DipajalaLowInB[] = INCGFX_U32("data/tilesets/secondary/dipajala_low_in_b/tiles.png", ".4bpp");
+const u16 gTilesetPalettes_DipajalaLowIn[][16] =
+{
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low_in/palettes_day/15.pal", ".gbapal"),
+};
+const u32 gTilesetTiles_DipajalaLow[] = INCGFX_U32("data/tilesets/primary/dipajala_low/tiles.png", ".4bpp");
+const u32 gTilesetTiles_DipajalaLowB[] = INCGFX_U32("data/tilesets/secondary/dipajala_low_b/tiles.png", ".4bpp");
+const u16 gTilesetPalettes_DipajalaLow[][16] =
+{
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/dipajala_low/palettes_day/15.pal", ".gbapal"),
+};
+const u32 gTilesetTiles_NuaDipajalaWater[] = INCGFX_U32("data/tilesets/primary/pheriba_water/tiles.png", ".4bpp");
+const u32 gTilesetTiles_NuaDipajalaWaterB[] = INCGFX_U32("data/tilesets/secondary/pheriba_water_b/tiles.png", ".4bpp");
+const u16 gTilesetPalettes_NuaDipajalaWater[][16] =
+{
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_water/palettes_day/15.pal", ".gbapal"),
+};
+const u32 gTilesetTiles_NuaDipajalaWood[] = INCGFX_U32("data/tilesets/primary/pheriba_wood/tiles.png", ".4bpp");
+const u32 gTilesetTiles_NuaDipajalaWoodB[] = INCGFX_U32("data/tilesets/secondary/pheriba_wood_b/tiles.png", ".4bpp");
+const u16 gTilesetPalettes_NuaDipajalaWood[][16] =
+{
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/pheriba_wood/palettes_day/15.pal", ".gbapal"),
+};
 // [/chakra graphics]
 // [chakra-end]

@@ -70,6 +70,10 @@ void InitTilesetAnim_BhubaneswarNew(void);
 void InitTilesetAnim_DeltaRoots(void);
 void InitTilesetAnim_ParadipSands(void);
 void InitTilesetAnim_CuttackRupa(void);
+void InitTilesetAnim_DipajalaThen(void);
+void InitTilesetAnim_DipajalaLow(void);
+void InitTilesetAnim_NuaDipajalaWater(void);
+void InitTilesetAnim_NuaDipajalaWood(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

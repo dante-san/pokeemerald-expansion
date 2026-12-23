@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0xEBA1      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x6E11      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -377,6 +377,48 @@
 #define FLAG_CH_NILIM                            0x43B
 #define FLAG_CH_HELD                             0x43C
 #define FLAG_CH_HALLICE                          0x43D
+#define FLAG_CH_PH_FREE                          0x43E
+#define FLAG_CH_PH_BUSY                          0x43F
+#define FLAG_CH_LOW_THEN                         0x440
+#define FLAG_CH_LOW_BELL                         0x441
+#define FLAG_CH_LOW_BELLS                        0x442
+#define FLAG_CH_PH_DANCE                         0x443
+#define FLAG_CH_KUM_GO                           0x444
+#define FLAG_CH_RIT_RALTS                        0x445
+#define FLAG_CH_ITEM_DIPAJALA_LOW_1              0x446
+#define FLAG_CH_ITEM_DIPAJALA_LOW_2              0x447
+#define FLAG_CH_ITEM_DIPAJALA_LOW_3              0x448
+#define FLAG_CH_ITEM_DIPAJALA_LOW_4              0x449
+#define FLAG_CH_ITEM_DIPAJALA_LOW_5              0x44A
+#define FLAG_CH_LOW_PLANK                        0x44B
+#define FLAG_CH_LOW_SCALE                        0x44C
+#define FLAG_CH_LOW_FEEBAS                       0x44D
+#define FLAG_CH_LOW_ASKED                        0x44E
+#define FLAG_CH_LOW_SINISTEA                     0x44F
+#define FLAG_CH_PH_SEEN                          0x450
+#define FLAG_CH_RIT_KARP                         0x451
+#define FLAG_CH_RIT_BULB                         0x452
+#define FLAG_CH_RIT_VEE                          0x453
+#define FLAG_CH_RIT_RIO                          0x454
+#define FLAG_CH_RIT_DRA                          0x455
+#define FLAG_CH_PH_PICK1                         0x456
+#define FLAG_CH_PH_PICK2                         0x457
+#define FLAG_CH_G_KARP                           0x458
+#define FLAG_CH_G_BULB                           0x459
+#define FLAG_CH_G_VEE                            0x45A
+#define FLAG_CH_G_RIO                            0x45B
+#define FLAG_CH_G_DRA                            0x45C
+#define FLAG_CH_G_RAL                            0x45D
+#define FLAG_CH_ITEM_NUA_DIPAJALA_WATER_1        0x45E
+#define FLAG_CH_ITEM_NUA_DIPAJALA_WATER_2        0x45F
+#define FLAG_CH_ITEM_NUA_DIPAJALA_WATER_3        0x460
+#define FLAG_CH_ITEM_NUA_DIPAJALA_WOOD_1         0x461
+#define FLAG_CH_ITEM_NUA_DIPAJALA_WOOD_2         0x462
+#define FLAG_CH_ITEM_NUA_DIPAJALA_WOOD_3         0x463
+#define FLAG_CH_PH_M1                            0x464
+#define FLAG_CH_PH_M2                            0x465
+#define FLAG_CH_PH_GIFT                          0x466
+#define FLAG_CH_NOBODY_J                         0x467
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H
