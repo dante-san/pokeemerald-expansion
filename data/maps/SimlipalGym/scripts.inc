@@ -452,9 +452,9 @@ SimlipalGym_Text_32:
 	.string "foot. ESPECIALLY on one foot.)$"
 
 SimlipalGym_Text_33:
-	.string "He’s sitting so still that there’s a\n"
-	.string "Combee on his knee. He looks behind you,\l"
-	.string "down the whole path, at everybody\l"
+	.string "He’s standing so still that a Combee has\n"
+	.string "taken him for a tree. He looks behind\l"
+	.string "you, down the whole path, at everybody\l"
 	.string "asleep on it. It takes him some time.$"
 
 SimlipalGym_Text_34:

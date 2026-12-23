@@ -17004,12 +17004,18 @@ Double Battle: No
 AI: Basic Trainer
 
 Shroomish
-Level: 25
+Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mega Drain
+- Headbutt
+- Stun Spore
 
 Cherrim
 Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Magical Leaf
+- Tackle
+- Growth
 
 === TRAINER_CH_LAKHAN ===
 Name: Lakhan
@@ -17021,12 +17027,18 @@ Double Battle: No
 AI: Basic Trainer
 
 Exeggcute
-Level: 25
+Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Confusion
+- Mega Drain
+- Absorb
 
 Bellossom
-Level: 26
+Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Magical Leaf
+- Acid
+- Sweet Scent
 
 === TRAINER_CH_BUDHAN ===
 Name: Budhan
@@ -17046,9 +17058,9 @@ IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Growth
 
 Sawsbuck
-Level: 27
+Level: 26
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-- Horn Leech
+- Razor Leaf
 - Double Kick
 - Sand Attack
 
@@ -17058,4 +17070,3 @@ IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Horn Leech
 - Shadow Sneak
 - Ingrain
-- Leech Seed

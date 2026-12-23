@@ -87,8 +87,8 @@ SimlipalGuest_EventScript_Dawn::
 	waitmovement 0
 	setspeaker Name_Dulari
 	msgbox SimlipalGuest_Text_6, MSGBOX_DEFAULT
-	goto_if_set FLAG_CH_COT, SimlipalGuest_EventScript_Dawn_told
-	setflag FLAG_CH_COT
+	goto_if_set FLAG_CH_WOKE, SimlipalGuest_EventScript_Dawn_told
+	setflag FLAG_CH_WOKE
 	setspeaker Name_Dulari
 	msgbox SimlipalGuest_Text_7, MSGBOX_DEFAULT
 SimlipalGuest_EventScript_Dawn_told::
@@ -103,8 +103,8 @@ SimlipalGuest_EventScript_Noon::
 	waitmovement 0
 	setspeaker Name_Dulari
 	msgbox SimlipalGuest_Text_8, MSGBOX_DEFAULT
-	goto_if_set FLAG_CH_COT, SimlipalGuest_EventScript_Noon_told
-	setflag FLAG_CH_COT
+	goto_if_set FLAG_CH_WOKE, SimlipalGuest_EventScript_Noon_told
+	setflag FLAG_CH_WOKE
 	setspeaker Name_Dulari
 	msgbox SimlipalGuest_Text_9, MSGBOX_DEFAULT
 SimlipalGuest_EventScript_Noon_told::
@@ -119,8 +119,8 @@ SimlipalGuest_EventScript_Dusk::
 	waitmovement 0
 	setspeaker Name_Dulari
 	msgbox SimlipalGuest_Text_10, MSGBOX_DEFAULT
-	goto_if_set FLAG_CH_COT, SimlipalGuest_EventScript_Dusk_told
-	setflag FLAG_CH_COT
+	goto_if_set FLAG_CH_WOKE, SimlipalGuest_EventScript_Dusk_told
+	setflag FLAG_CH_WOKE
 	setspeaker Name_Dulari
 	msgbox SimlipalGuest_Text_11, MSGBOX_DEFAULT
 SimlipalGuest_EventScript_Dusk_told::
@@ -135,8 +135,8 @@ SimlipalGuest_EventScript_Night::
 	waitmovement 0
 	setspeaker Name_Dulari
 	msgbox SimlipalGuest_Text_12, MSGBOX_DEFAULT
-	goto_if_set FLAG_CH_COT, SimlipalGuest_EventScript_Night_told
-	setflag FLAG_CH_COT
+	goto_if_set FLAG_CH_WOKE, SimlipalGuest_EventScript_Night_told
+	setflag FLAG_CH_WOKE
 	setspeaker Name_Dulari
 	msgbox SimlipalGuest_Text_13, MSGBOX_DEFAULT
 SimlipalGuest_EventScript_Night_told::

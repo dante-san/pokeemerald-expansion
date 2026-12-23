@@ -406,7 +406,7 @@ bool32 ChakraLife_TryWake(u32 metatileBehavior)
         return FALSE;
     if (metatileBehavior == MB_CHAKRA_LEAVES)
         why = WAKE_LEAVES;
-    else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_DASH)
+    else if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_DASH) && best < 9)
         why = WAKE_RAN;
     if (why == WAKE_NO)
         return FALSE;
