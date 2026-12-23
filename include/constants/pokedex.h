@@ -1332,6 +1332,8 @@ enum NationalDexOrder
     F(MANTINE) \
     F(FINNEON) \
     F(LUMINEON) \
+    F(AIPOM) \
+    F(AMBIPOM) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

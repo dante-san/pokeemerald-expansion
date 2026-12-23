@@ -86,7 +86,9 @@ KhordhaOffice_EventScript_Register::
 	delay 20
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
+	portrait TRAINER_PIC_CHAKRA_MOHANTY
 	say Name_Registrar, KhordhaOffice_Text_Register1
+	hideportrait
 	closemessage
 	playse SE_CLICK
 	delay 30

@@ -7715,7 +7715,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Picker = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Registrar = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_2,
+    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_1,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,

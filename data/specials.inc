@@ -640,3 +640,5 @@ gSpecials::
 	def_special ShowKyogreRising
 	def_special ShowChakraOpening
 	def_special ShowChakraTitleCard
+	def_special ShowPortrait
+	def_special HidePortrait

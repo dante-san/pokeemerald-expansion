@@ -162,7 +162,9 @@ BalugaonMend_EventScript_Registrar::
 	applymovement LOCALID_MEND_REGISTRAR, Common_Movement_FacePlayer
 	waitmovement 0
 	goto_if_set FLAG_CH_MEND_HEARD_REGISTRAR, BalugaonMend_EventScript_BackAgain
+	portrait TRAINER_PIC_CHAKRA_MOHANTY
 	say Name_Registrar, BalugaonMend_Text_Registrar1
+	hideportrait
 	say Name_Clerk, BalugaonMend_Text_Clerk1
 	closemessage
 	applymovement LOCALID_MEND_AJA, BalugaonMend_Movement_Shout
@@ -173,7 +175,9 @@ BalugaonMend_EventScript_Registrar::
 	delay 30
 	setspeaker NULL
 	msgbox BalugaonMend_Text_OpenBook, MSGBOX_DEFAULT
+	portrait TRAINER_PIC_CHAKRA_MOHANTY
 	say Name_Registrar, BalugaonMend_Text_Registrar3
+	hideportrait
 	setflag FLAG_CH_MEND_HEARD_REGISTRAR @ a no brings the player straight back to the question, not to the start
 BalugaonMend_EventScript_Offer::
 	setspeaker NULL
@@ -203,7 +207,9 @@ BalugaonMend_EventScript_Offer::
 	end
 
 BalugaonMend_EventScript_BackAgain::
+	portrait TRAINER_PIC_CHAKRA_MOHANTY
 	say Name_Registrar, BalugaonMend_Text_BackAgain
+	hideportrait
 	goto BalugaonMend_EventScript_Offer
 
 BalugaonMend_EventScript_NotAsked::

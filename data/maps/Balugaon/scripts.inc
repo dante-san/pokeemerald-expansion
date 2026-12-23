@@ -7,6 +7,15 @@
 	msgbox \text, MSGBOX_DEFAULT
 	.endm
 
+	.macro portrait pic:req @ the speaker, drawn large in a frame
+	setvar VAR_0x8004, \pic
+	special ShowPortrait
+	.endm
+
+	.macro hideportrait
+	special HidePortrait
+	.endm
+
 @ [chakra life] written by world/build.py
 Balugaon_EventScript_Natha::
 	lock
