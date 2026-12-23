@@ -31,6 +31,13 @@ void InitTimeBasedEvents(void)
 
 void DoTimeBasedEvents(void)
 {
+    // Nobody in Odisha asks you to set a wall clock, so the first step outdoors starts it. Without it no new day ever comes.
+    if (!FlagGet(FLAG_SYS_CLOCK_SET) && !InPokemonCenter())
+    {
+        InitTimeBasedEvents();
+        ClearDailyFlags();
+    }
+
     if (FlagGet(FLAG_SYS_CLOCK_SET) && !InPokemonCenter())
     {
         RtcCalcLocalTime();
