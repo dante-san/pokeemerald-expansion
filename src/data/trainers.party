@@ -16931,14 +16931,14 @@ Level: 32
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Metal Claw
 - Fake Out
-- Slash
+- Aerial Ace
 
-Excadrill @ Sitrus Berry
+Excadrill @ Chople Berry
 Level: 33
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Drill Run
 - Metal Claw
-- Rock Slide
+- X-Scissor
 - Swords Dance
 
 === TRAINER_CH_ANAND ===
@@ -16951,8 +16951,8 @@ Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Metang
-Level: 32
+Metang @ Oran Berry
+Level: 33
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Metal Claw
 - Zen Headbutt
@@ -16964,7 +16964,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Rock Tomb
 - Iron Tail
 - Wide Guard
-- Sandstorm
+- Ice Fang
 
 === TRAINER_CH_ASRITA7 ===
 Name: Asrita
