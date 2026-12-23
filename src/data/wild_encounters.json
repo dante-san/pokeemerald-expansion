@@ -36706,7 +36706,7 @@
           "map": "MAP_KHORDHA_CAVE",
           "base_label": "gKhordhaCave",
           "land_mons": {
-            "encounter_rate": 7,
+            "encounter_rate": 5,
             "mons": [
               {
                 "min_level": 5,
