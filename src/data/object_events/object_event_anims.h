@@ -1194,6 +1194,18 @@ static const union AnimCmd sAnim_HoOhStayStill[] =
 };
 
 // [chakra sleepers] written by world/build.py
+// [chakra trains] written by world/build.py
+static const union AnimCmd sAnim_Rolling[] =
+{
+    ANIMCMD_FRAME(0, 5),
+    ANIMCMD_FRAME(1, 5),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnimTable_Rolling[] = {
+    sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling,
+};
+// [/chakra trains]
 static const union AnimCmd sAnim_Asleep[] =
 {
     ANIMCMD_FRAME(0, 56),

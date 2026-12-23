@@ -409,6 +409,16 @@
       "respawn_npc": "LOCALID_SIMLIPAL_CENTRE_NURSE_ASMITA",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_ROURKELA",
+      "map": "MAP_ROURKELA",
+      "x": 58,
+      "y": 33,
+      "respawn_map": "MAP_ROURKELA_CENTRE",
+      "respawn_npc": "LOCALID_ROURKELA_CENTRE_NURSE_JYOTI",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

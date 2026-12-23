@@ -244,6 +244,7 @@ static const u8 sSteps_Simlipal_Etwa[] = {9, 9, 9, 9, 9, 9, 9, 13, 21, 4, 4, 22,
 static const u8 sSteps_Simlipal_Bee1[] = {14, 21, 6, 6, 29, 28, 28, 25, 25, 25, 25, 21, 3, 3, 27, 27, 27, 21, 4, 4, 26, 26, 26, 26, 28, 30, 21, 8, 8, 0};
 static const u8 sSteps_Simlipal_Bee2[] = {15, 21, 8, 8, 29, 25, 25, 25, 25, 25, 27, 21, 4, 4, 28, 28, 26, 26, 26, 26, 26, 27, 30, 21, 8, 8, 22, 0, 21, 6, 6, 0};
 static const u8 sSteps_Simlipal_Post[] = {21, 20, 40, 22, 1, 21, 20, 20, 15, 21, 3, 3, 13, 0};
+static const u8 sSteps_Simlipal_Notice3[] = {14, 21, 12, 12, 16, 21, 8, 8, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_Simlipal_Notice2[] = {14, 21, 12, 12, 13, 21, 10, 10, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_Simlipal_Snap[] = {31, 23, 29, 26, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 21, 2, 2, 27, 27, 27, 27, 27, 25, 25, 25, 25, 25, 25, 30, 21, 8, 8, 0};
 static const u8 sSteps_Simlipal_Fly1[] = {29, 28, 28, 25, 25, 21, 2, 2, 27, 27, 21, 3, 3, 26, 26, 30, 21, 3, 3, 0};
@@ -269,6 +270,83 @@ static const u8 sSteps_SimlipalGym_Owl2[] = {21, 11, 15, 32, 21, 6, 6, 33, 0};
 static const u8 sSteps_SimlipalGym_Owl3[] = {21, 10, 14, 32, 21, 6, 6, 33, 21, 2, 2, 0};
 static const u8 sSteps_SimlipalGym_Budhan[] = {13, 21, 30, 50, 22, 1, 21, 30, 30, 0};
 static const u8 sSteps_SimlipalGym_Knee[] = {16, 21, 12, 12, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_RourkelaRoad_Matri[] = {13, 21, 16, 16, 22, 1, 21, 10, 10, 15, 21, 6, 6, 13, 21, 12, 12, 0};
+static const u8 sSteps_RourkelaRoad_Bath[] = {16, 21, 10, 10, 23, 22, 0, 21, 12, 12, 13, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaRoad_Calf1[] = {8, 8, 5, 21, 2, 2, 7, 7, 6, 21, 6, 12, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_RourkelaRoad_Calf2[] = {6, 8, 21, 3, 3, 7, 5, 21, 8, 14, 18, 21, 3, 3, 0};
+static const u8 sSteps_RourkelaRoad_Budhua[] = {16, 21, 16, 16, 14, 21, 8, 8, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaRoad_Tail1[] = {13, 21, 10, 16, 18, 21, 3, 3, 15, 21, 5, 5, 18, 21, 3, 3, 16, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaRoad_Tail2[] = {14, 21, 6, 6, 18, 21, 3, 3, 14, 21, 8, 8, 3, 21, 6, 6, 22, 0, 21, 4, 4, 4, 0};
+static const u8 sSteps_RourkelaRoad_Digger[] = {15, 21, 4, 4, 19, 20, 21, 4, 4, 22, 0, 21, 6, 6, 13, 21, 4, 4, 0};
+static const u8 sSteps_RourkelaRoad_Pitambar[] = {16, 21, 14, 14, 22, 6, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaRoad_Wheel[] = {21, 30, 50, 22, 1, 21, 20, 20, 0};
+static const u8 sSteps_RourkelaRoad_Angler[] = {14, 21, 20, 20, 22, 5, 21, 8, 8, 14, 21, 12, 12, 0};
+static const u8 sSteps_RourkelaRoad_Rinku[] = {15, 21, 10, 10, 22, 5, 21, 6, 6, 14, 21, 8, 8, 18, 21, 3, 3, 0};
+static const u8 sSteps_RourkelaRoad_Babli[] = {14, 21, 8, 8, 22, 4, 21, 5, 5, 15, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaRoad_Gate[] = {16, 21, 14, 14, 15, 21, 10, 10, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaRoad_Sabitri[] = {15, 21, 14, 14, 13, 21, 10, 10, 22, 1, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaRoad_Bench[] = {16, 21, 12, 12, 18, 21, 3, 3, 15, 21, 8, 8, 0};
+static const u8 sSteps_Rourkela_Kuntala[] = {13, 21, 10, 14, 22, 6, 21, 6, 6, 0};
+static const u8 sSteps_Rourkela_Shampa[] = {13, 21, 8, 8, 15, 21, 4, 4, 22, 4, 21, 4, 4, 13, 21, 6, 6, 0};
+static const u8 sSteps_Rourkela_Munna[] = {13, 21, 10, 10, 22, 0, 21, 5, 5, 16, 21, 4, 4, 0};
+static const u8 sSteps_Rourkela_Selvi[] = {13, 21, 14, 14, 22, 1, 21, 8, 8, 15, 21, 4, 4, 0};
+static const u8 sSteps_Rourkela_Manjula[] = {13, 21, 9, 12, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_Rourkela_Jignesh[] = {13, 21, 12, 12, 15, 21, 5, 5, 22, 5, 21, 5, 5, 0};
+static const u8 sSteps_Rourkela_Agnes[] = {15, 21, 14, 14, 22, 5, 21, 8, 8, 13, 21, 6, 6, 15, 21, 8, 8, 0};
+static const u8 sSteps_Rourkela_Taster[] = {15, 21, 12, 12, 22, 6, 21, 8, 8, 18, 21, 4, 4, 0};
+static const u8 sSteps_Rourkela_Ghana[] = {13, 21, 14, 14, 22, 0, 21, 8, 8, 16, 21, 8, 8, 0};
+static const u8 sSteps_Rourkela_Manoj[] = {14, 21, 14, 14, 22, 5, 21, 8, 8, 13, 21, 6, 6, 0};
+static const u8 sSteps_Rourkela_Learner[] = {14, 21, 16, 16, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_Rourkela_Pihu[] = {16, 21, 10, 10, 4, 21, 4, 4, 3, 21, 8, 8, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_Rourkela_Gatekeep[] = {13, 21, 12, 12, 3, 21, 4, 4, 22, 0, 21, 6, 6, 4, 21, 10, 10, 0};
+static const u8 sSteps_Rourkela_ShiftA[] = {10, 10, 10, 21, 4, 4, 9, 9, 9, 21, 6, 6, 0};
+static const u8 sSteps_Rourkela_ShiftB[] = {10, 10, 10, 21, 5, 5, 22, 0, 21, 4, 4, 9, 9, 9, 21, 6, 6, 0};
+static const u8 sSteps_Rourkela_ShiftC[] = {10, 10, 10, 10, 21, 5, 5, 22, 1, 21, 6, 6, 9, 9, 9, 9, 21, 6, 6, 0};
+static const u8 sSteps_Rourkela_Carrier[] = {4, 4, 4, 4, 4, 4, 21, 6, 6, 22, 0, 21, 4, 4, 3, 3, 3, 3, 3, 3, 21, 8, 8, 0};
+static const u8 sSteps_Rourkela_Cyclist[] = {14, 21, 14, 14, 22, 5, 21, 6, 6, 16, 21, 8, 8, 0};
+static const u8 sSteps_Rourkela_Fixer[] = {13, 21, 12, 12, 18, 21, 4, 4, 22, 6, 21, 10, 10, 0};
+static const u8 sSteps_Rourkela_Doze[] = {13, 21, 30, 50, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_Rourkela_NightTea[] = {16, 21, 12, 12, 22, 1, 21, 10, 10, 13, 21, 6, 6, 0};
+static const u8 sSteps_Rourkela_NightKid[] = {7, 7, 21, 2, 2, 8, 8, 21, 3, 3, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_Rourkela_Tara[] = {14, 21, 20, 30, 22, 8, 21, 8, 8, 14, 21, 10, 10, 0};
+static const u8 sSteps_Rourkela_Master[] = {13, 21, 20, 20, 15, 21, 8, 8, 22, 1, 21, 6, 6, 16, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaTurf_Xavier[] = {16, 21, 12, 12, 22, 1, 21, 8, 8, 13, 21, 6, 6, 16, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaTurf_Guddi[] = {3, 21, 2, 2, 4, 21, 3, 3, 18, 21, 2, 2, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_RourkelaTurf_Montu[] = {7, 7, 21, 2, 2, 8, 8, 21, 5, 5, 22, 4, 21, 3, 3, 0};
+static const u8 sSteps_RourkelaTurf_Ball[] = {15, 21, 14, 14, 22, 0, 21, 5, 5, 17, 18, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaTurf_Paddle[] = {16, 21, 14, 14, 22, 1, 21, 8, 8, 13, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaTurf_Nani[] = {14, 21, 12, 12, 22, 0, 21, 6, 6, 16, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaTurf_Peanut[] = {13, 21, 9, 9, 22, 9, 21, 5, 5, 15, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaTurf_Closed[] = {15, 21, 16, 16, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaGym_Asrita[] = {16, 21, 14, 14, 22, 1, 21, 8, 8, 13, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaGym_Rojalin[] = {13, 21, 10, 10, 17, 21, 4, 4, 22, 0, 21, 6, 6, 15, 21, 5, 5, 0};
+static const u8 sSteps_RourkelaGym_Rojalin2[] = {13, 21, 8, 8, 18, 21, 5, 5, 22, 0, 21, 5, 5, 16, 21, 6, 6, 13, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaGym_Salome[] = {13, 21, 20, 20, 22, 1, 21, 8, 8, 13, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaCentre_Awake[] = {15, 21, 20, 20, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaMess_Kuntala2[] = {14, 21, 12, 12, 16, 21, 6, 6, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaMess_Selvi2[] = {14, 21, 10, 10, 15, 21, 6, 6, 22, 6, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaMess_Porter[] = {15, 21, 14, 14, 22, 5, 21, 6, 6, 13, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaMess_Under[] = {16, 21, 12, 12, 22, 6, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaMess_Bunk[] = {16, 21, 12, 12, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaDay_Pillow[] = {16, 21, 30, 30, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_RourkelaGirl_Sushila[] = {15, 21, 14, 14, 22, 1, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaGirl_Lamp[] = {16, 21, 12, 12, 22, 2, 21, 5, 5, 16, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaHall_Master2[] = {13, 21, 14, 14, 22, 1, 21, 8, 8, 15, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaHall_Wait[] = {16, 21, 18, 18, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaHall_Case[] = {15, 21, 10, 10, 22, 8, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaWorks_Subrat[] = {14, 21, 16, 16, 22, 1, 21, 8, 8, 16, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaWorks_Kerketta[] = {16, 21, 14, 14, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaWorks_Film1[] = {13, 21, 20, 20, 22, 2, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaWorks_Film2[] = {13, 21, 22, 22, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaWorks_Tea[] = {13, 21, 12, 12, 15, 21, 6, 6, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_RourkelaWorks_Warm[] = {14, 21, 18, 18, 22, 6, 21, 8, 8, 0};
+static const u8 sSteps_RourkelaWorks_Lift[] = {15, 21, 8, 8, 18, 21, 3, 3, 22, 0, 21, 5, 5, 0};
+static const u8 sSteps_RourkelaCar_S1[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaCar_S2[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaCar_S3[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaCar_S4[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaCar_S5[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
+static const u8 sSteps_RourkelaCar_S6[] = {21, 12, 20, 22, 1, 21, 8, 8, 18, 21, 10, 10, 0};
 
 static const struct Life sLives[] =
 {
@@ -528,7 +606,8 @@ static const struct Life sLives[] =
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_BEE1, 0, 0, 2, sSteps_Simlipal_Bee1},
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_BEE2, 0, 0, 3, sSteps_Simlipal_Bee2},
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_POST, 0, 0, 1, sSteps_Simlipal_Post},
-    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_NOTICE2, 0, 0, 2, sSteps_Simlipal_Notice2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_NOTICE3, 0, 0, 2, sSteps_Simlipal_Notice3},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_NOTICE2, 0, 0, 3, sSteps_Simlipal_Notice2},
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_SNAP, 0, 0, 4, sSteps_Simlipal_Snap},
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_FLY1, 0, 0, 1, sSteps_Simlipal_Fly1},
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_FLY2, 0, 0, 1, sSteps_Simlipal_Fly2},
@@ -553,4 +632,81 @@ static const struct Life sLives[] =
     {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_OWL3, 0, 0, 2, sSteps_SimlipalGym_Owl3},
     {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_BUDHAN, 0, 0, 1, sSteps_SimlipalGym_Budhan},
     {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_KNEE, 0, 0, 4, sSteps_SimlipalGym_Knee},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_MATRI, 0, 0, 1, sSteps_RourkelaRoad_Matri},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_BATH, 0, 0, 4, sSteps_RourkelaRoad_Bath},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_CALF1, 0, 0, 4, sSteps_RourkelaRoad_Calf1},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_CALF2, 0, 0, 2, sSteps_RourkelaRoad_Calf2},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_BUDHUA, 0, 0, 4, sSteps_RourkelaRoad_Budhua},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_TAIL1, 0, 0, 1, sSteps_RourkelaRoad_Tail1},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_TAIL2, 0, 0, 2, sSteps_RourkelaRoad_Tail2},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_DIGGER, 0, 0, 3, sSteps_RourkelaRoad_Digger},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_PITAMBAR, 0, 0, 4, sSteps_RourkelaRoad_Pitambar},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_WHEEL, 0, 0, 1, sSteps_RourkelaRoad_Wheel},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_ANGLER, 0, 0, 2, sSteps_RourkelaRoad_Angler},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_RINKU, 0, 0, 3, sSteps_RourkelaRoad_Rinku},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_BABLI, 0, 0, 2, sSteps_RourkelaRoad_Babli},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_GATE, 0, 0, 4, sSteps_RourkelaRoad_Gate},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_SABITRI, 0, 0, 3, sSteps_RourkelaRoad_Sabitri},
+    {MAP_ROURKELA_ROAD, LOCALID_ROURKELA_ROAD_BENCH, 0, 0, 4, sSteps_RourkelaRoad_Bench},
+    {MAP_ROURKELA, LOCALID_ROURKELA_KUNTALA, 0, 0, 1, sSteps_Rourkela_Kuntala},
+    {MAP_ROURKELA, LOCALID_ROURKELA_SHAMPA, 0, 0, 1, sSteps_Rourkela_Shampa},
+    {MAP_ROURKELA, LOCALID_ROURKELA_MUNNA, 0, 0, 1, sSteps_Rourkela_Munna},
+    {MAP_ROURKELA, LOCALID_ROURKELA_SELVI, 0, 0, 1, sSteps_Rourkela_Selvi},
+    {MAP_ROURKELA, LOCALID_ROURKELA_MANJULA, 0, 0, 1, sSteps_Rourkela_Manjula},
+    {MAP_ROURKELA, LOCALID_ROURKELA_JIGNESH, 0, 0, 1, sSteps_Rourkela_Jignesh},
+    {MAP_ROURKELA, LOCALID_ROURKELA_AGNES, 0, 0, 3, sSteps_Rourkela_Agnes},
+    {MAP_ROURKELA, LOCALID_ROURKELA_TASTER, 0, 0, 3, sSteps_Rourkela_Taster},
+    {MAP_ROURKELA, LOCALID_ROURKELA_GHANA, 0, 0, 1, sSteps_Rourkela_Ghana},
+    {MAP_ROURKELA, LOCALID_ROURKELA_MANOJ, 0, 0, 2, sSteps_Rourkela_Manoj},
+    {MAP_ROURKELA, LOCALID_ROURKELA_LEARNER, 0, 0, 2, sSteps_Rourkela_Learner},
+    {MAP_ROURKELA, LOCALID_ROURKELA_PIHU, 0, 0, 4, sSteps_Rourkela_Pihu},
+    {MAP_ROURKELA, LOCALID_ROURKELA_GATEKEEP, 0, 0, 1, sSteps_Rourkela_Gatekeep},
+    {MAP_ROURKELA, LOCALID_ROURKELA_SHIFT_A, 0, 0, 2, sSteps_Rourkela_ShiftA},
+    {MAP_ROURKELA, LOCALID_ROURKELA_SHIFT_B, 0, 0, 2, sSteps_Rourkela_ShiftB},
+    {MAP_ROURKELA, LOCALID_ROURKELA_SHIFT_C, 0, 0, 2, sSteps_Rourkela_ShiftC},
+    {MAP_ROURKELA, LOCALID_ROURKELA_CARRIER, 0, 0, 4, sSteps_Rourkela_Carrier},
+    {MAP_ROURKELA, LOCALID_ROURKELA_CYCLIST, 0, 0, 2, sSteps_Rourkela_Cyclist},
+    {MAP_ROURKELA, LOCALID_ROURKELA_FIXER, 0, 0, 1, sSteps_Rourkela_Fixer},
+    {MAP_ROURKELA, LOCALID_ROURKELA_DOZE, 0, 0, 1, sSteps_Rourkela_Doze},
+    {MAP_ROURKELA, LOCALID_ROURKELA_NIGHT_TEA, 0, 0, 4, sSteps_Rourkela_NightTea},
+    {MAP_ROURKELA, LOCALID_ROURKELA_NIGHT_KID, 0, 0, 3, sSteps_Rourkela_NightKid},
+    {MAP_ROURKELA, LOCALID_ROURKELA_TARA, 0, 0, 2, sSteps_Rourkela_Tara},
+    {MAP_ROURKELA, LOCALID_ROURKELA_MASTER, 0, 0, 1, sSteps_Rourkela_Master},
+    {MAP_ROURKELA_TURF, LOCALID_ROURKELA_TURF_XAVIER, 0, 0, 4, sSteps_RourkelaTurf_Xavier},
+    {MAP_ROURKELA_TURF, LOCALID_ROURKELA_TURF_GUDDI, 0, 0, 4, sSteps_RourkelaTurf_Guddi},
+    {MAP_ROURKELA_TURF, LOCALID_ROURKELA_TURF_MONTU, 0, 0, 3, sSteps_RourkelaTurf_Montu},
+    {MAP_ROURKELA_TURF, LOCALID_ROURKELA_TURF_BALL, 0, 0, 3, sSteps_RourkelaTurf_Ball},
+    {MAP_ROURKELA_TURF, LOCALID_ROURKELA_TURF_PADDLE, 0, 0, 4, sSteps_RourkelaTurf_Paddle},
+    {MAP_ROURKELA_TURF, LOCALID_ROURKELA_TURF_NANI, 0, 0, 2, sSteps_RourkelaTurf_Nani},
+    {MAP_ROURKELA_TURF, LOCALID_ROURKELA_TURF_PEANUT, 0, 0, 1, sSteps_RourkelaTurf_Peanut},
+    {MAP_ROURKELA_TURF, LOCALID_ROURKELA_TURF_CLOSED, 0, 0, 3, sSteps_RourkelaTurf_Closed},
+    {MAP_ROURKELA_GYM, LOCALID_ROURKELA_GYM_ASRITA, 0, 0, 4, sSteps_RourkelaGym_Asrita},
+    {MAP_ROURKELA_GYM, LOCALID_ROURKELA_GYM_ROJALIN, 0, 0, 1, sSteps_RourkelaGym_Rojalin},
+    {MAP_ROURKELA_GYM, LOCALID_ROURKELA_GYM_ROJALIN2, 0, 0, 1, sSteps_RourkelaGym_Rojalin2},
+    {MAP_ROURKELA_GYM, LOCALID_ROURKELA_GYM_SALOME, 0, 0, 1, sSteps_RourkelaGym_Salome},
+    {MAP_ROURKELA_CENTRE, LOCALID_ROURKELA_CENTRE_AWAKE, 0, 0, 3, sSteps_RourkelaCentre_Awake},
+    {MAP_ROURKELA_MESS, LOCALID_ROURKELA_MESS_KUNTALA2, 0, 0, 2, sSteps_RourkelaMess_Kuntala2},
+    {MAP_ROURKELA_MESS, LOCALID_ROURKELA_MESS_SELVI2, 0, 0, 2, sSteps_RourkelaMess_Selvi2},
+    {MAP_ROURKELA_MESS, LOCALID_ROURKELA_MESS_PORTER, 0, 0, 3, sSteps_RourkelaMess_Porter},
+    {MAP_ROURKELA_MESS, LOCALID_ROURKELA_MESS_UNDER, 0, 0, 4, sSteps_RourkelaMess_Under},
+    {MAP_ROURKELA_MESS, LOCALID_ROURKELA_MESS_BUNK, 0, 0, 4, sSteps_RourkelaMess_Bunk},
+    {MAP_ROURKELA_DAY, LOCALID_ROURKELA_DAY_PILLOW, 0, 0, 4, sSteps_RourkelaDay_Pillow},
+    {MAP_ROURKELA_GIRL, LOCALID_ROURKELA_GIRL_SUSHILA, 0, 0, 3, sSteps_RourkelaGirl_Sushila},
+    {MAP_ROURKELA_GIRL, LOCALID_ROURKELA_GIRL_LAMP, 0, 0, 4, sSteps_RourkelaGirl_Lamp},
+    {MAP_ROURKELA_HALL, LOCALID_ROURKELA_HALL_MASTER2, 0, 0, 1, sSteps_RourkelaHall_Master2},
+    {MAP_ROURKELA_HALL, LOCALID_ROURKELA_HALL_WAIT, 0, 0, 4, sSteps_RourkelaHall_Wait},
+    {MAP_ROURKELA_HALL, LOCALID_ROURKELA_HALL_CASE, 0, 0, 3, sSteps_RourkelaHall_Case},
+    {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_SUBRAT, 0, 0, 2, sSteps_RourkelaWorks_Subrat},
+    {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_KERKETTA, 0, 0, 4, sSteps_RourkelaWorks_Kerketta},
+    {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_FILM1, 0, 0, 1, sSteps_RourkelaWorks_Film1},
+    {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_FILM2, 0, 0, 1, sSteps_RourkelaWorks_Film2},
+    {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_TEA, 0, 0, 1, sSteps_RourkelaWorks_Tea},
+    {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_WARM, 0, 0, 2, sSteps_RourkelaWorks_Warm},
+    {MAP_ROURKELA_WORKS, LOCALID_ROURKELA_WORKS_LIFT, 0, 0, 3, sSteps_RourkelaWorks_Lift},
+    {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S1, 0, 0, 4, sSteps_RourkelaCar_S1},
+    {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S2, 0, 0, 3, sSteps_RourkelaCar_S2},
+    {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S3, 0, 0, 1, sSteps_RourkelaCar_S3},
+    {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S4, 0, 0, 1, sSteps_RourkelaCar_S4},
+    {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S5, 0, 0, 3, sSteps_RourkelaCar_S5},
+    {MAP_ROURKELA_CAR, LOCALID_ROURKELA_CAR_S6, 0, 0, 3, sSteps_RourkelaCar_S6},
 };

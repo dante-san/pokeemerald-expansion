@@ -537,6 +537,9 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Odia1,                 OBJ_EVENT_PAL_TAG_ODIA_1},
     {gObjectEventPal_Odia2,                 OBJ_EVENT_PAL_TAG_ODIA_2},
     {gObjectEventPal_Odia3,                 OBJ_EVENT_PAL_TAG_ODIA_3},
+// [chakra trains] written by world/build.py
+    {gObjectEventPal_ChTrain, OBJ_EVENT_PAL_TAG_CH_TRAIN},
+// [/chakra trains]
 // [chakra lamp] written by world/build.py
     {gObjectEventPal_ChLamp, OBJ_EVENT_PAL_TAG_CH_LAMP},
 // [/chakra lamp]

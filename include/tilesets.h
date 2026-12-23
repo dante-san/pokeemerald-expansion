@@ -66,6 +66,18 @@ extern const struct Tileset gTileset_SimlipalTop;
 extern const struct Tileset gTileset_SimlipalTopB;
 extern const struct Tileset gTileset_SimlipalIn;
 extern const struct Tileset gTileset_SimlipalInB;
+extern const struct Tileset gTileset_RourkelaRoad;
+extern const struct Tileset gTileset_RourkelaRoadB;
+extern const struct Tileset gTileset_RourkelaGym;
+extern const struct Tileset gTileset_RourkelaGymB;
+extern const struct Tileset gTileset_RourkelaHot;
+extern const struct Tileset gTileset_RourkelaHotB;
+extern const struct Tileset gTileset_RourkelaTurf;
+extern const struct Tileset gTileset_RourkelaTurfB;
+extern const struct Tileset gTileset_RourkelaIn;
+extern const struct Tileset gTileset_RourkelaInB;
+extern const struct Tileset gTileset_Rourkela;
+extern const struct Tileset gTileset_RourkelaB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

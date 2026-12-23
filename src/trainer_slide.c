@@ -61,6 +61,17 @@ static const u8* const sTrainerSlides[DIFFICULTY_COUNT][TRAINER_PARTNER(PARTNER_
 {
     [DIFFICULTY_NORMAL] =
     {
+        // Eleven thousand people, and the one they're shouting for is the one who can't hear it.
+        [TRAINER_PARTNER(PARTNER_ROJALIN)] =
+        {
+            [TRAINER_SLIDE_ATTACKER_LANDS_FIRST_SUPER_EFFECTIVE_HIT] = COMPOUND_STRING("RO! JA! LIN!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_ATTACKER_LANDS_FIRST_DOWN] = COMPOUND_STRING("RO! JA! LIN!\nRO! JA! LIN!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("Rojalin holds up one finger, off to the\nside. PASS. She means you.{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_CH_SALOME] =
+        {
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("Anand! LEFT! I'm OPEN! I'm- oh, I'm\nstanding here talking.{PAUSE_UNTIL_PRESS}"),
+        },
     },
 };
 

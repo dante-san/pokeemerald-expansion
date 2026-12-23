@@ -109,6 +109,11 @@ static const u16 sKyogreEyes[] = INCGFX_U16("graphics/chakra/kyogre/eyes.pal", "
 static const u32 sRainTiles[] = INCGFX_U32("graphics/chakra/kyogre/rain.png", ".4bpp.smol");
 static const u16 sRainPal[] = INCGFX_U16("graphics/chakra/kyogre/rain.png", ".gbapal");
 
+static const u32 sStarsTiles[] = INCGFX_U32("graphics/chakra/stars/tiles.png", ".8bpp.smol");
+static const u32 sStarsMap[] = INCGFX_U32("graphics/chakra/stars/map.bin", ".smolTM");
+static const u16 sStarsPal[] = INCGFX_U16("graphics/chakra/stars/look.pal", ".gbapal");
+
+static const struct Picture sStars = {sStarsTiles, sStarsMap, sStarsPal, {{0, 4, 16}, {4, 4, 22}, {8, 4, 13}}};
 static const struct Picture sGhats = {sGhatsTiles, sGhatsMap, sGhatsPal, {{0, 12, 8}}};
 static const struct Picture sAbove = {sAboveTiles, sAboveMap, sAbovePal, {{0, 12, 6}}};
 static const struct Picture sNight = {sNightTiles, sNightMap, sNightPal, {{0, 12, 5}, {12, 4, 7}}};
@@ -138,6 +143,16 @@ static const struct Shot sOpeningShots[] =
 };
 
 static const struct Film sOpeningFilm = {sOpeningShots, ARRAY_COUNT(sOpeningShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic};
+
+// One minute without the lights, over Rourkela.
+static const struct Shot sStarsShots[] =
+{
+    {.picture = &sStars, .frames = 150, .panFrom = 128, .panTo = 128, .music = MUS_RG_SLOW_PALLET},
+    {.picture = &sStars, .frames = 420, .panFrom = 128, .panTo = 0},
+    {.picture = &sStars, .caption = COMPOUND_STRING("They'd been there the whole time.$"), .frames = 120, .panFrom = 0, .panTo = 0, .fadeOut = RGB_BLACK},
+};
+
+static const struct Film sStarsFilm = {sStarsShots, ARRAY_COUNT(sStarsShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic};
 
 static const struct Shot sCardShots[] =
 {
@@ -555,6 +570,13 @@ void CB2_InitChakraIntro(void)
 }
 
 // Specials. The screen must already be black; the script goes on when the film is over.
+void ChakraPicture_Stars(void)
+{
+    LockPlayerFieldControls();
+    CleanupOverworldWindowsAndTilemaps();
+    StartFilm(&sStarsFilm);
+}
+
 void ShowChakraOpening(void)
 {
     LockPlayerFieldControls();

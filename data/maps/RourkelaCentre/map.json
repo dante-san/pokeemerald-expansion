@@ -1,0 +1,86 @@
+{
+  "id": "MAP_ROURKELA_CENTRE",
+  "name": "RourkelaCentre",
+  "layout": "LAYOUT_ROURKELA_CENTRE",
+  "music": "MUS_POKE_CENTER",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_ROURKELA",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_ROURKELA_CENTRE_NURSE_JYOTI",
+      "graphics_id": "OBJ_EVENT_GFX_CHAKRA_NURSE",
+      "x": 5,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RourkelaCentre_EventScript_NurseJyoti",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ROURKELA_CENTRE_DOLLY",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
+      "x": 11,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RourkelaCentre_EventScript_Dolly",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ROURKELA_CENTRE_AWAKE",
+      "graphics_id": "OBJ_EVENT_GFX_CH_STEELWORKER",
+      "x": 5,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RourkelaCentre_EventScript_Awake",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ROURKELA_CENTRE_VISIT",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SKITTY)",
+      "x": 9,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RourkelaCentre_EventScript_Visit",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 5,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_ROURKELA",
+      "dest_warp_id": "10"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

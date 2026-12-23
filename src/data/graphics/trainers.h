@@ -478,6 +478,12 @@ const u8 gTrainerBackPic_RubySapphireBrendan[] = INCGFX_U8("graphics/trainers/ba
 const u8 gTrainerBackPic_RubySapphireMay[] = INCGFX_U8("graphics/trainers/back_pics/may_rs.png", ".4bpp");
 const u8 gTrainerBackPic_Wally[] = INCGFX_U8("graphics/trainers/back_pics/wally.png", ".4bpp");
 const u8 gTrainerBackPic_Steven[] = INCGFX_U8("graphics/trainers/back_pics/steven.png", ".4bpp");
+const u8 gTrainerBackPic_ChakraRojalin[] = INCGFX_U8("graphics/trainers/back_pics/chakra_rojalin.png", ".4bpp");
+const u16 gTrainerBackPal_ChakraRojalin[] = INCGFX_U16("graphics/trainers/back_pics/chakra_rojalin.png", ".gbapal");
+const u8 gTrainerBackPic_ChakraBhola[] = INCGFX_U8("graphics/trainers/back_pics/chakra_bhola.png", ".4bpp");
+const u16 gTrainerBackPal_ChakraBhola[] = INCGFX_U16("graphics/trainers/back_pics/chakra_bhola.png", ".gbapal");
+const u8 gTrainerBackPic_ChakraMini[] = INCGFX_U8("graphics/trainers/back_pics/chakra_mini.png", ".4bpp");
+const u16 gTrainerBackPal_ChakraMini[] = INCGFX_U16("graphics/trainers/back_pics/chakra_mini.png", ".gbapal");
 const u8 gTrainerBackPic_Pokedude[] = INCGFX_U8("graphics/trainers/back_pics/pokedude.png", ".4bpp");
 const u8 gTrainerBackPic_OldMan[] = INCGFX_U8("graphics/trainers/back_pics/old_man.png", ".4bpp");
 
@@ -622,6 +628,24 @@ const u32 gTrainerFrontPic_ChakraChampa[] = INCGFX_U32("graphics/trainers/front_
 const u16 gTrainerPalette_ChakraChampa[] = INCGFX_U16("graphics/trainers/front_pics/chakra_champa.png", ".gbapal");
 const u32 gTrainerFrontPic_ChakraSomai[] = INCGFX_U32("graphics/trainers/front_pics/chakra_somai.png", ".4bpp.smol");
 const u16 gTrainerPalette_ChakraSomai[] = INCGFX_U16("graphics/trainers/front_pics/chakra_somai.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraRojalin[] = INCGFX_U32("graphics/trainers/front_pics/chakra_rojalin.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraRojalin[] = INCGFX_U16("graphics/trainers/front_pics/chakra_rojalin.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraKeeper[] = INCGFX_U32("graphics/trainers/front_pics/chakra_keeper.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraKeeper[] = INCGFX_U16("graphics/trainers/front_pics/chakra_keeper.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraCook[] = INCGFX_U32("graphics/trainers/front_pics/chakra_cook.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraCook[] = INCGFX_U16("graphics/trainers/front_pics/chakra_cook.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraMaster[] = INCGFX_U32("graphics/trainers/front_pics/chakra_master.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraMaster[] = INCGFX_U16("graphics/trainers/front_pics/chakra_master.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraHockeyM[] = INCGFX_U32("graphics/trainers/front_pics/chakra_hockey_m.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraHockeyM[] = INCGFX_U16("graphics/trainers/front_pics/chakra_hockey_m.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraHockeyN[] = INCGFX_U32("graphics/trainers/front_pics/chakra_hockey_n.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraHockeyN[] = INCGFX_U16("graphics/trainers/front_pics/chakra_hockey_n.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraSignWait[] = INCGFX_U32("graphics/trainers/front_pics/chakra_sign_wait.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraSignWait[] = INCGFX_U16("graphics/trainers/front_pics/chakra_sign_wait.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraSignRun[] = INCGFX_U32("graphics/trainers/front_pics/chakra_sign_run.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraSignRun[] = INCGFX_U16("graphics/trainers/front_pics/chakra_sign_run.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraSignPass[] = INCGFX_U32("graphics/trainers/front_pics/chakra_sign_pass.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraSignPass[] = INCGFX_U16("graphics/trainers/front_pics/chakra_sign_pass.png", ".gbapal");
 // [/chakra pics]
 
 // The first two parameters invoke a front pic and palette by
@@ -1305,6 +1329,7 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_CHAKRA_MINI] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraMini, gTrainerPalette_ChakraMini),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_ChakraMini, gTrainerBackPal_ChakraMini, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_CHAKRA_LAKE_FISHER] =
     {
@@ -1374,6 +1399,7 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_CHAKRA_STEELWORKER] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraSteelworker, gTrainerPalette_ChakraSteelworker),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_ChakraBhola, gTrainerBackPal_ChakraBhola, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_CHAKRA_HOCKEY] =
     {
@@ -1410,6 +1436,43 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_CHAKRA_SOMAI] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraSomai, gTrainerPalette_ChakraSomai),
+    },
+    [TRAINER_PIC_CHAKRA_ROJALIN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraRojalin, gTrainerPalette_ChakraRojalin),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_ChakraRojalin, gTrainerBackPal_ChakraRojalin, sBackAnims_Hoenn),
+    },
+    [TRAINER_PIC_CHAKRA_KEEPER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraKeeper, gTrainerPalette_ChakraKeeper),
+    },
+    [TRAINER_PIC_CHAKRA_COOK] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraCook, gTrainerPalette_ChakraCook),
+    },
+    [TRAINER_PIC_CHAKRA_MASTER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraMaster, gTrainerPalette_ChakraMaster),
+    },
+    [TRAINER_PIC_CHAKRA_HOCKEY_M] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraHockeyM, gTrainerPalette_ChakraHockeyM),
+    },
+    [TRAINER_PIC_CHAKRA_HOCKEY_N] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraHockeyN, gTrainerPalette_ChakraHockeyN),
+    },
+    [TRAINER_PIC_CHAKRA_SIGN_WAIT] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraSignWait, gTrainerPalette_ChakraSignWait),
+    },
+    [TRAINER_PIC_CHAKRA_SIGN_RUN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraSignRun, gTrainerPalette_ChakraSignRun),
+    },
+    [TRAINER_PIC_CHAKRA_SIGN_PASS] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraSignPass, gTrainerPalette_ChakraSignPass),
     },
 // [/chakra pictable]
 };

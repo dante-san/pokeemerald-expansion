@@ -371,3 +371,133 @@ Name_Barun2::
 	.string "Barun$"
 Name_Nirmal2::
 	.string "Binu$"
+Name_Reshma::
+	.string "Reshma$"
+Name_Kishore::
+	.string "Kishore$"
+Name_Elina::
+	.string "Elina$"
+Name_Xalxo::
+	.string "Xalxo$"
+Name_Suman::
+	.string "Suman$"
+Name_Budhua::
+	.string "Budhua$"
+Name_Pitambar::
+	.string "Pitambar$"
+Name_Sabitri::
+	.string "Sabitri$"
+Name_Babli::
+	.string "Babli$"
+Name_Waiter::
+	.string "Harish$"
+Name_Angler::
+	.string "Bimal$"
+Name_Shampa::
+	.string "Shampa$"
+Name_Munna::
+	.string "Munna$"
+Name_Selvi::
+	.string "Selvi$"
+Name_Manjula::
+	.string "Manjula$"
+Name_Jignesh::
+	.string "Jignesh$"
+Name_Agnes::
+	.string "Warden Agnes$"
+Name_Master::
+	.string "Station Master$"
+Name_Tara::
+	.string "Tara$"
+Name_Sushila::
+	.string "Sushila$"
+Name_Bhola::
+	.string "Bhola$"
+Name_Ghana::
+	.string "Ghana Babu$"
+Name_Rojalin::
+	.string "Rojalin$"
+Name_Lily::
+	.string "Lily$"
+Name_Mukesh::
+	.string "Mukesh$"
+Name_Bisra::
+	.string "Bisra$"
+Name_Rohini::
+	.string "Rohini$"
+Name_Xavier::
+	.string "Xavier$"
+Name_Guddi::
+	.string "Guddi$"
+Name_Montu::
+	.string "Montu$"
+Name_Pihu::
+	.string "Pihu$"
+Name_Manoj::
+	.string "Manoj$"
+Name_Kerketta::
+	.string "Kerketta$"
+Name_Salome::
+	.string "Salome$"
+Name_Anand::
+	.string "Anand$"
+Name_NurseJyoti::
+	.string "Nurse Jyoti$"
+Name_Dolly::
+	.string "Dolly$"
+Name_Crowd::
+	.string "The stand$"
+Name_Kunu::
+	.string "Kunu$"
+Name_Learner::
+	.string "Papu$"
+Name_Asrita::
+	.string "Asrita$"
+Name_Nani::
+	.string "Nani$"
+Name_Guard::
+	.string "Hoothoot$"
+Name_GhanaNight::
+	.string "The lodger$"
+Name_Peanut::
+	.string "Peanut man$"
+Name_Closed::
+	.string "Road engineer$"
+Name_Rojalin2::
+	.string "Rojalin$"
+Name_Rojalin4::
+	.string "Rojalin$"
+Name_Tara2::
+	.string "Tara$"
+Name_Kuntala2::
+	.string "Kuntala$"
+Name_Selvi2::
+	.string "Selvi$"
+Name_Master2::
+	.string "Station Master$"
+Name_Lily2::
+	.string "Lily$"
+Name_Kerketta2::
+	.string "Kerketta$"
+Name_Mini6::
+	.string "Mini$"
+Name_Asrita7::
+	.string "Asrita$"
+Name_Suman7::
+	.string "Suman$"
+Name_Nani7::
+	.string "Nani$"
+Name_Suman8::
+	.string "Suman$"
+Name_Manoj7::
+	.string "Manoj$"
+Name_Kunu7::
+	.string "Kunu$"
+Name_Bisra7::
+	.string "Bisra$"
+Name_Rohini7::
+	.string "Rohini$"
+Name_Salome7::
+	.string "Salome$"
+Name_Anand7::
+	.string "Anand$"

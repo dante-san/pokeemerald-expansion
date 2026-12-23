@@ -228,10 +228,12 @@ EWRAM_DATA static mapsec_u16_t sLastMapSectionId = 0;
 EWRAM_DATA static struct InitialPlayerAvatarState sInitialPlayerAvatarState = {0};
 EWRAM_DATA static enum Species sAmbientCrySpecies = SPECIES_NONE;
 EWRAM_DATA static bool8 sIsAmbientCryWaterMon = FALSE;
+EWRAM_DATA static u8 sCityLights = 0; // Rourkela's lights at night: 0 is all on, else a line of sLightsOut
 EWRAM_DATA static u8 sHoursOverride = 0; // used to override apparent time of day hours
 EWRAM_DATA struct LinkPlayerObjectEvent gLinkPlayerObjectEvents[4] = {0};
 EWRAM_DATA bool8 gExitStairsMovementDisabled = FALSE;
 EWRAM_DATA bool8 gDisableMapMusicChangeOnMapLoad = MUSIC_DISABLE_OFF;
+static bool32 KeepsHour(void);
 static EWRAM_DATA const struct CreditsOverworldCmd *sCreditsOverworld_Script = NULL;
 static EWRAM_DATA s16 sCreditsOverworld_CmdLength = 0;
 static EWRAM_DATA s16 sCreditsOverworld_CmdIndex = 0;
@@ -968,8 +970,9 @@ static void LoadMapFromWarp(bool32 a1)
     ClearTempFieldEventData();
     ResetDexNavSearch();
     // reset hours override on every warp, unless somebody in Simlipal lay down to wait for dawn or dark and hasn't left yet
-    if (gMapHeader.regionMapSectionId != MAPSEC_SIMLIPAL && gMapHeader.regionMapSectionId != MAPSEC_SIMLIPAL_HILLS)
+    if (!KeepsHour())
         sHoursOverride = 0;
+    sCityLights = 0;
     ResetCyclingRoadChallengeData();
     RestartWildEncounterImmunitySteps();
 #if FREE_MATCH_CALL == FALSE
@@ -1712,6 +1715,39 @@ const struct BlendSettings gTimeOfDayBlend[] =
     [TIME_NIGHT]   = {.coeff = 10, .blendColor = TINT_NIGHT, .isTint = TRUE},
 };
 
+// Rourkela never goes dark: the furnaces light the clouds from below, and the whole city stands in that orange.
+static const struct BlendSettings sFurnaceNight = {.coeff = 10, .blendColor = Q_8_8(0.90) | Q_8_8(0.64) << 8 | Q_8_8(0.66) << 16, .isTint = TRUE};
+
+// ... except for one minute. The turf, the hostel sign and the yard go out, then the works; and then the pour, brighter than ever.
+static const struct BlendSettings sLightsOut[] =
+{
+    {.coeff = 10, .blendColor = Q_8_8(0.76) | Q_8_8(0.58) << 8 | Q_8_8(0.70) << 16, .isTint = TRUE},
+    {.coeff = 10, .blendColor = Q_8_8(0.58) | Q_8_8(0.50) << 8 | Q_8_8(0.74) << 16, .isTint = TRUE},
+    {.coeff = 10, .blendColor = Q_8_8(0.28) | Q_8_8(0.32) << 8 | Q_8_8(0.58) << 16, .isTint = TRUE},
+    {.coeff = 10, .blendColor = Q_8_8(0.99) | Q_8_8(0.70) << 8 | Q_8_8(0.40) << 16, .isTint = TRUE},
+};
+
+static const struct BlendSettings *NightBlend(void)
+{
+    if (gMapHeader.regionMapSectionId != MAPSEC_ROURKELA)
+        return &gTimeOfDayBlend[TIME_NIGHT];
+    return sCityLights ? &sLightsOut[sCityLights - 1] : &sFurnaceNight;
+}
+
+// For Tara's night: VAR_0x8004 is how far the lights are down. It shows on the next frame.
+void ChakraLights(void)
+{
+    sCityLights = min(gSpecialVar_0x8004, ARRAY_COUNT(sLightsOut));
+    gTimeUpdateCounter = 0;
+}
+
+// Places where somebody will wake you at an hour you choose. The hour holds until you leave them.
+static bool32 KeepsHour(void)
+{
+    u32 sec = gMapHeader.regionMapSectionId;
+    return sec == MAPSEC_SIMLIPAL || sec == MAPSEC_SIMLIPAL_HILLS || sec == MAPSEC_ROURKELA || sec == MAPSEC_PALASH_PLATEAU;
+}
+
 #define DEFAULT_WEIGHT 256
 #define TIME_BLEND_WEIGHT(begin, end) (DEFAULT_WEIGHT - SAFE_DIV((DEFAULT_WEIGHT * ((hours - begin) * MINUTES_PER_HOUR + minutes)), ((end - begin) * MINUTES_PER_HOUR)))
 
@@ -1722,7 +1758,7 @@ void UpdateTimeOfDay(bool32 updateBlend)
     s32 hours, minutes;
     RtcCalcLocalTime();
     hours = sHoursOverride ? sHoursOverride : gLocalTime.hours;
-    minutes = sHoursOverride ? ((gMapHeader.regionMapSectionId == MAPSEC_SIMLIPAL || gMapHeader.regionMapSectionId == MAPSEC_SIMLIPAL_HILLS) ? 30 : 0) : gLocalTime.minutes;
+    minutes = sHoursOverride ? (KeepsHour() ? 30 : 0) : gLocalTime.minutes;
 
     // The names are said on Paradip's beach at dusk, whatever the clock says.
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_PARADIP) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_PARADIP)
@@ -1744,7 +1780,7 @@ void UpdateTimeOfDay(bool32 updateBlend)
     {
         if (updateBlend)
         {
-            gTimeBlend.startBlend = gTimeOfDayBlend[TIME_NIGHT];
+            gTimeBlend.startBlend = (*NightBlend());
             gTimeBlend.endBlend = gTimeOfDayBlend[TIME_MORNING];
             gTimeBlend.weight = TIME_BLEND_WEIGHT(MORNING_HOUR_BEGIN, MORNING_HOUR_MIDDLE);
             gTimeBlend.altWeight = (DEFAULT_WEIGHT - gTimeBlend.weight) / 2;
@@ -1778,7 +1814,7 @@ void UpdateTimeOfDay(bool32 updateBlend)
         if (updateBlend)
         {
             gTimeBlend.startBlend = gTimeOfDayBlend[TIME_EVENING];
-            gTimeBlend.endBlend = gTimeOfDayBlend[TIME_NIGHT];
+            gTimeBlend.endBlend = (*NightBlend());
             gTimeBlend.weight = TIME_BLEND_WEIGHT(NIGHT_HOUR_BEGIN, NIGHT_HOUR_BEGIN + 1);
             gTimeBlend.altWeight = gTimeBlend.weight / 2;
         }
@@ -1790,7 +1826,7 @@ void UpdateTimeOfDay(bool32 updateBlend)
         {
             gTimeBlend.weight = DEFAULT_WEIGHT;
             gTimeBlend.altWeight = 0;
-            gTimeBlend.startBlend = gTimeBlend.endBlend = gTimeOfDayBlend[TIME_NIGHT];
+            gTimeBlend.startBlend = gTimeBlend.endBlend = (*NightBlend());
         }
         gTimeOfDay = TIME_NIGHT;
     }

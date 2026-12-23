@@ -11,6 +11,7 @@
 #include "battle_environment.h"
 #include "battle_gimmick.h"
 #include "battle_z_move.h"
+#include "chakra_partner.h"
 #include "battle_stat_change.h"
 #include "battle_move_resolution.h"
 #include "item.h"
@@ -2501,6 +2502,8 @@ static u32 DoesPartyHaveBattleReadyMons(enum BattleTrainer trainer)
 
 static bool32 WillPlayerWhiteOutIfPartnerWinsAlone()
 {
+    if (ChakraPartner_MayFinishAlone())
+        return FALSE;
     if (GetConfig(B_MULTI_BATTLE_WHITEOUT) <= GEN_3)
         return TRUE;
     if (AreMultiPartiesFullTeams())

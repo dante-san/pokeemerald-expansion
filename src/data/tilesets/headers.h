@@ -2287,5 +2287,149 @@ const struct Tileset gTileset_SimlipalInB =
     .metatileAttributes = gMetatileAttributes_SimlipalInB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_RourkelaRoad =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaRoad,
+    .palettes = gTilesetPalettes_RourkelaRoad,
+    .metatiles = gMetatiles_RourkelaRoad,
+    .metatileAttributes = gMetatileAttributes_RourkelaRoad,
+    .callback = InitTilesetAnim_RourkelaRoad,
+};
+
+const struct Tileset gTileset_RourkelaRoadB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaRoadB,
+    .palettes = gTilesetPalettes_RourkelaRoad,
+    .metatiles = gMetatiles_RourkelaRoadB,
+    .metatileAttributes = gMetatileAttributes_RourkelaRoadB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RourkelaGym =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaGym,
+    .palettes = gTilesetPalettes_RourkelaGym,
+    .metatiles = gMetatiles_RourkelaGym,
+    .metatileAttributes = gMetatileAttributes_RourkelaGym,
+    .callback = InitTilesetAnim_RourkelaGym,
+};
+
+const struct Tileset gTileset_RourkelaGymB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaGymB,
+    .palettes = gTilesetPalettes_RourkelaGym,
+    .metatiles = gMetatiles_RourkelaGymB,
+    .metatileAttributes = gMetatileAttributes_RourkelaGymB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RourkelaHot =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaHot,
+    .palettes = gTilesetPalettes_RourkelaHot,
+    .metatiles = gMetatiles_RourkelaHot,
+    .metatileAttributes = gMetatileAttributes_RourkelaHot,
+    .callback = InitTilesetAnim_RourkelaHot,
+};
+
+const struct Tileset gTileset_RourkelaHotB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaHotB,
+    .palettes = gTilesetPalettes_RourkelaHot,
+    .metatiles = gMetatiles_RourkelaHotB,
+    .metatileAttributes = gMetatileAttributes_RourkelaHotB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RourkelaTurf =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaTurf,
+    .palettes = gTilesetPalettes_RourkelaTurf,
+    .metatiles = gMetatiles_RourkelaTurf,
+    .metatileAttributes = gMetatileAttributes_RourkelaTurf,
+    .callback = InitTilesetAnim_RourkelaTurf,
+};
+
+const struct Tileset gTileset_RourkelaTurfB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaTurfB,
+    .palettes = gTilesetPalettes_RourkelaTurf,
+    .metatiles = gMetatiles_RourkelaTurfB,
+    .metatileAttributes = gMetatileAttributes_RourkelaTurfB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RourkelaIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaIn,
+    .palettes = gTilesetPalettes_RourkelaIn,
+    .metatiles = gMetatiles_RourkelaIn,
+    .metatileAttributes = gMetatileAttributes_RourkelaIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_RourkelaInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaInB,
+    .palettes = gTilesetPalettes_RourkelaIn,
+    .metatiles = gMetatiles_RourkelaInB,
+    .metatileAttributes = gMetatileAttributes_RourkelaInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Rourkela =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Rourkela,
+    .palettes = gTilesetPalettes_Rourkela,
+    .metatiles = gMetatiles_Rourkela,
+    .metatileAttributes = gMetatileAttributes_Rourkela,
+    .callback = InitTilesetAnim_Rourkela,
+};
+
+const struct Tileset gTileset_RourkelaB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RourkelaB,
+    .palettes = gTilesetPalettes_Rourkela,
+    .metatiles = gMetatiles_RourkelaB,
+    .metatileAttributes = gMetatileAttributes_RourkelaB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

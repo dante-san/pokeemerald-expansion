@@ -1461,6 +1461,11 @@ const u16 gTilesetAnims_NuaDipajala_Wind[] = INCGFX_U16("data/tilesets/primary/n
 const u16 gTilesetAnims_SimlipalRoad_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal_road/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_SimlipalGym_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal_gym/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_Simlipal_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_RourkelaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_road/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_RourkelaGym_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_gym/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_RourkelaHot_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_hot/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_RourkelaTurf_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela_turf/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_Rourkela_Wind[] = INCGFX_U16("data/tilesets/primary/rourkela/anim/wind.png", ".4bpp");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
@@ -1547,4 +1552,9 @@ WIND_ANIM_WALK(NuaDipajala, WIND_BREEZE)
 WIND_ANIM_WALK(SimlipalRoad, WIND_BREEZE)
 WIND_ANIM_WALK(SimlipalGym, WIND_BREEZE)
 WIND_ANIM_WALK(Simlipal, WIND_BREEZE)
+WIND_ANIM_WALK(RourkelaRoad, WIND_BREEZE)
+WIND_ANIM(RourkelaGym, WIND_BREEZE)
+WIND_ANIM(RourkelaHot, WIND_BREEZE)
+WIND_ANIM_WALK(RourkelaTurf, WIND_BREEZE)
+WIND_ANIM_WALK(Rourkela, WIND_BREEZE)
 // [/chakra windanims]

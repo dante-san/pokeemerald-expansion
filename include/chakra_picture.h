@@ -6,6 +6,7 @@
 void CB2_InitChakraIntro(void);
 void CB2_InitChakraTitle(void);
 void ShowChakraOpening(void);
+void ChakraPicture_Stars(void);
 void ShowChakraTitleCard(void);
 
 #endif // GUARD_CHAKRA_PICTURE_H

@@ -382,7 +382,7 @@
     {
       "local_id": "LOCALID_SIMLIPAL_NOTICE2",
       "graphics_id": "OBJ_EVENT_GFX_CH_RANGER",
-      "x": 49,
+      "x": 53,
       "y": 26,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
@@ -391,7 +391,21 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Notice2",
-      "flag": "0"
+      "flag": "FLAG_TEMP_19"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_NOTICE3",
+      "graphics_id": "OBJ_EVENT_GFX_CH_RANGER",
+      "x": 51,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Simlipal_EventScript_Notice3",
+      "flag": "FLAG_TEMP_1A"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_SNAP",
@@ -419,7 +433,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Fly1",
-      "flag": "FLAG_TEMP_19"
+      "flag": "FLAG_TEMP_1B"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_FLY2",
@@ -433,7 +447,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Fly2",
-      "flag": "FLAG_TEMP_19"
+      "flag": "FLAG_TEMP_1B"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_FLY3",
@@ -447,7 +461,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Fly3",
-      "flag": "FLAG_TEMP_19"
+      "flag": "FLAG_TEMP_1B"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_PHULMANI",
@@ -461,7 +475,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Phulmani",
-      "flag": "FLAG_TEMP_1A"
+      "flag": "FLAG_TEMP_1C"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_TURI2",
@@ -475,7 +489,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Turi2",
-      "flag": "FLAG_TEMP_1A"
+      "flag": "FLAG_TEMP_1C"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_BEAR",
@@ -489,7 +503,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Bear",
-      "flag": "FLAG_TEMP_1A"
+      "flag": "FLAG_TEMP_1C"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_PICKER2",
@@ -503,7 +517,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Simlipal_EventScript_Picker2",
-      "flag": "FLAG_TEMP_1A"
+      "flag": "FLAG_TEMP_1C"
     },
     {
       "local_id": "LOCALID_SIMLIPAL_ITEM1",
@@ -641,6 +655,20 @@
       "y": 49,
       "elevation": 0,
       "dest_map": "MAP_SIMLIPAL_CLEARING",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 54,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_ROURKELA_ROAD",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 54,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_ROURKELA_ROAD",
       "dest_warp_id": "1"
     },
     {

@@ -61,6 +61,16 @@ static const u32 sTiles_Sea[] = INCGFX_U32("graphics/battle_environment/chakra/s
 static const u32 sMap_Sea[] = INCGFX_U32("graphics/battle_environment/chakra/sea/map.bin", ".smolTM");
 static const u16 sPal_Sea[] = INCGFX_U16("graphics/battle_environment/chakra/sea/palette.pal", ".gbapal");
 
+static const u32 sTiles_Plateau[] = INCGFX_U32("graphics/battle_environment/chakra/plateau/tiles.png", ".4bpp.smol");
+static const u32 sMap_Plateau[] = INCGFX_U32("graphics/battle_environment/chakra/plateau/map.bin", ".smolTM");
+static const u16 sPal_Plateau[] = INCGFX_U16("graphics/battle_environment/chakra/plateau/palette.pal", ".gbapal");
+static const u32 sTiles_SteelTown[] = INCGFX_U32("graphics/battle_environment/chakra/steel_town/tiles.png", ".4bpp.smol");
+static const u32 sMap_SteelTown[] = INCGFX_U32("graphics/battle_environment/chakra/steel_town/map.bin", ".smolTM");
+static const u16 sPal_SteelTown[] = INCGFX_U16("graphics/battle_environment/chakra/steel_town/palette.pal", ".gbapal");
+static const u32 sTiles_Hockey[] = INCGFX_U32("graphics/battle_environment/chakra/hockey/tiles.png", ".4bpp.smol");
+static const u32 sMap_Hockey[] = INCGFX_U32("graphics/battle_environment/chakra/hockey/map.bin", ".smolTM");
+static const u16 sPal_Hockey[] = INCGFX_U16("graphics/battle_environment/chakra/hockey/palette.pal", ".gbapal");
+
 #define STAGE(name) {sTiles_##name, sMap_##name, sPal_##name}
 
 static const struct ChakraStage sLagoon = STAGE(Lagoon);
@@ -87,6 +97,9 @@ static const struct
     [MAP_BATTLE_SCENE_LAMP_ROOM - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(LampRoom), NULL},
     [MAP_BATTLE_SCENE_DROWNED - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(Drowned), &sSea},
     [MAP_BATTLE_SCENE_SAL - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(Sal), &sRiverWater},
+    [MAP_BATTLE_SCENE_PLATEAU - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(Plateau), &sLagoon},
+    [MAP_BATTLE_SCENE_STEEL_TOWN - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(SteelTown), &sLagoon},
+    [MAP_BATTLE_SCENE_HOCKEY - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(Hockey), NULL},
 };
 
 const struct ChakraStage *GetChakraStage(u32 scene, u32 environment)

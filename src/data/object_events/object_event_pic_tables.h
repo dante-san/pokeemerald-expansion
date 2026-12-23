@@ -2623,6 +2623,30 @@ static const struct SpriteFrameImage sPicTable_Marigold[] = {
 static const struct SpriteFrameImage sPicTable_College[] = {
     overworld_ascending_frames(gObjectEventPic_College, 2, 4),
 };
+// [chakra ball] written by world/build.py
+static const struct SpriteFrameImage sPicTable_ChBall[] = {
+    overworld_frame(gObjectEventPic_ChBall, 2, 4, 0),
+    overworld_frame(gObjectEventPic_ChBall, 2, 4, 1),
+};
+// [/chakra ball]
+// [chakra trains] written by world/build.py
+static const struct SpriteFrameImage sPicTable_ChCarEngine[] = {
+    overworld_frame(gObjectEventPic_ChCarEngine, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChCarEngine, 8, 8, 1),
+};
+static const struct SpriteFrameImage sPicTable_ChCarOre[] = {
+    overworld_frame(gObjectEventPic_ChCarOre, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChCarOre, 8, 8, 1),
+};
+static const struct SpriteFrameImage sPicTable_ChCarCoach[] = {
+    overworld_frame(gObjectEventPic_ChCarCoach, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChCarCoach, 8, 8, 1),
+};
+static const struct SpriteFrameImage sPicTable_ChCarMail[] = {
+    overworld_frame(gObjectEventPic_ChCarMail, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChCarMail, 8, 8, 1),
+};
+// [/chakra trains]
 // [chakra lamp] written by world/build.py
 static const struct SpriteFrameImage sPicTable_ChLamp[] = {
     overworld_frame(gObjectEventPic_ChLamp, 2, 4, 0),
@@ -2801,5 +2825,23 @@ static const struct SpriteFrameImage sPicTable_ChLakhan[] = {
 };
 static const struct SpriteFrameImage sPicTable_ChChunu[] = {
     overworld_ascending_frames(gObjectEventPic_ChChunu, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChRojalin[] = {
+    overworld_ascending_frames(gObjectEventPic_ChRojalin, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKeeper[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKeeper, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChCookF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChCookF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChCookB[] = {
+    overworld_ascending_frames(gObjectEventPic_ChCookB, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChTara[] = {
+    overworld_ascending_frames(gObjectEventPic_ChTara, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMaster[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMaster, 2, 4),
 };
 // [/chakra cast]

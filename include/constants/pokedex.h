@@ -1368,6 +1368,48 @@ enum NationalDexOrder
     F(WYRDEER) \
     F(HERACROSS) \
     F(PINSIR) \
+    F(SENTRET) \
+    F(FURRET) \
+    F(TOGEDEMARU) \
+    F(MAWILE) \
+    F(KLINK) \
+    F(KLANG) \
+    F(KLINKLANG) \
+    F(PAWNIARD) \
+    F(BISHARP) \
+    F(KINGAMBIT) \
+    F(ARON) \
+    F(LAIRON) \
+    F(AGGRON) \
+    F(BELDUM) \
+    F(METANG) \
+    F(METAGROSS) \
+    F(BRONZOR) \
+    F(BRONZONG) \
+    F(FERROSEED) \
+    F(FERROTHORN) \
+    F(MEOWTH) \
+    F(PERRSERKER) \
+    F(DRILBUR) \
+    F(EXCADRILL) \
+    F(ROLYCOLY) \
+    F(CARKOL) \
+    F(COALOSSAL) \
+    F(DIGLETT) \
+    F(DUGTRIO) \
+    F(HAWLUCHA) \
+    F(TAILLOW) \
+    F(SWELLOW) \
+    F(RATTATA) \
+    F(RATICATE) \
+    F(SNUBBULL) \
+    F(GRANBULL) \
+    F(ZIGZAGOON) \
+    F(LINOONE) \
+    F(OBSTAGOON) \
+    F(MAGBY) \
+    F(MAGMAR) \
+    F(MAGMORTAR) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

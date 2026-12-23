@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x5889      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xC817      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -222,6 +222,41 @@
 #define FLAG_CH_COUNTED                          0x4AB
 #define FLAG_CH_WOKE                             0x4AC
 #define FLAG_CH_LANDED                           0x4AD
+#define FLAG_CH_CROSSED                          0x4AE
+#define FLAG_CH_NOTRAIN                          0x4AF
+#define FLAG_CH_ITEM_ROURKELA_ROAD_1             0x4B0
+#define FLAG_CH_ITEM_ROURKELA_ROAD_2             0x4B1
+#define FLAG_CH_ITEM_ROURKELA_ROAD_3             0x4B2
+#define FLAG_CH_ITEM_ROURKELA_ROAD_4             0x4B3
+#define FLAG_CH_ITEM_ROURKELA_ROAD_5             0x4B4
+#define FLAG_CH_ITEM_ROURKELA_ROAD_6             0x4B5
+#define FLAG_CH_ITEM_ROURKELA_ROAD_7             0x4B6
+#define FLAG_CH_SEEN_ROURKELA                    0x4B7
+#define FLAG_CH_NOEATERS                         0x4B8
+#define FLAG_CH_LUNCHBELL                        0x4B9
+#define FLAG_CH_STARS                            0x4BA
+#define FLAG_CH_L_HOSTEL                         0x4BB
+#define FLAG_CH_STARRY                           0x4BC
+#define FLAG_CH_ITEM_ROURKELA_1                  0x4BD
+#define FLAG_CH_ITEM_ROURKELA_2                  0x4BE
+#define FLAG_CH_L_TURF                           0x4BF
+#define FLAG_CH_L_RAIL                           0x4C0
+#define FLAG_CH_L_WORKS                          0x4C1
+#define FLAG_CH_NOSTARS                          0x4C2
+#define FLAG_CH_RODE                             0x4C3
+#define FLAG_CH_MET                              0x4C4
+#define FLAG_CH_SIGNS                            0x4C5
+#define FLAG_CH_LINE1                            0x4C6
+#define FLAG_CH_PAIR1                            0x4C7
+#define FLAG_CH_LINE2                            0x4C8
+#define FLAG_CH_PAIR2                            0x4C9
+#define FLAG_CH_LINE3                            0x4CA
+#define FLAG_CH_NOROJA                           0x4CB
+#define FLAG_CH_TM_SALOME                        0x4CC
+#define FLAG_CH_TALKED                           0x4CD
+#define FLAG_CH_NOTEAM                           0x4CE
+#define FLAG_CH_FOREMAN                          0x4CF
+#define FLAG_CH_NOPLANT                          0x4D0
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

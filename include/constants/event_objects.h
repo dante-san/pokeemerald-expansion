@@ -488,6 +488,12 @@ enum
     OBJ_EVENT_GFX_CH_JHANO,
     OBJ_EVENT_GFX_CH_LAKHAN,
     OBJ_EVENT_GFX_CH_CHUNU,
+    OBJ_EVENT_GFX_CH_ROJALIN,
+    OBJ_EVENT_GFX_CH_KEEPER,
+    OBJ_EVENT_GFX_CH_COOK_F,
+    OBJ_EVENT_GFX_CH_COOK_B,
+    OBJ_EVENT_GFX_CH_TARA,
+    OBJ_EVENT_GFX_CH_MASTER,
 // [/chakra cast]
 // [chakra sleepers] written by world/build.py
     OBJ_EVENT_GFX_CH_SLEEP_SNORLAX,
@@ -505,6 +511,15 @@ enum
 // [chakra lamp] written by world/build.py
     OBJ_EVENT_GFX_CH_LAMP,
 // [/chakra lamp]
+// [chakra trains] written by world/build.py
+    OBJ_EVENT_GFX_CH_CAR_ENGINE,
+    OBJ_EVENT_GFX_CH_CAR_ORE,
+    OBJ_EVENT_GFX_CH_CAR_COACH,
+    OBJ_EVENT_GFX_CH_CAR_MAIL,
+// [/chakra trains]
+// [chakra ball] written by world/build.py
+    OBJ_EVENT_GFX_CH_BALL,
+// [/chakra ball]
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -663,6 +678,9 @@ enum
 #define OBJ_EVENT_PAL_TAG_ODIA_1                  0x1134
 #define OBJ_EVENT_PAL_TAG_ODIA_2                  0x1135
 #define OBJ_EVENT_PAL_TAG_ODIA_3                  0x1136
+// [chakra train-tag] written by world/build.py
+#define OBJ_EVENT_PAL_TAG_CH_TRAIN 0x91D1
+// [/chakra train-tag]
 // [chakra lamp-tag] written by world/build.py
 #define OBJ_EVENT_PAL_TAG_CH_LAMP 0x91D0
 // [/chakra lamp-tag]

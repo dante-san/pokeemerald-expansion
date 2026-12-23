@@ -61,6 +61,11 @@ void InitTilesetAnim_NuaDipajala(void);
 void InitTilesetAnim_SimlipalRoad(void);
 void InitTilesetAnim_SimlipalGym(void);
 void InitTilesetAnim_Simlipal(void);
+void InitTilesetAnim_RourkelaRoad(void);
+void InitTilesetAnim_RourkelaGym(void);
+void InitTilesetAnim_RourkelaHot(void);
+void InitTilesetAnim_RourkelaTurf(void);
+void InitTilesetAnim_Rourkela(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

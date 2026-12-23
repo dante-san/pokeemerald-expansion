@@ -341,14 +341,14 @@
       "y": 78,
       "elevation": 0,
       "dest_map": "MAP_SIMLIPAL",
-      "dest_warp_id": "6"
+      "dest_warp_id": "8"
     },
     {
       "x": 21,
       "y": 78,
       "elevation": 0,
       "dest_map": "MAP_SIMLIPAL",
-      "dest_warp_id": "6"
+      "dest_warp_id": "8"
     }
   ],
   "coord_events": [],

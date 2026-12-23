@@ -544,6 +544,17 @@ gStdScripts_End::
 	.include "data/maps/SimlipalClearing/scripts.inc"
 	.include "data/maps/SimlipalTower/scripts.inc"
 	.include "data/maps/SimlipalGym/scripts.inc"
+	.include "data/maps/RourkelaRoad/scripts.inc"
+	.include "data/maps/Rourkela/scripts.inc"
+	.include "data/maps/RourkelaTurf/scripts.inc"
+	.include "data/maps/RourkelaGym/scripts.inc"
+	.include "data/maps/RourkelaCentre/scripts.inc"
+	.include "data/maps/RourkelaMess/scripts.inc"
+	.include "data/maps/RourkelaDay/scripts.inc"
+	.include "data/maps/RourkelaGirl/scripts.inc"
+	.include "data/maps/RourkelaHall/scripts.inc"
+	.include "data/maps/RourkelaWorks/scripts.inc"
+	.include "data/maps/RourkelaCar/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

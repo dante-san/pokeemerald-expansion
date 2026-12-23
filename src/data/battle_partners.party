@@ -42,3 +42,75 @@ EVs: 252 Atk / 252 SpA / 6 SpD
 - Protect
 - Solar Beam
 - Dragon Claw
+
+=== PARTNER_ROJALIN ===
+Name: Rojalin
+Class: Midfielder
+Pic: Chakra Rojalin
+Gender: Female
+Music: Female
+AI: Basic Trainer
+
+Passimian @ Sitrus Berry
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Vital Throw
+- Rock Smash
+- Take Down
+- Scary Face
+
+Floatzel
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Aqua Jet
+- Swift
+- Bite
+- Helping Hand
+
+=== PARTNER_BHOLA ===
+Name: Bhola
+Class: Steelworker
+Pic: Chakra Steelworker
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Machoke
+Level: 34
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Low Sweep
+- Knock Off
+- Wide Guard
+- Revenge
+
+Ursaring @ Sitrus Berry
+Level: 35
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Slash
+- Rest
+- Snore
+- Scary Face
+
+=== PARTNER_MINI ===
+Name: Mini
+Class: Villager
+Pic: Chakra Mini
+Gender: Female
+Music: Female
+AI: Basic Trainer
+
+Ampharos
+Level: 34
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Discharge
+- Power Gem
+- Cotton Spore
+- Charge
+
+Tiger (Stoutland) @ Sitrus Berry
+Level: 35
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Take Down
+- Crunch
+- Helping Hand
+- Baby-Doll Eyes
