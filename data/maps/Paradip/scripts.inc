@@ -1028,6 +1028,8 @@ Paradip_EventScript_Gopi_ask::
 	msgbox Paradip_Text_158, MSGBOX_DEFAULT
 	release
 	ingame_trade INGAME_TRADE_KULFI, Paradip_EventScript_Gopi_which, Paradip_EventScript_Gopi_nothing, Paradip_EventScript_Gopi_wrong, Paradip_EventScript_Gopi_thanks
+	setflag FLAG_CH_KULFI
+	removeobject LOCALID_PARADIP_KULFI
 Paradip_EventScript_Gopi_x::
 	release
 	end
@@ -1334,6 +1336,8 @@ Paradip_EventScript_Rukmini_ask::
 	msgbox Paradip_Text_205, MSGBOX_DEFAULT
 	release
 	ingame_trade INGAME_TRADE_CAPTAIN, Paradip_EventScript_Rukmini_which, Paradip_EventScript_Rukmini_nothing, Paradip_EventScript_Rukmini_wrong, Paradip_EventScript_Rukmini_thanks
+	setflag FLAG_CH_CAPTAIN
+	removeobject LOCALID_PARADIP_CAPTAIN
 Paradip_EventScript_Rukmini_x::
 	release
 	end

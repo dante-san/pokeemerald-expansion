@@ -404,48 +404,51 @@ ParadipSands_EventScript_Mousumi::
 	msgbox ParadipSands_Text_67, MSGBOX_DEFAULT
 	closemessage
 	delay 30
+	applymovement LOCALID_CAMERA, ParadipSands_Movement_68
+	waitmovement 0
 	playse SE_PUDDLE
 	addobject LOCALID_PARADIP_SANDS_LAY1
-	applymovement LOCALID_PARADIP_SANDS_LAY1, ParadipSands_Movement_68
+	applymovement LOCALID_PARADIP_SANDS_LAY1, ParadipSands_Movement_69
 	waitmovement 0
 	setspeaker NULL
-	msgbox ParadipSands_Text_69, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_70, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Mousumi
-	msgbox ParadipSands_Text_70, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_71, MSGBOX_DEFAULT
 	closemessage
 	delay 40
-	applymovement LOCALID_CAMERA, ParadipSands_Movement_71
+	applymovement LOCALID_CAMERA, ParadipSands_Movement_72
 	waitmovement 0
+	delay 30
 	playse SE_SWITCH
 	call ParadipSands_EventScript_Alt_red2
 	special DrawWholeMapView
 	delay 60
 	setspeaker NULL
-	msgbox ParadipSands_Text_72, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_73, MSGBOX_DEFAULT
 	closemessage
 	delay 40
-	applymovement LOCALID_CAMERA, ParadipSands_Movement_73
+	applymovement LOCALID_CAMERA, ParadipSands_Movement_74
 	waitmovement 0
 	addobject LOCALID_PARADIP_SANDS_LAY2
 	addobject LOCALID_PARADIP_SANDS_LAY3
 	addobject LOCALID_PARADIP_SANDS_LAY4
 	playse SE_PUDDLE
-	applymovement LOCALID_PARADIP_SANDS_LAY1, ParadipSands_Movement_74
-	applymovement LOCALID_PARADIP_SANDS_LAY2, ParadipSands_Movement_75
-	applymovement LOCALID_PARADIP_SANDS_LAY3, ParadipSands_Movement_76
-	applymovement LOCALID_PARADIP_SANDS_LAY4, ParadipSands_Movement_77
+	applymovement LOCALID_PARADIP_SANDS_LAY1, ParadipSands_Movement_75
+	applymovement LOCALID_PARADIP_SANDS_LAY2, ParadipSands_Movement_76
+	applymovement LOCALID_PARADIP_SANDS_LAY3, ParadipSands_Movement_77
+	applymovement LOCALID_PARADIP_SANDS_LAY4, ParadipSands_Movement_78
 	waitmovement 0
 	waitmovement 0
-	delay 40
-	setspeaker NULL
-	msgbox ParadipSands_Text_78, MSGBOX_DEFAULT
+	delay 100
 	setspeaker NULL
 	msgbox ParadipSands_Text_79, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox ParadipSands_Text_80, MSGBOX_DEFAULT
 	closemessage
 	delay 60
-	applymovement LOCALID_CAMERA, ParadipSands_Movement_80
+	applymovement LOCALID_CAMERA, ParadipSands_Movement_81
 	waitmovement 0
 	special RemoveCameraObject
 	delay 60
@@ -456,40 +459,40 @@ ParadipSands_EventScript_Mousumi::
 	special ShakeCamera
 	waitstate
 	setspeaker NULL
-	msgbox ParadipSands_Text_81, MSGBOX_DEFAULT
-	applymovement LOCALID_PARADIP_SANDS_MOUSUMI, ParadipSands_Movement_82
+	msgbox ParadipSands_Text_82, MSGBOX_DEFAULT
+	applymovement LOCALID_PARADIP_SANDS_MOUSUMI, ParadipSands_Movement_83
 	waitmovement 0
 	delay 60
 	setspeaker NULL
-	msgbox ParadipSands_Text_83, MSGBOX_DEFAULT
-	setspeaker Name_Mousumi
 	msgbox ParadipSands_Text_84, MSGBOX_DEFAULT
-	delay 60
 	setspeaker Name_Mousumi
 	msgbox ParadipSands_Text_85, MSGBOX_DEFAULT
 	delay 60
-	applymovement LOCALID_PARADIP_SANDS_MOUSUMI, ParadipSands_Movement_86
+	setspeaker Name_Mousumi
+	msgbox ParadipSands_Text_86, MSGBOX_DEFAULT
+	delay 60
+	applymovement LOCALID_PARADIP_SANDS_MOUSUMI, ParadipSands_Movement_87
 	waitmovement 0
 	setspeaker Name_Mousumi
-	msgbox ParadipSands_Text_87, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_88, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_88, MSGBOX_DEFAULT
-	setspeaker Name_Mousumi
 	msgbox ParadipSands_Text_89, MSGBOX_DEFAULT
-	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_90, MSGBOX_DEFAULT
 	setspeaker Name_Mousumi
+	msgbox ParadipSands_Text_90, MSGBOX_DEFAULT
+	setspeaker Name_Dipti
 	msgbox ParadipSands_Text_91, MSGBOX_DEFAULT
 	setspeaker Name_Mousumi
 	msgbox ParadipSands_Text_92, MSGBOX_DEFAULT
+	setspeaker Name_Mousumi
+	msgbox ParadipSands_Text_93, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PARADIP_SANDS_MOUSUMI, ParadipSands_Movement_93
+	applymovement LOCALID_PARADIP_SANDS_MOUSUMI, ParadipSands_Movement_94
 	waitmovement 0
 	delay 40
 	setspeaker Name_Mousumi
-	msgbox ParadipSands_Text_94, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_95, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	delay 60
@@ -501,12 +504,12 @@ ParadipSands_EventScript_Mousumi::
 	end
 ParadipSands_EventScript_Mousumi_no::
 	setspeaker Name_Mousumi
-	msgbox ParadipSands_Text_95, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_96, MSGBOX_DEFAULT
 	release
 	end
 ParadipSands_EventScript_Mousumi_busy::
 	setspeaker Name_Mousumi
-	msgbox ParadipSands_Text_96, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_97, MSGBOX_DEFAULT
 	release
 	end
 
@@ -518,28 +521,28 @@ ParadipSands_EventScript_Dipti3::
 	end
 ParadipSands_EventScript_Dipti3_look::
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_97, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_98, MSGBOX_DEFAULT
 	callnative ChakraDelta_ReadTeam
 	goto_if_eq VAR_RESULT, 0, ParadipSands_EventScript_Dipti3_blue
 	goto_if_eq VAR_RESULT, 1, ParadipSands_EventScript_Dipti3_green
 	goto_if_eq VAR_RESULT, 2, ParadipSands_EventScript_Dipti3_red
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_98, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_99, MSGBOX_DEFAULT
 	release
 	end
 ParadipSands_EventScript_Dipti3_blue::
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_99, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_100, MSGBOX_DEFAULT
 	release
 	end
 ParadipSands_EventScript_Dipti3_green::
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_100, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_101, MSGBOX_DEFAULT
 	release
 	end
 ParadipSands_EventScript_Dipti3_red::
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_101, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_102, MSGBOX_DEFAULT
 	release
 	end
 
@@ -554,15 +557,15 @@ ParadipSands_EventScript_Eggs::
 	waitmovement 0
 	delay 40
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_102, MSGBOX_DEFAULT
-	setspeaker Name_Dipti
 	msgbox ParadipSands_Text_103, MSGBOX_DEFAULT
+	setspeaker Name_Dipti
+	msgbox ParadipSands_Text_104, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PLAYER, ParadipSands_Movement_104
+	applymovement LOCALID_PLAYER, ParadipSands_Movement_105
 	waitmovement 0
 	delay 40
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_105, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_106, MSGBOX_DEFAULT
 	closemessage
 	releaseall
 	end
@@ -570,7 +573,7 @@ ParadipSands_EventScript_Eggs::
 ParadipSands_EventScript_EggBlue::
 	lockall
 	setspeaker NULL
-	msgbox ParadipSands_Text_106, MSGBOX_YESNO
+	msgbox ParadipSands_Text_107, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ParadipSands_EventScript_EggBlue_no
 	giveegg SPECIES_SQUIRTLE
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, ParadipSands_EventScript_EggBlue_full
@@ -579,18 +582,18 @@ ParadipSands_EventScript_EggBlue::
 	copyvar VAR_TEMP_1, VAR_RESULT
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_ITEM
-	message ParadipSands_Text_107
+	message ParadipSands_Text_108
 	waitfanfare
 	waitmessage
 	waitbuttonpress
 	goto_if_ne VAR_TEMP_1, MON_GIVEN_TO_PC, ParadipSands_EventScript_EggBlue_on
 	setspeaker NULL
-	msgbox ParadipSands_Text_108, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_109, MSGBOX_DEFAULT
 ParadipSands_EventScript_EggBlue_on::
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_109, MSGBOX_DEFAULT
-	setspeaker Name_Dipti
 	msgbox ParadipSands_Text_110, MSGBOX_DEFAULT
+	setspeaker Name_Dipti
+	msgbox ParadipSands_Text_111, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	call ParadipSands_EventScript_Alt_laid
@@ -602,7 +605,7 @@ ParadipSands_EventScript_EggBlue_on::
 	end
 ParadipSands_EventScript_EggBlue_full::
 	setspeaker NULL
-	msgbox ParadipSands_Text_111, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_112, MSGBOX_DEFAULT
 ParadipSands_EventScript_EggBlue_no::
 	closemessage
 	releaseall
@@ -611,7 +614,7 @@ ParadipSands_EventScript_EggBlue_no::
 ParadipSands_EventScript_EggGreen::
 	lockall
 	setspeaker NULL
-	msgbox ParadipSands_Text_112, MSGBOX_YESNO
+	msgbox ParadipSands_Text_113, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ParadipSands_EventScript_EggGreen_no
 	giveegg SPECIES_TURTWIG
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, ParadipSands_EventScript_EggGreen_full
@@ -620,18 +623,18 @@ ParadipSands_EventScript_EggGreen::
 	copyvar VAR_TEMP_1, VAR_RESULT
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_ITEM
-	message ParadipSands_Text_113
+	message ParadipSands_Text_114
 	waitfanfare
 	waitmessage
 	waitbuttonpress
 	goto_if_ne VAR_TEMP_1, MON_GIVEN_TO_PC, ParadipSands_EventScript_EggGreen_on
 	setspeaker NULL
-	msgbox ParadipSands_Text_114, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_115, MSGBOX_DEFAULT
 ParadipSands_EventScript_EggGreen_on::
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_115, MSGBOX_DEFAULT
-	setspeaker Name_Dipti
 	msgbox ParadipSands_Text_116, MSGBOX_DEFAULT
+	setspeaker Name_Dipti
+	msgbox ParadipSands_Text_117, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	call ParadipSands_EventScript_Alt_laid
@@ -643,7 +646,7 @@ ParadipSands_EventScript_EggGreen_on::
 	end
 ParadipSands_EventScript_EggGreen_full::
 	setspeaker NULL
-	msgbox ParadipSands_Text_117, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_118, MSGBOX_DEFAULT
 ParadipSands_EventScript_EggGreen_no::
 	closemessage
 	releaseall
@@ -652,7 +655,7 @@ ParadipSands_EventScript_EggGreen_no::
 ParadipSands_EventScript_EggRed::
 	lockall
 	setspeaker NULL
-	msgbox ParadipSands_Text_118, MSGBOX_YESNO
+	msgbox ParadipSands_Text_119, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ParadipSands_EventScript_EggRed_no
 	giveegg SPECIES_TORKOAL
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, ParadipSands_EventScript_EggRed_full
@@ -661,18 +664,18 @@ ParadipSands_EventScript_EggRed::
 	copyvar VAR_TEMP_1, VAR_RESULT
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_ITEM
-	message ParadipSands_Text_119
+	message ParadipSands_Text_120
 	waitfanfare
 	waitmessage
 	waitbuttonpress
 	goto_if_ne VAR_TEMP_1, MON_GIVEN_TO_PC, ParadipSands_EventScript_EggRed_on
 	setspeaker NULL
-	msgbox ParadipSands_Text_120, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_121, MSGBOX_DEFAULT
 ParadipSands_EventScript_EggRed_on::
 	setspeaker Name_Dipti
-	msgbox ParadipSands_Text_121, MSGBOX_DEFAULT
-	setspeaker Name_Dipti
 	msgbox ParadipSands_Text_122, MSGBOX_DEFAULT
+	setspeaker Name_Dipti
+	msgbox ParadipSands_Text_123, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	call ParadipSands_EventScript_Alt_laid
@@ -684,7 +687,7 @@ ParadipSands_EventScript_EggRed_on::
 	end
 ParadipSands_EventScript_EggRed_full::
 	setspeaker NULL
-	msgbox ParadipSands_Text_123, MSGBOX_DEFAULT
+	msgbox ParadipSands_Text_124, MSGBOX_DEFAULT
 ParadipSands_EventScript_EggRed_no::
 	closemessage
 	releaseall
@@ -706,6 +709,9 @@ ParadipSands_EventScript_Alt_lit::
 	setmetatile 19, 15, 361, 0
 	setmetatile 22, 15, 355, 0
 	setmetatile 23, 15, 356, 0
+	setmetatile 26, 15, 158, 0
+	setmetatile 27, 15, 158, 0
+	setmetatile 28, 15, 178, 0
 	setmetatile 29, 15, 362, 0
 	setmetatile 30, 15, 363, 0
 	setmetatile 36, 15, 355, 0
@@ -717,6 +723,7 @@ ParadipSands_EventScript_Alt_lit::
 	setmetatile 19, 16, 369, 0
 	setmetatile 22, 16, 370, 0
 	setmetatile 23, 16, 371, 0
+	setmetatile 26, 16, 158, 0
 	setmetatile 27, 16, 372, 0
 	setmetatile 28, 16, 373, 0
 	setmetatile 29, 16, 374, 1
@@ -724,6 +731,7 @@ ParadipSands_EventScript_Alt_lit::
 	setmetatile 31, 16, 376, 0
 	setmetatile 36, 16, 362, 0
 	setmetatile 37, 16, 371, 0
+	setmetatile 38, 16, 158, 0
 	setmetatile 15, 17, 377, 1
 	setmetatile 16, 17, 378, 1
 	setmetatile 17, 17, 379, 1
@@ -759,11 +767,15 @@ ParadipSands_EventScript_Alt_lit::
 	setmetatile 29, 18, 384, 0
 	setmetatile 30, 18, 384, 0
 	setmetatile 31, 18, 393, 0
+	setmetatile 32, 18, 158, 0
+	setmetatile 33, 18, 158, 0
 	setmetatile 34, 18, 394, 0
 	setmetatile 35, 18, 384, 0
 	setmetatile 36, 18, 384, 0
 	setmetatile 37, 18, 384, 0
 	setmetatile 38, 18, 385, 0
+	setmetatile 17, 19, 158, 0
+	setmetatile 18, 19, 195, 0
 	setmetatile 19, 19, 395, 0
 	setmetatile 20, 19, 396, 0
 	setmetatile 21, 19, 384, 0
@@ -775,28 +787,68 @@ ParadipSands_EventScript_Alt_lit::
 	setmetatile 29, 19, 399, 0
 	setmetatile 30, 19, 400, 0
 	setmetatile 31, 19, 401, 0
+	setmetatile 32, 19, 178, 0
+	setmetatile 33, 19, 158, 0
 	setmetatile 34, 19, 392, 0
 	setmetatile 35, 19, 384, 0
 	setmetatile 36, 19, 384, 0
 	setmetatile 37, 19, 384, 0
 	setmetatile 38, 19, 393, 0
+	setmetatile 40, 19, 158, 0
+	setmetatile 41, 19, 158, 0
+	setmetatile 42, 19, 158, 0
+	setmetatile 17, 20, 158, 0
+	setmetatile 18, 20, 178, 0
 	setmetatile 19, 20, 402, 0
 	setmetatile 20, 20, 397, 0
 	setmetatile 21, 20, 403, 0
 	setmetatile 22, 20, 399, 0
 	setmetatile 23, 20, 400, 0
 	setmetatile 24, 20, 401, 0
+	setmetatile 25, 20, 215, 0
+	setmetatile 26, 20, 158, 0
 	setmetatile 34, 20, 404, 0
 	setmetatile 35, 20, 398, 0
 	setmetatile 36, 20, 399, 0
 	setmetatile 37, 20, 400, 0
 	setmetatile 38, 20, 401, 0
+	setmetatile 40, 20, 158, 0
+	setmetatile 41, 20, 158, 0
+	setmetatile 42, 20, 158, 0
 	setmetatile 19, 21, 405, 0
+	setmetatile 24, 21, 178, 0
+	setmetatile 25, 21, 158, 0
+	setmetatile 26, 21, 158, 0
+	setmetatile 34, 21, 178, 0
+	setmetatile 35, 21, 215, 0
 	setmetatile 19, 22, 406, 0
+	setmetatile 27, 22, 158, 0
+	setmetatile 28, 22, 158, 0
+	setmetatile 34, 22, 158, 0
+	setmetatile 35, 22, 158, 0
 	setmetatile 19, 23, 407, 0
+	setmetatile 27, 23, 158, 0
+	setmetatile 28, 23, 158, 0
+	setmetatile 34, 23, 158, 0
+	setmetatile 35, 23, 158, 0
 	setmetatile 19, 24, 408, 0
+	setmetatile 27, 24, 158, 0
+	setmetatile 28, 24, 158, 0
+	setmetatile 34, 24, 215, 0
+	setmetatile 35, 24, 158, 0
 	setmetatile 19, 25, 409, 0
+	setmetatile 27, 25, 158, 0
+	setmetatile 28, 25, 178, 0
+	setmetatile 30, 25, 158, 0
+	setmetatile 32, 25, 158, 0
+	setmetatile 34, 25, 158, 0
+	setmetatile 35, 25, 158, 0
 	setmetatile 19, 26, 410, 0
+	setmetatile 27, 26, 178, 0
+	setmetatile 28, 26, 158, 0
+	setmetatile 30, 26, 158, 0
+	setmetatile 32, 26, 158, 0
+	setmetatile 34, 26, 158, 0
 	setmetatile 19, 27, 411, 0
 	return
 
@@ -816,6 +868,9 @@ ParadipSands_EventScript_Alt_red0::
 	setmetatile 19, 15, 361, 0
 	setmetatile 22, 15, 414, 0
 	setmetatile 23, 15, 415, 0
+	setmetatile 26, 15, 158, 0
+	setmetatile 27, 15, 158, 0
+	setmetatile 28, 15, 178, 0
 	setmetatile 29, 15, 362, 0
 	setmetatile 30, 15, 363, 0
 	setmetatile 36, 15, 355, 0
@@ -827,6 +882,7 @@ ParadipSands_EventScript_Alt_red0::
 	setmetatile 19, 16, 369, 0
 	setmetatile 22, 16, 370, 0
 	setmetatile 23, 16, 371, 0
+	setmetatile 26, 16, 158, 0
 	setmetatile 27, 16, 372, 0
 	setmetatile 28, 16, 373, 0
 	setmetatile 29, 16, 374, 1
@@ -834,13 +890,17 @@ ParadipSands_EventScript_Alt_red0::
 	setmetatile 31, 16, 376, 0
 	setmetatile 36, 16, 362, 0
 	setmetatile 37, 16, 371, 0
+	setmetatile 38, 16, 158, 0
 	setmetatile 15, 17, 377, 1
 	setmetatile 16, 17, 378, 1
 	setmetatile 17, 17, 379, 1
 	setmetatile 18, 17, 380, 1
 	setmetatile 19, 17, 381, 1
+	setmetatile 20, 17, 158, 0
+	setmetatile 21, 17, 158, 0
 	setmetatile 22, 17, 416, 1
 	setmetatile 23, 17, 417, 1
+	setmetatile 24, 17, 158, 0
 	setmetatile 27, 17, 383, 0
 	setmetatile 28, 17, 384, 0
 	setmetatile 29, 17, 384, 0
@@ -856,39 +916,98 @@ ParadipSands_EventScript_Alt_red0::
 	setmetatile 17, 18, 389, 1
 	setmetatile 18, 18, 390, 1
 	setmetatile 19, 18, 391, 1
+	setmetatile 20, 18, 158, 0
+	setmetatile 21, 18, 158, 0
+	setmetatile 22, 18, 158, 0
+	setmetatile 23, 18, 158, 0
+	setmetatile 24, 18, 158, 0
 	setmetatile 27, 18, 392, 0
 	setmetatile 28, 18, 384, 0
 	setmetatile 29, 18, 384, 0
 	setmetatile 30, 18, 384, 0
 	setmetatile 31, 18, 393, 0
+	setmetatile 32, 18, 158, 0
+	setmetatile 33, 18, 158, 0
 	setmetatile 34, 18, 394, 0
 	setmetatile 35, 18, 384, 0
 	setmetatile 36, 18, 384, 0
 	setmetatile 37, 18, 384, 0
 	setmetatile 38, 18, 385, 0
+	setmetatile 17, 19, 158, 0
+	setmetatile 18, 19, 195, 0
 	setmetatile 19, 19, 395, 0
+	setmetatile 20, 19, 215, 0
+	setmetatile 21, 19, 158, 0
+	setmetatile 22, 19, 158, 0
+	setmetatile 23, 19, 158, 0
+	setmetatile 24, 19, 158, 0
 	setmetatile 27, 19, 397, 0
 	setmetatile 28, 19, 398, 0
 	setmetatile 29, 19, 399, 0
 	setmetatile 30, 19, 400, 0
 	setmetatile 31, 19, 401, 0
+	setmetatile 32, 19, 178, 0
+	setmetatile 33, 19, 158, 0
 	setmetatile 34, 19, 392, 0
 	setmetatile 35, 19, 384, 0
 	setmetatile 36, 19, 384, 0
 	setmetatile 37, 19, 384, 0
 	setmetatile 38, 19, 393, 0
+	setmetatile 40, 19, 158, 0
+	setmetatile 41, 19, 158, 0
+	setmetatile 42, 19, 158, 0
+	setmetatile 17, 20, 158, 0
+	setmetatile 18, 20, 178, 0
 	setmetatile 19, 20, 402, 0
+	setmetatile 20, 20, 158, 0
+	setmetatile 21, 20, 178, 0
+	setmetatile 22, 20, 158, 0
+	setmetatile 23, 20, 158, 0
+	setmetatile 24, 20, 158, 0
+	setmetatile 25, 20, 215, 0
+	setmetatile 26, 20, 158, 0
 	setmetatile 34, 20, 404, 0
 	setmetatile 35, 20, 398, 0
 	setmetatile 36, 20, 399, 0
 	setmetatile 37, 20, 400, 0
 	setmetatile 38, 20, 401, 0
+	setmetatile 40, 20, 158, 0
+	setmetatile 41, 20, 158, 0
+	setmetatile 42, 20, 158, 0
 	setmetatile 19, 21, 405, 0
+	setmetatile 24, 21, 178, 0
+	setmetatile 25, 21, 158, 0
+	setmetatile 26, 21, 158, 0
+	setmetatile 34, 21, 178, 0
+	setmetatile 35, 21, 215, 0
 	setmetatile 19, 22, 406, 0
+	setmetatile 27, 22, 158, 0
+	setmetatile 28, 22, 158, 0
+	setmetatile 34, 22, 158, 0
+	setmetatile 35, 22, 158, 0
 	setmetatile 19, 23, 407, 0
+	setmetatile 27, 23, 158, 0
+	setmetatile 28, 23, 158, 0
+	setmetatile 34, 23, 158, 0
+	setmetatile 35, 23, 158, 0
 	setmetatile 19, 24, 408, 0
+	setmetatile 27, 24, 158, 0
+	setmetatile 28, 24, 158, 0
+	setmetatile 34, 24, 215, 0
+	setmetatile 35, 24, 158, 0
 	setmetatile 19, 25, 409, 0
+	setmetatile 27, 25, 158, 0
+	setmetatile 28, 25, 178, 0
+	setmetatile 30, 25, 158, 0
+	setmetatile 32, 25, 158, 0
+	setmetatile 34, 25, 158, 0
+	setmetatile 35, 25, 158, 0
 	setmetatile 19, 26, 410, 0
+	setmetatile 27, 26, 178, 0
+	setmetatile 28, 26, 158, 0
+	setmetatile 30, 26, 158, 0
+	setmetatile 32, 26, 158, 0
+	setmetatile 34, 26, 158, 0
 	setmetatile 19, 27, 411, 0
 	return
 
@@ -908,6 +1027,9 @@ ParadipSands_EventScript_Alt_red1::
 	setmetatile 19, 15, 361, 0
 	setmetatile 22, 15, 414, 0
 	setmetatile 23, 15, 415, 0
+	setmetatile 26, 15, 158, 0
+	setmetatile 27, 15, 158, 0
+	setmetatile 28, 15, 178, 0
 	setmetatile 29, 15, 362, 0
 	setmetatile 30, 15, 363, 0
 	setmetatile 36, 15, 355, 0
@@ -919,17 +1041,30 @@ ParadipSands_EventScript_Alt_red1::
 	setmetatile 19, 16, 369, 0
 	setmetatile 22, 16, 370, 0
 	setmetatile 23, 16, 371, 0
+	setmetatile 26, 16, 158, 0
+	setmetatile 27, 16, 158, 0
+	setmetatile 28, 16, 195, 0
 	setmetatile 29, 16, 416, 1
 	setmetatile 30, 16, 417, 1
+	setmetatile 31, 16, 158, 0
 	setmetatile 36, 16, 362, 0
 	setmetatile 37, 16, 371, 0
+	setmetatile 38, 16, 158, 0
 	setmetatile 15, 17, 377, 1
 	setmetatile 16, 17, 378, 1
 	setmetatile 17, 17, 379, 1
 	setmetatile 18, 17, 380, 1
 	setmetatile 19, 17, 381, 1
+	setmetatile 20, 17, 158, 0
+	setmetatile 21, 17, 158, 0
 	setmetatile 22, 17, 416, 1
 	setmetatile 23, 17, 417, 1
+	setmetatile 24, 17, 158, 0
+	setmetatile 27, 17, 158, 0
+	setmetatile 28, 17, 158, 0
+	setmetatile 29, 17, 158, 0
+	setmetatile 30, 17, 195, 0
+	setmetatile 31, 17, 158, 0
 	setmetatile 34, 17, 372, 0
 	setmetatile 35, 17, 382, 0
 	setmetatile 36, 17, 386, 1
@@ -940,29 +1075,98 @@ ParadipSands_EventScript_Alt_red1::
 	setmetatile 17, 18, 389, 1
 	setmetatile 18, 18, 390, 1
 	setmetatile 19, 18, 391, 1
+	setmetatile 20, 18, 158, 0
+	setmetatile 21, 18, 158, 0
+	setmetatile 22, 18, 158, 0
+	setmetatile 23, 18, 158, 0
+	setmetatile 24, 18, 158, 0
+	setmetatile 27, 18, 158, 0
+	setmetatile 28, 18, 158, 0
+	setmetatile 29, 18, 158, 0
+	setmetatile 30, 18, 158, 0
+	setmetatile 31, 18, 158, 0
+	setmetatile 32, 18, 158, 0
+	setmetatile 33, 18, 158, 0
 	setmetatile 34, 18, 394, 0
 	setmetatile 35, 18, 384, 0
 	setmetatile 36, 18, 384, 0
 	setmetatile 37, 18, 384, 0
 	setmetatile 38, 18, 385, 0
+	setmetatile 17, 19, 158, 0
+	setmetatile 18, 19, 195, 0
 	setmetatile 19, 19, 395, 0
+	setmetatile 20, 19, 215, 0
+	setmetatile 21, 19, 158, 0
+	setmetatile 22, 19, 158, 0
+	setmetatile 23, 19, 158, 0
+	setmetatile 24, 19, 158, 0
+	setmetatile 27, 19, 158, 0
+	setmetatile 28, 19, 158, 0
+	setmetatile 29, 19, 158, 0
+	setmetatile 30, 19, 158, 0
+	setmetatile 31, 19, 158, 0
+	setmetatile 32, 19, 178, 0
+	setmetatile 33, 19, 158, 0
 	setmetatile 34, 19, 392, 0
 	setmetatile 35, 19, 384, 0
 	setmetatile 36, 19, 384, 0
 	setmetatile 37, 19, 384, 0
 	setmetatile 38, 19, 393, 0
+	setmetatile 40, 19, 158, 0
+	setmetatile 41, 19, 158, 0
+	setmetatile 42, 19, 158, 0
+	setmetatile 17, 20, 158, 0
+	setmetatile 18, 20, 178, 0
 	setmetatile 19, 20, 402, 0
+	setmetatile 20, 20, 158, 0
+	setmetatile 21, 20, 178, 0
+	setmetatile 22, 20, 158, 0
+	setmetatile 23, 20, 158, 0
+	setmetatile 24, 20, 158, 0
+	setmetatile 25, 20, 215, 0
+	setmetatile 26, 20, 158, 0
 	setmetatile 34, 20, 404, 0
 	setmetatile 35, 20, 398, 0
 	setmetatile 36, 20, 399, 0
 	setmetatile 37, 20, 400, 0
 	setmetatile 38, 20, 401, 0
+	setmetatile 40, 20, 158, 0
+	setmetatile 41, 20, 158, 0
+	setmetatile 42, 20, 158, 0
 	setmetatile 19, 21, 405, 0
+	setmetatile 24, 21, 178, 0
+	setmetatile 25, 21, 158, 0
+	setmetatile 26, 21, 158, 0
+	setmetatile 34, 21, 178, 0
+	setmetatile 35, 21, 215, 0
 	setmetatile 19, 22, 406, 0
+	setmetatile 27, 22, 158, 0
+	setmetatile 28, 22, 158, 0
+	setmetatile 34, 22, 158, 0
+	setmetatile 35, 22, 158, 0
 	setmetatile 19, 23, 407, 0
+	setmetatile 27, 23, 158, 0
+	setmetatile 28, 23, 158, 0
+	setmetatile 34, 23, 158, 0
+	setmetatile 35, 23, 158, 0
 	setmetatile 19, 24, 408, 0
+	setmetatile 27, 24, 158, 0
+	setmetatile 28, 24, 158, 0
+	setmetatile 34, 24, 215, 0
+	setmetatile 35, 24, 158, 0
 	setmetatile 19, 25, 409, 0
+	setmetatile 27, 25, 158, 0
+	setmetatile 28, 25, 178, 0
+	setmetatile 30, 25, 158, 0
+	setmetatile 32, 25, 158, 0
+	setmetatile 34, 25, 158, 0
+	setmetatile 35, 25, 158, 0
 	setmetatile 19, 26, 410, 0
+	setmetatile 27, 26, 178, 0
+	setmetatile 28, 26, 158, 0
+	setmetatile 30, 26, 158, 0
+	setmetatile 32, 26, 158, 0
+	setmetatile 34, 26, 158, 0
 	setmetatile 19, 27, 411, 0
 	return
 
@@ -982,6 +1186,9 @@ ParadipSands_EventScript_Alt_red2::
 	setmetatile 19, 15, 361, 0
 	setmetatile 22, 15, 414, 0
 	setmetatile 23, 15, 415, 0
+	setmetatile 26, 15, 158, 0
+	setmetatile 27, 15, 158, 0
+	setmetatile 28, 15, 178, 0
 	setmetatile 29, 15, 362, 0
 	setmetatile 30, 15, 363, 0
 	setmetatile 36, 15, 414, 0
@@ -993,168 +1200,451 @@ ParadipSands_EventScript_Alt_red2::
 	setmetatile 19, 16, 369, 0
 	setmetatile 22, 16, 370, 0
 	setmetatile 23, 16, 371, 0
+	setmetatile 26, 16, 158, 0
+	setmetatile 27, 16, 158, 0
+	setmetatile 28, 16, 195, 0
 	setmetatile 29, 16, 416, 1
 	setmetatile 30, 16, 417, 1
+	setmetatile 31, 16, 158, 0
 	setmetatile 36, 16, 362, 0
 	setmetatile 37, 16, 371, 0
+	setmetatile 38, 16, 158, 0
 	setmetatile 15, 17, 377, 1
 	setmetatile 16, 17, 378, 1
 	setmetatile 17, 17, 379, 1
 	setmetatile 18, 17, 380, 1
 	setmetatile 19, 17, 381, 1
+	setmetatile 20, 17, 158, 0
+	setmetatile 21, 17, 158, 0
 	setmetatile 22, 17, 416, 1
 	setmetatile 23, 17, 417, 1
+	setmetatile 24, 17, 158, 0
+	setmetatile 27, 17, 158, 0
+	setmetatile 28, 17, 158, 0
+	setmetatile 29, 17, 158, 0
+	setmetatile 30, 17, 195, 0
+	setmetatile 31, 17, 158, 0
+	setmetatile 34, 17, 158, 0
+	setmetatile 35, 17, 158, 0
 	setmetatile 36, 17, 421, 1
 	setmetatile 37, 17, 417, 1
+	setmetatile 38, 17, 158, 0
 	setmetatile 15, 18, 387, 1
 	setmetatile 16, 18, 388, 1
 	setmetatile 17, 18, 389, 1
 	setmetatile 18, 18, 390, 1
 	setmetatile 19, 18, 391, 1
+	setmetatile 20, 18, 158, 0
+	setmetatile 21, 18, 158, 0
+	setmetatile 22, 18, 158, 0
+	setmetatile 23, 18, 158, 0
+	setmetatile 24, 18, 158, 0
+	setmetatile 27, 18, 158, 0
+	setmetatile 28, 18, 158, 0
+	setmetatile 29, 18, 158, 0
+	setmetatile 30, 18, 158, 0
+	setmetatile 31, 18, 158, 0
+	setmetatile 32, 18, 158, 0
+	setmetatile 33, 18, 158, 0
+	setmetatile 34, 18, 215, 0
+	setmetatile 35, 18, 158, 0
+	setmetatile 36, 18, 158, 0
+	setmetatile 37, 18, 158, 0
+	setmetatile 38, 18, 158, 0
+	setmetatile 17, 19, 158, 0
+	setmetatile 18, 19, 195, 0
 	setmetatile 19, 19, 395, 0
+	setmetatile 20, 19, 215, 0
+	setmetatile 21, 19, 158, 0
+	setmetatile 22, 19, 158, 0
+	setmetatile 23, 19, 158, 0
+	setmetatile 24, 19, 158, 0
+	setmetatile 27, 19, 158, 0
+	setmetatile 28, 19, 158, 0
+	setmetatile 29, 19, 158, 0
+	setmetatile 30, 19, 158, 0
+	setmetatile 31, 19, 158, 0
+	setmetatile 32, 19, 178, 0
+	setmetatile 33, 19, 158, 0
+	setmetatile 34, 19, 158, 0
+	setmetatile 35, 19, 158, 0
+	setmetatile 36, 19, 158, 0
+	setmetatile 37, 19, 158, 0
+	setmetatile 38, 19, 158, 0
+	setmetatile 40, 19, 158, 0
+	setmetatile 41, 19, 158, 0
+	setmetatile 42, 19, 158, 0
+	setmetatile 17, 20, 158, 0
+	setmetatile 18, 20, 178, 0
 	setmetatile 19, 20, 402, 0
+	setmetatile 20, 20, 158, 0
+	setmetatile 21, 20, 178, 0
+	setmetatile 22, 20, 158, 0
+	setmetatile 23, 20, 158, 0
+	setmetatile 24, 20, 158, 0
+	setmetatile 25, 20, 215, 0
+	setmetatile 26, 20, 158, 0
+	setmetatile 34, 20, 195, 0
+	setmetatile 35, 20, 158, 0
+	setmetatile 36, 20, 158, 0
+	setmetatile 37, 20, 158, 0
+	setmetatile 38, 20, 158, 0
+	setmetatile 40, 20, 158, 0
+	setmetatile 41, 20, 158, 0
+	setmetatile 42, 20, 158, 0
 	setmetatile 19, 21, 405, 0
+	setmetatile 24, 21, 178, 0
+	setmetatile 25, 21, 158, 0
+	setmetatile 26, 21, 158, 0
+	setmetatile 34, 21, 178, 0
+	setmetatile 35, 21, 215, 0
 	setmetatile 19, 22, 406, 0
+	setmetatile 27, 22, 158, 0
+	setmetatile 28, 22, 158, 0
+	setmetatile 34, 22, 158, 0
+	setmetatile 35, 22, 158, 0
 	setmetatile 19, 23, 407, 0
+	setmetatile 27, 23, 158, 0
+	setmetatile 28, 23, 158, 0
+	setmetatile 34, 23, 158, 0
+	setmetatile 35, 23, 158, 0
 	setmetatile 19, 24, 408, 0
+	setmetatile 27, 24, 158, 0
+	setmetatile 28, 24, 158, 0
+	setmetatile 34, 24, 215, 0
+	setmetatile 35, 24, 158, 0
 	setmetatile 19, 25, 409, 0
+	setmetatile 27, 25, 158, 0
+	setmetatile 28, 25, 178, 0
+	setmetatile 30, 25, 158, 0
+	setmetatile 32, 25, 158, 0
+	setmetatile 34, 25, 158, 0
+	setmetatile 35, 25, 158, 0
 	setmetatile 19, 26, 410, 0
+	setmetatile 27, 26, 178, 0
+	setmetatile 28, 26, 158, 0
+	setmetatile 30, 26, 158, 0
+	setmetatile 32, 26, 158, 0
+	setmetatile 34, 26, 158, 0
 	setmetatile 19, 27, 411, 0
 	return
 
 ParadipSands_EventScript_Alt_laid::
+	setmetatile 29, 13, 152, 0
+	setmetatile 30, 13, 152, 0
+	setmetatile 22, 14, 158, 0
+	setmetatile 23, 14, 158, 0
+	setmetatile 29, 14, 158, 0
+	setmetatile 30, 14, 158, 0
+	setmetatile 36, 14, 158, 0
+	setmetatile 37, 14, 158, 0
+	setmetatile 15, 15, 178, 0
+	setmetatile 16, 15, 158, 0
+	setmetatile 17, 15, 178, 0
+	setmetatile 18, 15, 158, 0
+	setmetatile 19, 15, 158, 0
+	setmetatile 22, 15, 158, 0
+	setmetatile 23, 15, 158, 0
 	setmetatile 26, 15, 422, 0
 	setmetatile 27, 15, 423, 0
 	setmetatile 28, 15, 424, 0
+	setmetatile 29, 15, 158, 0
+	setmetatile 30, 15, 215, 0
+	setmetatile 36, 15, 158, 0
+	setmetatile 37, 15, 178, 0
+	setmetatile 15, 16, 158, 0
+	setmetatile 16, 16, 158, 0
+	setmetatile 17, 16, 158, 0
+	setmetatile 18, 16, 178, 0
+	setmetatile 19, 16, 158, 0
+	setmetatile 22, 16, 178, 0
+	setmetatile 23, 16, 158, 0
 	setmetatile 26, 16, 425, 0
 	setmetatile 27, 16, 426, 0
 	setmetatile 28, 16, 427, 0
+	setmetatile 29, 16, 158, 0
+	setmetatile 30, 16, 158, 0
+	setmetatile 31, 16, 158, 0
 	setmetatile 36, 16, 422, 0
 	setmetatile 37, 16, 423, 0
 	setmetatile 38, 16, 428, 0
+	setmetatile 15, 17, 178, 0
+	setmetatile 16, 17, 158, 0
+	setmetatile 17, 17, 158, 0
+	setmetatile 18, 17, 158, 0
+	setmetatile 19, 17, 158, 0
+	setmetatile 20, 17, 158, 0
 	setmetatile 21, 17, 422, 0
 	setmetatile 22, 17, 423, 0
 	setmetatile 23, 17, 428, 0
+	setmetatile 24, 17, 158, 0
+	setmetatile 27, 17, 158, 0
+	setmetatile 28, 17, 158, 0
+	setmetatile 29, 17, 158, 0
+	setmetatile 30, 17, 195, 0
+	setmetatile 31, 17, 158, 0
+	setmetatile 34, 17, 158, 0
+	setmetatile 35, 17, 158, 0
 	setmetatile 36, 17, 429, 0
 	setmetatile 37, 17, 426, 0
 	setmetatile 38, 17, 430, 0
+	setmetatile 15, 18, 158, 0
+	setmetatile 16, 18, 158, 0
+	setmetatile 17, 18, 195, 0
+	setmetatile 18, 18, 158, 0
+	setmetatile 19, 18, 158, 0
+	setmetatile 20, 18, 158, 0
 	setmetatile 21, 18, 425, 0
 	setmetatile 22, 18, 426, 0
 	setmetatile 23, 18, 430, 0
+	setmetatile 24, 18, 158, 0
+	setmetatile 27, 18, 158, 0
+	setmetatile 28, 18, 158, 0
+	setmetatile 29, 18, 158, 0
+	setmetatile 30, 18, 158, 0
 	setmetatile 31, 18, 422, 0
 	setmetatile 32, 18, 423, 0
 	setmetatile 33, 18, 428, 0
+	setmetatile 34, 18, 215, 0
+	setmetatile 35, 18, 158, 0
+	setmetatile 36, 18, 158, 0
+	setmetatile 37, 18, 158, 0
+	setmetatile 38, 18, 158, 0
 	setmetatile 17, 19, 422, 0
 	setmetatile 18, 19, 431, 0
 	setmetatile 19, 19, 428, 0
+	setmetatile 20, 19, 215, 0
+	setmetatile 21, 19, 158, 0
+	setmetatile 22, 19, 158, 0
+	setmetatile 23, 19, 158, 0
+	setmetatile 24, 19, 158, 0
+	setmetatile 27, 19, 158, 0
+	setmetatile 28, 19, 158, 0
+	setmetatile 29, 19, 158, 0
+	setmetatile 30, 19, 158, 0
 	setmetatile 31, 19, 425, 0
 	setmetatile 32, 19, 426, 0
 	setmetatile 33, 19, 430, 0
+	setmetatile 34, 19, 158, 0
+	setmetatile 35, 19, 158, 0
+	setmetatile 36, 19, 158, 0
+	setmetatile 37, 19, 158, 0
+	setmetatile 38, 19, 158, 0
 	setmetatile 40, 19, 422, 0
 	setmetatile 41, 19, 423, 0
 	setmetatile 42, 19, 428, 0
 	setmetatile 17, 20, 425, 0
 	setmetatile 18, 20, 426, 0
 	setmetatile 19, 20, 432, 0
+	setmetatile 20, 20, 158, 0
+	setmetatile 21, 20, 178, 0
+	setmetatile 22, 20, 158, 0
+	setmetatile 23, 20, 158, 0
 	setmetatile 24, 20, 422, 0
 	setmetatile 25, 20, 433, 0
 	setmetatile 26, 20, 428, 0
+	setmetatile 34, 20, 195, 0
+	setmetatile 35, 20, 158, 0
+	setmetatile 36, 20, 158, 0
+	setmetatile 37, 20, 158, 0
+	setmetatile 38, 20, 158, 0
 	setmetatile 40, 20, 425, 0
 	setmetatile 41, 20, 426, 0
 	setmetatile 42, 20, 430, 0
+	setmetatile 19, 21, 158, 0
 	setmetatile 24, 21, 429, 0
 	setmetatile 25, 21, 426, 0
 	setmetatile 26, 21, 430, 0
 	setmetatile 34, 21, 434, 0
 	setmetatile 35, 21, 435, 0
+	setmetatile 19, 22, 158, 0
 	setmetatile 27, 22, 436, 0
 	setmetatile 28, 22, 437, 0
 	setmetatile 34, 22, 438, 0
 	setmetatile 35, 22, 439, 0
+	setmetatile 19, 23, 178, 0
 	setmetatile 27, 23, 440, 0
 	setmetatile 28, 23, 441, 0
 	setmetatile 34, 23, 442, 0
 	setmetatile 35, 23, 443, 0
+	setmetatile 19, 24, 158, 0
 	setmetatile 27, 24, 444, 0
 	setmetatile 28, 24, 445, 0
 	setmetatile 34, 24, 446, 0
 	setmetatile 35, 24, 447, 0
+	setmetatile 19, 25, 158, 0
 	setmetatile 27, 25, 448, 0
 	setmetatile 28, 25, 449, 0
+	setmetatile 30, 25, 158, 0
+	setmetatile 32, 25, 158, 0
 	setmetatile 34, 25, 450, 0
 	setmetatile 35, 25, 451, 0
+	setmetatile 19, 26, 158, 0
 	setmetatile 27, 26, 452, 0
 	setmetatile 28, 26, 453, 0
+	setmetatile 30, 26, 158, 0
+	setmetatile 32, 26, 158, 0
+	setmetatile 34, 26, 158, 0
+	setmetatile 19, 27, 158, 0
 	return
 
 ParadipSands_EventScript_Alt_eggs::
+	setmetatile 29, 13, 152, 0
+	setmetatile 30, 13, 152, 0
+	setmetatile 22, 14, 158, 0
+	setmetatile 23, 14, 158, 0
+	setmetatile 29, 14, 158, 0
+	setmetatile 30, 14, 158, 0
+	setmetatile 36, 14, 158, 0
+	setmetatile 37, 14, 158, 0
+	setmetatile 15, 15, 178, 0
+	setmetatile 16, 15, 158, 0
+	setmetatile 17, 15, 178, 0
+	setmetatile 18, 15, 158, 0
+	setmetatile 19, 15, 158, 0
+	setmetatile 22, 15, 158, 0
+	setmetatile 23, 15, 158, 0
 	setmetatile 26, 15, 422, 0
 	setmetatile 27, 15, 423, 0
 	setmetatile 28, 15, 424, 0
+	setmetatile 29, 15, 158, 0
+	setmetatile 30, 15, 215, 0
+	setmetatile 36, 15, 158, 0
+	setmetatile 37, 15, 178, 0
+	setmetatile 15, 16, 158, 0
+	setmetatile 16, 16, 158, 0
+	setmetatile 17, 16, 158, 0
+	setmetatile 18, 16, 178, 0
+	setmetatile 19, 16, 158, 0
+	setmetatile 22, 16, 178, 0
+	setmetatile 23, 16, 158, 0
 	setmetatile 26, 16, 425, 0
 	setmetatile 27, 16, 426, 0
 	setmetatile 28, 16, 427, 0
+	setmetatile 29, 16, 158, 0
+	setmetatile 30, 16, 158, 0
+	setmetatile 31, 16, 158, 0
 	setmetatile 36, 16, 422, 0
 	setmetatile 37, 16, 423, 0
 	setmetatile 38, 16, 428, 0
+	setmetatile 15, 17, 178, 0
+	setmetatile 16, 17, 158, 0
+	setmetatile 17, 17, 158, 0
+	setmetatile 18, 17, 158, 0
+	setmetatile 19, 17, 158, 0
+	setmetatile 20, 17, 158, 0
 	setmetatile 21, 17, 422, 0
 	setmetatile 22, 17, 423, 0
 	setmetatile 23, 17, 428, 0
+	setmetatile 24, 17, 158, 0
+	setmetatile 27, 17, 158, 0
+	setmetatile 28, 17, 158, 0
+	setmetatile 29, 17, 158, 0
+	setmetatile 30, 17, 195, 0
+	setmetatile 31, 17, 158, 0
+	setmetatile 34, 17, 158, 0
+	setmetatile 35, 17, 158, 0
 	setmetatile 36, 17, 429, 0
 	setmetatile 37, 17, 426, 0
 	setmetatile 38, 17, 430, 0
+	setmetatile 15, 18, 158, 0
+	setmetatile 16, 18, 158, 0
+	setmetatile 17, 18, 195, 0
+	setmetatile 18, 18, 158, 0
+	setmetatile 19, 18, 158, 0
+	setmetatile 20, 18, 158, 0
 	setmetatile 21, 18, 425, 0
 	setmetatile 22, 18, 426, 0
 	setmetatile 23, 18, 430, 0
+	setmetatile 24, 18, 158, 0
+	setmetatile 27, 18, 158, 0
+	setmetatile 28, 18, 158, 0
+	setmetatile 29, 18, 158, 0
+	setmetatile 30, 18, 158, 0
 	setmetatile 31, 18, 422, 0
 	setmetatile 32, 18, 423, 0
 	setmetatile 33, 18, 428, 0
+	setmetatile 34, 18, 215, 0
+	setmetatile 35, 18, 158, 0
+	setmetatile 36, 18, 158, 0
+	setmetatile 37, 18, 158, 0
+	setmetatile 38, 18, 158, 0
 	setmetatile 17, 19, 422, 0
 	setmetatile 18, 19, 431, 0
 	setmetatile 19, 19, 428, 0
+	setmetatile 20, 19, 215, 0
+	setmetatile 21, 19, 158, 0
+	setmetatile 22, 19, 158, 0
+	setmetatile 23, 19, 158, 0
+	setmetatile 24, 19, 158, 0
+	setmetatile 27, 19, 158, 0
+	setmetatile 28, 19, 158, 0
+	setmetatile 29, 19, 158, 0
+	setmetatile 30, 19, 158, 0
 	setmetatile 31, 19, 425, 0
 	setmetatile 32, 19, 426, 0
 	setmetatile 33, 19, 430, 0
+	setmetatile 34, 19, 158, 0
+	setmetatile 35, 19, 158, 0
+	setmetatile 36, 19, 158, 0
+	setmetatile 37, 19, 158, 0
+	setmetatile 38, 19, 158, 0
 	setmetatile 40, 19, 422, 0
 	setmetatile 41, 19, 423, 0
 	setmetatile 42, 19, 428, 0
 	setmetatile 17, 20, 425, 0
 	setmetatile 18, 20, 426, 0
 	setmetatile 19, 20, 432, 0
+	setmetatile 20, 20, 158, 0
+	setmetatile 21, 20, 178, 0
+	setmetatile 22, 20, 158, 0
+	setmetatile 23, 20, 158, 0
 	setmetatile 24, 20, 422, 0
 	setmetatile 25, 20, 433, 0
 	setmetatile 26, 20, 428, 0
+	setmetatile 34, 20, 195, 0
+	setmetatile 35, 20, 158, 0
+	setmetatile 36, 20, 158, 0
+	setmetatile 37, 20, 158, 0
+	setmetatile 38, 20, 158, 0
 	setmetatile 40, 20, 425, 0
 	setmetatile 41, 20, 426, 0
 	setmetatile 42, 20, 430, 0
+	setmetatile 19, 21, 158, 0
 	setmetatile 24, 21, 429, 0
 	setmetatile 25, 21, 426, 0
 	setmetatile 26, 21, 430, 0
 	setmetatile 34, 21, 434, 0
 	setmetatile 35, 21, 435, 0
+	setmetatile 19, 22, 158, 0
 	setmetatile 27, 22, 436, 0
 	setmetatile 28, 22, 437, 0
 	setmetatile 34, 22, 438, 0
 	setmetatile 35, 22, 439, 0
+	setmetatile 19, 23, 178, 0
 	setmetatile 27, 23, 440, 0
 	setmetatile 28, 23, 441, 0
 	setmetatile 34, 23, 442, 0
 	setmetatile 35, 23, 443, 0
+	setmetatile 19, 24, 158, 0
 	setmetatile 27, 24, 444, 0
 	setmetatile 28, 24, 445, 0
 	setmetatile 34, 24, 446, 0
 	setmetatile 35, 24, 447, 0
+	setmetatile 19, 25, 158, 0
 	setmetatile 27, 25, 448, 0
 	setmetatile 28, 25, 449, 0
 	setmetatile 30, 25, 454, 0
 	setmetatile 32, 25, 455, 0
 	setmetatile 34, 25, 456, 0
 	setmetatile 35, 25, 451, 0
+	setmetatile 19, 26, 158, 0
 	setmetatile 27, 26, 452, 0
 	setmetatile 28, 26, 453, 0
 	setmetatile 30, 26, 457, 1
 	setmetatile 32, 26, 458, 1
 	setmetatile 34, 26, 459, 1
+	setmetatile 19, 27, 158, 0
 	return
 
 ParadipSands_Text_1:
@@ -1523,8 +2013,10 @@ ParadipSands_Movement_65:
 	walk_right
 	walk_right
 	walk_right
-	walk_right
-	walk_right
+	walk_up
+	walk_up
+	walk_up
+	walk_up
 	step_end
 
 ParadipSands_Text_66:
@@ -1536,55 +2028,68 @@ ParadipSands_Text_67:
 	.string "have to stand on the battery.$"
 
 ParadipSands_Movement_68:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+ParadipSands_Movement_69:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
 	step_end
 
-ParadipSands_Text_69:
+ParadipSands_Text_70:
 	.string "And something comes up out of the sea.\n"
 	.string "It gets to the edge of the white, and it\l"
 	.string "stops, and it puts its head down.$"
 
-ParadipSands_Text_70:
+ParadipSands_Text_71:
 	.string "…It can’t see. It can’t see where it’s\n"
 	.string "going.$"
 
-ParadipSands_Movement_71:
+ParadipSands_Movement_72:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_right
 	walk_right
 	walk_right
 	walk_right
 	walk_right
 	step_end
 
-ParadipSands_Text_72:
+ParadipSands_Text_73:
 	.string "That was Mousumi.$"
 
-ParadipSands_Movement_73:
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	step_end
-
 ParadipSands_Movement_74:
-	walk_slow_up
-	walk_slow_up
-	walk_slow_up
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
 	step_end
 
 ParadipSands_Movement_75:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
-	walk_slow_up
-	walk_slow_up
-	walk_slow_up
 	step_end
 
 ParadipSands_Movement_76:
-	walk_slow_up
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
@@ -1599,20 +2104,30 @@ ParadipSands_Movement_77:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
+	walk_slow_up
+	walk_slow_up
 	step_end
 
-ParadipSands_Text_78:
+ParadipSands_Movement_78:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+ParadipSands_Text_79:
 	.string "They come up in ones and twos, and then\n"
 	.string "in dozens. They walk straight past all\l"
 	.string "of you, as if you were more beach.$"
 
-ParadipSands_Text_79:
+ParadipSands_Text_80:
 	.string "They dig with their back feet. They\n"
 	.string "can’t see what they’re doing, and they\l"
 	.string "do it perfectly. Nobody says a word. It\l"
 	.string "goes on for hours.$"
 
-ParadipSands_Movement_80:
+ParadipSands_Movement_81:
 	walk_left
 	walk_left
 	walk_left
@@ -1625,203 +2140,203 @@ ParadipSands_Movement_80:
 	walk_left
 	step_end
 
-ParadipSands_Text_81:
+ParadipSands_Text_82:
 	.string "Then all the cups on the table walk an\n"
 	.string "inch to the left.$"
 
-ParadipSands_Movement_82:
+ParadipSands_Movement_83:
 	walk_in_place_faster_up
 	step_end
 
-ParadipSands_Text_83:
+ParadipSands_Text_84:
 	.string "The needle lies right over on its side,\n"
 	.string "and stays there. There isn’t any sound.\l"
 	.string "You can feel it in your teeth.$"
 
-ParadipSands_Text_84:
+ParadipSands_Text_85:
 	.string "That’s it. That’s IT. It’s right outside,\n"
 	.string "it’s…$"
 
-ParadipSands_Text_85:
+ParadipSands_Text_86:
 	.string "…It’s stopped. It always stops here,\n"
 	.string "where the water’s warm. It’s turning\l"
 	.string "over. It keeps on turning over, like\l"
 	.string "somebody who can’t sleep.$"
 
-ParadipSands_Movement_86:
+ParadipSands_Movement_87:
 	walk_in_place_faster_down
 	step_end
 
-ParadipSands_Text_87:
+ParadipSands_Text_88:
 	.string "I wanted it to sound angry.$"
 
-ParadipSands_Text_88:
+ParadipSands_Text_89:
 	.string "You put your hand up. On the beach,\n"
 	.string "when he asked. I could see you from up\l"
 	.string "there.$"
 
-ParadipSands_Text_89:
+ParadipSands_Text_90:
 	.string "I’ve still got it up.$"
 
-ParadipSands_Text_90:
+ParadipSands_Text_91:
 	.string "Does he know that you’re all doing this?\n"
 	.string "Prasanta?$"
 
-ParadipSands_Text_91:
+ParadipSands_Text_92:
 	.string "He told us to put them down. He’d only\n"
 	.string "be upset. …He asked who’d come. He’s\l"
 	.string "never once had to ask who WENT.$"
 
-ParadipSands_Text_92:
+ParadipSands_Text_93:
 	.string "There are five who did. The one who sat\n"
 	.string "up all night, teaching me to read that\l"
 	.string "screen, he’s lost more than a kitchen.\l"
 	.string "They’re so KIND, you know. They’re all so\l"
 	.string "kind.$"
 
-ParadipSands_Movement_93:
+ParadipSands_Movement_94:
 	walk_in_place_faster_right
 	step_end
 
-ParadipSands_Text_94:
+ParadipSands_Text_95:
 	.string "Tell the big one I’m sorry about the\n"
 	.string "light. Is it silly, saying that? …Tell her\l"
 	.string "anyway.$"
 
-ParadipSands_Text_95:
+ParadipSands_Text_96:
 	.string "Good. Then sit down, and don’t cough.$"
 
-ParadipSands_Text_96:
+ParadipSands_Text_97:
 	.string "Get yourself counted first. They’re\n"
 	.string "only over there. I’m LISTENING.$"
 
-ParadipSands_Text_97:
+ParadipSands_Text_98:
 	.string "Let me see who you’ve got with you.$"
 
-ParadipSands_Text_98:
+ParadipSands_Text_99:
 	.string "Oh, you’ve got everybody. Water, and\n"
 	.string "fire, and something with leaves on. Then\l"
 	.string "it isn’t about what you need. Which one\l"
 	.string "looked at you?$"
 
-ParadipSands_Text_99:
+ParadipSands_Text_100:
 	.string "Nobody for the water! You, of all\n"
 	.string "people. If it was me, it’d be the blue\l"
 	.string "one.$"
 
-ParadipSands_Text_100:
+ParadipSands_Text_101:
 	.string "You’ve got nobody who’d be pleased if it\n"
 	.string "rained. I’d want one like that about.\l"
 	.string "The green one, I think.$"
 
-ParadipSands_Text_101:
+ParadipSands_Text_102:
 	.string "You’ve got nobody to sit round when it’s\n"
 	.string "cold. That matters more than people\l"
 	.string "think. The red one, if it was me.$"
 
-ParadipSands_Text_102:
+ParadipSands_Text_103:
 	.string "They’ve gone. All of them, both lots. I\n"
 	.string "counted forty-one nests. Look at it!\l"
 	.string "It’s like somebody’s been round with a\l"
 	.string "spoon.$"
 
-ParadipSands_Text_103:
+ParadipSands_Text_104:
 	.string "Only, these three have rolled. They’re\n"
 	.string "below the line. The tide’ll be here at\l"
 	.string "four, and it can’t tell them from stones.$"
 
-ParadipSands_Movement_104:
+ParadipSands_Movement_105:
 	walk_in_place_faster_down
 	step_end
 
-ParadipSands_Text_105:
+ParadipSands_Text_106:
 	.string "They have to be kept warm. I could\n"
 	.string "manage two, up by the lamp. I’ve got two\l"
 	.string "hands. …You choose. I’ll take the ones\l"
 	.string "you don’t.$"
 
-ParadipSands_Text_106:
+ParadipSands_Text_107:
 	.string "The blue one. It’s cold, and it hums a\n"
 	.string "bit, like a shell does. Keep this one\l"
 	.string "warm?$"
 
-ParadipSands_Text_107:
+ParadipSands_Text_108:
 	.string "{PLAYER} picked up the blue egg!$"
 
-ParadipSands_Text_108:
+ParadipSands_Text_109:
 	.string "You’ve got six with you already, so it\n"
 	.string "goes to your box, wrapped in a jumper.$"
 
-ParadipSands_Text_109:
+ParadipSands_Text_110:
 	.string "Walk about with it. They like to be\n"
 	.string "walked. I’d do it myself, but I only go up\l"
 	.string "and down.$"
 
-ParadipSands_Text_110:
+ParadipSands_Text_111:
 	.string "These two can go by the lamp. It’s the\n"
 	.string "warmest place in Paradip, and nobody’s\l"
 	.string "going to shout. Come and see them.\l"
 	.string "…Come and see ME, I mean. I’ll say it’s\l"
 	.string "for them.$"
 
-ParadipSands_Text_111:
+ParadipSands_Text_112:
 	.string "There’s no room for it, not with you and\n"
 	.string "not in your box. It’ll have to wait for a\l"
 	.string "minute.$"
 
-ParadipSands_Text_112:
+ParadipSands_Text_113:
 	.string "The green one. There’s a bit of moss on\n"
 	.string "it. It might not be on it. It might be OF\l"
 	.string "it. Keep this one warm?$"
 
-ParadipSands_Text_113:
+ParadipSands_Text_114:
 	.string "{PLAYER} picked up the green egg!$"
 
-ParadipSands_Text_114:
+ParadipSands_Text_115:
 	.string "You’ve got six with you already, so it\n"
 	.string "goes to your box, wrapped in a jumper.$"
 
-ParadipSands_Text_115:
+ParadipSands_Text_116:
 	.string "Walk about with it. They like to be\n"
 	.string "walked. I’d do it myself, but I only go up\l"
 	.string "and down.$"
 
-ParadipSands_Text_116:
+ParadipSands_Text_117:
 	.string "These two can go by the lamp. It’s the\n"
 	.string "warmest place in Paradip, and nobody’s\l"
 	.string "going to shout. Come and see them.\l"
 	.string "…Come and see ME, I mean. I’ll say it’s\l"
 	.string "for them.$"
 
-ParadipSands_Text_117:
+ParadipSands_Text_118:
 	.string "There’s no room for it, not with you and\n"
 	.string "not in your box. It’ll have to wait for a\l"
 	.string "minute.$"
 
-ParadipSands_Text_118:
+ParadipSands_Text_119:
 	.string "The red one. The sand’s dry in a ring all\n"
 	.string "round it. Keep this one warm?$"
 
-ParadipSands_Text_119:
+ParadipSands_Text_120:
 	.string "{PLAYER} picked up the red egg!$"
 
-ParadipSands_Text_120:
+ParadipSands_Text_121:
 	.string "You’ve got six with you already, so it\n"
 	.string "goes to your box, wrapped in a jumper.$"
 
-ParadipSands_Text_121:
+ParadipSands_Text_122:
 	.string "Walk about with it. They like to be\n"
 	.string "walked. I’d do it myself, but I only go up\l"
 	.string "and down.$"
 
-ParadipSands_Text_122:
+ParadipSands_Text_123:
 	.string "These two can go by the lamp. It’s the\n"
 	.string "warmest place in Paradip, and nobody’s\l"
 	.string "going to shout. Come and see them.\l"
 	.string "…Come and see ME, I mean. I’ll say it’s\l"
 	.string "for them.$"
 
-ParadipSands_Text_123:
+ParadipSands_Text_124:
 	.string "There’s no room for it, not with you and\n"
 	.string "not in your box. It’ll have to wait for a\l"
 	.string "minute.$"
