@@ -180,3 +180,48 @@ BalugaonHomeMend_Text_Bedding:
 	.string "New bedding, rolled up where the blue\n"
 	.string "trunk used to stand. Your school bag\l"
 	.string "has dried out, mostly.$"
+
+BalugaonHomeMend_EventScript_TV::
+	goto_if_ge VAR_ACT1_STATE, ACT1_VISITED, BalugaonHomeMend_EventScript_TVFour
+	goto_if_ge VAR_ACT1_STATE, ACT1_REGISTERED, BalugaonHomeMend_EventScript_TVOne
+	msgbox BalugaonHomeMend_Text_TV, MSGBOX_SIGN
+	end
+
+BalugaonHomeMend_EventScript_TVOne::
+	msgbox BalugaonHomeMend_Text_TVOne, MSGBOX_SIGN
+	end
+
+BalugaonHomeMend_EventScript_TVFour::
+	msgbox BalugaonHomeMend_Text_TVFour, MSGBOX_SIGN
+	end
+
+BalugaonHomeMend_Text_TV:
+	.string "Bapa dried it out on the roof for nine\n"
+	.string "days. It works!\p"
+	.string "It only gets the gardening programme.\n"
+	.string "Nobody will hear a word against it.$"
+
+BalugaonHomeMend_Text_TVOne:
+	.string "A man in a studio is saying Balugaon\n"
+	.string "wrong. He’s been wrong four ways so far.$"
+
+BalugaonHomeMend_Text_TVFour:
+	.string "It’s Prasanta’s film again. Ma’s put a\n"
+	.string "cloth over the set, and left the sound\l"
+	.string "on.$"
+
+BalugaonHomeMend_EventScript_Bat::
+	msgbox BalugaonHomeMend_Text_Bat, MSGBOX_SIGN
+	end
+
+BalugaonHomeMend_Text_Bat:
+	.string "Your bat came through it all. It was\n"
+	.string "the wall behind it that left.$"
+
+BalugaonHomeMend_EventScript_Desk::
+	msgbox BalugaonHomeMend_Text_Desk, MSGBOX_SIGN
+	end
+
+BalugaonHomeMend_Text_Desk:
+	.string "“My Village, 200 words.” The ink ran.\n"
+	.string "You could write two thousand now.$"

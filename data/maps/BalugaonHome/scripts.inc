@@ -101,3 +101,55 @@ BalugaonHome_Text_TooFast:
 
 BalugaonHome_Text_SeeTrunk:
 	.string "There it is, by the wall. The blue trunk.$"
+
+BalugaonHome_EventScript_TV::
+	goto_if_eq VAR_BALUGAON_STATE, 2, BalugaonHome_EventScript_TVSnow
+	msgbox BalugaonHome_Text_TV, MSGBOX_SIGN
+	end
+
+BalugaonHome_EventScript_TVSnow::
+	msgbox BalugaonHome_Text_TVSnow, MSGBOX_SIGN
+	end
+
+BalugaonHome_Text_TV:
+	.string "It’s the cricket. India need nine off\n"
+	.string "the last over.\p"
+	.string "A strip along the bottom says CYCLONE\n"
+	.string "WARNING. It’s covering up the score.$"
+
+BalugaonHome_Text_TVSnow:
+	.string "The picture’s all snow. The aerial went\n"
+	.string "past the window a minute ago.\p"
+	.string "You’ll never know about the nine runs.$"
+
+BalugaonHome_EventScript_Bat::
+	msgbox BalugaonHome_Text_Bat, MSGBOX_SIGN
+	end
+
+BalugaonHome_Text_Bat:
+	.string "Your bat. The ball under it has been\n"
+	.string "over the temple wall eleven times.$"
+
+BalugaonHome_EventScript_Plant::
+	msgbox BalugaonHome_Text_Plant, MSGBOX_SIGN
+	end
+
+BalugaonHome_Text_Plant:
+	.string "A money plant. Ma says it brings luck\n"
+	.string "if you steal it. This one’s bought.$"
+
+BalugaonHome_EventScript_Pots::
+	msgbox BalugaonHome_Text_Pots, MSGBOX_SIGN
+	end
+
+BalugaonHome_Text_Pots:
+	.string "Drinking water, in the brass and the\n"
+	.string "blue. It’s cold even in May.$"
+
+BalugaonHome_EventScript_Desk::
+	msgbox BalugaonHome_Text_Desk, MSGBOX_SIGN
+	end
+
+BalugaonHome_Text_Desk:
+	.string "Your homework: “My Village, 200 words.”\n"
+	.string "You’ve written forty. Nine are “very”.$"
