@@ -17046,19 +17046,18 @@ Class: Leader
 Pic: Chakra Budhan
 Gender: Male
 Music: Male
-Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
 Nuzleaf
-Level: 26
+Level: 27
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Razor Leaf
 - Fake Out
-- Growth
+- Feint Attack
 
 Sawsbuck
-Level: 26
+Level: 27
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Razor Leaf
 - Double Kick
@@ -17069,4 +17068,4 @@ Level: 29
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Horn Leech
 - Shadow Sneak
-- Ingrain
+- Confuse Ray
