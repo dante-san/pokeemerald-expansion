@@ -17046,17 +17046,19 @@ Class: Leader
 Pic: Chakra Budhan
 Gender: Male
 Music: Male
+Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Nuzleaf
+Nuzleaf @ Oran Berry
 Level: 27
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Razor Leaf
 - Fake Out
 - Feint Attack
+- Rock Tomb
 
-Sawsbuck
+Sawsbuck @ Oran Berry
 Level: 27
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Razor Leaf
