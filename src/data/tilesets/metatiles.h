@@ -552,5 +552,9 @@ const u16 gMetatiles_Rourkela[] = INCBIN_U16("data/tilesets/primary/rourkela/met
 const u16 gMetatileAttributes_Rourkela[] = INCBIN_U16("data/tilesets/primary/rourkela/metatile_attributes.bin");
 const u16 gMetatiles_RourkelaB[] = INCBIN_U16("data/tilesets/secondary/rourkela_b/metatiles.bin");
 const u16 gMetatileAttributes_RourkelaB[] = INCBIN_U16("data/tilesets/secondary/rourkela_b/metatile_attributes.bin");
+const u16 gMetatiles_KhordhaCave[] = INCBIN_U16("data/tilesets/primary/khordha_cave/metatiles.bin");
+const u16 gMetatileAttributes_KhordhaCave[] = INCBIN_U16("data/tilesets/primary/khordha_cave/metatile_attributes.bin");
+const u16 gMetatiles_KhordhaCaveB[] = INCBIN_U16("data/tilesets/secondary/khordha_cave_b/metatiles.bin");
+const u16 gMetatileAttributes_KhordhaCaveB[] = INCBIN_U16("data/tilesets/secondary/khordha_cave_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

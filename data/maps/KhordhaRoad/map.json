@@ -543,6 +543,13 @@
       "elevation": 0,
       "dest_map": "MAP_KHORDHA",
       "dest_warp_id": "4"
+    },
+    {
+      "x": 15,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_CAVE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [

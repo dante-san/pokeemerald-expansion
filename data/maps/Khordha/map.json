@@ -111,7 +111,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Ducklett",
-      "flag": "0"
+      "flag": "FLAG_TEMP_12"
     },
     {
       "local_id": "LOCALID_KHORDHA_BIKASH",
@@ -153,7 +153,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Kuntala",
-      "flag": "FLAG_TEMP_12"
+      "flag": "FLAG_TEMP_13"
     },
     {
       "local_id": "LOCALID_KHORDHA_TIKAN",
@@ -167,7 +167,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Tikan",
-      "flag": "FLAG_TEMP_12"
+      "flag": "FLAG_TEMP_13"
     },
     {
       "local_id": "LOCALID_KHORDHA_MACHOP",
@@ -181,7 +181,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Machop",
-      "flag": "FLAG_TEMP_12"
+      "flag": "FLAG_TEMP_13"
     },
     {
       "local_id": "LOCALID_KHORDHA_RADISH",
@@ -195,7 +195,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Radish",
-      "flag": "FLAG_TEMP_12"
+      "flag": "FLAG_TEMP_13"
     },
     {
       "local_id": "LOCALID_KHORDHA_MACHOKE",
@@ -251,7 +251,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Tuku",
-      "flag": "FLAG_TEMP_13"
+      "flag": "FLAG_TEMP_14"
     },
     {
       "local_id": "LOCALID_KHORDHA_SANDAL",
@@ -265,7 +265,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Sandal",
-      "flag": "FLAG_TEMP_13"
+      "flag": "FLAG_TEMP_14"
     },
     {
       "local_id": "LOCALID_KHORDHA_MILK",
@@ -279,7 +279,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Milk",
-      "flag": "FLAG_TEMP_14"
+      "flag": "FLAG_TEMP_15"
     },
     {
       "local_id": "LOCALID_KHORDHA_SMITH",
@@ -349,7 +349,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Puff",
-      "flag": "0"
+      "flag": "FLAG_TEMP_12"
     },
     {
       "local_id": "LOCALID_KHORDHA_READER",
@@ -363,7 +363,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Reader",
-      "flag": "FLAG_TEMP_15"
+      "flag": "FLAG_TEMP_16"
     },
     {
       "local_id": "LOCALID_KHORDHA_GHUGNI",
@@ -377,7 +377,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Ghugni",
-      "flag": "FLAG_TEMP_16"
+      "flag": "FLAG_TEMP_17"
     },
     {
       "local_id": "LOCALID_KHORDHA_STORY",
@@ -391,7 +391,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Story",
-      "flag": "FLAG_TEMP_16"
+      "flag": "FLAG_TEMP_17"
     },
     {
       "local_id": "LOCALID_KHORDHA_STORY2",
@@ -405,7 +405,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Story2",
-      "flag": "FLAG_TEMP_16"
+      "flag": "FLAG_TEMP_17"
     },
     {
       "local_id": "LOCALID_KHORDHA_GLOW",
@@ -419,7 +419,91 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Khordha_EventScript_Glow",
-      "flag": "FLAG_TEMP_17"
+      "flag": "FLAG_TEMP_18"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_KAL",
+      "graphics_id": "OBJ_EVENT_GFX_KALPANA",
+      "x": 10,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_19"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_DHR",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 8,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_19"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_KUN",
+      "graphics_id": "OBJ_EVENT_GFX_MAUSI",
+      "x": 9,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_19"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_TIK",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
+      "x": 7,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_19"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_YOUNG",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ONIX)",
+      "x": 16,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Khordha_EventScript_Young",
+      "flag": "FLAG_TEMP_1A"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_DASA",
+      "graphics_id": "OBJ_EVENT_GFX_UNCLE",
+      "x": 36,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Khordha_EventScript_Dasa",
+      "flag": "0"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
@@ -536,6 +620,13 @@
       "elevation": 0,
       "dest_map": "MAP_CHANDAKA_ROAD",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 12,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_CAVE",
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [],
@@ -715,6 +806,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Khordha_EventScript_Sign22"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 26,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "Khordha_EventScript_Stair"
     }
   ]
 }

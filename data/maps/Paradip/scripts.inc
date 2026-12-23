@@ -828,6 +828,49 @@ Paradip_EventScript_Juhi4::
 	release
 	end
 
+Paradip_EventScript_Raghab::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_AWARE3, Paradip_EventScript_Raghab_again
+	setflag FLAG_CH_AWARE3
+	setspeaker Name_Raghab
+	msgbox Paradip_Text_130, MSGBOX_DEFAULT
+	setspeaker Name_Raghab
+	msgbox Paradip_Text_131, MSGBOX_DEFAULT
+	setspeaker Name_Raghab
+	msgbox Paradip_Text_132, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Raghab_again::
+	goto_if_unset FLAG_CH_AWARE0, Paradip_EventScript_Raghab_still
+	goto_if_unset FLAG_CH_AWARE1, Paradip_EventScript_Raghab_still
+	goto_if_unset FLAG_CH_AWARE2, Paradip_EventScript_Raghab_still
+	goto_if_unset FLAG_CH_AWARE3, Paradip_EventScript_Raghab_still
+	goto_if_set FLAG_CH_AWARE_GIFT, Paradip_EventScript_Raghab_bye
+	setspeaker Name_Raghab
+	msgbox Paradip_Text_133, MSGBOX_DEFAULT
+	setspeaker Name_Raghab
+	msgbox Paradip_Text_134, MSGBOX_DEFAULT
+	setspeaker NULL
+	giveitem ITEM_RARE_CANDY
+	goto_if_eq VAR_RESULT, FALSE, Paradip_EventScript_Raghab_bagfull
+	setflag FLAG_CH_AWARE_GIFT
+Paradip_EventScript_Raghab_bye::
+	setspeaker Name_Raghab
+	msgbox Paradip_Text_135, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Raghab_bagfull::
+	setspeaker Name_Raghab
+	msgbox Paradip_Text_136, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Raghab_still::
+	setspeaker Name_Raghab
+	msgbox Paradip_Text_137, MSGBOX_DEFAULT
+	release
+	end
+
 Paradip_Text_1:
 	.string "PARADIP\p"
 	.string "Ships to the left, boats to the right,\n"
@@ -1475,3 +1518,40 @@ Paradip_Text_129:
 	.string "long, and he looks as if he’s started a\l"
 	.string "war in it.\p"
 	.string "He was telling them to have DINNER.$"
+
+Paradip_Text_130:
+	.string "The others go for a walk when they feel\n"
+	.string "like it. You only ever move when\l"
+	.string "somebody wants you to.$"
+
+Paradip_Text_131:
+	.string "I’m not frightened of it. I think it’s\n"
+	.string "nice. Somebody’s sat down, wherever\l"
+	.string "they are, and they’ve decided to spend\l"
+	.string "their evening on us.$"
+
+Paradip_Text_132:
+	.string "Say hello to them for me.$"
+
+Paradip_Text_133:
+	.string "So you’ve talked to all four of us.\n"
+	.string "Nobody ever does that. They’ve got\l"
+	.string "somewhere to be.$"
+
+Paradip_Text_134:
+	.string "This was in my pocket when I started. I\n"
+	.string "never bought it. I think it’s always\l"
+	.string "been for you.$"
+
+Paradip_Text_135:
+	.string "Save before you go, won’t you? …I don’t\n"
+	.string "know why I say that. I just always feel\l"
+	.string "better when you have.$"
+
+Paradip_Text_136:
+	.string "Your bag’s full. Of course it is. I’ll hold\n"
+	.string "it. I’m not going anywhere, am I?$"
+
+Paradip_Text_137:
+	.string "Are they comfortable? Have they had\n"
+	.string "their tea?$"

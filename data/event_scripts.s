@@ -504,6 +504,7 @@ gStdScripts_End::
 	.include "data/maps/KhordhaAkhada/scripts.inc"
 @ [chakra maps] written by world/build.py
 	.include "data/maps/BalugaonGrown/scripts.inc"
+	.include "data/maps/KhordhaCave/scripts.inc"
 	.include "data/maps/ChandakaRoad/scripts.inc"
 	.include "data/maps/Bhubaneswar/scripts.inc"
 	.include "data/maps/NeemSahi/scripts.inc"
@@ -559,6 +560,9 @@ gStdScripts_End::
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"
 @ [/chakra bus]
+@ [chakra echo] written by world/build.py
+	.include "data/scripts/chakra_echo.inc"
+@ [/chakra echo]
 	.include "data/maps/SSTidalCorridor/scripts.inc"
 	.include "data/maps/SSTidalLowerDeck/scripts.inc"
 	.include "data/maps/SSTidalRooms/scripts.inc"

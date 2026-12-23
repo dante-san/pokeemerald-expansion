@@ -11,6 +11,8 @@ const u8 *const gSpeakerNamesTable[SP_NAME_COUNT] =
     [SP_NAME_BIRA] = COMPOUND_STRING("Bira"),
     [SP_NAME_ISHA] = COMPOUND_STRING("Isha"),
 // [chakra names] written by world/build.py
+    [SP_NAME_RITU] = COMPOUND_STRING("Ritu"),
+    [SP_NAME_JAGU] = COMPOUND_STRING("Jagu"),
     [SP_NAME_SABITA] = COMPOUND_STRING("Sabita"),
     [SP_NAME_BULU] = COMPOUND_STRING("Bulu"),
     [SP_NAME_NIRMALA] = COMPOUND_STRING("Nirmala"),

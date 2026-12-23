@@ -342,7 +342,10 @@ KhordhaRoad_Text_20:
 	.string "First water’s for whoever’s thirsty.\n"
 	.string "Second’s for the pot. That’s\l"
 	.string "Grandmother’s rule. She has eleven, but\l"
-	.string "that one’s the best.$"
+	.string "that one’s the best.\p"
+	.string "There’s a crack in the rock beside the\n"
+	.string "upper fall. It breathes. Deerling won’t\l"
+	.string "drink on that side.$"
 
 KhordhaRoad_Text_21:
 	.string "The pond’s a hand lower than last week.\n"

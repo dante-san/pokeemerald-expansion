@@ -718,6 +718,47 @@ Cuttack_EventScript_Yard_c0::
 	release
 	end
 
+Cuttack_EventScript_Bubu::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_AWARE2, Cuttack_EventScript_Bubu_again
+	setflag FLAG_CH_AWARE2
+	setspeaker Name_Bubu
+	msgbox Cuttack_Text_112, MSGBOX_DEFAULT
+	setspeaker Name_Bubu
+	msgbox Cuttack_Text_113, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Bubu_again::
+	goto_if_unset FLAG_CH_AWARE0, Cuttack_EventScript_Bubu_still
+	goto_if_unset FLAG_CH_AWARE1, Cuttack_EventScript_Bubu_still
+	goto_if_unset FLAG_CH_AWARE2, Cuttack_EventScript_Bubu_still
+	goto_if_unset FLAG_CH_AWARE3, Cuttack_EventScript_Bubu_still
+	goto_if_set FLAG_CH_AWARE_GIFT, Cuttack_EventScript_Bubu_bye
+	setspeaker Name_Bubu
+	msgbox Cuttack_Text_114, MSGBOX_DEFAULT
+	setspeaker Name_Bubu
+	msgbox Cuttack_Text_115, MSGBOX_DEFAULT
+	setspeaker NULL
+	giveitem ITEM_RARE_CANDY
+	goto_if_eq VAR_RESULT, FALSE, Cuttack_EventScript_Bubu_bagfull
+	setflag FLAG_CH_AWARE_GIFT
+Cuttack_EventScript_Bubu_bye::
+	setspeaker Name_Bubu
+	msgbox Cuttack_Text_116, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Bubu_bagfull::
+	setspeaker Name_Bubu
+	msgbox Cuttack_Text_117, MSGBOX_DEFAULT
+	release
+	end
+Cuttack_EventScript_Bubu_still::
+	setspeaker Name_Bubu
+	msgbox Cuttack_Text_118, MSGBOX_DEFAULT
+	release
+	end
+
 Cuttack_Movement_1:
 	walk_in_place_faster_right
 	step_end
@@ -1279,3 +1320,37 @@ Cuttack_Text_111:
 	.string "You did three breaches in one morning.\n"
 	.string "I’ve got men who’ve been on one since\l"
 	.string "Tuesday.$"
+
+Cuttack_Text_112:
+	.string "I’ve counted. Nineteen thousand people\n"
+	.string "live in this city. There are about thirty\l"
+	.string "houses.$"
+
+Cuttack_Text_113:
+	.string "I went to the municipal office about it.\n"
+	.string "They looked at me as if I’d said it out\l"
+	.string "loud.$"
+
+Cuttack_Text_114:
+	.string "So you’ve talked to all four of us.\n"
+	.string "Nobody ever does that. They’ve got\l"
+	.string "somewhere to be.$"
+
+Cuttack_Text_115:
+	.string "This was in my pocket when I started. I\n"
+	.string "never bought it. I think it’s always\l"
+	.string "been for you.$"
+
+Cuttack_Text_116:
+	.string "Save before you go, won’t you? …I don’t\n"
+	.string "know why I say that. I just always feel\l"
+	.string "better when you have.$"
+
+Cuttack_Text_117:
+	.string "Your bag’s full. Of course it is. I’ll hold\n"
+	.string "it. I’m not going anywhere, am I?$"
+
+Cuttack_Text_118:
+	.string "And the DOORS. Half of them only ever\n"
+	.string "say what it smells like inside. Try one.\l"
+	.string "Go on.$"

@@ -1410,6 +1410,14 @@ enum NationalDexOrder
     F(MAGBY) \
     F(MAGMAR) \
     F(MAGMORTAR) \
+    F(WAILMER) \
+    F(WAILORD) \
+    F(ZUBAT) \
+    F(GOLBAT) \
+    F(CROBAT) \
+    F(NOIBAT) \
+    F(NOIVERN) \
+    F(CARBINK) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

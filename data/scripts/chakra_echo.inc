@@ -1,0 +1,44 @@
+@ Written by world/build.py: the Dhwani. source/src/chakra_echo.c has the ring and the light.
+Chakra_EventScript_Dhwani::
+	lockall
+	callnative ChakraEcho_Listen
+	copyvar VAR_0x8009, VAR_RESULT
+	copyvar VAR_0x8008, VAR_0x8005
+	setvar VAR_0x8006, 0
+	playse SE_M_BELLY_DRUM
+	callnative ChakraEcho_Ring
+	goto_if_lt VAR_0x8008, 2, Chakra_EventScript_DhwaniLit
+	callnative ChakraEcho_Bright
+	waitstate
+Chakra_EventScript_DhwaniLit::
+	setvar VAR_0x8006, 1
+	playse SE_M_HEAL_BELL
+	callnative ChakraEcho_Ring
+	delay 50
+	goto_if_eq VAR_0x8009, 255, Chakra_EventScript_DhwaniQuiet
+	call_if_eq VAR_0x8009, 0, BalugaonMend_EventScript_Whale
+	call_if_eq VAR_0x8009, 1, BalugaonGrown_EventScript_Whale
+	call_if_eq VAR_0x8009, 2, Khordha_EventScript_Knock
+	call_if_eq VAR_0x8009, 3, Khordha_EventScript_Hum
+	call_if_eq VAR_0x8009, 4, KhordhaCave_EventScript_RingA
+	call_if_eq VAR_0x8009, 5, KhordhaCave_EventScript_RingB
+	call_if_eq VAR_0x8009, 6, KhordhaCave_EventScript_RingC
+	call_if_eq VAR_0x8009, 7, KhordhaCave_EventScript_Horn
+	goto Chakra_EventScript_DhwaniEnd
+Chakra_EventScript_DhwaniQuiet::
+	goto_if_ge VAR_0x8008, 2, Chakra_EventScript_DhwaniEnd
+	setspeaker NULL
+	msgbox Chakra_Text_DhwaniQuiet, MSGBOX_DEFAULT
+Chakra_EventScript_DhwaniEnd::
+	closemessage
+	goto_if_lt VAR_0x8008, 2, Chakra_EventScript_DhwaniDone
+	callnative ChakraEcho_Dim
+	waitstate
+Chakra_EventScript_DhwaniDone::
+	releaseall
+	end
+
+Chakra_Text_DhwaniQuiet:
+	.string "It rings. You listen till there isn’t any\n"
+	.string "of it left.$"
+

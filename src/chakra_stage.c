@@ -70,6 +70,9 @@ static const u16 sPal_SteelTown[] = INCGFX_U16("graphics/battle_environment/chak
 static const u32 sTiles_Hockey[] = INCGFX_U32("graphics/battle_environment/chakra/hockey/tiles.png", ".4bpp.smol");
 static const u32 sMap_Hockey[] = INCGFX_U32("graphics/battle_environment/chakra/hockey/map.bin", ".smolTM");
 static const u16 sPal_Hockey[] = INCGFX_U16("graphics/battle_environment/chakra/hockey/palette.pal", ".gbapal");
+static const u32 sTiles_Cave[] = INCGFX_U32("graphics/battle_environment/chakra/cave/tiles.png", ".4bpp.smol");
+static const u32 sMap_Cave[] = INCGFX_U32("graphics/battle_environment/chakra/cave/map.bin", ".smolTM");
+static const u16 sPal_Cave[] = INCGFX_U16("graphics/battle_environment/chakra/cave/palette.pal", ".gbapal");
 
 #define STAGE(name) {sTiles_##name, sMap_##name, sPal_##name}
 
@@ -100,6 +103,7 @@ static const struct
     [MAP_BATTLE_SCENE_PLATEAU - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(Plateau), &sLagoon},
     [MAP_BATTLE_SCENE_STEEL_TOWN - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(SteelTown), &sLagoon},
     [MAP_BATTLE_SCENE_HOCKEY - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(Hockey), NULL},
+    [MAP_BATTLE_SCENE_CAVE - MAP_BATTLE_SCENE_FIRST_STAGE] = {STAGE(Cave), NULL},
 };
 
 const struct ChakraStage *GetChakraStage(u32 scene, u32 environment)

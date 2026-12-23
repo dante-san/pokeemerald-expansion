@@ -468,6 +468,47 @@ Bhubaneswar_EventScript_Duck2::
 	release
 	end
 
+Bhubaneswar_EventScript_Guddu::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_AWARE1, Bhubaneswar_EventScript_Guddu_again
+	setflag FLAG_CH_AWARE1
+	setspeaker Name_Guddu
+	msgbox Bhubaneswar_Text_73, MSGBOX_DEFAULT
+	setspeaker Name_Guddu
+	msgbox Bhubaneswar_Text_74, MSGBOX_DEFAULT
+	release
+	end
+Bhubaneswar_EventScript_Guddu_again::
+	goto_if_unset FLAG_CH_AWARE0, Bhubaneswar_EventScript_Guddu_still
+	goto_if_unset FLAG_CH_AWARE1, Bhubaneswar_EventScript_Guddu_still
+	goto_if_unset FLAG_CH_AWARE2, Bhubaneswar_EventScript_Guddu_still
+	goto_if_unset FLAG_CH_AWARE3, Bhubaneswar_EventScript_Guddu_still
+	goto_if_set FLAG_CH_AWARE_GIFT, Bhubaneswar_EventScript_Guddu_bye
+	setspeaker Name_Guddu
+	msgbox Bhubaneswar_Text_75, MSGBOX_DEFAULT
+	setspeaker Name_Guddu
+	msgbox Bhubaneswar_Text_76, MSGBOX_DEFAULT
+	setspeaker NULL
+	giveitem ITEM_RARE_CANDY
+	goto_if_eq VAR_RESULT, FALSE, Bhubaneswar_EventScript_Guddu_bagfull
+	setflag FLAG_CH_AWARE_GIFT
+Bhubaneswar_EventScript_Guddu_bye::
+	setspeaker Name_Guddu
+	msgbox Bhubaneswar_Text_77, MSGBOX_DEFAULT
+	release
+	end
+Bhubaneswar_EventScript_Guddu_bagfull::
+	setspeaker Name_Guddu
+	msgbox Bhubaneswar_Text_78, MSGBOX_DEFAULT
+	release
+	end
+Bhubaneswar_EventScript_Guddu_still::
+	setspeaker Name_Guddu
+	msgbox Bhubaneswar_Text_79, MSGBOX_DEFAULT
+	release
+	end
+
 Bhubaneswar_Text_1:
 	.string "River mist. You can’t see your own shoes\n"
 	.string "on the Kathajodi road.\p"
@@ -856,3 +897,36 @@ Bhubaneswar_Text_72:
 	.string "Ducklett is teaching a very small\n"
 	.string "Ducklett to stand on one leg. Neither\l"
 	.string "of them is good at it.$"
+
+Bhubaneswar_Text_73:
+	.string "Do me a favour. Walk off till you can’t\n"
+	.string "see me, and then come back FAST. I want\l"
+	.string "to know if I’m still here when nobody’s\l"
+	.string "looking.$"
+
+Bhubaneswar_Text_74:
+	.string "I asked my friend to check. But he\n"
+	.string "stopped as well.$"
+
+Bhubaneswar_Text_75:
+	.string "So you’ve talked to all four of us.\n"
+	.string "Nobody ever does that. They’ve got\l"
+	.string "somewhere to be.$"
+
+Bhubaneswar_Text_76:
+	.string "This was in my pocket when I started. I\n"
+	.string "never bought it. I think it’s always\l"
+	.string "been for you.$"
+
+Bhubaneswar_Text_77:
+	.string "Save before you go, won’t you? …I don’t\n"
+	.string "know why I say that. I just always feel\l"
+	.string "better when you have.$"
+
+Bhubaneswar_Text_78:
+	.string "Your bag’s full. Of course it is. I’ll hold\n"
+	.string "it. I’m not going anywhere, am I?$"
+
+Bhubaneswar_Text_79:
+	.string "Well? Was I? …You can’t tell either, can\n"
+	.string "you.$"

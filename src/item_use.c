@@ -359,6 +359,19 @@ static void ItemUseOnFieldCB_Rod(u8 taskId)
     DestroyTask(taskId);
 }
 
+static void ItemUseOnFieldCB_Dhwani(u8 taskId)
+{
+    LockPlayerFieldControls();
+    ScriptContext_SetupScript(Chakra_EventScript_Dhwani);
+    DestroyTask(taskId);
+}
+
+void ItemUseOutOfBattle_Dhwani(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseOnFieldCB_Dhwani;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
 void ItemUseOutOfBattle_Itemfinder(u8 var)
 {
     IncrementGameStat(GAME_STAT_USED_ITEMFINDER);

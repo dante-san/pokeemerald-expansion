@@ -1057,6 +1057,34 @@ static u8 StartUpdateOrbFlashEffect(s32 centerX, s32 centerY, s32 initialFlashRa
 #undef tFlashRadiusDelta
 #undef tClearScanlineEffect
 
+// The dark opening and closing round the player, a few pixels a frame. Follow with waitstate.
+static void Task_ChakraFlash(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+
+    if (data[1] < data[2])
+        data[1] = min(data[1] + data[3], data[2]);
+    else
+        data[1] = max(data[1] - data[3], data[2]);
+    CpuFill16(0, gScanlineEffectRegBuffers[gScanlineEffect.srcBuffer], DISPLAY_HEIGHT * 2); // nothing left over above and below a smaller circle
+    SetFlashScanlineEffectWindowBoundaries(gScanlineEffectRegBuffers[gScanlineEffect.srcBuffer], DISPLAY_WIDTH / 2, DISPLAY_HEIGHT / 2, data[1]);
+    if (data[1] == data[2] && ++data[4] == 2) // both buffers
+    {
+        ScriptContext_Enable();
+        DestroyTask(taskId);
+    }
+}
+
+void ChakraFlash(u32 from, u32 to, u32 step)
+{
+    s16 *data = gTasks[CreateTask(Task_ChakraFlash, 80)].data;
+
+    data[1] = sFlashLevelToRadius[from];
+    data[2] = sFlashLevelToRadius[to];
+    data[3] = step;
+    ScriptContext_Stop();
+}
+
 // A higher flash level is a smaller flash radius (more darkness). 0 is full brightness
 void AnimateFlash(u8 newFlashLevel)
 {

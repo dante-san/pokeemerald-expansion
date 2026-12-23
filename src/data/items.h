@@ -14093,18 +14093,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DOWSING_MACHINE] =
     {
-        .name = ITEM_NAME("Dowsing Machine"),
+        .name = ITEM_NAME("Dhwani"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A device that\n"
-            "signals an invisible\n"
-            "item by sound."),
+            "A brass drum, a crystal\n"
+            "core. Strike it, and\n"
+            "the dark answers."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
-        .fieldUseFunc = ItemUseOutOfBattle_Itemfinder,
-        .iconPic = gItemIcon_DowsingMachine,
-        .iconPalette = gItemIconPalette_DowsingMachine,
+        .fieldUseFunc = ItemUseOutOfBattle_Dhwani,
+        .iconPic = gItemIcon_Dhwani,
+        .iconPalette = gItemIconPalette_Dhwani,
     },
 
     [ITEM_TOWN_MAP] =

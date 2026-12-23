@@ -2431,5 +2431,29 @@ const struct Tileset gTileset_RourkelaB =
     .metatileAttributes = gMetatileAttributes_RourkelaB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_KhordhaCave =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KhordhaCave,
+    .palettes = gTilesetPalettes_KhordhaCave,
+    .metatiles = gMetatiles_KhordhaCave,
+    .metatileAttributes = gMetatileAttributes_KhordhaCave,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KhordhaCaveB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KhordhaCaveB,
+    .palettes = gTilesetPalettes_KhordhaCave,
+    .metatiles = gMetatiles_KhordhaCaveB,
+    .metatileAttributes = gMetatileAttributes_KhordhaCaveB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

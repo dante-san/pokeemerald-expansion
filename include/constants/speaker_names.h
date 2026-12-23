@@ -14,6 +14,8 @@ enum SpeakerNames {
     SP_NAME_BIRA,
     SP_NAME_ISHA,
 // [chakra names] written by world/build.py
+    SP_NAME_RITU,
+    SP_NAME_JAGU,
     SP_NAME_SABITA,
     SP_NAME_BULU,
     SP_NAME_NIRMALA,

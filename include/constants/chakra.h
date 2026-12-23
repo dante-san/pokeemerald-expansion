@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0xC817      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xB215      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -257,6 +257,25 @@
 #define FLAG_CH_NOTEAM                           0x4CE
 #define FLAG_CH_FOREMAN                          0x4CF
 #define FLAG_CH_NOPLANT                          0x4D0
+#define FLAG_CH_KEPT                             0x4D1
+#define FLAG_CH_DHWANI                           0x4D2
+#define FLAG_CH_CRY_A                            0x4D3
+#define FLAG_CH_CRY_B                            0x4D4
+#define FLAG_CH_CRY_C                            0x4D5
+#define FLAG_CH_CRY_ALL                          0x4D6
+#define FLAG_CH_ITEM_KHORDHA_CAVE_1              0x4D7
+#define FLAG_CH_ITEM_KHORDHA_CAVE_2              0x4D8
+#define FLAG_CH_ITEM_KHORDHA_CAVE_3              0x4D9
+#define FLAG_CH_NO_CATCH                         0x4DA
+#define FLAG_CH_BURST                            0x4DB
+#define FLAG_CH_HILL_WATER                       0x4DC
+#define FLAG_CH_WAITS                            0x4DD
+#define FLAG_CH_AWARE0                           0x4DE
+#define FLAG_CH_AWARE1                           0x4DF
+#define FLAG_CH_AWARE2                           0x4E0
+#define FLAG_CH_AWARE3                           0x4E1
+#define FLAG_CH_AWARE_GIFT                       0x4E2
+#define FLAG_CH_WHALE                            0x4E3
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

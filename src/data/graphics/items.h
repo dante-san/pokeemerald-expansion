@@ -1838,6 +1838,8 @@ const u16 gItemIconPalette_GoodRod[] = INCGFX_U16("graphics/items/icon_palettes/
 const u32 gItemIcon_SuperRod[] = INCGFX_U32("graphics/items/icons/super_rod.png", ".4bpp.smol");
 const u16 gItemIconPalette_SuperRod[] = INCGFX_U16("graphics/items/icon_palettes/super_rod.pal", ".gbapal");
 
+const u32 gItemIcon_Dhwani[] = INCGFX_U32("graphics/items/icons/dhwani.png", ".4bpp.smol");
+const u16 gItemIconPalette_Dhwani[] = INCGFX_U16("graphics/items/icon_palettes/dhwani.pal", ".gbapal");
 const u32 gItemIcon_DowsingMachine[] = INCGFX_U32("graphics/items/icons/dowsing_machine.png", ".4bpp.smol");
 const u16 gItemIconPalette_DowsingMachine[] = INCGFX_U16("graphics/items/icon_palettes/dowsing_machine.pal", ".gbapal");
 

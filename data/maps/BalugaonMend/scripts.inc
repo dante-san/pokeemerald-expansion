@@ -95,6 +95,45 @@ BalugaonMend_EventScript_OurSign11::
 	msgbox BalugaonMend_Text_12, MSGBOX_SIGN
 	end
 
+BalugaonMend_EventScript_Whale::
+	gettimeofday
+	goto_if_ne VAR_0x8000, TIME_NIGHT, BalugaonMend_EventScript_Whale_day
+	closemessage
+	delay 60
+	waitse
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	playse SE_M_WHIRLPOOL
+	setvar VAR_0x8004, SPECIES_WAILORD
+	setvar VAR_0x8005, 182
+	setvar VAR_0x8006, 66
+	callnative ChakraGreat_Rise
+	waitstate
+	delay 40
+	goto_if_set FLAG_CH_WHALE, BalugaonMend_EventScript_Whale_more
+	setflag FLAG_CH_WHALE
+	setspeaker NULL
+	msgbox BalugaonMend_Text_13, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonMend_Text_14, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonMend_Text_15, MSGBOX_DEFAULT
+	goto BalugaonMend_EventScript_Whale_down
+BalugaonMend_EventScript_Whale_more::
+	setspeaker NULL
+	msgbox BalugaonMend_Text_16, MSGBOX_DEFAULT
+BalugaonMend_EventScript_Whale_down::
+	closemessage
+	delay 40
+	playse SE_M_SURF
+	callnative ChakraGreat_Sink
+	waitstate
+	return
+BalugaonMend_EventScript_Whale_day::
+	setspeaker NULL
+	msgbox BalugaonMend_Text_17, MSGBOX_DEFAULT
+	return
+
 BalugaonMend_Text_1:
 	.string "The whole roof’s a morning’s work, if\n"
 	.string "somebody had a ladder. We HAD a ladder.\l"
@@ -132,7 +171,10 @@ BalugaonMend_Text_7:
 	.string "She turned over twice and came home on\n"
 	.string "her own. You don’t scrap a boat like\l"
 	.string "that. You say thank you, and you get\l"
-	.string "the tar.$"
+	.string "the tar.\p"
+	.string "She won’t lie quiet off the end of that\n"
+	.string "pier at night, though. She says\l"
+	.string "something comes up to look at her.$"
 
 BalugaonMend_Text_8:
 	.string "She’s been out as far as the first\n"
@@ -160,6 +202,28 @@ BalugaonMend_Text_11:
 BalugaonMend_Text_12:
 	.string "ROAD WASHED OUT.\p"
 	.string "Under it, in crayon: “but only a bit”.$"
+
+BalugaonMend_Text_13:
+	.string "Something turns over in the lake, the\n"
+	.string "way you turn over in bed. All along the\l"
+	.string "shore, the boats knock together.$"
+
+BalugaonMend_Text_14:
+	.string "It’s white with age. It’s got one eye\n"
+	.string "out of the water, and you’re in it.$"
+
+BalugaonMend_Text_15:
+	.string "It sings a line. Then it stops, for as\n"
+	.string "long as another line would take.$"
+
+BalugaonMend_Text_16:
+	.string "It came. It sings its line, and leaves\n"
+	.string "the gap, and waits.$"
+
+BalugaonMend_Text_17:
+	.string "The note goes out along the top of the\n"
+	.string "water, a long way. A Wingull looks round.\l"
+	.string "Nothing else does. Not in this light.$"
 @ [/chakra life]
 BalugaonMend_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, BalugaonMend_OnTransition

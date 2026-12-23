@@ -61,6 +61,10 @@ Name_Kanak::
 	.string "Kanak$"
 Name_Jhunu::
 	.string "Jhunu$"
+Name_Ritu::
+	.string "Ritu$"
+Name_Jagu::
+	.string "Jagu$"
 Name_Sabita::
 	.string "Sabita$"
 Name_Barsha::
@@ -135,8 +139,6 @@ Name_Boss::
 	.string "Hari$"
 Name_Boss2::
 	.string "Madhu$"
-Name_Jagu::
-	.string "Jagu$"
 Name_Om::
 	.string "Om$"
 Name_Iron::
@@ -501,3 +503,11 @@ Name_Salome7::
 	.string "Salome$"
 Name_Anand7::
 	.string "Anand$"
+Name_Dasa::
+	.string "Dasa$"
+Name_Guddu::
+	.string "Guddu$"
+Name_Bubu::
+	.string "Bubu$"
+Name_Raghab::
+	.string "Raghab$"

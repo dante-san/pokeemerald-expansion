@@ -10060,6 +10060,17 @@
       "border_filepath": "data/layouts/Rourkela/border.bin",
       "blockdata_filepath": "data/layouts/Rourkela/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_CAVE",
+      "name": "KhordhaCave_Layout",
+      "width": 32,
+      "height": 38,
+      "primary_tileset": "gTileset_KhordhaCave",
+      "secondary_tileset": "gTileset_KhordhaCaveB",
+      "border_filepath": "data/layouts/KhordhaCave/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaCave/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

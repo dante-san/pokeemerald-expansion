@@ -35,6 +35,7 @@ void DoPortholeWarp(void);
 void DoCableClubWarp(void);
 void DoContestHallWarp(void);
 void AnimateFlash(u8 newFlashLevel);
+void ChakraFlash(u32 from, u32 to, u32 step);
 void WriteBattlePyramidViewScanlineEffectBuffer(void);
 void DoSpinEnterWarp(void);
 void DoSpinExitWarp(void);

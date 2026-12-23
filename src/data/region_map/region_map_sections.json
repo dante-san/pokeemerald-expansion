@@ -1798,6 +1798,10 @@
       "y": 3,
       "width": 4,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_JHARANA_CAVE",
+      "name": "Jharana Cave"
     }
   ]
 }
