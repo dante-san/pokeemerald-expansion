@@ -225,15 +225,15 @@ BhubaneswarGym_EventScript_Barsha_later::
 	end
 
 BhubaneswarGym_EventScript_Alt_open::
-	setmetatile 7, 9, 254, 0
-	setmetatile 8, 9, 255, 0
-	setmetatile 9, 9, 122, 0
-	setmetatile 3, 11, 256, 0
-	setmetatile 3, 12, 257, 1
-	setmetatile 13, 14, 258, 0
-	setmetatile 13, 15, 259, 1
-	setmetatile 3, 17, 260, 0
-	setmetatile 3, 18, 261, 1
+	setmetatile 7, 9, 264, 0
+	setmetatile 8, 9, 265, 0
+	setmetatile 9, 9, 132, 0
+	setmetatile 3, 11, 266, 0
+	setmetatile 3, 12, 267, 1
+	setmetatile 13, 14, 268, 0
+	setmetatile 13, 15, 269, 1
+	setmetatile 3, 17, 270, 0
+	setmetatile 3, 18, 271, 1
 	return
 
 BhubaneswarGym_Text_1:

@@ -349,31 +349,31 @@ ParadipGym_EventScript_Sign7::
 	end
 
 ParadipGym_EventScript_Alt_lit0::
-	setmetatile 4, 25, 266, 0
+	setmetatile 4, 25, 278, 0
 	return
 
 ParadipGym_EventScript_Alt_lit1::
-	setmetatile 12, 21, 267, 0
+	setmetatile 12, 21, 279, 0
 	return
 
 ParadipGym_EventScript_Alt_lit2::
-	setmetatile 3, 13, 268, 0
+	setmetatile 3, 13, 280, 0
 	return
 
 ParadipGym_EventScript_Alt_lit3::
-	setmetatile 13, 11, 269, 0
+	setmetatile 13, 11, 281, 0
 	return
 
 ParadipGym_EventScript_Alt_lit4::
-	setmetatile 7, 2, 270, 1
-	setmetatile 8, 2, 271, 1
-	setmetatile 9, 2, 272, 1
-	setmetatile 7, 3, 273, 1
-	setmetatile 8, 3, 274, 1
-	setmetatile 9, 3, 275, 1
-	setmetatile 7, 4, 276, 1
-	setmetatile 8, 4, 277, 1
-	setmetatile 9, 4, 278, 1
+	setmetatile 7, 2, 282, 1
+	setmetatile 8, 2, 283, 1
+	setmetatile 9, 2, 284, 1
+	setmetatile 7, 3, 285, 1
+	setmetatile 8, 3, 286, 1
+	setmetatile 9, 3, 287, 1
+	setmetatile 7, 4, 288, 1
+	setmetatile 8, 4, 289, 1
+	setmetatile 9, 4, 290, 1
 	return
 
 ParadipGym_Text_1:
