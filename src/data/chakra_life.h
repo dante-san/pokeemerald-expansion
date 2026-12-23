@@ -457,6 +457,37 @@ static const u8 sSteps_RourkelaRoof_Purr[] = {21, 24, 24, 22, 1, 21, 12, 12, 0};
 static const u8 sSteps_RourkelaRoof_Fuse[] = {14, 21, 16, 16, 22, 1, 21, 6, 6, 0};
 static const u8 sSteps_RourkelaRoof_Dry[] = {13, 21, 10, 10, 3, 3, 14, 21, 8, 8, 4, 4, 22, 9, 21, 4, 4, 0};
 static const u8 sSteps_RourkelaRoof_Bina[] = {14, 21, 18, 18, 22, 1, 21, 8, 8, 16, 21, 8, 8, 0};
+static const u8 sSteps_ChandiShore_Ghanu[] = {15, 21, 12, 12, 16, 21, 6, 6, 22, 5, 21, 6, 6, 0};
+static const u8 sSteps_ChandiShore_Das[] = {13, 21, 20, 20, 22, 1, 21, 8, 8, 16, 21, 6, 6, 0};
+static const u8 sSteps_ChandiShore_Tia[] = {13, 21, 6, 6, 18, 21, 3, 3, 15, 21, 4, 4, 22, 0, 21, 4, 4, 16, 21, 6, 6, 0};
+static const u8 sSteps_ChandiShore_Slow[] = {13, 21, 24, 24, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_ChandiShore_Slow2[] = {13, 21, 24, 24, 22, 6, 21, 10, 10, 0};
+static const u8 sSteps_ChandiShore_Gull[] = {4, 4, 21, 4, 4, 3, 3, 21, 6, 6, 22, 8, 21, 4, 4, 0};
+static const u8 sSteps_ChandiShore_Psy[] = {13, 21, 14, 14, 22, 8, 21, 6, 6, 15, 21, 4, 4, 16, 21, 4, 4, 0};
+static const u8 sSteps_ChandiShore_Saji[] = {13, 21, 18, 18, 22, 1, 21, 8, 8, 15, 21, 8, 8, 0};
+static const u8 sSteps_ChandiFlat_Sudam[] = {15, 21, 16, 16, 13, 21, 12, 12, 22, 5, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Kanha[] = {16, 21, 8, 8, 15, 21, 6, 6, 18, 21, 3, 3, 22, 9, 21, 4, 4, 0};
+static const u8 sSteps_ChandiFlat_Firoz[] = {16, 21, 10, 10, 22, 5, 21, 5, 5, 16, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Swati[] = {15, 21, 16, 16, 22, 6, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Arun[] = {15, 21, 14, 14, 22, 9, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Mithi[] = {15, 21, 12, 12, 22, 0, 21, 6, 6, 13, 21, 5, 5, 0};
+static const u8 sSteps_ChandiFlat_Bat[] = {13, 21, 8, 8, 18, 21, 3, 3, 13, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Bowl[] = {14, 21, 10, 10, 6, 6, 21, 2, 2, 5, 5, 14, 21, 12, 12, 0};
+static const u8 sSteps_ChandiFlat_Happy[] = {15, 21, 14, 14, 22, 9, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Turner[] = {3, 3, 3, 13, 21, 12, 12, 4, 4, 4, 13, 21, 10, 10, 22, 1, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Kab1[] = {14, 21, 2, 2, 15, 21, 2, 2, 13, 21, 2, 2, 16, 21, 2, 2, 0};
+static const u8 sSteps_ChandiFlat_Kab2[] = {14, 21, 2, 2, 15, 21, 2, 2, 13, 21, 2, 2, 16, 21, 2, 2, 0};
+static const u8 sSteps_ChandiFlat_Kab3[] = {14, 21, 2, 2, 15, 21, 2, 2, 13, 21, 2, 2, 16, 21, 2, 2, 0};
+static const u8 sSteps_ChandiFlat_Ride1[] = {8, 8, 8, 8, 8, 8, 8, 8, 8, 21, 1, 1, 8, 8, 8, 8, 8, 8, 8, 8, 8, 21, 2, 2, 7, 7, 7, 7, 7, 7, 7, 7, 7, 21, 1, 1, 7, 7, 7, 7, 7, 7, 7, 7, 7, 21, 3, 3, 0};
+static const u8 sSteps_ChandiFlat_Ride2[] = {7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 21, 2, 2, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 21, 4, 4, 0};
+static const u8 sSteps_ChandiFlat_Ride3[] = {4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 21, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Ride4[] = {5, 5, 5, 5, 5, 5, 5, 5, 21, 2, 2, 6, 6, 6, 6, 6, 6, 6, 6, 21, 3, 3, 0};
+static const u8 sSteps_ChandiFlat_Ride5[] = {8, 8, 8, 8, 8, 8, 8, 8, 8, 21, 3, 3, 7, 7, 7, 7, 7, 7, 7, 7, 7, 21, 5, 5, 0};
+static const u8 sSteps_ChandiFlat_Mum[] = {15, 21, 10, 10, 22, 0, 21, 5, 5, 13, 21, 6, 6, 14, 21, 6, 6, 0};
+static const u8 sSteps_ChandiFlat_Sandy[] = {21, 24, 24, 3, 21, 20, 20, 4, 0};
+static const u8 sSteps_ChandiFlat_Counter[] = {13, 21, 6, 6, 15, 21, 4, 4, 16, 21, 4, 4, 0};
+static const u8 sSteps_ChandiLodge_Lodger[] = {13, 21, 12, 12, 4, 13, 21, 8, 8, 3, 22, 0, 21, 5, 5, 0};
+static const u8 sSteps_ChandiLodge_MrsDas[] = {14, 21, 16, 16, 22, 1, 21, 6, 6, 0};
 static const u8 sSteps_DeltaRoots_Peli[] = {31, 29, 27, 27, 27, 27, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 27, 27, 27, 27, 30, 21, 5, 9, 0};
 static const u8 sSteps_DeltaRoots_Peli2[] = {31, 29, 26, 26, 28, 28, 28, 28, 28, 28, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 5, 9, 0};
 static const u8 sSteps_DeltaRoots_Peli3[] = {31, 29, 27, 27, 27, 27, 27, 27, 25, 25, 25, 28, 28, 28, 28, 28, 28, 26, 26, 26, 30, 21, 5, 9, 0};
@@ -1070,6 +1101,37 @@ static const struct Life sLives[] =
     {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_FUSE, 0, 0, 2, sSteps_RourkelaRoof_Fuse},
     {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_DRY, 0, 0, 1, sSteps_RourkelaRoof_Dry},
     {MAP_ROURKELA_ROOF, LOCALID_ROURKELA_ROOF_BINA, 0, 0, 2, sSteps_RourkelaRoof_Bina},
+    {MAP_CHANDI_SHORE, LOCALID_CHANDI_SHORE_GHANU, 0, 0, 3, sSteps_ChandiShore_Ghanu},
+    {MAP_CHANDI_SHORE, LOCALID_CHANDI_SHORE_DAS, 0, 0, 1, sSteps_ChandiShore_Das},
+    {MAP_CHANDI_SHORE, LOCALID_CHANDI_SHORE_TIA, 0, 0, 1, sSteps_ChandiShore_Tia},
+    {MAP_CHANDI_SHORE, LOCALID_CHANDI_SHORE_SLOW, 0, 0, 1, sSteps_ChandiShore_Slow},
+    {MAP_CHANDI_SHORE, LOCALID_CHANDI_SHORE_SLOW2, 0, 0, 1, sSteps_ChandiShore_Slow2},
+    {MAP_CHANDI_SHORE, LOCALID_CHANDI_SHORE_GULL, 0, 0, 4, sSteps_ChandiShore_Gull},
+    {MAP_CHANDI_SHORE, LOCALID_CHANDI_SHORE_PSY, 0, 0, 1, sSteps_ChandiShore_Psy},
+    {MAP_CHANDI_SHORE, LOCALID_CHANDI_SHORE_SAJI, 0, 0, 1, sSteps_ChandiShore_Saji},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_SUDAM, 0, 0, 3, sSteps_ChandiFlat_Sudam},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_KANHA, 0, 0, 4, sSteps_ChandiFlat_Kanha},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_FIROZ, 0, 0, 4, sSteps_ChandiFlat_Firoz},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_SWATI, 0, 0, 3, sSteps_ChandiFlat_Swati},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_ARUN, 0, 0, 3, sSteps_ChandiFlat_Arun},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_MITHI, 0, 0, 3, sSteps_ChandiFlat_Mithi},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_BAT, 0, 0, 1, sSteps_ChandiFlat_Bat},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_BOWL, 0, 0, 2, sSteps_ChandiFlat_Bowl},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_HAPPY, 0, 0, 3, sSteps_ChandiFlat_Happy},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_TURNER, 0, 0, 1, sSteps_ChandiFlat_Turner},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_KAB1, 0, 0, 2, sSteps_ChandiFlat_Kab1},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_KAB2, 0, 0, 2, sSteps_ChandiFlat_Kab2},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_KAB3, 0, 0, 2, sSteps_ChandiFlat_Kab3},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_RIDE1, 0, 0, 4, sSteps_ChandiFlat_Ride1},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_RIDE2, 0, 0, 4, sSteps_ChandiFlat_Ride2},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_RIDE3, 0, 0, 4, sSteps_ChandiFlat_Ride3},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_RIDE4, 0, 0, 4, sSteps_ChandiFlat_Ride4},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_RIDE5, 0, 0, 4, sSteps_ChandiFlat_Ride5},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_MUM, 0, 0, 3, sSteps_ChandiFlat_Mum},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_SANDY, 0, 0, 1, sSteps_ChandiFlat_Sandy},
+    {MAP_CHANDI_FLAT, LOCALID_CHANDI_FLAT_COUNTER, 0, 0, 1, sSteps_ChandiFlat_Counter},
+    {MAP_CHANDI_LODGE, LOCALID_CHANDI_LODGE_LODGER, 0, 0, 1, sSteps_ChandiLodge_Lodger},
+    {MAP_CHANDI_LODGE, LOCALID_CHANDI_LODGE_MRS_DAS, 0, 0, 2, sSteps_ChandiLodge_MrsDas},
     {MAP_DELTA_ROOTS, LOCALID_DELTA_ROOTS_PELI, 0, 0, 3, sSteps_DeltaRoots_Peli},
     {MAP_DELTA_ROOTS, LOCALID_DELTA_ROOTS_PELI2, 0, 0, 4, sSteps_DeltaRoots_Peli2},
     {MAP_DELTA_ROOTS, LOCALID_DELTA_ROOTS_PELI3, 0, 0, 3, sSteps_DeltaRoots_Peli3},

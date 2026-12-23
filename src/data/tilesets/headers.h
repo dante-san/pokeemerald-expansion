@@ -3031,5 +3031,77 @@ const struct Tileset gTileset_MineHeadB =
     .metatileAttributes = gMetatileAttributes_MineHeadB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_ChandiFlat =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChandiFlat,
+    .palettes = gTilesetPalettes_ChandiFlat,
+    .metatiles = gMetatiles_ChandiFlat,
+    .metatileAttributes = gMetatileAttributes_ChandiFlat,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChandiFlatB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChandiFlatB,
+    .palettes = gTilesetPalettes_ChandiFlat,
+    .metatiles = gMetatiles_ChandiFlatB,
+    .metatileAttributes = gMetatileAttributes_ChandiFlatB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChandiShore =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChandiShore,
+    .palettes = gTilesetPalettes_ChandiShore,
+    .metatiles = gMetatiles_ChandiShore,
+    .metatileAttributes = gMetatileAttributes_ChandiShore,
+    .callback = InitTilesetAnim_ChandiShore,
+};
+
+const struct Tileset gTileset_ChandiShoreB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChandiShoreB,
+    .palettes = gTilesetPalettes_ChandiShore,
+    .metatiles = gMetatiles_ChandiShoreB,
+    .metatileAttributes = gMetatileAttributes_ChandiShoreB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChandiIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChandiIn,
+    .palettes = gTilesetPalettes_ChandiIn,
+    .metatiles = gMetatiles_ChandiIn,
+    .metatileAttributes = gMetatileAttributes_ChandiIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChandiInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChandiInB,
+    .palettes = gTilesetPalettes_ChandiIn,
+    .metatiles = gMetatiles_ChandiInB,
+    .metatileAttributes = gMetatileAttributes_ChandiInB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

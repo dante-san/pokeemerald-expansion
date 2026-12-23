@@ -533,6 +533,10 @@ SimlipalRoad_EventScript_Stone::
 	releaseall
 	end
 
+SimlipalRoad_EventScript_Sign7::
+	msgbox SimlipalRoad_Text_108, MSGBOX_SIGN
+	end
+
 SimlipalRoad_Text_1:
 	.string "I’ll be here. I like it. Nobody shouts,\n"
 	.string "and the fish come and look at YOU.$"
@@ -1076,3 +1080,7 @@ SimlipalRoad_Text_107:
 	.string "Under that, there are some flat wet\n"
 	.string "stones, going off along the foot of the\l"
 	.string "rock, towards the noise.$"
+
+SimlipalRoad_Text_108:
+	.string "CHANDIPUR-ON-SEA, 4 km. Somebody’s\n"
+	.string "added “sometimes” after ON.$"

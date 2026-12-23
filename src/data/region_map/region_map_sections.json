@@ -1838,6 +1838,10 @@
     {
       "id": "MAPSEC_THE_LAST_HALT",
       "name": "The Last Halt"
+    },
+    {
+      "id": "MAPSEC_CHANDIPUR",
+      "name": "Chandipur"
     }
   ]
 }

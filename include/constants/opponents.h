@@ -983,6 +983,9 @@
 #define TRAINER_CH_RAHIM                     TRAINER_ISABEL_4
 #define TRAINER_CH_KARMA                     TRAINER_ISABEL_5
 #define TRAINER_CH_SAJI                      TRAINER_TIMOTHY_2
+#define TRAINER_CH_WHEELS                    TRAINER_TIMOTHY_3
+#define TRAINER_CH_FIROZ                     TRAINER_TIMOTHY_4
+#define TRAINER_CH_NETTER                    TRAINER_TIMOTHY_5
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

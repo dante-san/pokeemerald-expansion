@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x62DF      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x6837      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -511,6 +511,30 @@
 #define FLAG_CH_POUR                             0x0A7
 #define FLAG_CH_ITEM_ROURKELA_ROOF_1             0x0A8
 #define FLAG_CH_MINE_GONE                        0x0A9
+#define FLAG_CH_SEEN_CHANDI                      0x0AA
+#define FLAG_CH_TIDE_DONE                        0x0AB
+#define FLAG_CH_ITEM_CHANDI_SHORE_1              0x0AC
+#define FLAG_CH_ITEM_CHANDI_SHORE_2              0x0BE
+#define FLAG_CH_ITEM_CHANDI_SHORE_3              0x0BF
+#define FLAG_CH_TIDE_ON                          0x0C0
+#define FLAG_CH_T_BOY                            0x0C1
+#define FLAG_CH_FIROZ                            0x0C2
+#define FLAG_CH_T_PIC                            0x0C3
+#define FLAG_CH_T_KIDS                           0x0C4
+#define FLAG_CH_T_MOTO                           0x0C5
+#define FLAG_CH_KABGIFT                          0x0C6
+#define FLAG_CH_KAB1                             0x0C8
+#define FLAG_CH_KAB2                             0x0C9
+#define FLAG_CH_KAB3                             0x0CA
+#define FLAG_CH_ITEM_CHANDI_FLAT_1               0x0CB
+#define FLAG_CH_ITEM_CHANDI_FLAT_2               0x0CC
+#define FLAG_CH_ITEM_CHANDI_FLAT_3               0x0CD
+#define FLAG_CH_ITEM_CHANDI_FLAT_4               0x0CE
+#define FLAG_CH_ITEM_CHANDI_FLAT_5               0x0D0
+#define FLAG_CH_NOBOAT                           0x0D1
+#define FLAG_CH_NOCRAB                           0x0D2
+#define FLAG_CH_NOSHORE                          0x0D3
+#define FLAG_CH_SAJI_BOAT                        0x0D5
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.
@@ -518,5 +542,6 @@
 #define FILM_WINDOW 1
 #define FILM_YARD   2
 #define FILM_POUR   3
+#define FILM_TIDE   4
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

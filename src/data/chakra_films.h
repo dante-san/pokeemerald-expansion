@@ -13,6 +13,13 @@ static const u32 sPourTiles[] = INCGFX_U32("graphics/chakra/pour/tiles.png", ".8
 static const u32 sPourMap[] = INCGFX_U32("graphics/chakra/pour/map.bin", ".smolTM");
 static const u16 sPourPal[] = INCGFX_U16("graphics/chakra/pour/look.pal", ".gbapal");
 static const u16 sPourDark[] = INCGFX_U16("graphics/chakra/pour/dark.pal", ".gbapal");
+static const u32 sTideTiles[] = INCGFX_U32("graphics/chakra/tide/tiles.png", ".8bpp.smol");
+static const u32 sTideMap[] = INCGFX_U32("graphics/chakra/tide/map.bin", ".smolTM");
+static const u16 sTidePal[] = INCGFX_U16("graphics/chakra/tide/look.pal", ".gbapal");
+static const u32 sKrabbyRunSheet[] = INCGFX_U32("graphics/chakra/films/krabby_run.png", ".4bpp.smol");
+static const u16 sKrabbyRunColors[] = INCGFX_U16("graphics/chakra/films/krabby_run.png", ".gbapal");
+static const u32 sWingullGoSheet[] = INCGFX_U32("graphics/chakra/films/wingull_go.png", ".4bpp.smol");
+static const u16 sWingullGoColors[] = INCGFX_U16("graphics/chakra/films/wingull_go.png", ".gbapal");
 static const u32 sDonphanFarSheet[] = INCGFX_U32("graphics/chakra/films/donphan_far.png", ".4bpp.smol");
 static const u16 sDonphanFarColors[] = INCGFX_U16("graphics/chakra/films/donphan_far.png", ".gbapal");
 static const u32 sDonphanNearSheet[] = INCGFX_U32("graphics/chakra/films/donphan_near.png", ".4bpp.smol");
@@ -33,6 +40,15 @@ static const struct Picture sWindow = {sWindowTiles, sWindowMap, sWindowPal, {{0
 static const struct Picture sYard = {sYardTiles, sYardMap, sYardPal, {{0, 12, 4}}};
 static const struct Picture sPourNight = {sPourTiles, sPourMap, sPourDark};
 static const struct Picture sPour = {sPourTiles, sPourMap, sPourPal, {{0, 12, 4}, {12, 8, 6}}};
+
+static const struct Picture sTide = {sTideTiles, sTideMap, sTidePal, {{0, 8, 7}}};
+
+static const struct Parade sTideParade[] =
+{
+    {sKrabbyRunSheet, sKrabbyRunColors, .size = 32, .frames = 2, .step = 4, .count = 9, .y = 134, .gap = 37, .speed = 58, .sway = 14},
+    {sWingullGoSheet, sWingullGoColors, .size = 32, .frames = 2, .step = 8, .count = 6, .y = 30, .gap = 53, .speed = 46, .sway = 17},
+    {},
+};
 
 static const struct Parade sHerdParade[] =
 {
@@ -59,6 +75,15 @@ static const struct Parade sYardParade[] =
 static const struct Band sHerdBands[] = {{0, 1}, {44, 0}, {}};
 static const struct Band sWindowBands[] = {{0, 0}, {60, 2}, {80, 6}, {97, 14}, {118, 40}, {132, 0}, {135, 96}, {144, 0}, {}};
 static const struct Band sYardBands[] = {{0, 2}, {68, 8}, {112, 20}, {124, 44}, {144, 0}, {149, 80}, {159, 80}, {}};
+
+static const struct Band sTideBands[] = {{0, 0}, {50, -4}, {74, 0}, {}};
+
+static const struct Shot sTideShots[] =
+{
+    {.picture = &sTide, .frames = 300, .music = MUS_DUMMY, .bands = sTideBands, .parade = sTideParade},
+    {.picture = &sTide, .caption = COMPOUND_STRING("There's a line. It wasn't there before.$"), .frames = 90, .bands = sTideBands, .parade = sTideParade},
+    {.picture = &sTide, .caption = COMPOUND_STRING("Behind the line, something's going past.\nIt goes on going past.\pIt isn't looking at you. It isn't looking\nat anybody. The sea's just going with it.$"), .frames = 90, .bands = sTideBands, .parade = sTideParade, .fadeOut = RGB_BLACK},
+};
 
 static const struct Shot sHerdShots[] =
 {
@@ -93,5 +118,6 @@ static const struct Film sFieldFilms[] =
     [FILM_HERD]   = {sHerdShots, ARRAY_COUNT(sHerdShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_WINDOW] = {sWindowShots, ARRAY_COUNT(sWindowShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_YARD]   = {sYardShots, ARRAY_COUNT(sYardShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
+    [FILM_TIDE]   = {sTideShots, ARRAY_COUNT(sTideShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_POUR]   = {sPourShots, ARRAY_COUNT(sPourShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
 };

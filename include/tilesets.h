@@ -128,6 +128,12 @@ extern const struct Tileset gTileset_RourkelaRoof;
 extern const struct Tileset gTileset_RourkelaRoofB;
 extern const struct Tileset gTileset_MineHead;
 extern const struct Tileset gTileset_MineHeadB;
+extern const struct Tileset gTileset_ChandiFlat;
+extern const struct Tileset gTileset_ChandiFlatB;
+extern const struct Tileset gTileset_ChandiShore;
+extern const struct Tileset gTileset_ChandiShoreB;
+extern const struct Tileset gTileset_ChandiIn;
+extern const struct Tileset gTileset_ChandiInB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

@@ -2623,6 +2623,29 @@ static const struct SpriteFrameImage sPicTable_Marigold[] = {
 static const struct SpriteFrameImage sPicTable_College[] = {
     overworld_ascending_frames(gObjectEventPic_College, 2, 4),
 };
+// [chakra rides] written by world/build.py
+static const struct SpriteFrameImage sPicTable_ChCycBoy[] = {
+    overworld_ascending_frames(gObjectEventPic_ChCycBoy, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChCycGirl[] = {
+    overworld_ascending_frames(gObjectEventPic_ChCycGirl, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChCycUncle[] = {
+    overworld_ascending_frames(gObjectEventPic_ChCycUncle, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChCycCollege[] = {
+    overworld_ascending_frames(gObjectEventPic_ChCycCollege, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMotoMan[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMotoMan, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMotoWoman[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMotoWoman, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMotoUncle[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMotoUncle, 4, 4),
+};
+// [/chakra rides]
 // [chakra things] written by world/build.py
 static const struct SpriteFrameImage sPicTable_ChRowboat[] = {
     overworld_frame(gObjectEventPic_ChRowboat, 8, 8, 0),

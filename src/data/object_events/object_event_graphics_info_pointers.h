@@ -81,6 +81,15 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TeaSeller;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Uncle;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Marigold;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_College;
+// [chakra rides-extern] written by world/build.py
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCycBoy;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCycGirl;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCycUncle;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCycCollege;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMotoMan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMotoWoman;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMotoUncle;
+// [/chakra rides-extern]
 // [chakra things-extern] written by world/build.py
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRowboat;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatA;
@@ -567,6 +576,15 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_UNCLE] = &gObjectEventGraphicsInfo_Uncle,
     [OBJ_EVENT_GFX_MARIGOLD] = &gObjectEventGraphicsInfo_Marigold,
     [OBJ_EVENT_GFX_COLLEGE] = &gObjectEventGraphicsInfo_College,
+// [chakra rides] written by world/build.py
+    [OBJ_EVENT_GFX_CH_CYC_BOY] = &gObjectEventGraphicsInfo_ChCycBoy,
+    [OBJ_EVENT_GFX_CH_CYC_GIRL] = &gObjectEventGraphicsInfo_ChCycGirl,
+    [OBJ_EVENT_GFX_CH_CYC_UNCLE] = &gObjectEventGraphicsInfo_ChCycUncle,
+    [OBJ_EVENT_GFX_CH_CYC_COLLEGE] = &gObjectEventGraphicsInfo_ChCycCollege,
+    [OBJ_EVENT_GFX_CH_MOTO_MAN] = &gObjectEventGraphicsInfo_ChMotoMan,
+    [OBJ_EVENT_GFX_CH_MOTO_WOMAN] = &gObjectEventGraphicsInfo_ChMotoWoman,
+    [OBJ_EVENT_GFX_CH_MOTO_UNCLE] = &gObjectEventGraphicsInfo_ChMotoUncle,
+// [/chakra rides]
 // [chakra things] written by world/build.py
     [OBJ_EVENT_GFX_CH_ROWBOAT] = &gObjectEventGraphicsInfo_ChRowboat,
     [OBJ_EVENT_GFX_CH_FISHBOAT_A] = &gObjectEventGraphicsInfo_ChFishboatA,

@@ -10478,6 +10478,50 @@
       "border_filepath": "data/layouts/MineHead/border.bin",
       "blockdata_filepath": "data/layouts/MineHead/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHANDI_FLAT",
+      "name": "ChandiFlat_Layout",
+      "width": 62,
+      "height": 76,
+      "primary_tileset": "gTileset_ChandiFlat",
+      "secondary_tileset": "gTileset_ChandiFlatB",
+      "border_filepath": "data/layouts/ChandiFlat/border.bin",
+      "blockdata_filepath": "data/layouts/ChandiFlat/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHANDI_SHORE",
+      "name": "ChandiShore_Layout",
+      "width": 54,
+      "height": 46,
+      "primary_tileset": "gTileset_ChandiShore",
+      "secondary_tileset": "gTileset_ChandiShoreB",
+      "border_filepath": "data/layouts/ChandiShore/border.bin",
+      "blockdata_filepath": "data/layouts/ChandiShore/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHANDI_LODGE",
+      "name": "ChandiLodge_Layout",
+      "width": 14,
+      "height": 10,
+      "primary_tileset": "gTileset_ChandiIn",
+      "secondary_tileset": "gTileset_ChandiInB",
+      "border_filepath": "data/layouts/ChandiLodge/border.bin",
+      "blockdata_filepath": "data/layouts/ChandiLodge/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHANDI_SUDAM",
+      "name": "ChandiSudam_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_ChandiIn",
+      "secondary_tileset": "gTileset_ChandiInB",
+      "border_filepath": "data/layouts/ChandiSudam/border.bin",
+      "blockdata_filepath": "data/layouts/ChandiSudam/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

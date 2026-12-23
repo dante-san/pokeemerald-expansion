@@ -649,6 +649,46 @@ Name_Dilu::
 	.string "Dilu$"
 Name_Conveyor::
 	.string "Ramesh$"
+Name_Sudam::
+	.string "Baidhar$"
+Name_Kanha::
+	.string "Kanha$"
+Name_Mithi::
+	.string "Mithi$"
+Name_Ghanu::
+	.string "Ghanu$"
+Name_Firoz::
+	.string "Firoz$"
+Name_Swati::
+	.string "Swati$"
+Name_Arun::
+	.string "Ritwik$"
+Name_Happy::
+	.string "Happy$"
+Name_Turner::
+	.string "Panchei$"
+Name_Das::
+	.string "Mr. Das$"
+Name_Tia::
+	.string "Tia$"
+Name_Lodger::
+	.string "Bishnupriya$"
+Name_Netter::
+	.string "Sankar$"
+Name_Wheels::
+	.string "Rinky$"
+Name_Slow::
+	.string "Mr. Mohapatra$"
+Name_Chaiwala::
+	.string "Kunja$"
+Name_Gola::
+	.string "Rasananda$"
+Name_Bat::
+	.string "Tinku$"
+Name_Bowl::
+	.string "Labanya$"
+Name_MrsDas::
+	.string "Mrs. Das$"
 Name_Chandu::
 	.string "Chandu$"
 Name_Arakhita::

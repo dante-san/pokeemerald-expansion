@@ -670,6 +670,15 @@ const u32 gObjectEventPic_TeaSeller[] = INCGFX_U32("graphics/object_events/pics/
 const u32 gObjectEventPic_Uncle[] = INCGFX_U32("graphics/object_events/pics/people/chakra/uncle.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_Marigold[] = INCGFX_U32("graphics/object_events/pics/people/chakra/marigold.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_College[] = INCGFX_U32("graphics/object_events/pics/people/chakra/college.png", ".4bpp", "-mwidth 2 -mheight 4");
+// [chakra rides] written by world/build.py
+const u32 gObjectEventPic_ChCycBoy[] = INCGFX_U32("graphics/object_events/pics/people/chakra/cyc_boy.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_ChCycGirl[] = INCGFX_U32("graphics/object_events/pics/people/chakra/cyc_girl.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_ChCycUncle[] = INCGFX_U32("graphics/object_events/pics/people/chakra/cyc_uncle.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_ChCycCollege[] = INCGFX_U32("graphics/object_events/pics/people/chakra/cyc_college.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_ChMotoMan[] = INCGFX_U32("graphics/object_events/pics/people/chakra/moto_man.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_ChMotoWoman[] = INCGFX_U32("graphics/object_events/pics/people/chakra/moto_woman.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_ChMotoUncle[] = INCGFX_U32("graphics/object_events/pics/people/chakra/moto_uncle.png", ".4bpp", "-mwidth 4 -mheight 4");
+// [/chakra rides]
 // [chakra things] written by world/build.py
 const u32 gObjectEventPic_ChRowboat[] = INCGFX_U32("graphics/object_events/pics/people/chakra/rowboat.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u32 gObjectEventPic_ChFishboatA[] = INCGFX_U32("graphics/object_events/pics/people/chakra/fishboat_a.png", ".4bpp", "-mwidth 8 -mheight 8");

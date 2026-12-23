@@ -652,5 +652,17 @@ const u16 gMetatiles_MineHead[] = INCBIN_U16("data/tilesets/primary/mine_head/me
 const u16 gMetatileAttributes_MineHead[] = INCBIN_U16("data/tilesets/primary/mine_head/metatile_attributes.bin");
 const u16 gMetatiles_MineHeadB[] = INCBIN_U16("data/tilesets/secondary/mine_head_b/metatiles.bin");
 const u16 gMetatileAttributes_MineHeadB[] = INCBIN_U16("data/tilesets/secondary/mine_head_b/metatile_attributes.bin");
+const u16 gMetatiles_ChandiFlat[] = INCBIN_U16("data/tilesets/primary/chandi_flat/metatiles.bin");
+const u16 gMetatileAttributes_ChandiFlat[] = INCBIN_U16("data/tilesets/primary/chandi_flat/metatile_attributes.bin");
+const u16 gMetatiles_ChandiFlatB[] = INCBIN_U16("data/tilesets/secondary/chandi_flat_b/metatiles.bin");
+const u16 gMetatileAttributes_ChandiFlatB[] = INCBIN_U16("data/tilesets/secondary/chandi_flat_b/metatile_attributes.bin");
+const u16 gMetatiles_ChandiShore[] = INCBIN_U16("data/tilesets/primary/chandi_shore/metatiles.bin");
+const u16 gMetatileAttributes_ChandiShore[] = INCBIN_U16("data/tilesets/primary/chandi_shore/metatile_attributes.bin");
+const u16 gMetatiles_ChandiShoreB[] = INCBIN_U16("data/tilesets/secondary/chandi_shore_b/metatiles.bin");
+const u16 gMetatileAttributes_ChandiShoreB[] = INCBIN_U16("data/tilesets/secondary/chandi_shore_b/metatile_attributes.bin");
+const u16 gMetatiles_ChandiIn[] = INCBIN_U16("data/tilesets/primary/chandi_in/metatiles.bin");
+const u16 gMetatileAttributes_ChandiIn[] = INCBIN_U16("data/tilesets/primary/chandi_in/metatile_attributes.bin");
+const u16 gMetatiles_ChandiInB[] = INCBIN_U16("data/tilesets/secondary/chandi_in_b/metatiles.bin");
+const u16 gMetatileAttributes_ChandiInB[] = INCBIN_U16("data/tilesets/secondary/chandi_in_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]
