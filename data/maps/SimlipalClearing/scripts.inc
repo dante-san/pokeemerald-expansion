@@ -152,6 +152,8 @@ SimlipalClearing_EventScript_Board::
 	goto_if_ge VAR_TEMP_4, 7, SimlipalClearing_EventScript_Board_all
 	setspeaker NULL
 	msgbox SimlipalClearing_Text_17, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalClearing_Text_18, MSGBOX_DEFAULT
 	releaseall
 	end
 SimlipalClearing_EventScript_Board_one::
@@ -160,14 +162,14 @@ SimlipalClearing_EventScript_Board_one::
 SimlipalClearing_EventScript_Board_all::
 	goto_if_set FLAG_CH_ALLSEVEN, SimlipalClearing_EventScript_Board_had
 	setspeaker NULL
-	msgbox SimlipalClearing_Text_18, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_19, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_LUCKY_EGG
 	goto_if_eq VAR_RESULT, FALSE, SimlipalClearing_EventScript_Board_had
 	setflag FLAG_CH_ALLSEVEN
 SimlipalClearing_EventScript_Board_had::
 	setspeaker NULL
-	msgbox SimlipalClearing_Text_19, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_20, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -178,7 +180,7 @@ SimlipalClearing_EventScript_Kuni2::
 	playmoncry SPECIES_DEERLING, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalClearing_Text_20, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_21, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -190,7 +192,7 @@ SimlipalClearing_EventScript_Stag2::
 	playmoncry SPECIES_SAWSBUCK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalClearing_Text_21, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_22, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -203,110 +205,110 @@ SimlipalClearing_EventScript_Leaving::
 	waitmovement 0
 	delay 30
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_22, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_23, MSGBOX_DEFAULT
 	closemessage
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, SimlipalClearing_Movement_23
+	applymovement LOCALID_CAMERA, SimlipalClearing_Movement_24
 	waitmovement 0
 	delay 30
 	playmoncry SPECIES_SAWSBUCK, CRY_MODE_NORMAL
 	waitmoncry
-	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_24
+	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_25
 	waitmovement 0
 	delay 30
-	applymovement LOCALID_CAMERA, SimlipalClearing_Movement_25
+	applymovement LOCALID_CAMERA, SimlipalClearing_Movement_26
 	waitmovement 0
 	special RemoveCameraObject
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_26, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_27, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_27
-	waitmovement 0
-	delay 40
 	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_28
 	waitmovement 0
-	delay 30
+	delay 40
 	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_29
 	waitmovement 0
+	delay 30
 	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_30
 	waitmovement 0
-	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_31, MSGBOX_DEFAULT
-	closemessage
-	delay 60
+	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_31
+	waitmovement 0
 	setspeaker Name_Chunu
 	msgbox SimlipalClearing_Text_32, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SIMLIPAL_CLEARING_CHUNU, SimlipalClearing_Movement_33
+	delay 60
+	setspeaker Name_Chunu
+	msgbox SimlipalClearing_Text_33, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SIMLIPAL_CLEARING_CHUNU, SimlipalClearing_Movement_34
 	waitmovement 0
 	delay 50
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_34, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_35, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	delay 60
-	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_35
+	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_36
 	waitmovement 0
 	delay 40
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, SimlipalClearing_Movement_36
-	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_37
+	applymovement LOCALID_CAMERA, SimlipalClearing_Movement_37
+	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_38
 	waitmovement 0
 	waitmovement 0
-	applymovement LOCALID_SIMLIPAL_CLEARING_STAG, SimlipalClearing_Movement_38
+	applymovement LOCALID_SIMLIPAL_CLEARING_STAG, SimlipalClearing_Movement_39
 	waitmovement 0
 	delay 30
 	playmoncry SPECIES_DEERLING, CRY_MODE_NORMAL
 	waitmoncry
-	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_39
+	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_40
 	waitmovement 0
 	delay 40
-	applymovement LOCALID_SIMLIPAL_CLEARING_STAG, SimlipalClearing_Movement_40
-	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_41
+	applymovement LOCALID_SIMLIPAL_CLEARING_STAG, SimlipalClearing_Movement_41
+	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_42
 	waitmovement 0
 	waitmovement 0
 	delay 70
-	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_42
+	applymovement LOCALID_SIMLIPAL_CLEARING_KUNI, SimlipalClearing_Movement_43
 	waitmovement 0
 	removeobject LOCALID_SIMLIPAL_CLEARING_KUNI
 	removeobject LOCALID_SIMLIPAL_CLEARING_STAG
 	delay 40
-	applymovement LOCALID_CAMERA, SimlipalClearing_Movement_43
+	applymovement LOCALID_CAMERA, SimlipalClearing_Movement_44
 	waitmovement 0
 	special RemoveCameraObject
 	delay 40
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_44, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_45, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox SimlipalClearing_Text_45, MSGBOX_YESNO
+	msgbox SimlipalClearing_Text_46, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, SimlipalClearing_EventScript_Leaving_fell
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_46, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_47, MSGBOX_DEFAULT
 	goto SimlipalClearing_EventScript_Leaving_on
 SimlipalClearing_EventScript_Leaving_fell::
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_47, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_48, MSGBOX_DEFAULT
 SimlipalClearing_EventScript_Leaving_on::
 	closemessage
-	applymovement LOCALID_SIMLIPAL_CLEARING_CHUNU, SimlipalClearing_Movement_48
+	applymovement LOCALID_SIMLIPAL_CLEARING_CHUNU, SimlipalClearing_Movement_49
 	waitmovement 0
 	delay 80
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_49, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_50, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_50, MSGBOX_DEFAULT
+	msgbox SimlipalClearing_Text_51, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_SILK_SCARF
 	setflag FLAG_CH_KUNI
 	setspeaker Name_Chunu
-	msgbox SimlipalClearing_Text_51, MSGBOX_DEFAULT
-	setspeaker Name_Chunu
 	msgbox SimlipalClearing_Text_52, MSGBOX_DEFAULT
+	setspeaker Name_Chunu
+	msgbox SimlipalClearing_Text_53, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SIMLIPAL_CLEARING_CHUNU, SimlipalClearing_Movement_53
+	applymovement LOCALID_SIMLIPAL_CLEARING_CHUNU, SimlipalClearing_Movement_54
 	waitmovement 0
 	removeobject LOCALID_SIMLIPAL_CLEARING_CHUNU
 	delay 30
@@ -397,46 +399,48 @@ SimlipalClearing_Text_16:
 
 SimlipalClearing_Text_17:
 	.string "Seven pictures, drawn in chalk by\n"
-	.string "several children. {STR_VAR_1} of them\l"
-	.string "you’ve met.$"
+	.string "several children.$"
 
 SimlipalClearing_Text_18:
+	.string "You’ve met {STR_VAR_1} so far.$"
+
+SimlipalClearing_Text_19:
 	.string "You’ve met all seven. There’s a hook\n"
 	.string "under the board, and something’s\l"
 	.string "hanging on it, with a tag: “FOR WHOEVER\l"
 	.string "CAME BACK.”$"
 
-SimlipalClearing_Text_19:
+SimlipalClearing_Text_20:
 	.string "Underneath, in chalk: “THEY’VE MET YOU,\n"
 	.string "TOO.”$"
 
-SimlipalClearing_Text_20:
+SimlipalClearing_Text_21:
 	.string "It’s Kuni. She looks up. She looks at you\n"
 	.string "for quite a long time, for a Deerling.\l"
 	.string "Then she goes back to being busy.$"
 
-SimlipalClearing_Text_21:
+SimlipalClearing_Text_22:
 	.string "It lets you come exactly this close.$"
 
-SimlipalClearing_Text_22:
+SimlipalClearing_Text_23:
 	.string "There. By the trees. Don’t point.$"
 
-SimlipalClearing_Movement_23:
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	step_end
-
 SimlipalClearing_Movement_24:
-	emote_exclamation_mark
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
 	step_end
 
 SimlipalClearing_Movement_25:
+	emote_exclamation_mark
+	step_end
+
+SimlipalClearing_Movement_26:
 	walk_right
 	walk_right
 	walk_right
@@ -447,49 +451,49 @@ SimlipalClearing_Movement_25:
 	walk_right
 	step_end
 
-SimlipalClearing_Text_26:
+SimlipalClearing_Text_27:
 	.string "Go on, Kuni. That’s… He’s yours. I mean,\n"
 	.string "you’re his. Go ON.$"
 
-SimlipalClearing_Movement_27:
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	step_end
-
 SimlipalClearing_Movement_28:
-	walk_in_place_faster_right
+	walk_left
+	walk_left
+	walk_left
+	walk_left
 	step_end
 
 SimlipalClearing_Movement_29:
-	walk_right
-	walk_right
-	walk_right
-	walk_right
+	walk_in_place_faster_right
 	step_end
 
 SimlipalClearing_Movement_30:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+SimlipalClearing_Movement_31:
 	emote_heart
 	step_end
 
-SimlipalClearing_Text_31:
+SimlipalClearing_Text_32:
 	.string "No. No, it’s THAT way. You can’t… I\n"
 	.string "haven’t got any…$"
 
-SimlipalClearing_Text_32:
+SimlipalClearing_Text_33:
 	.string "It’s because I’m looking at her. If I’m\n"
 	.string "looking, she’s got to stay. It’s like\l"
 	.string "Rupi’s game.$"
 
-SimlipalClearing_Movement_33:
+SimlipalClearing_Movement_34:
 	walk_in_place_faster_right
 	step_end
 
-SimlipalClearing_Text_34:
+SimlipalClearing_Text_35:
 	.string "Don’t tell me. Only tell me if she falls.$"
 
-SimlipalClearing_Movement_35:
+SimlipalClearing_Movement_36:
 	delay_16
 	delay_16
 	walk_left
@@ -499,44 +503,44 @@ SimlipalClearing_Movement_35:
 	walk_in_place_faster_right
 	delay_16
 	delay_16
-	step_end
-
-SimlipalClearing_Movement_36:
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
 	step_end
 
 SimlipalClearing_Movement_37:
-	walk_in_place_faster_left
-	delay_16
 	walk_left
 	walk_left
 	walk_left
-	delay_16
-	walk_in_place_faster_right
-	delay_16
-	delay_16
-	walk_in_place_faster_left
+	walk_left
+	walk_left
+	walk_left
 	walk_left
 	walk_left
 	step_end
 
 SimlipalClearing_Movement_38:
-	walk_right
-	walk_right
+	walk_in_place_faster_left
+	delay_16
+	walk_left
+	walk_left
+	walk_left
+	delay_16
+	walk_in_place_faster_right
+	delay_16
+	delay_16
+	walk_in_place_faster_left
+	walk_left
+	walk_left
 	step_end
 
 SimlipalClearing_Movement_39:
-	emote_heart
+	walk_right
+	walk_right
 	step_end
 
 SimlipalClearing_Movement_40:
+	emote_heart
+	step_end
+
+SimlipalClearing_Movement_41:
 	walk_in_place_faster_left
 	walk_left
 	walk_left
@@ -546,7 +550,7 @@ SimlipalClearing_Movement_40:
 	walk_left
 	step_end
 
-SimlipalClearing_Movement_41:
+SimlipalClearing_Movement_42:
 	delay_16
 	delay_16
 	walk_left
@@ -557,7 +561,7 @@ SimlipalClearing_Movement_41:
 	walk_in_place_faster_right
 	step_end
 
-SimlipalClearing_Movement_42:
+SimlipalClearing_Movement_43:
 	walk_in_place_faster_left
 	walk_left
 	walk_left
@@ -565,7 +569,7 @@ SimlipalClearing_Movement_42:
 	walk_left
 	step_end
 
-SimlipalClearing_Movement_43:
+SimlipalClearing_Movement_44:
 	walk_right
 	walk_right
 	walk_right
@@ -576,44 +580,44 @@ SimlipalClearing_Movement_43:
 	walk_right
 	step_end
 
-SimlipalClearing_Text_44:
+SimlipalClearing_Text_45:
 	.string "…Did she fall?$"
 
-SimlipalClearing_Text_45:
+SimlipalClearing_Text_46:
 	.string "Did she?$"
 
-SimlipalClearing_Text_46:
+SimlipalClearing_Text_47:
 	.string "No. She wouldn’t. I did that bandage\n"
 	.string "eleven times till I got it right.$"
 
-SimlipalClearing_Text_47:
+SimlipalClearing_Text_48:
 	.string "You’re lying. You’re being nice. She\n"
 	.string "didn’t, did she? She JUMPED.$"
 
-SimlipalClearing_Movement_48:
+SimlipalClearing_Movement_49:
 	walk_in_place_faster_left
 	step_end
 
-SimlipalClearing_Text_49:
+SimlipalClearing_Text_50:
 	.string "It’s very big, isn’t it. When there’s\n"
 	.string "nothing in it.$"
 
-SimlipalClearing_Text_50:
+SimlipalClearing_Text_51:
 	.string "Here. It was round her leg. Ma says it\n"
 	.string "was a good scarf, once. I washed it.\l"
 	.string "Twice.$"
 
-SimlipalClearing_Text_51:
+SimlipalClearing_Text_52:
 	.string "Budhan says you don’t lose a thing when\n"
 	.string "you let it go. He says it in four words. I\l"
 	.string "can’t remember which four.$"
 
-SimlipalClearing_Text_52:
+SimlipalClearing_Text_53:
 	.string "I’m going to go home the long way. I’m all\n"
 	.string "right. I’ve just got a lot of forest in\l"
 	.string "my eyes.$"
 
-SimlipalClearing_Movement_53:
+SimlipalClearing_Movement_54:
 	walk_right
 	walk_right
 	walk_right
