@@ -2623,6 +2623,58 @@ static const struct SpriteFrameImage sPicTable_Marigold[] = {
 static const struct SpriteFrameImage sPicTable_College[] = {
     overworld_ascending_frames(gObjectEventPic_College, 2, 4),
 };
+// [chakra lamp] written by world/build.py
+static const struct SpriteFrameImage sPicTable_ChLamp[] = {
+    overworld_frame(gObjectEventPic_ChLamp, 2, 4, 0),
+    overworld_frame(gObjectEventPic_ChLamp, 2, 4, 1),
+};
+// [/chakra lamp]
+// [chakra sleepers] written by world/build.py
+static const struct SpriteFrameImage sPicTable_SleepSnorlax[] = {
+    overworld_frame(gObjectEventPic_SleepSnorlax, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepSnorlax, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepUrsaring[] = {
+    overworld_frame(gObjectEventPic_SleepUrsaring, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepUrsaring, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepTeddiursa[] = {
+    overworld_frame(gObjectEventPic_SleepTeddiursa, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepTeddiursa, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepSawsbuck[] = {
+    overworld_frame(gObjectEventPic_SleepSawsbuck, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepSawsbuck, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepDeerling[] = {
+    overworld_frame(gObjectEventPic_SleepDeerling, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepDeerling, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepShroomish[] = {
+    overworld_frame(gObjectEventPic_SleepShroomish, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepShroomish, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepMunchlax[] = {
+    overworld_frame(gObjectEventPic_SleepMunchlax, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepMunchlax, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepSwablu[] = {
+    overworld_frame(gObjectEventPic_SleepSwablu, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepSwablu, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepSkiddo[] = {
+    overworld_frame(gObjectEventPic_SleepSkiddo, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepSkiddo, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepAltaria[] = {
+    overworld_frame(gObjectEventPic_SleepAltaria, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepAltaria, 4, 4, 1),
+};
+static const struct SpriteFrameImage sPicTable_SleepKomala[] = {
+    overworld_frame(gObjectEventPic_SleepKomala, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SleepKomala, 4, 4, 1),
+};
+// [/chakra sleepers]
 // [chakra cast] written by world/build.py
 static const struct SpriteFrameImage sPicTable_ChBarsha[] = {
     overworld_ascending_frames(gObjectEventPic_ChBarsha, 2, 4),
@@ -2731,5 +2783,23 @@ static const struct SpriteFrameImage sPicTable_ChSitMan[] = {
 };
 static const struct SpriteFrameImage sPicTable_ChSitWoman[] = {
     overworld_ascending_frames(gObjectEventPic_ChSitWoman, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChChampa[] = {
+    overworld_ascending_frames(gObjectEventPic_ChChampa, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChPhulmani[] = {
+    overworld_ascending_frames(gObjectEventPic_ChPhulmani, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSomai[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSomai, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChJhano[] = {
+    overworld_ascending_frames(gObjectEventPic_ChJhano, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChLakhan[] = {
+    overworld_ascending_frames(gObjectEventPic_ChLakhan, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChChunu[] = {
+    overworld_ascending_frames(gObjectEventPic_ChChunu, 2, 4),
 };
 // [/chakra cast]

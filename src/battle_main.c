@@ -431,6 +431,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_REPORTER] = { _("REPORTER"), 18 },
     [TRAINER_CLASS_CHIEF_EXAMINER] = { _("EXAMINER"), 40 },
     [TRAINER_CLASS_WRITER] = { _("WRITER"), 20 },
+    [TRAINER_CLASS_HONEY_GATHERER] = { _("HONEY MAN"), 16 },
 // [/chakra classes]
 };
 

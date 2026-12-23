@@ -81,6 +81,22 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TeaSeller;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Uncle;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Marigold;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_College;
+// [chakra lamp-extern] written by world/build.py
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChLamp;
+// [/chakra lamp-extern]
+// [chakra sleep-extern] written by world/build.py
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepSnorlax;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepUrsaring;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepTeddiursa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepSawsbuck;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepDeerling;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepShroomish;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepMunchlax;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepSwablu;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepSkiddo;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepAltaria;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SleepKomala;
+// [/chakra sleep-extern]
 // [chakra cast-extern] written by world/build.py
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBarsha;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChDibakar;
@@ -118,6 +134,12 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKidGirl;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNilima;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSitMan;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSitWoman;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChChampa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPhulmani;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSomai;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChJhano;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChLakhan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChChunu;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -504,6 +526,22 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_UNCLE] = &gObjectEventGraphicsInfo_Uncle,
     [OBJ_EVENT_GFX_MARIGOLD] = &gObjectEventGraphicsInfo_Marigold,
     [OBJ_EVENT_GFX_COLLEGE] = &gObjectEventGraphicsInfo_College,
+// [chakra lamp] written by world/build.py
+    [OBJ_EVENT_GFX_CH_LAMP] = &gObjectEventGraphicsInfo_ChLamp,
+// [/chakra lamp]
+// [chakra sleepers] written by world/build.py
+    [OBJ_EVENT_GFX_CH_SLEEP_SNORLAX] = &gObjectEventGraphicsInfo_SleepSnorlax,
+    [OBJ_EVENT_GFX_CH_SLEEP_URSARING] = &gObjectEventGraphicsInfo_SleepUrsaring,
+    [OBJ_EVENT_GFX_CH_SLEEP_TEDDIURSA] = &gObjectEventGraphicsInfo_SleepTeddiursa,
+    [OBJ_EVENT_GFX_CH_SLEEP_SAWSBUCK] = &gObjectEventGraphicsInfo_SleepSawsbuck,
+    [OBJ_EVENT_GFX_CH_SLEEP_DEERLING] = &gObjectEventGraphicsInfo_SleepDeerling,
+    [OBJ_EVENT_GFX_CH_SLEEP_SHROOMISH] = &gObjectEventGraphicsInfo_SleepShroomish,
+    [OBJ_EVENT_GFX_CH_SLEEP_MUNCHLAX] = &gObjectEventGraphicsInfo_SleepMunchlax,
+    [OBJ_EVENT_GFX_CH_SLEEP_SWABLU] = &gObjectEventGraphicsInfo_SleepSwablu,
+    [OBJ_EVENT_GFX_CH_SLEEP_SKIDDO] = &gObjectEventGraphicsInfo_SleepSkiddo,
+    [OBJ_EVENT_GFX_CH_SLEEP_ALTARIA] = &gObjectEventGraphicsInfo_SleepAltaria,
+    [OBJ_EVENT_GFX_CH_SLEEP_KOMALA] = &gObjectEventGraphicsInfo_SleepKomala,
+// [/chakra sleepers]
 // [chakra cast] written by world/build.py
     [OBJ_EVENT_GFX_CH_BARSHA] = &gObjectEventGraphicsInfo_ChBarsha,
     [OBJ_EVENT_GFX_CH_DIBAKAR] = &gObjectEventGraphicsInfo_ChDibakar,
@@ -541,6 +579,12 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_NILIMA] = &gObjectEventGraphicsInfo_ChNilima,
     [OBJ_EVENT_GFX_CH_SIT_MAN] = &gObjectEventGraphicsInfo_ChSitMan,
     [OBJ_EVENT_GFX_CH_SIT_WOMAN] = &gObjectEventGraphicsInfo_ChSitWoman,
+    [OBJ_EVENT_GFX_CH_CHAMPA] = &gObjectEventGraphicsInfo_ChChampa,
+    [OBJ_EVENT_GFX_CH_PHULMANI] = &gObjectEventGraphicsInfo_ChPhulmani,
+    [OBJ_EVENT_GFX_CH_SOMAI] = &gObjectEventGraphicsInfo_ChSomai,
+    [OBJ_EVENT_GFX_CH_JHANO] = &gObjectEventGraphicsInfo_ChJhano,
+    [OBJ_EVENT_GFX_CH_LAKHAN] = &gObjectEventGraphicsInfo_ChLakhan,
+    [OBJ_EVENT_GFX_CH_CHUNU] = &gObjectEventGraphicsInfo_ChChunu,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

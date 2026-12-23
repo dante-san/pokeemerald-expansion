@@ -533,6 +533,17 @@ gStdScripts_End::
 	.include "data/maps/DipajalaSchool/scripts.inc"
 	.include "data/maps/NuaDipajala/scripts.inc"
 	.include "data/maps/NuaDipajalaHouse/scripts.inc"
+	.include "data/maps/SimlipalRoad/scripts.inc"
+	.include "data/maps/Simlipal/scripts.inc"
+	.include "data/maps/SimlipalCentre/scripts.inc"
+	.include "data/maps/SimlipalSal/scripts.inc"
+	.include "data/maps/SimlipalPaint/scripts.inc"
+	.include "data/maps/SimlipalGuest/scripts.inc"
+	.include "data/maps/SimlipalChunu/scripts.inc"
+	.include "data/maps/SimlipalBudhan/scripts.inc"
+	.include "data/maps/SimlipalClearing/scripts.inc"
+	.include "data/maps/SimlipalTower/scripts.inc"
+	.include "data/maps/SimlipalGym/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

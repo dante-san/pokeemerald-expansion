@@ -910,6 +910,15 @@
 #define TRAINER_CH_SOMU                      TRAINER_BROOKE_5
 #define TRAINER_CH_JAGAT                     TRAINER_VALERIE_2
 #define TRAINER_CH_NILIMA                    TRAINER_VALERIE_5
+#define TRAINER_CH_GURA                      TRAINER_CINDY_2
+#define TRAINER_CH_SOMAI                     TRAINER_CINDY_3
+#define TRAINER_CH_BELA                      TRAINER_CINDY_4
+#define TRAINER_CH_NIRMAL                    TRAINER_CINDY_5
+#define TRAINER_CH_SUMI                      TRAINER_JESSICA_2
+#define TRAINER_CH_BARUN                     TRAINER_JESSICA_3
+#define TRAINER_CH_CHAMPA                    TRAINER_JESSICA_4
+#define TRAINER_CH_LAKHAN                    TRAINER_JESSICA_5
+#define TRAINER_CH_BUDHAN                    TRAINER_WINSTON_2
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

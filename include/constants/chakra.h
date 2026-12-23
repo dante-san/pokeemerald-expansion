@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0xCE0B      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xB619      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -177,6 +177,49 @@
 #define FLAG_CH_ITEM_NUA_DIPAJALA_4              0x2AC
 #define FLAG_CH_V_SCENE                          0x2AD
 #define FLAG_CH_MEND_HEARD_REGISTRAR             0x2AE
+#define FLAG_CH_CREEK                            0x2AF
+#define FLAG_CH_HONEY5                           0x2B0
+#define FLAG_CH_ITEM_SIMLIPAL_ROAD_1             0x2B1
+#define FLAG_CH_ITEM_SIMLIPAL_ROAD_2             0x2B2
+#define FLAG_CH_ITEM_SIMLIPAL_ROAD_3             0x2B3
+#define FLAG_CH_ITEM_SIMLIPAL_ROAD_4             0x2B4
+#define FLAG_CH_ITEM_SIMLIPAL_ROAD_5             0x2B5
+#define FLAG_CH_ITEM_SIMLIPAL_ROAD_6             0x2B6
+#define FLAG_CH_ITEM_SIMLIPAL_ROAD_7             0x2B7
+#define FLAG_CH_NOLAMP                           0x2B8
+#define FLAG_CH_SEEN_SIMLIPAL                    0x2B9
+#define FLAG_CH_MAHUA                            0x2BA
+#define FLAG_CH_PICKING                          0x2BB
+#define FLAG_CH_PILE0                            0x2D9
+#define FLAG_CH_PILE1                            0x468
+#define FLAG_CH_PILE2                            0x470
+#define FLAG_CH_PILE3                            0x472
+#define FLAG_CH_PILE4                            0x479
+#define FLAG_CH_PILE5                            0x493
+#define FLAG_CH_PILE6                            0x494
+#define FLAG_CH_PILE7                            0x495
+#define FLAG_CH_PILE8                            0x496
+#define FLAG_CH_PILE9                            0x497
+#define FLAG_CH_ITEM_SIMLIPAL_1                  0x498
+#define FLAG_CH_ITEM_SIMLIPAL_2                  0x499
+#define FLAG_CH_ITEM_SIMLIPAL_3                  0x49A
+#define FLAG_CH_ITEM_SIMLIPAL_4                  0x49B
+#define FLAG_CH_COT                              0x49C
+#define FLAG_CH_KUNI                             0x49D
+#define FLAG_CH_NOKUNI                           0x49E
+#define FLAG_CH_NOBODY                           0x49F
+#define FLAG_CH_SLEPT0                           0x4A0
+#define FLAG_CH_SLEPT1                           0x4A1
+#define FLAG_CH_SLEPT2                           0x4A2
+#define FLAG_CH_SLEPT3                           0x4A3
+#define FLAG_CH_SLEPT4                           0x4A4
+#define FLAG_CH_SLEPT5                           0x4A5
+#define FLAG_CH_SLEPT6                           0x4A6
+#define FLAG_CH_ALLSEVEN                         0x4A7
+#define FLAG_CH_ITEM_SIMLIPAL_CLEARING_1         0x4A8
+#define FLAG_CH_NOLAMPS                          0x4A9
+#define FLAG_CH_TM_BUDHAN                        0x4AA
+#define FLAG_CH_COUNTED                          0x4AB
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

@@ -6,6 +6,11 @@
 // The lists are written by world/build.py into src/data/chakra_life.h.
 #include "global.h"
 #include "chakra_life.h"
+#include "event_data.h"
+#include "overworld.h"
+#include "rtc.h"
+#include "script.h"
+#include "sound.h"
 #include "event_object_movement.h"
 #include "field_player_avatar.h"
 #include "fieldmap.h"
@@ -17,7 +22,13 @@
 #include "sound.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
+#include "constants/metatile_behaviors.h"
+#include "constants/songs.h"
 #include "constants/sound.h"
+
+extern const u8 SimlipalGym_EventScript_Woken[];
+
+enum { WAKE_NO, WAKE_LEAVES, WAKE_RAN, WAKE_SEEN };
 
 #define sTypeFuncId data[1]   // as in event_object_movement.c
 
@@ -37,8 +48,11 @@ enum
     OP_RISE = 29,
     OP_LAND,               // waits in the air until the cell below is free
     OP_PERCH,              // sit until somebody comes close, or something startles the whole flock
+    OP_LOOK,               // a watcher on Budhan's path opens its eyes...
+    OP_REST,               // ...and shuts them again
 };
 
+#define LOOK_GRACE    40   // frames between the eyes opening and the first step that counts, so a step already begun is forgiven
 #define FLY_HEIGHT    20
 #define FLY_ELEVATION 14   // no ground has it, so nobody bumps into a bird or talks to one overhead
 
@@ -63,6 +77,8 @@ struct LifeState
     s16 x, y;              // where the steps so far have taken it
     u8 height;             // pixels off the ground
     bool8 up;              // in the air, or about to be
+    bool8 looking;
+    u32 since;             // when it opened its eyes
 };
 
 static EWRAM_DATA struct LifeState sLife[OBJECT_EVENTS_COUNT] = {0};
@@ -293,7 +309,7 @@ static bool32 RunSteps(struct ObjectEvent *obj, struct Sprite *sprite, struct Li
             MoveCoords(dir, &s->x, &s->y);
             return Act(obj, sprite, GetWalkFastMovementAction(dir));
         }
-        if (op >= OP_RISE)
+        if (op >= OP_RISE && op <= OP_PERCH)
         {
             if (op != OP_PERCH)
                 s->up = op == OP_RISE;
@@ -312,6 +328,14 @@ static bool32 RunSteps(struct ObjectEvent *obj, struct Sprite *sprite, struct Li
         case OP_FEEL:
             ObjectEventEmote(obj, steps[s->pc++]);
             break;
+        case OP_LOOK:
+            s->looking = TRUE;
+            s->since = gMain.vblankCounter1;
+            ObjectEventEmote(obj, FOLLOWER_EMOTION_CURIOUS);
+            return Act(obj, sprite, GetFaceDirectionMovementAction(TowardsObject(obj, &gObjectEvents[gPlayerAvatar.objectEventId])));
+        case OP_REST:
+            s->looking = FALSE;
+            return Act(obj, sprite, GetFaceDirectionMovementAction(DIR_NORTH));
         case OP_CRY:
             if (IS_OW_MON_OBJ(obj) && !IsCryPlaying())
                 PlayCry_NormalNoDucking(OW_SPECIES(obj), 0, 40, CRY_PRIORITY_AMBIENT);
@@ -333,6 +357,7 @@ static void Begin(struct ObjectEvent *obj, struct LifeState *s)
     if (s->life != NULL && s->life->map == map && s->life->who == obj->localId && !home)
         return;                                                   // back from a battle or a scene: carry on
     s->life = NULL;
+    s->looking = FALSE;
     s->height = s->up = 0;
     for (i = 0; i < ARRAY_COUNT(sLives); i++)
     {
@@ -349,6 +374,64 @@ static void Begin(struct ObjectEvent *obj, struct LifeState *s)
     s->y = obj->initialCoords.y;
     if (s->life != NULL && home)
         SetObjectEventDirection(obj, s->life->facing);
+}
+
+static bool32 IsAsleep(const struct ObjectEvent *obj)
+{
+    return obj->active && obj->graphicsId >= OBJ_EVENT_GFX_CH_SLEEP_FIRST && obj->graphicsId <= OBJ_EVENT_GFX_CH_SLEEP_LAST;
+}
+
+// Budhan's path. Every step you finish: did you run, was it on dry leaves, did a watcher see you move?
+// If so, whoever sleeps nearest wakes up and a script walks you back to where the glade begins.
+bool32 ChakraLife_TryWake(u32 metatileBehavior)
+{
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId], *near = NULL;
+    u32 i, best = 14, why = WAKE_NO;
+
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_SIMLIPAL_GYM) || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_SIMLIPAL_GYM) || FlagGet(FLAG_BADGE05_GET))
+        return FALSE;
+    for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {
+        if (IsAsleep(&gObjectEvents[i]) && ToPlayer(&gObjectEvents[i]) < best)
+        {
+            near = &gObjectEvents[i];
+            best = ToPlayer(near);
+        }
+        if (gObjectEvents[i].active && gObjectEvents[i].movementType == MOVEMENT_TYPE_CHAKRA_LIFE && sLife[i].looking
+         && gMain.vblankCounter1 - sLife[i].since > LOOK_GRACE
+         && Away(player->currentCoords.x, gObjectEvents[i].currentCoords.x) <= 7 && Away(player->currentCoords.y, gObjectEvents[i].currentCoords.y) <= 5)
+            why = WAKE_SEEN;
+    }
+    if (near == NULL)
+        return FALSE;
+    if (metatileBehavior == MB_CHAKRA_LEAVES)
+        why = WAKE_LEAVES;
+    else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_DASH)
+        why = WAKE_RAN;
+    if (why == WAKE_NO)
+        return FALSE;
+    gSpecialVar_0x8004 = why;
+    PlaySE(why == WAKE_LEAVES ? SE_ICE_CRACK : SE_PIN);
+    ObjectEventEmote(near, FOLLOWER_EMOTION_SURPRISE);
+    ScriptContext_SetupScript(SimlipalGym_EventScript_Woken);
+    return TRUE;
+}
+
+// Dulari's cot: the village stays at VAR_0x8004 o'clock until you leave the forest.
+void ChakraLife_WaitFor(void)
+{
+    SetTimeOfDay(gSpecialVar_0x8004);
+}
+
+// Seven of them share the clearing, a day each.
+void ChakraLife_Sleeper(void)
+{
+    static const u16 sWeek[] = {OBJ_EVENT_GFX_CH_SLEEP_SNORLAX, OBJ_EVENT_GFX_CH_SLEEP_URSARING, OBJ_EVENT_GFX_CH_SLEEP_SAWSBUCK, OBJ_EVENT_GFX_CH_SLEEP_ALTARIA,
+                                OBJ_EVENT_GFX_CH_SLEEP_KOMALA, OBJ_EVENT_GFX_CH_SLEEP_MUNCHLAX, OBJ_EVENT_GFX_CH_SLEEP_TEDDIURSA};
+
+    RtcCalcLocalTime();
+    gSpecialVar_Result = (u16)gLocalTime.days % ARRAY_COUNT(sWeek);
+    VarSet(VAR_OBJ_GFX_ID_0, sWeek[gSpecialVar_Result]);
 }
 
 static bool32 Think(struct ObjectEvent *obj, struct Sprite *sprite, struct LifeState *s)

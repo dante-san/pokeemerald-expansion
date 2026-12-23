@@ -1,0 +1,522 @@
+{
+  "id": "MAP_SIMLIPAL_ROAD",
+  "name": "SimlipalRoad",
+  "layout": "LAYOUT_SIMLIPAL_ROAD",
+  "music": "MUS_ROUTE120",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_SIMLIPAL_HILLS",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_SAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_FERRYMAN",
+      "graphics_id": "OBJ_EVENT_GFX_CH_BOATMAN",
+      "x": 26,
+      "y": 92,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Ferryman",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_GURA",
+      "graphics_id": "OBJ_EVENT_GFX_LAKE_FISHER",
+      "x": 33,
+      "y": 79,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "SimlipalRoad_EventScript_Gura",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_BELA",
+      "graphics_id": "OBJ_EVENT_GFX_PICKER",
+      "x": 17,
+      "y": 73,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "SimlipalRoad_EventScript_Bela",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_SOMAI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SOMAI",
+      "x": 26,
+      "y": 65,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "SimlipalRoad_EventScript_Somai",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_NIRMAL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRDWATCHER",
+      "x": 26,
+      "y": 51,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "SimlipalRoad_EventScript_Nirmal",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_SUMI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TREKKER",
+      "x": 43,
+      "y": 40,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "SimlipalRoad_EventScript_Sumi",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_BARUN",
+      "graphics_id": "OBJ_EVENT_GFX_CH_RANGER",
+      "x": 15,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "SimlipalRoad_EventScript_Barun",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_HALADHAR",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 30,
+      "y": 65,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Haladhar",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_SPLASH",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MARILL)",
+      "x": 30,
+      "y": 67,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Splash",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_FERN",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(KECLEON)",
+      "x": 21,
+      "y": 63,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Fern",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_DOE",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(STANTLER)",
+      "x": 23,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Doe",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_DRUM",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIKIPEK)",
+      "x": 31,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Drum",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_CAP",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SHROOMISH)",
+      "x": 11,
+      "y": 41,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Cap",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_NUT",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TEDDIURSA)",
+      "x": 29,
+      "y": 26,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Nut",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_BERRY",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_WOMAN",
+      "x": 9,
+      "y": 37,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalRoad_EventScript_Berry",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 23,
+      "y": 79,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_SUPER_POTION",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_ROAD_1"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_ITEM2",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 9,
+      "y": 40,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_BIG_MUSHROOM",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_ROAD_2"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_ITEM3",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 36,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_NEST_BALL",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_ROAD_3"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_ITEM4",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 46,
+      "y": 76,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_REPEL",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_ROAD_4"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_ITEM5",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 27,
+      "y": 60,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_SILVER_POWDER",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_ROAD_5"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_ITEM6",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 33,
+      "y": 46,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_GREAT_BALL",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_ROAD_6"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_ITEM7",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 31,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_PERSIM_BERRY",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_ROAD_7"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_ROAD_LAMP",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LAMP",
+      "x": 31,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOLAMP"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 22,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_SIMLIPAL",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 23,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_SIMLIPAL",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [
+    {
+      "type": "weather",
+      "x": 17,
+      "y": 57,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_FOG_HORIZONTAL"
+    },
+    {
+      "type": "weather",
+      "x": 18,
+      "y": 57,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_FOG_HORIZONTAL"
+    },
+    {
+      "type": "weather",
+      "x": 35,
+      "y": 47,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_FOG_HORIZONTAL"
+    },
+    {
+      "type": "weather",
+      "x": 35,
+      "y": 48,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_FOG_HORIZONTAL"
+    },
+    {
+      "type": "weather",
+      "x": 17,
+      "y": 59,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_SUNNY"
+    },
+    {
+      "type": "weather",
+      "x": 18,
+      "y": 59,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_SUNNY"
+    },
+    {
+      "type": "weather",
+      "x": 35,
+      "y": 32,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_SUNNY"
+    },
+    {
+      "type": "weather",
+      "x": 35,
+      "y": 33,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_SUNNY"
+    },
+    {
+      "type": "weather",
+      "x": 38,
+      "y": 47,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_RAIN"
+    },
+    {
+      "type": "weather",
+      "x": 38,
+      "y": 48,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_RAIN"
+    },
+    {
+      "type": "weather",
+      "x": 39,
+      "y": 32,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_RAIN"
+    },
+    {
+      "type": "weather",
+      "x": 39,
+      "y": 33,
+      "elevation": 3,
+      "weather": "COORD_EVENT_WEATHER_RAIN"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 14,
+      "elevation": 3,
+      "var": "VAR_TEMP_6",
+      "var_value": "1",
+      "script": "SimlipalRoad_EventScript_Walks"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 14,
+      "elevation": 3,
+      "var": "VAR_TEMP_6",
+      "var_value": "1",
+      "script": "SimlipalRoad_EventScript_Walks"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 14,
+      "elevation": 3,
+      "var": "VAR_TEMP_6",
+      "var_value": "1",
+      "script": "SimlipalRoad_EventScript_Walks"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 14,
+      "elevation": 3,
+      "var": "VAR_TEMP_6",
+      "var_value": "1",
+      "script": "SimlipalRoad_EventScript_Walks"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 14,
+      "elevation": 3,
+      "var": "VAR_TEMP_6",
+      "var_value": "1",
+      "script": "SimlipalRoad_EventScript_Walks"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 26,
+      "y": 85,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SimlipalRoad_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 20,
+      "y": 53,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SimlipalRoad_EventScript_Sign2"
+    },
+    {
+      "type": "sign",
+      "x": 25,
+      "y": 8,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SimlipalRoad_EventScript_Sign3"
+    },
+    {
+      "type": "sign",
+      "x": 16,
+      "y": 64,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SimlipalRoad_EventScript_Sign4"
+    }
+  ]
+}

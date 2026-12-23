@@ -1193,6 +1193,18 @@ static const union AnimCmd sAnim_HoOhStayStill[] =
     ANIMCMD_JUMP(0),
 };
 
+// [chakra sleepers] written by world/build.py
+static const union AnimCmd sAnim_Asleep[] =
+{
+    ANIMCMD_FRAME(0, 56),
+    ANIMCMD_FRAME(1, 56),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnimTable_Asleep[] = {
+    [ANIM_STAY_STILL] = sAnim_Asleep,
+};
+// [/chakra sleepers]
 static const union AnimCmd *const sAnimTable_Inanimate[] = {
     [ANIM_STAY_STILL] = sAnim_StayStill,
 };
@@ -1256,11 +1268,11 @@ const union AnimCmd *const sAnimTable_Following[] = {
     [ANIM_STD_GO_FAST_NORTH] = sAnim_GoFastNorth2F,
     [ANIM_STD_GO_FAST_WEST] = sAnim_GoFastWest2F,
     [ANIM_STD_GO_FAST_EAST] = sAnim_GoFastEast2F,
-    // 'Faster' and above used for entering/exiting pokeball
-    [ANIM_STD_GO_FASTER_SOUTH] = sAnim_EnterSouth,
-    [ANIM_STD_GO_FASTER_NORTH] = sAnim_EnterNorth,
-    [ANIM_STD_GO_FASTER_WEST] = sAnim_EnterWest,
-    [ANIM_STD_GO_FASTER_EAST] = sAnim_EnterEast,
+    // Chakra: scenes turn Pokemon with walk_in_place_faster, so 'faster' walks; nobody follows, so no ball is entered
+    [ANIM_STD_GO_FASTER_SOUTH] = sAnim_GoFastSouth2F,
+    [ANIM_STD_GO_FASTER_NORTH] = sAnim_GoFastNorth2F,
+    [ANIM_STD_GO_FASTER_WEST] = sAnim_GoFastWest2F,
+    [ANIM_STD_GO_FASTER_EAST] = sAnim_GoFastEast2F,
     [ANIM_STD_GO_FASTEST_SOUTH] = sAnim_ExitPokeballSouth,
     [ANIM_STD_GO_FASTEST_NORTH] = sAnim_ExitPokeballNorth,
     [ANIM_STD_GO_FASTEST_WEST] = sAnim_ExitPokeballWest,
@@ -1285,10 +1297,10 @@ const union AnimCmd *const sAnimTable_Following_Asym[] = {
     [ANIM_STD_GO_FAST_NORTH] = sAnim_GoFastNorth2F,
     [ANIM_STD_GO_FAST_WEST] = sAnim_GoFastWest2F,
     [ANIM_STD_GO_FAST_EAST] = sAnim_GoFastEast2F_Asym,
-    [ANIM_STD_GO_FASTER_SOUTH] = sAnim_EnterSouth,
-    [ANIM_STD_GO_FASTER_NORTH] = sAnim_EnterNorth,
-    [ANIM_STD_GO_FASTER_WEST] = sAnim_EnterWest,
-    [ANIM_STD_GO_FASTER_EAST] = sAnim_EnterEast_Asym,
+    [ANIM_STD_GO_FASTER_SOUTH] = sAnim_GoFastSouth2F,
+    [ANIM_STD_GO_FASTER_NORTH] = sAnim_GoFastNorth2F,
+    [ANIM_STD_GO_FASTER_WEST] = sAnim_GoFastWest2F,
+    [ANIM_STD_GO_FASTER_EAST] = sAnim_GoFastEast2F_Asym,
     [ANIM_STD_GO_FASTEST_SOUTH] = sAnim_ExitPokeballSouth,
     [ANIM_STD_GO_FASTEST_NORTH] = sAnim_ExitPokeballNorth,
     [ANIM_STD_GO_FASTEST_WEST] = sAnim_ExitPokeballWest,

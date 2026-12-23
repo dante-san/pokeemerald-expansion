@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle_setup.h"
+#include "chakra_life.h"
 #include "bike.h"
 #include "coord_event_weather.h"
 #include "daycare.h"
@@ -692,6 +693,8 @@ bool8 TryStartStepBasedScript(struct MapPosition *position, u16 metatileBehavior
     if (TryStartWarpEventScript(position, metatileBehavior) == TRUE)
         return TRUE;
     if (TryStartMiscWalkingScripts(metatileBehavior) == TRUE)
+        return TRUE;
+    if (ChakraLife_TryWake(metatileBehavior))
         return TRUE;
     if (TryStartStepCountScript(metatileBehavior) == TRUE)
         return TRUE;

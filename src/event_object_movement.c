@@ -537,6 +537,22 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Odia1,                 OBJ_EVENT_PAL_TAG_ODIA_1},
     {gObjectEventPal_Odia2,                 OBJ_EVENT_PAL_TAG_ODIA_2},
     {gObjectEventPal_Odia3,                 OBJ_EVENT_PAL_TAG_ODIA_3},
+// [chakra lamp] written by world/build.py
+    {gObjectEventPal_ChLamp, OBJ_EVENT_PAL_TAG_CH_LAMP},
+// [/chakra lamp]
+// [chakra sleepers] written by world/build.py
+    {gObjectEventPal_SleepSnorlax, OBJ_EVENT_PAL_TAG_SLEEP_SNORLAX},
+    {gObjectEventPal_SleepUrsaring, OBJ_EVENT_PAL_TAG_SLEEP_URSARING},
+    {gObjectEventPal_SleepTeddiursa, OBJ_EVENT_PAL_TAG_SLEEP_TEDDIURSA},
+    {gObjectEventPal_SleepSawsbuck, OBJ_EVENT_PAL_TAG_SLEEP_SAWSBUCK},
+    {gObjectEventPal_SleepDeerling, OBJ_EVENT_PAL_TAG_SLEEP_DEERLING},
+    {gObjectEventPal_SleepShroomish, OBJ_EVENT_PAL_TAG_SLEEP_SHROOMISH},
+    {gObjectEventPal_SleepMunchlax, OBJ_EVENT_PAL_TAG_SLEEP_MUNCHLAX},
+    {gObjectEventPal_SleepSwablu, OBJ_EVENT_PAL_TAG_SLEEP_SWABLU},
+    {gObjectEventPal_SleepSkiddo, OBJ_EVENT_PAL_TAG_SLEEP_SKIDDO},
+    {gObjectEventPal_SleepAltaria, OBJ_EVENT_PAL_TAG_SLEEP_ALTARIA},
+    {gObjectEventPal_SleepKomala, OBJ_EVENT_PAL_TAG_SLEEP_KOMALA},
+// [/chakra sleepers]
 #if IS_FRLG
     {gObjectEventPal_PlayerFrlg,            OBJ_EVENT_PAL_TAG_PLAYER_RED},
     {gObjectEventPal_PlayerReflectionFrlg,  OBJ_EVENT_PAL_TAG_PLAYER_RED_REFLECTION},

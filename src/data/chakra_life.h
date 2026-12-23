@@ -214,6 +214,61 @@ static const u8 sSteps_NuaDipajala_Netman[] = {14, 21, 16, 16, 22, 2, 21, 8, 8, 
 static const u8 sSteps_NuaDipajala_Mala[] = {14, 21, 12, 12, 15, 21, 4, 4, 22, 6, 21, 8, 8, 0};
 static const u8 sSteps_NuaDipajala_Bloom[] = {14, 21, 16, 16, 22, 0, 21, 12, 12, 0};
 static const u8 sSteps_NuaDipajalaHouse_Sit[] = {13, 21, 10, 10, 22, 6, 21, 8, 8, 13, 21, 12, 12, 0};
+static const u8 sSteps_SimlipalRoad_Haladhar[] = {16, 21, 20, 20, 22, 1, 21, 16, 16, 13, 21, 6, 6, 0};
+static const u8 sSteps_SimlipalRoad_Splash[] = {16, 21, 10, 10, 20, 19, 21, 6, 6, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalRoad_Fern[] = {21, 30, 50, 15, 21, 2, 2, 13, 0};
+static const u8 sSteps_SimlipalRoad_Doe[] = {16, 21, 14, 14, 4, 4, 21, 10, 10, 13, 21, 8, 8, 3, 3, 21, 12, 12, 0};
+static const u8 sSteps_SimlipalRoad_Drum[] = {31, 23, 29, 26, 26, 26, 27, 27, 27, 27, 27, 21, 3, 3, 28, 28, 28, 28, 28, 25, 25, 25, 30, 21, 10, 10, 0};
+static const u8 sSteps_SimlipalRoad_Cap[] = {21, 14, 24, 17, 21, 3, 3, 22, 4, 21, 10, 10, 0};
+static const u8 sSteps_SimlipalRoad_Nut[] = {14, 21, 12, 12, 22, 6, 21, 8, 8, 15, 21, 6, 6, 14, 21, 10, 10, 0};
+static const u8 sSteps_SimlipalRoad_Berry[] = {13, 21, 12, 12, 22, 0, 21, 8, 8, 16, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Phulo[] = {15, 21, 10, 10, 22, 4, 21, 8, 8, 13, 21, 10, 10, 0};
+static const u8 sSteps_Simlipal_Taster[] = {14, 21, 10, 10, 18, 21, 3, 3, 22, 6, 21, 8, 8, 15, 21, 4, 4, 16, 21, 4, 4, 0};
+static const u8 sSteps_Simlipal_Rupi[] = {14, 21, 10, 16, 13, 21, 6, 6, 22, 7, 21, 4, 4, 0};
+static const u8 sSteps_Simlipal_Turi[] = {21, 9, 9, 18, 21, 16, 16, 15, 21, 1, 1, 14, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Munni[] = {14, 21, 16, 16, 16, 21, 3, 3, 14, 21, 10, 10, 22, 0, 21, 4, 4, 0};
+static const u8 sSteps_Simlipal_Judge[] = {13, 21, 14, 14, 23, 15, 21, 4, 4, 16, 21, 4, 4, 0};
+static const u8 sSteps_Simlipal_Phulmani2[] = {13, 21, 12, 12, 22, 1, 21, 8, 8, 15, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Mangal[] = {13, 21, 6, 6, 22, 9, 21, 10, 10, 13, 21, 8, 8, 22, 9, 21, 6, 6, 0};
+static const u8 sSteps_Simlipal_Kricke[] = {15, 21, 10, 10, 22, 9, 21, 8, 8, 13, 21, 6, 6, 0};
+static const u8 sSteps_Simlipal_Mangal2[] = {16, 21, 14, 14, 15, 21, 6, 6, 22, 9, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Jhano[] = {14, 21, 10, 10, 22, 5, 21, 6, 6, 14, 21, 8, 8, 16, 21, 4, 4, 22, 4, 21, 4, 4, 0};
+static const u8 sSteps_Simlipal_Sonali[] = {14, 21, 8, 8, 15, 21, 8, 8, 22, 5, 21, 6, 6, 0};
+static const u8 sSteps_Simlipal_Sukul[] = {14, 21, 12, 12, 22, 5, 21, 8, 8, 16, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Milker[] = {15, 21, 16, 16, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Milk[] = {16, 21, 12, 12, 22, 1, 21, 12, 12, 13, 21, 4, 4, 0};
+static const u8 sSteps_Simlipal_Porter[] = {1, 1, 1, 21, 8, 8, 22, 0, 21, 6, 6, 2, 2, 2, 21, 10, 10, 0};
+static const u8 sSteps_Simlipal_Chunu[] = {13, 21, 14, 14, 4, 4, 4, 14, 21, 10, 10, 3, 3, 3, 13, 21, 12, 12, 0};
+static const u8 sSteps_Simlipal_Chunu2[] = {14, 21, 14, 14, 22, 1, 21, 8, 8, 15, 21, 6, 6, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_Simlipal_Etwa[] = {9, 9, 9, 9, 9, 9, 9, 13, 21, 4, 4, 22, 5, 21, 6, 6, 10, 10, 10, 10, 10, 10, 10, 21, 5, 5, 0};
+static const u8 sSteps_Simlipal_Bee1[] = {14, 21, 6, 6, 29, 28, 28, 25, 25, 25, 25, 21, 3, 3, 27, 27, 27, 21, 4, 4, 26, 26, 26, 26, 28, 30, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Bee2[] = {15, 21, 8, 8, 29, 25, 25, 25, 25, 25, 27, 21, 4, 4, 28, 28, 26, 26, 26, 26, 26, 27, 30, 21, 8, 8, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_Simlipal_Post[] = {21, 20, 40, 22, 1, 21, 20, 20, 15, 21, 3, 3, 13, 0};
+static const u8 sSteps_Simlipal_Notice2[] = {14, 21, 12, 12, 13, 21, 10, 10, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Snap[] = {31, 23, 29, 26, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 21, 2, 2, 27, 27, 27, 27, 27, 25, 25, 25, 25, 25, 25, 30, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Fly1[] = {29, 28, 28, 25, 25, 21, 2, 2, 27, 27, 21, 3, 3, 26, 26, 30, 21, 3, 3, 0};
+static const u8 sSteps_Simlipal_Fly2[] = {29, 26, 26, 26, 27, 27, 21, 3, 3, 25, 25, 25, 21, 2, 2, 28, 28, 30, 21, 3, 3, 0};
+static const u8 sSteps_Simlipal_Fly3[] = {29, 26, 26, 28, 28, 21, 3, 3, 25, 25, 27, 27, 30, 21, 4, 4, 0};
+static const u8 sSteps_Simlipal_Turi2[] = {13, 21, 8, 8, 18, 21, 2, 2, 14, 21, 8, 8, 17, 22, 6, 21, 6, 6, 0};
+static const u8 sSteps_Simlipal_Bear[] = {15, 21, 10, 10, 22, 6, 21, 8, 8, 13, 21, 6, 6, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Picker2[] = {16, 21, 12, 12, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalCentre_Walker[] = {15, 21, 14, 14, 22, 1, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalSal_Raimat[] = {16, 21, 12, 12, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalSal_Knot[] = {13, 21, 14, 14, 22, 0, 21, 10, 10, 15, 21, 6, 6, 16, 21, 6, 6, 0};
+static const u8 sSteps_SimlipalPaint_Tail[] = {15, 21, 12, 12, 13, 21, 6, 6, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalChunu_Sonamuni[] = {13, 21, 12, 12, 16, 21, 6, 6, 22, 5, 21, 8, 8, 13, 21, 6, 6, 0};
+static const u8 sSteps_SimlipalBudhan_Root[] = {13, 21, 16, 16, 15, 21, 4, 4, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_SimlipalBudhan_Sweep[] = {13, 21, 14, 14, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalClearing_Kuni2[] = {16, 21, 10, 10, 4, 4, 21, 8, 8, 22, 0, 21, 6, 6, 17, 21, 2, 2, 3, 3, 21, 10, 10, 0};
+static const u8 sSteps_SimlipalClearing_Stag2[] = {16, 21, 16, 24, 13, 21, 12, 12, 0};
+static const u8 sSteps_SimlipalTower_Nirmal2[] = {15, 21, 16, 16, 14, 21, 10, 10, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalTower_Doubt[] = {15, 21, 12, 12, 14, 21, 14, 14, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalGym_Guide[] = {15, 21, 14, 14, 22, 1, 21, 8, 8, 14, 21, 8, 8, 0};
+static const u8 sSteps_SimlipalGym_Owl1[] = {21, 9, 13, 32, 21, 5, 5, 33, 21, 3, 3, 0};
+static const u8 sSteps_SimlipalGym_Owl2[] = {21, 11, 15, 32, 21, 6, 6, 33, 0};
+static const u8 sSteps_SimlipalGym_Owl3[] = {21, 10, 14, 32, 21, 6, 6, 33, 21, 2, 2, 0};
+static const u8 sSteps_SimlipalGym_Budhan[] = {13, 21, 30, 50, 22, 1, 21, 30, 30, 0};
+static const u8 sSteps_SimlipalGym_Knee[] = {16, 21, 12, 12, 22, 1, 21, 14, 14, 0};
 
 static const struct Life sLives[] =
 {
@@ -442,4 +497,60 @@ static const struct Life sLives[] =
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_MALA, 0, 0, 2, sSteps_NuaDipajala_Mala},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_BLOOM, 0, 0, 2, sSteps_NuaDipajala_Bloom},
     {MAP_NUA_DIPAJALA_HOUSE, LOCALID_NUA_DIPAJALA_HOUSE_SIT, 0, 0, 1, sSteps_NuaDipajalaHouse_Sit},
+    {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_HALADHAR, 0, 0, 4, sSteps_SimlipalRoad_Haladhar},
+    {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_SPLASH, 0, 0, 4, sSteps_SimlipalRoad_Splash},
+    {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_FERN, 0, 0, 1, sSteps_SimlipalRoad_Fern},
+    {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_DOE, 0, 0, 4, sSteps_SimlipalRoad_Doe},
+    {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_DRUM, 0, 0, 3, sSteps_SimlipalRoad_Drum},
+    {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_CAP, 0, 0, 1, sSteps_SimlipalRoad_Cap},
+    {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_NUT, 0, 0, 2, sSteps_SimlipalRoad_Nut},
+    {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_BERRY, 0, 0, 1, sSteps_SimlipalRoad_Berry},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_PHULO, 0, 0, 3, sSteps_Simlipal_Phulo},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_TASTER, 0, 0, 2, sSteps_Simlipal_Taster},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_RUPI, 0, 0, 2, sSteps_Simlipal_Rupi},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_TURI, 0, 0, 2, sSteps_Simlipal_Turi},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_MUNNI, 0, 0, 2, sSteps_Simlipal_Munni},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_JUDGE, 0, 0, 1, sSteps_Simlipal_Judge},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_PHULMANI2, 0, 0, 3, sSteps_Simlipal_Phulmani2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_MANGAL, 0, 0, 1, sSteps_Simlipal_Mangal},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_KRICKE, 0, 0, 3, sSteps_Simlipal_Kricke},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_MANGAL2, 0, 0, 4, sSteps_Simlipal_Mangal2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_JHANO, 0, 0, 2, sSteps_Simlipal_Jhano},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_SONALI, 0, 0, 3, sSteps_Simlipal_Sonali},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_SUKUL, 0, 0, 2, sSteps_Simlipal_Sukul},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_MILKER, 0, 0, 3, sSteps_Simlipal_Milker},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_MILK, 0, 0, 4, sSteps_Simlipal_Milk},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_PORTER, 0, 0, 1, sSteps_Simlipal_Porter},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_KUNI, LOCALID_SIMLIPAL_CHUNU, 0, 3, NULL},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_CHUNU, 0, 0, 1, sSteps_Simlipal_Chunu},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_CHUNU2, 0, 0, 2, sSteps_Simlipal_Chunu2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_ETWA, 0, 0, 1, sSteps_Simlipal_Etwa},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_BEE1, 0, 0, 2, sSteps_Simlipal_Bee1},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_BEE2, 0, 0, 3, sSteps_Simlipal_Bee2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_POST, 0, 0, 1, sSteps_Simlipal_Post},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_NOTICE2, 0, 0, 2, sSteps_Simlipal_Notice2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_SNAP, 0, 0, 4, sSteps_Simlipal_Snap},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_FLY1, 0, 0, 1, sSteps_Simlipal_Fly1},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_FLY2, 0, 0, 1, sSteps_Simlipal_Fly2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_FLY3, 0, 0, 1, sSteps_Simlipal_Fly3},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_TURI2, 0, 0, 1, sSteps_Simlipal_Turi2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_BEAR, 0, 0, 3, sSteps_Simlipal_Bear},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_PICKER2, 0, 0, 4, sSteps_Simlipal_Picker2},
+    {MAP_SIMLIPAL_CENTRE, LOCALID_SIMLIPAL_CENTRE_WALKER, 0, 0, 3, sSteps_SimlipalCentre_Walker},
+    {MAP_SIMLIPAL_SAL, LOCALID_SIMLIPAL_SAL_RAIMAT, 0, 0, 4, sSteps_SimlipalSal_Raimat},
+    {MAP_SIMLIPAL_SAL, LOCALID_SIMLIPAL_SAL_KNOT, 0, 0, 1, sSteps_SimlipalSal_Knot},
+    {MAP_SIMLIPAL_PAINT, LOCALID_SIMLIPAL_PAINT_TAIL, 0, 0, 3, sSteps_SimlipalPaint_Tail},
+    {MAP_SIMLIPAL_CHUNU, LOCALID_SIMLIPAL_CHUNU_SONAMUNI, 0, 0, 1, sSteps_SimlipalChunu_Sonamuni},
+    {MAP_SIMLIPAL_BUDHAN, LOCALID_SIMLIPAL_BUDHAN_ROOT, 0, 0, 1, sSteps_SimlipalBudhan_Root},
+    {MAP_SIMLIPAL_BUDHAN, LOCALID_SIMLIPAL_BUDHAN_SWEEP, 0, 0, 1, sSteps_SimlipalBudhan_Sweep},
+    {MAP_SIMLIPAL_CLEARING, LOCALID_SIMLIPAL_CLEARING_KUNI2, 0, 7, 4, sSteps_SimlipalClearing_Kuni2},
+    {MAP_SIMLIPAL_CLEARING, LOCALID_SIMLIPAL_CLEARING_STAG2, 0, 0, 4, sSteps_SimlipalClearing_Stag2},
+    {MAP_SIMLIPAL_TOWER, LOCALID_SIMLIPAL_TOWER_NIRMAL2, 0, 0, 3, sSteps_SimlipalTower_Nirmal2},
+    {MAP_SIMLIPAL_TOWER, LOCALID_SIMLIPAL_TOWER_DOUBT, 0, 0, 3, sSteps_SimlipalTower_Doubt},
+    {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_GUIDE, 0, 0, 3, sSteps_SimlipalGym_Guide},
+    {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_OWL1, 0, 0, 2, sSteps_SimlipalGym_Owl1},
+    {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_OWL2, 0, 0, 2, sSteps_SimlipalGym_Owl2},
+    {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_OWL3, 0, 0, 2, sSteps_SimlipalGym_Owl3},
+    {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_BUDHAN, 0, 0, 1, sSteps_SimlipalGym_Budhan},
+    {MAP_SIMLIPAL_GYM, LOCALID_SIMLIPAL_GYM_KNEE, 0, 0, 4, sSteps_SimlipalGym_Knee},
 };

@@ -301,3 +301,73 @@ Name_Bhabani::
 	.string "Bhabani$"
 Name_Nilima::
 	.string "Nilima$"
+Name_Gura::
+	.string "Gura$"
+Name_Bela::
+	.string "Bela$"
+Name_Nirmal::
+	.string "Binu$"
+Name_Sumi::
+	.string "Sumi$"
+Name_Barun::
+	.string "Barun$"
+Name_Somai::
+	.string "Somai$"
+Name_Budhan::
+	.string "Budhan$"
+Name_Champa::
+	.string "Champa$"
+Name_Lakhan::
+	.string "Lakhan$"
+Name_Phulmani::
+	.string "Phulmani$"
+Name_Chunu::
+	.string "Chunu$"
+Name_Dulari::
+	.string "Dulari$"
+Name_Singrai::
+	.string "Singrai$"
+Name_Jhano::
+	.string "Jhano$"
+Name_Sonali::
+	.string "Sonali$"
+Name_Mangal::
+	.string "Mangal$"
+Name_Rupi::
+	.string "Rupi$"
+Name_Turi::
+	.string "Turi$"
+Name_Munni::
+	.string "Munni$"
+Name_Salge::
+	.string "Salge$"
+Name_Phulo::
+	.string "Phulo$"
+Name_NurseAsmita::
+	.string "Nurse Asmita$"
+Name_Etwa::
+	.string "Etwa$"
+Name_Raimat::
+	.string "Raimat$"
+Name_Sonamuni::
+	.string "Sonamuni$"
+Name_Sukul::
+	.string "Sukul$"
+Name_Whisper::
+	.string "A whisper$"
+Name_Phulmani2::
+	.string "Phulmani$"
+Name_Champa2::
+	.string "Champa$"
+Name_Chunu2::
+	.string "Chunu$"
+Name_Turi2::
+	.string "Turi$"
+Name_Mangal2::
+	.string "Mangal$"
+Name_Sumi2::
+	.string "Sumi$"
+Name_Barun2::
+	.string "Barun$"
+Name_Nirmal2::
+	.string "Binu$"

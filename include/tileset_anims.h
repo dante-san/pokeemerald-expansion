@@ -58,6 +58,9 @@ void InitTilesetAnim_Paradip(void);
 void InitTilesetAnim_DeltaRoad(void);
 void InitTilesetAnim_Dipajala(void);
 void InitTilesetAnim_NuaDipajala(void);
+void InitTilesetAnim_SimlipalRoad(void);
+void InitTilesetAnim_SimlipalGym(void);
+void InitTilesetAnim_Simlipal(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

@@ -1458,6 +1458,9 @@ const u16 gTilesetAnims_Paradip_Wind[] = INCGFX_U16("data/tilesets/primary/parad
 const u16 gTilesetAnims_DeltaRoad_Wind[] = INCGFX_U16("data/tilesets/primary/delta/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_Dipajala_Wind[] = INCGFX_U16("data/tilesets/primary/dipajala/anim/wind.png", ".4bpp");
 const u16 gTilesetAnims_NuaDipajala_Wind[] = INCGFX_U16("data/tilesets/primary/nua_dipajala/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_SimlipalRoad_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal_road/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_SimlipalGym_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal_gym/anim/wind.png", ".4bpp");
+const u16 gTilesetAnims_Simlipal_Wind[] = INCGFX_U16("data/tilesets/primary/simlipal/anim/wind.png", ".4bpp");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32 timer)
@@ -1541,4 +1544,7 @@ WIND_ANIM_WALK(Paradip, WIND_BREEZE)
 WIND_ANIM_WALK(DeltaRoad, WIND_BREEZE)
 WIND_ANIM_WALK(Dipajala, WIND_BREEZE)
 WIND_ANIM_WALK(NuaDipajala, WIND_BREEZE)
+WIND_ANIM_WALK(SimlipalRoad, WIND_BREEZE)
+WIND_ANIM_WALK(SimlipalGym, WIND_BREEZE)
+WIND_ANIM_WALK(Simlipal, WIND_BREEZE)
 // [/chakra windanims]

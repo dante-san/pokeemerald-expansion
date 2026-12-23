@@ -9818,6 +9818,127 @@
       "border_filepath": "data/layouts/NuaDipajalaHouse/border.bin",
       "blockdata_filepath": "data/layouts/NuaDipajalaHouse/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_ROAD",
+      "name": "SimlipalRoad_Layout",
+      "width": 54,
+      "height": 104,
+      "primary_tileset": "gTileset_SimlipalRoad",
+      "secondary_tileset": "gTileset_SimlipalRoadB",
+      "border_filepath": "data/layouts/SimlipalRoad/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_GYM",
+      "name": "SimlipalGym_Layout",
+      "width": 44,
+      "height": 84,
+      "primary_tileset": "gTileset_SimlipalGym",
+      "secondary_tileset": "gTileset_SimlipalGymB",
+      "border_filepath": "data/layouts/SimlipalGym/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_CLEARING",
+      "name": "SimlipalClearing_Layout",
+      "width": 44,
+      "height": 38,
+      "primary_tileset": "gTileset_SimlipalGym",
+      "secondary_tileset": "gTileset_SimlipalGymB",
+      "border_filepath": "data/layouts/SimlipalClearing/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalClearing/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL",
+      "name": "Simlipal_Layout",
+      "width": 62,
+      "height": 68,
+      "primary_tileset": "gTileset_Simlipal",
+      "secondary_tileset": "gTileset_SimlipalB",
+      "border_filepath": "data/layouts/Simlipal/border.bin",
+      "blockdata_filepath": "data/layouts/Simlipal/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_TOWER",
+      "name": "SimlipalTower_Layout",
+      "width": 25,
+      "height": 20,
+      "primary_tileset": "gTileset_SimlipalTop",
+      "secondary_tileset": "gTileset_SimlipalTopB",
+      "border_filepath": "data/layouts/SimlipalTower/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalTower/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_CENTRE",
+      "name": "SimlipalCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_SimlipalIn",
+      "secondary_tileset": "gTileset_SimlipalInB",
+      "border_filepath": "data/layouts/SimlipalCentre/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_SAL",
+      "name": "SimlipalSal_Layout",
+      "width": 17,
+      "height": 14,
+      "primary_tileset": "gTileset_SimlipalIn",
+      "secondary_tileset": "gTileset_SimlipalInB",
+      "border_filepath": "data/layouts/SimlipalSal/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalSal/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_PAINT",
+      "name": "SimlipalPaint_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalIn",
+      "secondary_tileset": "gTileset_SimlipalInB",
+      "border_filepath": "data/layouts/SimlipalPaint/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalPaint/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_GUEST",
+      "name": "SimlipalGuest_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalIn",
+      "secondary_tileset": "gTileset_SimlipalInB",
+      "border_filepath": "data/layouts/SimlipalGuest/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalGuest/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_CHUNU",
+      "name": "SimlipalChunu_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalIn",
+      "secondary_tileset": "gTileset_SimlipalInB",
+      "border_filepath": "data/layouts/SimlipalChunu/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalChunu/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_BUDHAN",
+      "name": "SimlipalBudhan_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_SimlipalIn",
+      "secondary_tileset": "gTileset_SimlipalInB",
+      "border_filepath": "data/layouts/SimlipalBudhan/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalBudhan/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

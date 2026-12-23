@@ -670,6 +670,34 @@ const u32 gObjectEventPic_TeaSeller[] = INCGFX_U32("graphics/object_events/pics/
 const u32 gObjectEventPic_Uncle[] = INCGFX_U32("graphics/object_events/pics/people/chakra/uncle.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_Marigold[] = INCGFX_U32("graphics/object_events/pics/people/chakra/marigold.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_College[] = INCGFX_U32("graphics/object_events/pics/people/chakra/college.png", ".4bpp", "-mwidth 2 -mheight 4");
+// [chakra lamp] written by world/build.py
+const u32 gObjectEventPic_ChLamp[] = INCGFX_U32("graphics/object_events/pics/people/chakra/lamp.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_ChLamp[] = INCGFX_U16("graphics/object_events/pics/people/chakra/lamp.png", ".gbapal");
+// [/chakra lamp]
+// [chakra sleepers] written by world/build.py
+const u32 gObjectEventPic_SleepSnorlax[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_snorlax.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepSnorlax[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_snorlax.png", ".gbapal");
+const u32 gObjectEventPic_SleepUrsaring[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_ursaring.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepUrsaring[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_ursaring.png", ".gbapal");
+const u32 gObjectEventPic_SleepTeddiursa[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_teddiursa.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepTeddiursa[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_teddiursa.png", ".gbapal");
+const u32 gObjectEventPic_SleepSawsbuck[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_sawsbuck.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepSawsbuck[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_sawsbuck.png", ".gbapal");
+const u32 gObjectEventPic_SleepDeerling[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_deerling.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepDeerling[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_deerling.png", ".gbapal");
+const u32 gObjectEventPic_SleepShroomish[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_shroomish.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepShroomish[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_shroomish.png", ".gbapal");
+const u32 gObjectEventPic_SleepMunchlax[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_munchlax.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepMunchlax[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_munchlax.png", ".gbapal");
+const u32 gObjectEventPic_SleepSwablu[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_swablu.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepSwablu[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_swablu.png", ".gbapal");
+const u32 gObjectEventPic_SleepSkiddo[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_skiddo.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepSkiddo[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_skiddo.png", ".gbapal");
+const u32 gObjectEventPic_SleepAltaria[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_altaria.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepAltaria[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_altaria.png", ".gbapal");
+const u32 gObjectEventPic_SleepKomala[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sleep_komala.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SleepKomala[] = INCGFX_U16("graphics/object_events/pics/people/chakra/sleep_komala.png", ".gbapal");
+// [/chakra sleepers]
 // [chakra cast] written by world/build.py
 const u32 gObjectEventPic_ChBarsha[] = INCGFX_U32("graphics/object_events/pics/people/chakra/barsha.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChDibakar[] = INCGFX_U32("graphics/object_events/pics/people/chakra/dibakar.png", ".4bpp", "-mwidth 2 -mheight 4");
@@ -707,4 +735,10 @@ const u32 gObjectEventPic_ChKidGirl[] = INCGFX_U32("graphics/object_events/pics/
 const u32 gObjectEventPic_ChNilima[] = INCGFX_U32("graphics/object_events/pics/people/chakra/nilima.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChSitMan[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sit_man.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChSitWoman[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sit_woman.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChChampa[] = INCGFX_U32("graphics/object_events/pics/people/chakra/champa.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChPhulmani[] = INCGFX_U32("graphics/object_events/pics/people/chakra/phulmani.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChSomai[] = INCGFX_U32("graphics/object_events/pics/people/chakra/somai.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChJhano[] = INCGFX_U32("graphics/object_events/pics/people/chakra/jhano.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChLakhan[] = INCGFX_U32("graphics/object_events/pics/people/chakra/lakhan.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChChunu[] = INCGFX_U32("graphics/object_events/pics/people/chakra/chunu.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

@@ -508,5 +508,25 @@ const u16 gMetatiles_DipajalaIn[] = INCBIN_U16("data/tilesets/primary/dipajala_i
 const u16 gMetatileAttributes_DipajalaIn[] = INCBIN_U16("data/tilesets/primary/dipajala_in/metatile_attributes.bin");
 const u16 gMetatiles_DipajalaInB[] = INCBIN_U16("data/tilesets/secondary/dipajala_in_b/metatiles.bin");
 const u16 gMetatileAttributes_DipajalaInB[] = INCBIN_U16("data/tilesets/secondary/dipajala_in_b/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalRoad[] = INCBIN_U16("data/tilesets/primary/simlipal_road/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalRoad[] = INCBIN_U16("data/tilesets/primary/simlipal_road/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalRoadB[] = INCBIN_U16("data/tilesets/secondary/simlipal_road_b/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalRoadB[] = INCBIN_U16("data/tilesets/secondary/simlipal_road_b/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalGym[] = INCBIN_U16("data/tilesets/primary/simlipal_gym/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalGym[] = INCBIN_U16("data/tilesets/primary/simlipal_gym/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalGymB[] = INCBIN_U16("data/tilesets/secondary/simlipal_gym_b/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalGymB[] = INCBIN_U16("data/tilesets/secondary/simlipal_gym_b/metatile_attributes.bin");
+const u16 gMetatiles_Simlipal[] = INCBIN_U16("data/tilesets/primary/simlipal/metatiles.bin");
+const u16 gMetatileAttributes_Simlipal[] = INCBIN_U16("data/tilesets/primary/simlipal/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalB[] = INCBIN_U16("data/tilesets/secondary/simlipal_b/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalB[] = INCBIN_U16("data/tilesets/secondary/simlipal_b/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalTop[] = INCBIN_U16("data/tilesets/primary/simlipal_top/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalTop[] = INCBIN_U16("data/tilesets/primary/simlipal_top/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalTopB[] = INCBIN_U16("data/tilesets/secondary/simlipal_top_b/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalTopB[] = INCBIN_U16("data/tilesets/secondary/simlipal_top_b/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalIn[] = INCBIN_U16("data/tilesets/primary/simlipal_in/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalIn[] = INCBIN_U16("data/tilesets/primary/simlipal_in/metatile_attributes.bin");
+const u16 gMetatiles_SimlipalInB[] = INCBIN_U16("data/tilesets/secondary/simlipal_in_b/metatiles.bin");
+const u16 gMetatileAttributes_SimlipalInB[] = INCBIN_U16("data/tilesets/secondary/simlipal_in_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

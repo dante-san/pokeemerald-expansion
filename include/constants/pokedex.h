@@ -1334,6 +1334,40 @@ enum NationalDexOrder
     F(LUMINEON) \
     F(AIPOM) \
     F(AMBIPOM) \
+    F(POLIWAG) \
+    F(POLIWHIRL) \
+    F(POLIWRATH) \
+    F(POLITOED) \
+    F(BASCULIN) \
+    F(BASCULEGION) \
+    F(DRATINI) \
+    F(DRAGONAIR) \
+    F(DRAGONITE) \
+    F(SKIDDO) \
+    F(GOGOAT) \
+    F(PIKIPEK) \
+    F(TRUMBEAK) \
+    F(TOUCANNON) \
+    F(ILLUMISE) \
+    F(TEDDIURSA) \
+    F(URSARING) \
+    F(URSALUNA) \
+    F(KOMALA) \
+    F(SHROOMISH) \
+    F(BRELOOM) \
+    F(SEEDOT) \
+    F(NUZLEAF) \
+    F(SHIFTRY) \
+    F(BOUNSWEET) \
+    F(STEENEE) \
+    F(TSAREENA) \
+    F(KECLEON) \
+    F(EXEGGCUTE) \
+    F(EXEGGUTOR) \
+    F(STANTLER) \
+    F(WYRDEER) \
+    F(HERACROSS) \
+    F(PINSIR) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

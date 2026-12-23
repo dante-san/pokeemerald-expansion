@@ -1782,6 +1782,10 @@
       "y": 5,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_SIMLIPAL_HILLS",
+      "name": "Simlipal Hills"
     }
   ]
 }

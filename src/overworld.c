@@ -967,8 +967,9 @@ static void LoadMapFromWarp(bool32 a1)
     TrySetMapSaveWarpStatus();
     ClearTempFieldEventData();
     ResetDexNavSearch();
-    // reset hours override on every warp
-    sHoursOverride = 0;
+    // reset hours override on every warp, unless somebody in Simlipal lay down to wait for dawn or dark and hasn't left yet
+    if (gMapHeader.regionMapSectionId != MAPSEC_SIMLIPAL && gMapHeader.regionMapSectionId != MAPSEC_SIMLIPAL_HILLS)
+        sHoursOverride = 0;
     ResetCyclingRoadChallengeData();
     RestartWildEncounterImmunitySteps();
 #if FREE_MATCH_CALL == FALSE
@@ -1721,7 +1722,7 @@ void UpdateTimeOfDay(bool32 updateBlend)
     s32 hours, minutes;
     RtcCalcLocalTime();
     hours = sHoursOverride ? sHoursOverride : gLocalTime.hours;
-    minutes = sHoursOverride ? 0 : gLocalTime.minutes;
+    minutes = sHoursOverride ? ((gMapHeader.regionMapSectionId == MAPSEC_SIMLIPAL || gMapHeader.regionMapSectionId == MAPSEC_SIMLIPAL_HILLS) ? 30 : 0) : gLocalTime.minutes;
 
     // The names are said on Paradip's beach at dusk, whatever the clock says.
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_PARADIP) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_PARADIP)

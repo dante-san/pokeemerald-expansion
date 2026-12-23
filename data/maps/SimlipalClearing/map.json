@@ -1,0 +1,144 @@
+{
+  "id": "MAP_SIMLIPAL_CLEARING",
+  "name": "SimlipalClearing",
+  "layout": "LAYOUT_SIMLIPAL_CLEARING",
+  "music": "MUS_ROUTE120",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_SIMLIPAL",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_SAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_SIMLIPAL_CLEARING_SLEEPER",
+      "graphics_id": "OBJ_EVENT_GFX_VAR_0",
+      "x": 23,
+      "y": 19,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalClearing_EventScript_Sleeper",
+      "flag": "FLAG_CH_NOBODY"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_CLEARING_KUNI2",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(DEERLING)",
+      "x": 13,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalClearing_EventScript_Kuni2",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_CLEARING_STAG2",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SAWSBUCK)",
+      "x": 11,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SimlipalClearing_EventScript_Stag2",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_CLEARING_CHUNU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_CHUNU",
+      "x": 31,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOKUNI"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_CLEARING_KUNI",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(DEERLING)",
+      "x": 30,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOKUNI"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_CLEARING_STAG",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SAWSBUCK)",
+      "x": 19,
+      "y": 21,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOKUNI"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_CLEARING_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 11,
+      "y": 28,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_BIG_ROOT",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_SIMLIPAL_CLEARING_1"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 36,
+      "y": 22,
+      "elevation": 0,
+      "dest_map": "MAP_SIMLIPAL",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 36,
+      "y": 23,
+      "elevation": 0,
+      "dest_map": "MAP_SIMLIPAL",
+      "dest_warp_id": "3"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 36,
+      "y": 20,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SimlipalClearing_EventScript_Board"
+    }
+  ]
+}

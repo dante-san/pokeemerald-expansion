@@ -399,6 +399,16 @@
       "respawn_npc": "LOCALID_PARADIP_CENTRE_NURSE_LILI",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_SIMLIPAL",
+      "map": "MAP_SIMLIPAL",
+      "x": 30,
+      "y": 58,
+      "respawn_map": "MAP_SIMLIPAL_CENTRE",
+      "respawn_npc": "LOCALID_SIMLIPAL_CENTRE_NURSE_ASMITA",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }
