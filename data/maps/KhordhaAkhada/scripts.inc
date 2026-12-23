@@ -140,7 +140,7 @@ KhordhaAkhada_Text_IshaAfter:
 
 KhordhaAkhada_Text_Kalpana1:
 	.string "So you’re the one in pencil.\p"
-	.string "Kuni trained on this floor. My mother\n"
+	.string "Ketaki trained on this floor. My mother\n"
 	.string "taught her. I was six. I carried the\l"
 	.string "water.$"
 
@@ -162,12 +162,12 @@ KhordhaAkhada_Text_Kalpana3:
 	.string "watching your partner. Good.$"
 
 KhordhaAkhada_Text_Kalpana4:
-	.string "Kuni hated the shield. Too heavy, she\n"
+	.string "Ketaki hated the shield. Too heavy, she\n"
 	.string "said. Too dull.\p"
 	.string "Then she went home and held that door\n"
 	.string "for thirty-one years. And one night.\p"
-	.string "Take this. Don’t thank me. You earned\n"
-	.string "it, and I’m annoyed about it.$"
+	.string "Take this. Don’t thank me. You earned it,\n"
+	.string "and I’m annoyed about it.$"
 
 KhordhaAkhada_Text_GotSeal:
 	.string "{PLAYER} won the SHIELD SEAL from\n"

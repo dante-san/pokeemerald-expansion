@@ -49,7 +49,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lass;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gentleman;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sailor;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Fisherman;
-extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KuniApa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ketaki;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Prasanta;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PrasantaCarry;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sujata;
@@ -116,6 +116,8 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMusicTeac
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKidBoy;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKidGirl;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNilima;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSitMan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSitWoman;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -470,7 +472,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvi
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ApricornTree;
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
-    [OBJ_EVENT_GFX_KUNI_APA] = &gObjectEventGraphicsInfo_KuniApa,
+    [OBJ_EVENT_GFX_KETAKI] = &gObjectEventGraphicsInfo_Ketaki,
     [OBJ_EVENT_GFX_PRASANTA] = &gObjectEventGraphicsInfo_Prasanta,
     [OBJ_EVENT_GFX_PRASANTA_CARRY] = &gObjectEventGraphicsInfo_PrasantaCarry,
     [OBJ_EVENT_GFX_SUJATA] = &gObjectEventGraphicsInfo_Sujata,
@@ -537,6 +539,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_KID_BOY] = &gObjectEventGraphicsInfo_ChKidBoy,
     [OBJ_EVENT_GFX_CH_KID_GIRL] = &gObjectEventGraphicsInfo_ChKidGirl,
     [OBJ_EVENT_GFX_CH_NILIMA] = &gObjectEventGraphicsInfo_ChNilima,
+    [OBJ_EVENT_GFX_CH_SIT_MAN] = &gObjectEventGraphicsInfo_ChSitMan,
+    [OBJ_EVENT_GFX_CH_SIT_WOMAN] = &gObjectEventGraphicsInfo_ChSitWoman,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

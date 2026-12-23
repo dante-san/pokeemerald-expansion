@@ -1,7 +1,7 @@
 #ifndef GUARD_CONSTANTS_CHAKRA_H
 #define GUARD_CONSTANTS_CHAKRA_H
 
-// Kuni Apa was raising one young Pokémon for each duty of the shelter. The player takes one.
+// Professor Ketaki was raising one young Pokémon for each duty of the shelter. The player takes one.
 // Change a starter here: the sprite in the hall, the picture, the cry and the gift all follow.
 #define STARTER_LAMP  SPECIES_CHARMANDER // Fire
 #define STARTER_WATER SPECIES_MUDKIP     // Water
@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x4C7F      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x9001      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -176,6 +176,7 @@
 #define FLAG_CH_ITEM_NUA_DIPAJALA_3              0x2AB
 #define FLAG_CH_ITEM_NUA_DIPAJALA_4              0x2AC
 #define FLAG_CH_V_SCENE                          0x2AD
+#define FLAG_CH_MEND_HEARD_REGISTRAR             0x2AE
 // [/chakra states]
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

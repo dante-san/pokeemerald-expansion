@@ -166,7 +166,8 @@ BalugaonHomeMend_Text_WhiteOut1:
 
 BalugaonHomeMend_Text_WhiteOut2:
 	.string "Your partner’s fine. You’re fine. You\n"
-	.string "lost, that’s all. Kuni Apa lost plenty.$"
+	.string "lost, that’s all. The Professor lost\l"
+	.string "plenty.$"
 
 BalugaonHomeMend_Text_Radio:
 	.string "…a light shower on the Khordha road\n"

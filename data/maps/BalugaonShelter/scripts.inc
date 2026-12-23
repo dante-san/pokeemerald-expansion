@@ -33,38 +33,38 @@ BalugaonShelter_EventScript_Arrive::
 	applymovement LOCALID_SHELTER_PRASANTA, BalugaonShelter_Movement_StepAside
 	applymovement LOCALID_PLAYER, BalugaonShelter_Movement_Show
 	waitmovement 0
-	say Name_KuniApa, BalugaonShelter_Text_Where
+	say Name_Ketaki, BalugaonShelter_Text_Where
 	say Name_Prasanta, BalugaonShelter_Text_TenMinutes
-	say Name_KuniApa, BalugaonShelter_Text_Go
+	say Name_Ketaki, BalugaonShelter_Text_Go
 	closemessage
 	playse SE_DOOR
 	applymovement LOCALID_SHELTER_PRASANTA, BalugaonShelter_Movement_Out
 	waitmovement 0
 	removeobject LOCALID_SHELTER_PRASANTA
-	say Name_KuniApa, BalugaonShelter_Text_Register
+	say Name_Ketaki, BalugaonShelter_Text_Register
 	closemessage
 	setvar VAR_BALUGAON_STATE, 5
 	releaseall
 	end
 
-BalugaonShelter_EventScript_KuniApa::
+BalugaonShelter_EventScript_Ketaki::
 	lock
 	faceplayer
-	say Name_KuniApa, BalugaonShelter_Text_HowMany
+	say Name_Ketaki, BalugaonShelter_Text_HowMany
 	setspeaker NULL
 	msgbox BalugaonShelter_Text_Count, MSGBOX_DEFAULT
-	say Name_KuniApa, BalugaonShelter_Text_Four
+	say Name_Ketaki, BalugaonShelter_Text_Four
 	closemessage
 	playse SE_M_SURF
 	shake 4, 4, 20, 2
-	applymovement LOCALID_SHELTER_KUNI_APA, BalugaonShelter_Movement_Brace
+	applymovement LOCALID_SHELTER_KETAKI, BalugaonShelter_Movement_Brace
 	waitmovement 0
 	playse SE_BANG
-	say Name_KuniApa, BalugaonShelter_Text_Bar
+	say Name_Ketaki, BalugaonShelter_Text_Bar
 	closemessage
 	playse SE_M_WHIRLPOOL
 	shake 3, 3, 16, 3
-	say Name_KuniApa, BalugaonShelter_Text_Leader
+	say Name_Ketaki, BalugaonShelter_Text_Leader
 	closemessage
 	playse SE_THUNDER
 	shake 5, 4, 24, 2
@@ -99,8 +99,8 @@ BalugaonShelter_EventScript_Driver::
 BalugaonShelter_EventScript_Bride::
 	talk Name_Bride, BalugaonShelter_Text_Bride
 
-BalugaonShelter_EventScript_Lotad::
-	mon SPECIES_LOTAD, BalugaonShelter_Text_Lotad
+BalugaonShelter_EventScript_Phanpy::
+	mon SPECIES_PHANPY, BalugaonShelter_Text_Phanpy
 
 BalugaonShelter_EventScript_Miltank::
 	mon SPECIES_MILTANK, BalugaonShelter_Text_Miltank
@@ -136,7 +136,7 @@ BalugaonShelter_Movement_Brace:
 	step_end
 
 BalugaonShelter_Text_Help:
-	.string "Apa! This one's breathing!$"
+	.string "Professor! This one’s breathing!$"
 
 BalugaonShelter_Text_Where:
 	.string "By the lamp. Gently.\p"
@@ -151,11 +151,14 @@ BalugaonShelter_Text_Go:
 	.string "here? RUN!$"
 
 BalugaonShelter_Text_Register:
-	.string "Up, {PLAYER}? Good. You're tougher\n"
-	.string "than that roof was.\p"
-	.string "I can't leave this door. Take my\n"
-	.string "book, walk around, and count them.\p"
-	.string "Then come and tell me how many.$"
+	.string "Up, {PLAYER}? Good. You’re tougher than\n"
+	.string "that roof was.\p"
+	.string "Hear that knocking, under the floor?\n"
+	.string "That’s the lake, going through the\l"
+	.string "pillars. Let it. That’s what they’re for.\p"
+	.string "I can’t leave this door. Take my book,\n"
+	.string "walk around, and count everybody. Then\l"
+	.string "come and tell me how many.$"
 
 BalugaonShelter_Text_HowMany:
 	.string "Well? How many?$"
@@ -183,10 +186,10 @@ BalugaonShelter_Text_Leader:
 
 BalugaonShelter_Text_After:
 	.string "She held it for two hours.\p"
-	.string "When the water went down, everyone\n"
-	.string "in that hall was alive.\p"
-	.string "Kuni Apa was still standing at the\n"
-	.string "door. She did not turn around when\l"
+	.string "When the water went down, everyone in\n"
+	.string "that hall was alive.\p"
+	.string "Professor Ketaki was still standing at\n"
+	.string "the door. She did not turn around when\l"
 	.string "they called her name.$"
 
 BalugaonShelter_Text_Aja:
@@ -217,9 +220,10 @@ BalugaonShelter_Text_Bride:
 	.string "I hung the bunting in here so the\n"
 	.string "children would think it's a party.$"
 
-BalugaonShelter_Text_Lotad:
-	.string "Lotad hasn't taken its eyes off\n"
-	.string "Kuni Apa.$"
+BalugaonShelter_Text_Phanpy:
+	.string "Phanpy has one ear on the floor. She\n"
+	.string "hasn’t taken her eyes off the\l"
+	.string "Professor.$"
 
 BalugaonShelter_Text_Miltank:
 	.string "Miltank takes up three mats.\n"

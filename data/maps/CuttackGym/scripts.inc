@@ -254,10 +254,10 @@ CuttackGym_Text_14:
 	.string "That IS the wall.$"
 
 CuttackGym_Text_15:
-	.string "Kuni Apa rang me on the first of June,\n"
-	.string "every year. “Is it holding, Dibakar?” I’d\l"
-	.string "say yes. She’d say, “Go and look.” And\l"
-	.string "I’d go and look.\p"
+	.string "Professor Ketaki rang me on the first\n"
+	.string "of June, every year. “Is it holding,\l"
+	.string "Dibakar?” I’d say yes. She’d say, “Go\l"
+	.string "and look.” And I’d go and look.\p"
 	.string "This June it won’t ring.$"
 
 CuttackGym_Text_16:

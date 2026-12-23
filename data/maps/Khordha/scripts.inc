@@ -627,9 +627,9 @@ Khordha_Movement_30:
 	step_end
 
 Khordha_Text_31:
-	.string "THERE it is! That’s how Kuni hit it. She\n"
-	.string "was twelve. I said, softer, child, and\l"
-	.string "she said, then who’ll hear it?$"
+	.string "THERE it is! That’s how Ketaki hit it.\n"
+	.string "She was twelve. I said, softer, child,\l"
+	.string "and she said, then who’ll hear it?$"
 
 Khordha_Text_32:
 	.string "Here. It’s only a strip of old cloth, for\n"

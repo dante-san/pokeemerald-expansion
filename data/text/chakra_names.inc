@@ -1,16 +1,20 @@
 @ Written by world/build.py
+Name_Natha::
+	.string "Natha$"
+Name_Kuntibai::
+	.string "Kunti$"
+Name_Runu::
+	.string "Runu$"
+Name_Kuku::
+	.string "Kuku$"
 Name_Tukuna::
 	.string "Tukuna$"
 Name_Boatman::
 	.string "Sudam$"
-Name_Runu::
-	.string "Runu$"
 Name_Mini4::
 	.string "Mini$"
 Name_Sahoo::
 	.string "Sahoo$"
-Name_Kuku::
-	.string "Kuku$"
 Name_Dhruba::
 	.string "Dhruba Sir$"
 Name_Kuntala::

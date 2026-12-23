@@ -243,8 +243,8 @@ BalugaonHall_EventScript_InnerDoor::
 	end
 
 BalugaonHall_Text_Aja1:
-	.string "Kuni Apa used to say a shelter is five\n"
-	.string "jobs.\p"
+	.string "The Professor used to say a shelter is\n"
+	.string "five jobs.\p"
 	.string "Light the lamp, so people can find you.\n"
 	.string "Keep the water, so they can drink. Hold\l"
 	.string "the bank, so the ground stays.\p"
@@ -303,7 +303,7 @@ BalugaonHall_Text_Siren:
 	.string "first.$"
 
 BalugaonHall_Text_Door:
-	.string "{STR_VAR_1} has the door. Kuni Apa\n"
+	.string "{STR_VAR_1} has the door. The Professor\n"
 	.string "stood it beside her and taught it to\l"
 	.string "plant its feet.\p"
 	.string "It is the stubborn one. It won’t step\n"
@@ -341,11 +341,12 @@ BalugaonHall_Text_Got:
 BalugaonHall_Text_After1:
 	.string "Good. Good. She’d have grumbled for a\n"
 	.string "week and been pleased for a year.\p"
-	.string "Now this. It was hers. The first page is\n"
-	.string "Lotad, and the drawing is terrible.$"
+	.string "Now this. It was hers. Thirty-one years\n"
+	.string "of research. The first page is Phanpy,\l"
+	.string "and the drawing is terrible.$"
 
 BalugaonHall_Text_GotPokedex:
-	.string "{PLAYER} received Kuni Apa’s old\n"
+	.string "{PLAYER} received Professor Ketaki’s\n"
 	.string "Pokédex!$"
 
 BalugaonHall_Text_After2:

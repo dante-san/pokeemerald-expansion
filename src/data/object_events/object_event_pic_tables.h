@@ -2496,8 +2496,8 @@ static const struct SpriteFrameImage sPicTable_MomFrlg[] = {
 #endif // IS_FRLG
 
 // Chakra
-static const struct SpriteFrameImage sPicTable_KuniApa[] = {
-    overworld_ascending_frames(gObjectEventPic_KuniApa, 2, 4),
+static const struct SpriteFrameImage sPicTable_Ketaki[] = {
+    overworld_ascending_frames(gObjectEventPic_Ketaki, 2, 4),
 };
 
 static const struct SpriteFrameImage sPicTable_Prasanta[] = {
@@ -2725,5 +2725,11 @@ static const struct SpriteFrameImage sPicTable_ChKidGirl[] = {
 };
 static const struct SpriteFrameImage sPicTable_ChNilima[] = {
     overworld_ascending_frames(gObjectEventPic_ChNilima, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSitMan[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSitMan, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSitWoman[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSitWoman, 2, 4),
 };
 // [/chakra cast]

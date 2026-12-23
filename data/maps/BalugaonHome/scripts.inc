@@ -8,6 +8,7 @@ BalugaonHome_OnFrame:
 
 BalugaonHome_EventScript_Enter::
 	setvar VAR_TEMP_0, 1
+	goto_if_eq VAR_BALUGAON_STATE, 2, BalugaonHome_EventScript_SeeTrunk
 	goto_if_set FLAG_BALUGAON_HEARD_RADIO, BalugaonHome_EventScript_EnterDone
 	lockall
 	setflag FLAG_BALUGAON_HEARD_RADIO
@@ -16,6 +17,15 @@ BalugaonHome_EventScript_Enter::
 	msgbox BalugaonHome_Text_Letter, MSGBOX_DEFAULT
 	releaseall
 BalugaonHome_EventScript_EnterDone:
+	end
+
+BalugaonHome_EventScript_SeeTrunk::
+	lockall
+	playse SE_PIN
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox BalugaonHome_Text_SeeTrunk, MSGBOX_DEFAULT
+	releaseall
 	end
 
 BalugaonHome_EventScript_Radio::
@@ -48,29 +58,37 @@ BalugaonHome_EventScript_TakeBag::
 	end
 
 BalugaonHome_Text_Radio1:
-	.string "…the cyclone has turned towards\n"
-	.string "Chilika. Landfall is now expected\l"
-	.string "tonight, and not tomorrow.\p"
-	.string "Families on the shore should reach\n"
-	.string "a shelter before dark.$"
+	.string "…we repeat. The super cyclone has\n"
+	.string "turned towards Chilika. It comes ashore\l"
+	.string "TONIGHT, soon after dark. Not tomorrow.\l"
+	.string "TONIGHT.\p"
+	.string "Winds of two hundred and sixty\n"
+	.string "kilometres an hour. If you are near the\l"
+	.string "shore, go to a shelter NOW. Do not wait\l"
+	.string "to see it.$"
 
 BalugaonHome_Text_Letter:
-	.string "Ma and Bapa are at a wedding in\n"
-	.string "Khordha. The road is already shut.\p"
-	.string "They made you promise one thing:\n"
-	.string "“Go to Kuni Apa. Do what she says.”$"
+	.string "Ma and Bapa are at a wedding in Khordha.\n"
+	.string "The road’s shut, and they can’t get\l"
+	.string "back.\p"
+	.string "They made you promise one thing. “Go to\n"
+	.string "Professor Ketaki, up at the gym. It’s\l"
+	.string "the big yellow one with the flag. Do\l"
+	.string "what she says.”$"
 
 BalugaonHome_Text_Radio2:
-	.string "…winds of two hundred kilometres\n"
-	.string "an hour. We repeat…$"
+	.string "…tonight, soon after dark. Do not wait\n"
+	.string "to see it. We repeat…$"
 
 BalugaonHome_Text_Kitchen:
 	.string "Steel tumblers, a warm stove, one\n"
 	.string "mango left. Ma left you dinner.$"
 
 BalugaonHome_Text_Trunk:
-	.string "The blue trunk, painted with\n"
-	.string "flowers. Your bag is inside.$"
+	.string "The blue trunk, painted with flowers.\n"
+	.string "Your bag’s inside, half packed.\p"
+	.string "But you promised. Professor Ketaki\n"
+	.string "first, up at the gym.$"
 
 BalugaonHome_Text_TakeBag:
 	.string "You shut the windows and take your\n"
@@ -80,3 +98,6 @@ BalugaonHome_Text_TakeBag:
 
 BalugaonHome_Text_TooFast:
 	.string "The wind did not wait for dark.$"
+
+BalugaonHome_Text_SeeTrunk:
+	.string "There it is, by the wall. The blue trunk.$"

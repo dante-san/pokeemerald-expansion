@@ -256,7 +256,7 @@ KhordhaOffice_Text_Prasanta5:
 	.string "sorry.\p"
 	.string "What’s that you’re holding? …That’s\n"
 	.string "Kalpana’s. That’s a seal.\p"
-	.string "Kuni Apa would have shouted loud\n"
+	.string "The Professor would have shouted loud\n"
 	.string "enough to wake the lake.$"
 
 KhordhaOffice_Text_Prasanta6:

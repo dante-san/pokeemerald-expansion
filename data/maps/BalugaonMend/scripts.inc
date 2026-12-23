@@ -53,6 +53,14 @@ BalugaonMend_EventScript_Boatman::
 	release
 	end
 
+BalugaonMend_EventScript_Natha::
+	lock
+	faceplayer
+	setspeaker Name_Natha
+	msgbox BalugaonMend_Text_7, MSGBOX_DEFAULT
+	release
+	end
+
 BalugaonMend_EventScript_Gull::
 	lock
 	faceplayer
@@ -60,13 +68,13 @@ BalugaonMend_EventScript_Gull::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonMend_Text_7, MSGBOX_DEFAULT
+	msgbox BalugaonMend_Text_8, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
 BalugaonMend_EventScript_OurSign11::
-	msgbox BalugaonMend_Text_8, MSGBOX_SIGN
+	msgbox BalugaonMend_Text_9, MSGBOX_SIGN
 	end
 
 BalugaonMend_Text_1:
@@ -104,11 +112,18 @@ BalugaonMend_Text_6:
 	.string "the tar.$"
 
 BalugaonMend_Text_7:
+	.string "Still here, the pair of us. Neither of us\n"
+	.string "did anything clever. We just didn’t let\l"
+	.string "go.\p"
+	.string "Kunti’s lost the board. She says that\n"
+	.string "means she won.$"
+
+BalugaonMend_Text_8:
 	.string "Wingull sat out the whole storm on the\n"
 	.string "shelter roof, shouting. People say it\l"
 	.string "helped.$"
 
-BalugaonMend_Text_8:
+BalugaonMend_Text_9:
 	.string "ROAD WASHED OUT.\p"
 	.string "Under it, in crayon: “but only a bit”.$"
 @ [/chakra life]
@@ -146,6 +161,7 @@ BalugaonMend_EventScript_Registrar::
 	lockall
 	applymovement LOCALID_MEND_REGISTRAR, Common_Movement_FacePlayer
 	waitmovement 0
+	goto_if_set FLAG_CH_MEND_HEARD_REGISTRAR, BalugaonMend_EventScript_BackAgain
 	say Name_Registrar, BalugaonMend_Text_Registrar1
 	say Name_Clerk, BalugaonMend_Text_Clerk1
 	closemessage
@@ -158,6 +174,8 @@ BalugaonMend_EventScript_Registrar::
 	setspeaker NULL
 	msgbox BalugaonMend_Text_OpenBook, MSGBOX_DEFAULT
 	say Name_Registrar, BalugaonMend_Text_Registrar3
+	setflag FLAG_CH_MEND_HEARD_REGISTRAR @ a no brings the player straight back to the question, not to the start
+BalugaonMend_EventScript_Offer::
 	setspeaker NULL
 	msgbox BalugaonMend_Text_Ask, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, BalugaonMend_EventScript_NotAsked
@@ -183,6 +201,10 @@ BalugaonMend_EventScript_Registrar::
 	waitstate
 	releaseall
 	end
+
+BalugaonMend_EventScript_BackAgain::
+	say Name_Registrar, BalugaonMend_Text_BackAgain
+	goto BalugaonMend_EventScript_Offer
 
 BalugaonMend_EventScript_NotAsked::
 	say Name_Registrar, BalugaonMend_Text_TakeYourTime
@@ -322,8 +344,8 @@ BalugaonMend_EventScript_Fisher::
 BalugaonMend_EventScript_Bride::
 	talk Name_Bride, BalugaonMend_Text_Bride
 
-BalugaonMend_EventScript_Lotad::
-	mon SPECIES_LOTAD, BalugaonMend_Text_Lotad
+BalugaonMend_EventScript_Phanpy::
+	mon SPECIES_PHANPY, BalugaonMend_Text_Phanpy
 
 BalugaonMend_EventScript_Miltank::
 	mon SPECIES_MILTANK, BalugaonMend_Text_Miltank
@@ -377,8 +399,8 @@ BalugaonMend_Text_Registrar2:
 	.string "bend it.$"
 
 BalugaonMend_Text_OpenBook:
-	.string "Kuni Apa’s book is in your bag. It is\n"
-	.string "always in your bag.\p"
+	.string "Professor Ketaki’s book is in your bag.\n"
+	.string "It is always in your bag.\p"
 	.string "You open it to the first page, and hold\n"
 	.string "it out.$"
 
@@ -427,8 +449,8 @@ BalugaonMend_Text_Registrar7:
 	.string "you got one?$"
 
 BalugaonMend_Text_Aja3:
-	.string "Come inside, both of you. Kuni Apa had\n"
-	.string "five.$"
+	.string "Come inside, both of you. The Professor\n"
+	.string "had five.$"
 
 BalugaonMend_Text_Ma1:
 	.string "Eight towns.$"
@@ -477,7 +499,7 @@ BalugaonMend_Text_AjaRoad:
 
 BalugaonMend_Text_AjaSeal:
 	.string "One! I read it to the hall. All four of\n"
-	.string "them listened. Lotad pretended not to.$"
+	.string "them listened. Phanpy pretended not to.$"
 
 BalugaonMend_Text_Bapa:
 	.string "Thirty more tiles and it’s a house\n"
@@ -503,10 +525,11 @@ BalugaonMend_Text_Weaver:
 	.string "to see it.$"
 
 BalugaonMend_Text_Farmer:
-	.string "We opened the channel and washed the\n"
-	.string "salt out, plot by plot. Look, the pond\l"
-	.string "did most of it.\p"
-	.string "That one’s flowering already.$"
+	.string "It’s still white. That’s salt. You could\n"
+	.string "put it on your dinner.\p"
+	.string "We’ve opened the channel, and we’re\n"
+	.string "washing it out, plot by plot. The pond\l"
+	.string "does the work. I just shout at it.$"
 
 BalugaonMend_Text_Fisher:
 	.string "Mangroves. They’re small now, but water\n"
@@ -520,9 +543,12 @@ BalugaonMend_Text_Bride:
 	.string "We’re having the wedding here.\n"
 	.string "Everyone’s invited. I counted.$"
 
-BalugaonMend_Text_Lotad:
-	.string "Kuni Apa’s old Lotad is still watching\n"
-	.string "the shelter door.$"
+BalugaonMend_Text_Phanpy:
+	.string "The Professor’s Phanpy won’t leave the\n"
+	.string "shelter door. Somebody’s put a blanket\l"
+	.string "on her.\p"
+	.string "Somebody else has put another blanket\n"
+	.string "on top of the first one.$"
 
 BalugaonMend_Text_Miltank:
 	.string "Miltank is eating somebody’s bunting.$"
@@ -548,3 +574,8 @@ BalugaonMend_Text_Plinth:
 BalugaonMend_Text_TubeWell:
 	.string "The new tube well stands on a high\n"
 	.string "step. The water’s cold, and it’s sweet.$"
+
+BalugaonMend_Text_BackAgain:
+	.string "The tea’s finished, and the driver’s\n"
+	.string "still asleep. So. What is it you’re asking\l"
+	.string "me?$"

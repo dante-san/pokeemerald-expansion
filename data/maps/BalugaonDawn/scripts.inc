@@ -67,8 +67,8 @@ BalugaonDawn_EventScript_Farmer::
 BalugaonDawn_EventScript_Gyarados::
 	mon SPECIES_GYARADOS, BalugaonDawn_Text_Gyarados
 
-BalugaonDawn_EventScript_Lotad::
-	mon SPECIES_LOTAD, BalugaonDawn_Text_Lotad
+BalugaonDawn_EventScript_Phanpy::
+	mon SPECIES_PHANPY, BalugaonDawn_Text_Phanpy
 
 
 BalugaonDawn_EventScript_Home::
@@ -80,8 +80,11 @@ BalugaonDawn_EventScript_House::
 	end
 
 BalugaonDawn_Text_Morning:
-	.string "Morning comes up pink and gold, as\n"
-	.string "if nothing had happened.\p"
+	.string "Morning comes up gold, as if it had\n"
+	.string "nothing to do with it.\p"
+	.string "You can’t tell where the lake stops.\n"
+	.string "There are boats on the road. There isn’t\l"
+	.string "a leaf on the trees.\p"
 	.string "The book is still in your hands.$"
 
 BalugaonDawn_Text_Prasanta1:
@@ -107,11 +110,11 @@ BalugaonDawn_Text_PrasantaDone:
 	.string "the shelter.$"
 
 BalugaonDawn_Text_Book:
-	.string "That night you open Kuni Apa's book\n"
-	.string "to write the new number.\p"
-	.string "On the first page, beside LEADER,\n"
-	.string "she has drawn a neat line through\l"
-	.string "her own name.\p"
+	.string "That night you open Professor Ketaki’s\n"
+	.string "book to write the new number.\p"
+	.string "On the first page, beside LEADER, she\n"
+	.string "has drawn a neat line through her own\l"
+	.string "name.\p"
 	.string "Under it, she has left a space.$"
 
 BalugaonDawn_Text_Aja:
@@ -125,31 +128,40 @@ BalugaonDawn_Text_Mausi:
 	.string "She'd scold us for picking them.$"
 
 BalugaonDawn_Text_Weaver:
-	.string "My line is gone, but one sari was\n"
-	.string "caught in the palm. Not a thread\l"
-	.string "out of place!$"
+	.string "The loom’s gone. The line’s gone. But one\n"
+	.string "sari was caught in the palm. Not a\l"
+	.string "thread out of place!$"
 
 BalugaonDawn_Text_Fisher:
-	.string "Prasanta's down by his house. He\n"
-	.string "hasn't said a word since sunrise.\p"
-	.string "Maybe he'll talk to you.$"
+	.string "We had sixty-one boats. I’ve found\n"
+	.string "nine. One of them’s parked on the road.\p"
+	.string "Prasanta’s down by his house. He hasn’t\n"
+	.string "said a word since sunrise. Maybe he’ll\l"
+	.string "talk to you.$"
 
 BalugaonDawn_Text_Driver:
-	.string "I'll drive to Khordha for rice and\n"
-	.string "medicine. I'll find your Ma and\l"
-	.string "Bapa too. First trip, promise.$"
+	.string "The poles are down all the way to\n"
+	.string "Khordha, and the road’s gone in four\l"
+	.string "places.\p"
+	.string "So I’ll walk where it’s gone. I’ll bring\n"
+	.string "rice, and medicine. And I’ll find your Ma\l"
+	.string "and Bapa. First trip. Promise.$"
 
 BalugaonDawn_Text_Farmer:
-	.string "Look, the roots held. Half of it\n"
-	.string "might stand up again.$"
+	.string "Taste it. Go on. That’s salt. It’s in the\n"
+	.string "field, it’s in the well. Nothing’ll grow in\l"
+	.string "that. Not this year.\p"
+	.string "…The banyan’s still up, though. Look at\n"
+	.string "it. Not one branch.$"
 
 BalugaonDawn_Text_Gyarados:
 	.string "Gyarados has curled itself around\n"
 	.string "the front step.$"
 
-BalugaonDawn_Text_Lotad:
-	.string "Lotad is back in the pond, facing\n"
-	.string "the shelter door.$"
+BalugaonDawn_Text_Phanpy:
+	.string "Phanpy is sitting at the bottom of the\n"
+	.string "steps, with one ear to the ground.\p"
+	.string "She’s listening for one pair of feet.$"
 
 BalugaonDawn_Text_Home:
 	.string "The door frame is still standing.\n"

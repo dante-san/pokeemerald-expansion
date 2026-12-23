@@ -42,6 +42,7 @@
 #define CYCLE_BASE 192
 #define CAPTION_TILE 128 // counted from character block 3, just past the largest picture
 #define CAPTION_WINDOW_TILE (CAPTION_TILE + 16)
+#define CAPTION_BLANK_TILE 255
 #define TAG_RAIN 0x5A20
 #define TAG_START 0x5A21
 #define RAINDROPS 32
@@ -413,6 +414,7 @@ static bool32 IsSameView(u32 id)
 static void ShowCaption(const u8 *text)
 {
     InitWindows(sCaptionWindow);
+    FillBgTilemapBufferRect(0, CAPTION_BLANK_TILE, 0, 0, 32, 32, 0); // tile 0 of this layer belongs to the picture
     DeactivateAllTextPrinters();
     LoadMessageBoxGfx(0, CAPTION_TILE, BG_PLTT_ID(15));
     DrawDialogFrameWithCustomTile(0, FALSE, CAPTION_TILE);
@@ -426,6 +428,7 @@ static void HideCaption(void)
 {
     HideBg(0);
     FreeAllWindowBuffers();
+    UnsetBgTilemapBuffer(0); // freed with the windows: the next caption asks for a new one
 }
 
 static void Task_Film(u8 taskId)

@@ -2,10 +2,13 @@
 #include "constants/map_event_ids.h"
 #include "constants/map_groups.h"
 
+static const u8 sSteps_Balugaon_Aipom[] = {15, 21, 10, 10, 18, 21, 2, 2, 13, 21, 8, 8, 22, 0, 21, 10, 10, 0};
+static const u8 sSteps_Balugaon_Lillipup[] = {8, 8, 21, 1, 1, 7, 7, 7, 7, 21, 2, 2, 17, 22, 0, 21, 6, 6, 8, 8, 21, 8, 8, 0};
+static const u8 sSteps_Balugaon_Phanpy[] = {13, 21, 14, 14, 15, 21, 4, 4, 13, 21, 14, 14, 22, 5, 21, 8, 8, 0};
 static const u8 sSteps_BalugaonMend_Tukuna[] = {15, 21, 8, 8, 22, 5, 21, 8, 8, 14, 21, 10, 10, 15, 21, 6, 6, 0};
 static const u8 sSteps_BalugaonMend_Timburr[] = {15, 21, 8, 12, 18, 21, 1, 1, 18, 21, 4, 4, 22, 0, 21, 10, 10, 14, 21, 8, 8, 0};
 static const u8 sSteps_BalugaonMend_Wooper[] = {21, 4, 4, 12, 21, 3, 3, 9, 21, 4, 4, 17, 21, 2, 2, 22, 0, 21, 6, 6, 10, 11, 21, 8, 12, 0};
-static const u8 sSteps_BalugaonMend_Boatman[] = {15, 21, 10, 10, 19, 21, 3, 3, 19, 21, 12, 12, 0};
+static const u8 sSteps_BalugaonMend_Boatman[] = {16, 21, 10, 10, 22, 0, 21, 12, 12, 13, 21, 6, 6, 0};
 static const u8 sSteps_BalugaonMend_Gull[] = {31, 23, 29, 27, 27, 27, 27, 27, 27, 27, 27, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 4, 9, 0};
 static const u8 sSteps_BalugaonGrown_Tukuna2[] = {15, 21, 10, 10, 22, 5, 21, 8, 8, 14, 21, 8, 8, 0};
 static const u8 sSteps_BalugaonGrown_Timburr2[] = {14, 21, 14, 14, 18, 21, 2, 2, 22, 0, 21, 10, 10, 0};
@@ -15,7 +18,7 @@ static const u8 sSteps_BalugaonGrown_Fisher[] = {16, 21, 12, 12, 22, 0, 21, 10, 
 static const u8 sSteps_BalugaonGrown_Boatman[] = {15, 21, 10, 10, 19, 21, 3, 3, 19, 21, 12, 12, 0};
 static const u8 sSteps_BalugaonGrown_Wooper[] = {21, 4, 4, 12, 21, 3, 3, 9, 21, 4, 4, 17, 21, 2, 2, 22, 0, 21, 6, 6, 10, 11, 21, 8, 12, 0};
 static const u8 sSteps_BalugaonGrown_Kuku[] = {13, 21, 10, 10, 17, 21, 3, 3, 16, 21, 8, 8, 22, 0, 21, 6, 6, 0};
-static const u8 sSteps_BalugaonGrown_Lotad[] = {15, 21, 20, 20, 22, 1, 21, 20, 20, 0};
+static const u8 sSteps_BalugaonGrown_Phanpy[] = {15, 21, 20, 20, 22, 1, 21, 20, 20, 0};
 static const u8 sSteps_BalugaonGrown_Miltank[] = {15, 21, 10, 10, 13, 21, 2, 2, 15, 21, 2, 2, 22, 9, 21, 12, 12, 0};
 static const u8 sSteps_BalugaonGrown_Gull[] = {31, 23, 29, 27, 27, 27, 27, 27, 27, 27, 27, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 4, 9, 0};
 static const u8 sSteps_BalugaonGrown_Sahoo[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 14, 21, 10, 10, 0};
@@ -214,11 +217,15 @@ static const u8 sSteps_NuaDipajalaHouse_Sit[] = {13, 21, 10, 10, 22, 6, 21, 8, 8
 
 static const struct Life sLives[] =
 {
+    {MAP_BALUGAON, LOCALID_BALUGAON_AIPOM, 0, 0, 3, sSteps_Balugaon_Aipom},
+    {MAP_BALUGAON, LOCALID_BALUGAON_LILLIPUP, 0, 1, 3, sSteps_Balugaon_Lillipup},
+    {MAP_BALUGAON, LOCALID_BALUGAON_RUNU, LOCALID_BALUGAON_LILLIPUP, 0, 4, NULL},
+    {MAP_BALUGAON, LOCALID_BALUGAON_PHANPY, 0, 0, 1, sSteps_Balugaon_Phanpy},
     {MAP_BALUGAON_MEND, LOCALID_BALUGAON_MEND_TUKUNA, 0, 0, 3, sSteps_BalugaonMend_Tukuna},
     {MAP_BALUGAON_MEND, LOCALID_BALUGAON_MEND_TIMBURR, 0, 0, 3, sSteps_BalugaonMend_Timburr},
     {MAP_BALUGAON_MEND, LOCALID_BALUGAON_MEND_RUNU, LOCALID_BALUGAON_MEND_WOOPER, 0, 4, NULL},
     {MAP_BALUGAON_MEND, LOCALID_BALUGAON_MEND_WOOPER, 0, 0, 4, sSteps_BalugaonMend_Wooper},
-    {MAP_BALUGAON_MEND, LOCALID_BALUGAON_MEND_BOATMAN, 0, 0, 3, sSteps_BalugaonMend_Boatman},
+    {MAP_BALUGAON_MEND, LOCALID_BALUGAON_MEND_BOATMAN, 0, 0, 4, sSteps_BalugaonMend_Boatman},
     {MAP_BALUGAON_MEND, LOCALID_BALUGAON_MEND_GULL, 0, 0, 3, sSteps_BalugaonMend_Gull},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_TUKUNA2, 0, 0, 3, sSteps_BalugaonGrown_Tukuna2},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_TIMBURR2, 0, 0, 2, sSteps_BalugaonGrown_Timburr2},
@@ -229,7 +236,7 @@ static const struct Life sLives[] =
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_RUNU, LOCALID_BALUGAON_GROWN_WOOPER, 0, 4, NULL},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_WOOPER, 0, 0, 4, sSteps_BalugaonGrown_Wooper},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_KUKU, 0, 0, 1, sSteps_BalugaonGrown_Kuku},
-    {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_LOTAD, 0, 0, 3, sSteps_BalugaonGrown_Lotad},
+    {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_PHANPY, 0, 0, 3, sSteps_BalugaonGrown_Phanpy},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_MILTANK, 0, 0, 3, sSteps_BalugaonGrown_Miltank},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_GULL, 0, 0, 3, sSteps_BalugaonGrown_Gull},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_SAHOO, 0, 0, 2, sSteps_BalugaonGrown_Sahoo},

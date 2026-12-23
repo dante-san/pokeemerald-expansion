@@ -7227,7 +7227,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SSAnne = {
 #endif // IS_FRLG
 
 // Chakra
-const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KuniApa = {
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ketaki = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_1,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
@@ -7242,7 +7242,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KuniApa = {
     .oam = &gObjectEventBaseOam_16x32,
     .subspriteTables = sOamTables_16x32,
     .anims = sAnimTable_Standard,
-    .images = sPicTable_KuniApa,
+    .images = sPicTable_Ketaki,
 };
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Prasanta = {
@@ -8380,5 +8380,39 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNilima = {
     .subspriteTables = sOamTables_16x32,
     .anims = sAnimTable_Standard,
     .images = sPicTable_ChNilima,
+};
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSitMan = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_3,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_ChSitMan,
+};
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSitWoman = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_1,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_ChSitWoman,
 };
 // [/chakra cast]

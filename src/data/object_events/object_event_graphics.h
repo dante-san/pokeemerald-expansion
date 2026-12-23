@@ -637,7 +637,7 @@ const u16 gObjectEventPic_ClefairyOld[] = INCGFX_U16("graphics/object_events/pic
 // Chakra
 const u16 gObjectEventPal_Odia1[] = INCGFX_U16("graphics/object_events/palettes/odia_1.pal", ".gbapal");
 const u16 gObjectEventPal_Odia2[] = INCGFX_U16("graphics/object_events/palettes/odia_2.pal", ".gbapal");
-const u32 gObjectEventPic_KuniApa[] = INCGFX_U32("graphics/object_events/pics/people/chakra/kuni_apa.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_Ketaki[] = INCGFX_U32("graphics/object_events/pics/people/chakra/ketaki.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_Prasanta[] = INCGFX_U32("graphics/object_events/pics/people/chakra/prasanta.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_PrasantaCarry[] = INCGFX_U32("graphics/object_events/pics/people/chakra/prasanta_carry.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_Sujata[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sujata.png", ".4bpp", "-mwidth 2 -mheight 4");
@@ -705,4 +705,6 @@ const u32 gObjectEventPic_ChMusicTeacher[] = INCGFX_U32("graphics/object_events/
 const u32 gObjectEventPic_ChKidBoy[] = INCGFX_U32("graphics/object_events/pics/people/chakra/kid_boy.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChKidGirl[] = INCGFX_U32("graphics/object_events/pics/people/chakra/kid_girl.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChNilima[] = INCGFX_U32("graphics/object_events/pics/people/chakra/nilima.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChSitMan[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sit_man.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChSitWoman[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sit_woman.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

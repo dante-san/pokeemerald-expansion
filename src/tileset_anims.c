@@ -1471,11 +1471,50 @@ static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32
         AppendTilesetAnimToBuffer(frames + ((timer / ticks) % WIND_FRAMES * frameSize + offset) / sizeof(u16), (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(1) + offset), partSize);
 }
 
-#define WIND_ANIM(name, ticks)                                                                                       \
+// Running water and leaning grass cost no tiles: colours 8-15 of two palettes walk round one place at a time, and the
+// tiles are drawn so that the walk reads as a current (FLOW) or as a gust crossing a meadow (MEADOW). See art/tools/flow.py.
+#define WALK_PAL_FLOW   11
+#define WALK_PAL_MEADOW 12
+#define WALK_FIRST      8
+#define WALK_COUNT      8
+
+static void WalkColors(u16 *buffer, u32 palette)
+{
+    u16 *colors = &buffer[BG_PLTT_ID(palette) + WALK_FIRST];
+    u16 last = colors[WALK_COUNT - 1];
+
+    for (u32 i = WALK_COUNT - 1; i > 0; i--)
+        colors[i] = colors[i - 1];
+    colors[0] = last;
+}
+
+static void WalkPalette(u32 palette)
+{
+    WalkColors(gPlttBufferUnfaded, palette);
+    WalkColors(gPlttBufferFaded, palette);
+}
+
+static void UpdateWalkingColors(u32 ticks)
+{
+    static EWRAM_DATA u16 sWalkTimer = 0;
+    u32 flow = ticks * 5 / 8, meadow = ticks * 7 / 8;
+
+    if (++sWalkTimer >= flow * meadow)
+        sWalkTimer = 0;
+    if (sWalkTimer % flow == 0)
+        WalkPalette(WALK_PAL_FLOW);
+    if (sWalkTimer % meadow == 0)
+        WalkPalette(WALK_PAL_MEADOW);
+}
+
+#define WIND_ANIM(name, ticks)  WIND_ANIM_(name, ticks, )
+#define WIND_ANIM_WALK(name, ticks) WIND_ANIM_(name, ticks, UpdateWalkingColors(ticks);) // tileset has the two walking palettes
+#define WIND_ANIM_(name, ticks, walk)                                                                                       \
     STATIC_ASSERT(sizeof(gTilesetAnims_##name##_Wind) % (WIND_FRAMES * WIND_PARTS * TILE_SIZE_4BPP) == 0, WindSheetSize_##name) \
     static void TilesetAnim_##name(u16 timer)                                                                        \
     {                                                                                                                \
         QueueAnimTiles_Wind(gTilesetAnims_##name##_Wind, sizeof(gTilesetAnims_##name##_Wind), ticks, timer);         \
+        walk                                                                                                         \
     }                                                                                                                \
     void InitTilesetAnim_##name(void)                                                                                \
     {                                                                                                                \
@@ -1484,11 +1523,11 @@ static void QueueAnimTiles_Wind(const u16 *frames, u32 sheetSize, u32 ticks, u32
         sPrimaryTilesetAnimCallback = TilesetAnim_##name;                                                            \
     }
 
-WIND_ANIM(Balugaon, WIND_BREEZE)
-WIND_ANIM(BalugaonStorm, WIND_GALE)
-WIND_ANIM(BalugaonDawn, WIND_BREEZE)
-WIND_ANIM(BalugaonMend, WIND_BREEZE)
-WIND_ANIM(BalugaonGrown, WIND_BREEZE)
+WIND_ANIM_WALK(Balugaon, WIND_BREEZE)
+WIND_ANIM_WALK(BalugaonStorm, WIND_GALE)
+WIND_ANIM_WALK(BalugaonDawn, WIND_BREEZE)
+WIND_ANIM_WALK(BalugaonMend, WIND_BREEZE)
+WIND_ANIM_WALK(BalugaonGrown, WIND_BREEZE)
 WIND_ANIM(KhordhaRoad, WIND_BREEZE)
 WIND_ANIM(Khordha, WIND_BREEZE)
 // [chakra windanims] written by world/build.py

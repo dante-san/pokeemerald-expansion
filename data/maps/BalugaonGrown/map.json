@@ -282,6 +282,34 @@
       "flag": "FLAG_TEMP_12"
     },
     {
+      "local_id": "LOCALID_BALUGAON_GROWN_NATHA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SIT_MAN",
+      "x": 12,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BalugaonGrown_EventScript_Natha",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_BALUGAON_GROWN_KUNTIBAI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SIT_WOMAN",
+      "x": 13,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BalugaonGrown_EventScript_Kuntibai",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
       "local_id": "LOCALID_BALUGAON_GROWN_FARMER",
       "graphics_id": "OBJ_EVENT_GFX_FARMER",
       "x": 9,
@@ -394,8 +422,8 @@
       "flag": "FLAG_TEMP_12"
     },
     {
-      "local_id": "LOCALID_BALUGAON_GROWN_LOTAD",
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(LOTAD)",
+      "local_id": "LOCALID_BALUGAON_GROWN_PHANPY",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PHANPY)",
       "x": 22,
       "y": 26,
       "elevation": 3,
@@ -404,13 +432,13 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "BalugaonGrown_EventScript_Lotad",
+      "script": "BalugaonGrown_EventScript_Phanpy",
       "flag": "FLAG_TEMP_12"
     },
     {
       "local_id": "LOCALID_BALUGAON_GROWN_MILTANK",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MILTANK)",
-      "x": 37,
+      "x": 36,
       "y": 15,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",

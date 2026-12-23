@@ -351,8 +351,9 @@ BhubaneswarGym_Text_27:
 
 BhubaneswarGym_Text_28:
 	.string "She rang every village herself that\n"
-	.string "night. She rang Balugaon twice. Kuni Apa\l"
-	.string "told her to go and eat something.$"
+	.string "night. She rang Balugaon twice.\l"
+	.string "Professor Ketaki told her to go and eat\l"
+	.string "something.$"
 
 BhubaneswarGym_Text_29:
 	.string "Fleet, Paradip, Gopalpur. Most people\n"

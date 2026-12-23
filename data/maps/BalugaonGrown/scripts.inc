@@ -240,11 +240,27 @@ BalugaonGrown_EventScript_Weaver::
 	release
 	end
 
+BalugaonGrown_EventScript_Natha::
+	lock
+	faceplayer
+	setspeaker Name_Natha
+	msgbox BalugaonGrown_Text_50, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonGrown_EventScript_Kuntibai::
+	lock
+	faceplayer
+	setspeaker Name_Kuntibai
+	msgbox BalugaonGrown_Text_51, MSGBOX_DEFAULT
+	release
+	end
+
 BalugaonGrown_EventScript_Farmer::
 	lock
 	faceplayer
 	setspeaker Name_Farmer
-	msgbox BalugaonGrown_Text_50, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_52, MSGBOX_DEFAULT
 	release
 	end
 
@@ -252,7 +268,7 @@ BalugaonGrown_EventScript_Fisher::
 	lock
 	faceplayer
 	setspeaker Name_Fisher
-	msgbox BalugaonGrown_Text_51, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_53, MSGBOX_DEFAULT
 	release
 	end
 
@@ -263,7 +279,7 @@ BalugaonGrown_EventScript_Crab::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_52, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_54, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -272,7 +288,7 @@ BalugaonGrown_EventScript_Bride::
 	lock
 	faceplayer
 	setspeaker Name_Bride
-	msgbox BalugaonGrown_Text_53, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_55, MSGBOX_DEFAULT
 	release
 	end
 
@@ -280,7 +296,7 @@ BalugaonGrown_EventScript_Boatman::
 	lock
 	faceplayer
 	setspeaker Name_Boatman
-	msgbox BalugaonGrown_Text_54, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_56, MSGBOX_DEFAULT
 	release
 	end
 
@@ -288,7 +304,7 @@ BalugaonGrown_EventScript_Runu::
 	lock
 	faceplayer
 	setspeaker Name_Runu
-	msgbox BalugaonGrown_Text_55, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_57, MSGBOX_DEFAULT
 	release
 	end
 
@@ -299,7 +315,7 @@ BalugaonGrown_EventScript_Wooper::
 	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_56, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_58, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -308,18 +324,18 @@ BalugaonGrown_EventScript_Kuku::
 	lock
 	faceplayer
 	setspeaker Name_Kuku
-	msgbox BalugaonGrown_Text_57, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_59, MSGBOX_DEFAULT
 	release
 	end
 
-BalugaonGrown_EventScript_Lotad::
+BalugaonGrown_EventScript_Phanpy::
 	lock
 	faceplayer
 	waitse
-	playmoncry SPECIES_LOTAD, CRY_MODE_NORMAL
+	playmoncry SPECIES_PHANPY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_58, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_60, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -331,7 +347,7 @@ BalugaonGrown_EventScript_Miltank::
 	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_59, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_61, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -343,7 +359,7 @@ BalugaonGrown_EventScript_Gull::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_60, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_62, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -352,20 +368,20 @@ BalugaonGrown_EventScript_Sahoo::
 	lock
 	faceplayer
 	setspeaker Name_Sahoo
-	msgbox BalugaonGrown_Text_61, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_63, MSGBOX_DEFAULT
 	release
 	end
 
 BalugaonGrown_EventScript_Sign1::
-	msgbox BalugaonGrown_Text_62, MSGBOX_SIGN
+	msgbox BalugaonGrown_Text_64, MSGBOX_SIGN
 	end
 
 BalugaonGrown_EventScript_Sign2::
-	msgbox BalugaonGrown_Text_63, MSGBOX_SIGN
+	msgbox BalugaonGrown_Text_65, MSGBOX_SIGN
 	end
 
 BalugaonGrown_EventScript_Sign3::
-	msgbox BalugaonGrown_Text_64, MSGBOX_SIGN
+	msgbox BalugaonGrown_Text_66, MSGBOX_SIGN
 	end
 
 BalugaonGrown_Text_1:
@@ -554,9 +570,8 @@ BalugaonGrown_Text_43:
 	.string "have pretended she’d expected it.$"
 
 BalugaonGrown_Text_44:
-	.string "Four! I read it to the hall. Lotad\n"
-	.string "opened one eye. I think it was the good\l"
-	.string "one.\p"
+	.string "Four! I read it to the hall. Phanpy put\n"
+	.string "up one foot. I think that’s good.\p"
 	.string "It’s the forest next, isn’t it? Bikash\n"
 	.string "says the boat goes from Paradip. Listen\l"
 	.string "to Budhan. He’ll say eleven words, and\l"
@@ -593,6 +608,15 @@ BalugaonGrown_Text_49:
 	.string "them.$"
 
 BalugaonGrown_Text_50:
+	.string "We’ve got a new board. Tukuna made it\n"
+	.string "out of a door. It’s still got the handle\l"
+	.string "on.$"
+
+BalugaonGrown_Text_51:
+	.string "It’s his move. I’ve told him. It’s been\n"
+	.string "his move since the monsoon.$"
+
+BalugaonGrown_Text_52:
 	.string "First green since the salt. Come here.\n"
 	.string "Put your face down near it. Go on,\l"
 	.string "nobody’s looking. That’s what it’s all\l"
@@ -600,76 +624,76 @@ BalugaonGrown_Text_50:
 	.string "Give me rain in June and I’ll give you\n"
 	.string "rice in November. That’s the bargain.$"
 
-BalugaonGrown_Text_51:
+BalugaonGrown_Text_53:
 	.string "They’ve taken! Every one of them. And\n"
 	.string "last night something moved in the mud\l"
 	.string "down there. I thought it was a stone. It\l"
 	.string "pinched me. I’ve never been so pleased.$"
 
-BalugaonGrown_Text_52:
+BalugaonGrown_Text_54:
 	.string "The first Krabby back. It’s chosen the\n"
 	.string "crooked mangrove.$"
 
-BalugaonGrown_Text_53:
+BalugaonGrown_Text_55:
 	.string "The wedding’s after the harvest, right\n"
 	.string "here on the sand. Gopal’s counted the\l"
 	.string "guests. It’s four hundred. It’s a village\l"
 	.string "of two hundred and ten.$"
 
-BalugaonGrown_Text_54:
+BalugaonGrown_Text_56:
 	.string "Fifth coat. She doesn’t need a fifth\n"
 	.string "coat. I just like it when people ask me\l"
 	.string "what I’m doing.$"
 
-BalugaonGrown_Text_55:
+BalugaonGrown_Text_57:
 	.string "School’s open! It’s seven eights again.\n"
 	.string "I went under WATER, and it’s still seven\l"
 	.string "eights.$"
 
-BalugaonGrown_Text_56:
+BalugaonGrown_Text_58:
 	.string "Wooper’s found a right shoe. The whole\n"
 	.string "wall’s going to have to be rearranged.$"
 
-BalugaonGrown_Text_57:
-	.string "I’m not playing, I’m GUARDING. Lotad’s\n"
-	.string "the general. He’s asleep, but that’s so\l"
+BalugaonGrown_Text_59:
+	.string "I’m not playing, I’m GUARDING. Phanpy’s\n"
+	.string "the general. She’s asleep, but that’s so\l"
 	.string "the enemy won’t know.$"
 
-BalugaonGrown_Text_58:
-	.string "Kuni Apa’s old Lotad. It’s come down off\n"
-	.string "the step, to sit in the sun with a child.\l"
-	.string "It hasn’t done that since June.$"
+BalugaonGrown_Text_60:
+	.string "The Professor’s Phanpy. She’s come down\n"
+	.string "off the step, to sit in the sun with a\l"
+	.string "child. She hasn’t done that since June.$"
 
-BalugaonGrown_Text_59:
+BalugaonGrown_Text_61:
 	.string "Miltank’s bell has been polished. It\n"
 	.string "keeps turning its head to hear it.$"
 
-BalugaonGrown_Text_60:
+BalugaonGrown_Text_62:
 	.string "Wingull’s got a nest on the shelter\n"
 	.string "roof, right next to the siren. It’s going\l"
 	.string "to be a very calm bird, or a very nervous\l"
 	.string "one.$"
 
-BalugaonGrown_Text_61:
+BalugaonGrown_Text_63:
 	.string "I came to write “VILLAGE, TWO MONTHS\n"
 	.string "AFTER”. They gave me lunch. Then they\l"
 	.string "gave me a hammer. I’ve been here for\l"
 	.string "nine days.$"
 
-BalugaonGrown_Text_62:
+BalugaonGrown_Text_64:
 	.string "The door of Prasanta’s house. It’s new.\n"
 	.string "It isn’t locked. There’s a pair of his old\l"
 	.string "sandals on the step, and somebody’s\l"
 	.string "mended the strap.$"
 
-BalugaonGrown_Text_63:
+BalugaonGrown_Text_65:
 	.string "THE BALUGAON GYM: CLOSED… no.\n"
 	.string "Somebody’s crossed that out. THE\l"
 	.string "BALUGAON GYM: OUT. BACK SOON.\p"
 	.string "Under it there’s a row of eight boxes in\n"
 	.string "chalk. Four of them are ticked.$"
 
-BalugaonGrown_Text_64:
+BalugaonGrown_Text_66:
 	.string "ROAD WASHED OUT.\p"
 	.string "Under it, in crayon: “but only a bit”.\n"
 	.string "Under that: “I HAVE BEEN PAST IT. IT’S\l"
