@@ -291,22 +291,46 @@ CoastRoad_EventScript_Sebati_gone::
 	release
 	end
 
-CoastRoad_EventScript_Hers::
+CoastRoad_EventScript_WhiteOut::
 	lockall
 	setspeaker NULL
 	msgbox CoastRoad_Text_52, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	setspeaker NULL
+	msgbox CoastRoad_Text_53, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	releaseall
+	end
+
+CoastRoad_EventScript_Hers::
+	lockall
+	setspeaker NULL
+	msgbox CoastRoad_Text_54, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox CoastRoad_Text_55, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox CoastRoad_Text_56, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CoastRoad_EventScript_Hers_no
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	setrespawn HEAL_LOCATION_COAST_ROAD
+	setspeaker NULL
+	msgbox CoastRoad_Text_57, MSGBOX_DEFAULT
+CoastRoad_EventScript_Hers_no::
 	releaseall
 	end
 
 CoastRoad_EventScript_Sign10::
-	msgbox CoastRoad_Text_53, MSGBOX_SIGN
+	msgbox CoastRoad_Text_58, MSGBOX_SIGN
 	end
 
 CoastRoad_EventScript_MiniComes::
 	lockall
 	playse SE_PIN
 	setspeaker Name_Mini
-	msgbox CoastRoad_Text_54, MSGBOX_DEFAULT
+	msgbox CoastRoad_Text_59, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	setvar VAR_0x8004, 18
@@ -324,7 +348,7 @@ CoastRoad_EventScript_Tiger::
 	playmoncry SPECIES_STOUTLAND, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CoastRoad_Text_55, MSGBOX_DEFAULT
+	msgbox CoastRoad_Text_60, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -332,50 +356,50 @@ CoastRoad_EventScript_Tiger::
 CoastRoad_EventScript_Dusk::
 	lockall
 	setvar VAR_0x8009, 0
-	applymovement LOCALID_PLAYER, CoastRoad_Movement_56
+	applymovement LOCALID_PLAYER, CoastRoad_Movement_61
 	waitmovement 0
 	delay 90
 	setspeaker Name_Mini
-	msgbox CoastRoad_Text_57, MSGBOX_DEFAULT
-	applymovement LOCALID_COAST_ROAD_MINI, CoastRoad_Movement_58
-	waitmovement 0
-	applymovement LOCALID_PLAYER, CoastRoad_Movement_59
-	waitmovement 0
-	setspeaker Name_Mini
-	msgbox CoastRoad_Text_60, MSGBOX_DEFAULT
-	setspeaker Name_Mini
-	msgbox CoastRoad_Text_61, MSGBOX_DEFAULT
-	setspeaker Name_Mini
 	msgbox CoastRoad_Text_62, MSGBOX_DEFAULT
-	delay 40
-	setspeaker Name_Mini
-	msgbox CoastRoad_Text_63, MSGBOX_DEFAULT
-	applymovement LOCALID_COAST_ROAD_MINI, CoastRoad_Movement_64
+	applymovement LOCALID_COAST_ROAD_MINI, CoastRoad_Movement_63
+	waitmovement 0
+	applymovement LOCALID_PLAYER, CoastRoad_Movement_64
 	waitmovement 0
 	setspeaker Name_Mini
 	msgbox CoastRoad_Text_65, MSGBOX_DEFAULT
 	setspeaker Name_Mini
 	msgbox CoastRoad_Text_66, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox CoastRoad_Text_67, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Mini
+	msgbox CoastRoad_Text_68, MSGBOX_DEFAULT
+	applymovement LOCALID_COAST_ROAD_MINI, CoastRoad_Movement_69
+	waitmovement 0
+	setspeaker Name_Mini
+	msgbox CoastRoad_Text_70, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox CoastRoad_Text_71, MSGBOX_DEFAULT
 	closemessage
 	setspeaker NULL
 	setvar VAR_LAST_TALKED, LOCALID_COAST_ROAD_MINI
-	trainerbattle_no_intro TRAINER_CH_MINI8, CoastRoad_Text_67
+	trainerbattle_no_intro TRAINER_CH_MINI8, CoastRoad_Text_72
 	delay 30
 	setspeaker Name_Mini
-	msgbox CoastRoad_Text_68, MSGBOX_DEFAULT
-	setspeaker Name_Mini
-	msgbox CoastRoad_Text_69, MSGBOX_DEFAULT
-	applymovement LOCALID_COAST_ROAD_MINI, CoastRoad_Movement_70
-	waitmovement 0
-	setspeaker Name_Mini
-	msgbox CoastRoad_Text_71, MSGBOX_DEFAULT
-	setspeaker Name_Mini
-	msgbox CoastRoad_Text_72, MSGBOX_DEFAULT
-	delay 40
-	setspeaker NULL
 	msgbox CoastRoad_Text_73, MSGBOX_DEFAULT
 	setspeaker Name_Mini
 	msgbox CoastRoad_Text_74, MSGBOX_DEFAULT
+	applymovement LOCALID_COAST_ROAD_MINI, CoastRoad_Movement_75
+	waitmovement 0
+	setspeaker Name_Mini
+	msgbox CoastRoad_Text_76, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox CoastRoad_Text_77, MSGBOX_DEFAULT
+	delay 40
+	setspeaker NULL
+	msgbox CoastRoad_Text_78, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox CoastRoad_Text_79, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_ACT1_STATE, ACT1_MINI8
 	fadescreenswapbuffers FADE_TO_BLACK
@@ -386,16 +410,16 @@ CoastRoad_EventScript_Dusk::
 	end
 
 CoastRoad_EventScript_Sign11::
-	msgbox CoastRoad_Text_75, MSGBOX_SIGN
+	msgbox CoastRoad_Text_80, MSGBOX_SIGN
 	end
 
 CoastRoad_EventScript_Alt_gone::
-	setmetatile 55, 21, 255, 0
-	setmetatile 56, 21, 255, 0
-	setmetatile 55, 22, 255, 0
-	setmetatile 56, 22, 255, 0
-	setmetatile 55, 23, 255, 0
-	setmetatile 56, 23, 255, 0
+	setmetatile 55, 21, 308, 0
+	setmetatile 56, 21, 308, 0
+	setmetatile 55, 22, 308, 0
+	setmetatile 56, 22, 308, 0
+	setmetatile 55, 23, 308, 0
+	setmetatile 56, 23, 308, 0
 	return
 
 CoastRoad_Text_1:
@@ -655,47 +679,67 @@ CoastRoad_Text_51:
 	.string "think it’s the Meowth. I don’t look.$"
 
 CoastRoad_Text_52:
+	.string "You’re on Sebati’s step, with a blanket\n"
+	.string "round you. It smells of the sea. There’s\l"
+	.string "tea.$"
+
+CoastRoad_Text_53:
+	.string "You wash the cup, and you put it back\n"
+	.string "beside the other one.$"
+
+CoastRoad_Text_54:
 	.string "It isn’t locked. There’s a man’s pair of\n"
 	.string "sandals inside, on a sheet of\l"
 	.string "newspaper. The newspaper’s this\l"
 	.string "morning’s.$"
 
-CoastRoad_Text_53:
+CoastRoad_Text_55:
+	.string "There’s a kettle on, and two cups. A\n"
+	.string "card says “SIT DOWN. IT’S HOT.”$"
+
+CoastRoad_Text_56:
+	.string "Sit down for a bit?$"
+
+CoastRoad_Text_57:
+	.string "You wash the cup, and you put it back\n"
+	.string "beside the other one.$"
+
+CoastRoad_Text_58:
 	.string "An oar, stuck in the sand, with a yellow\n"
 	.string "shirt on it. So that you can find the\l"
 	.string "planks in the dark.$"
 
-CoastRoad_Text_54:
+CoastRoad_Text_59:
 	.string "{PLAYER}! Stop! STOP. Don’t go home yet.\n"
 	.string "Come and look at this. You’ve got to sit\l"
 	.string "down for it.$"
 
-CoastRoad_Text_55:
+CoastRoad_Text_60:
 	.string "Tiger puts his whole head in your hands.$"
 
-CoastRoad_Movement_56:
+CoastRoad_Movement_61:
 	walk_in_place_faster_down
 	step_end
 
-CoastRoad_Text_57:
+CoastRoad_Text_62:
 	.string "There. It does that every night. Nobody\n"
 	.string "even charges you.$"
 
-CoastRoad_Movement_58:
+CoastRoad_Movement_63:
 	walk_in_place_faster_right
 	step_end
 
-CoastRoad_Movement_59:
+CoastRoad_Movement_64:
 	walk_in_place_faster_left
 	step_end
 
-CoastRoad_Text_60:
+CoastRoad_Text_65:
 	.string "I went to all of them. I said I would.\n"
 	.string "Every place that got hurt. I’ve got a\l"
 	.string "book of it. I’m no good at drawing, so\l"
 	.string "it’s mostly arrows.$"
 
-CoastRoad_Text_61:
+CoastRoad_Text_66:
 	.string "And then I went to the other ones.\n"
 	.string "Where it DIDN’T come. There’s a place, on\l"
 	.string "the way to the hills, they hadn’t had\l"
@@ -703,67 +747,67 @@ CoastRoad_Text_61:
 	.string "ladder in it, and the ladder doesn’t\l"
 	.string "reach.$"
 
-CoastRoad_Text_62:
+CoastRoad_Text_67:
 	.string "And a man there said, “If somebody\n"
 	.string "could make it come. If there was a WAY.”\l"
 	.string "And they all put their hands up.$"
 
-CoastRoad_Text_63:
+CoastRoad_Text_68:
 	.string "I counted, {PLAYER}. It was the same\n"
 	.string "number. It was the same number as the\l"
 	.string "beach.$"
 
-CoastRoad_Movement_64:
+CoastRoad_Movement_69:
 	walk_in_place_faster_down
 	step_end
 
-CoastRoad_Text_65:
+CoastRoad_Text_70:
 	.string "So I put mine down. And then I thought\n"
 	.string "about Babuli, and it went up again. And\l"
 	.string "then I put it down.$"
 
-CoastRoad_Text_66:
+CoastRoad_Text_71:
 	.string "I’ve had it up and down since Thursday.\n"
 	.string "Come on. Battle me. It’s the only thing\l"
 	.string "that keeps it still.$"
 
-CoastRoad_Text_67:
+CoastRoad_Text_72:
 	.string "Oh, that’s… yeah. Yeah, all right!$"
 
-CoastRoad_Text_68:
+CoastRoad_Text_73:
 	.string "Eight. EIGHT! And I’ve got a Flygon! He’s\n"
 	.string "from the dry place. He’d never seen the\l"
 	.string "sea. He thought it was a mistake.$"
 
-CoastRoad_Text_69:
+CoastRoad_Text_74:
 	.string "It’s not up, and it’s not down. My hand.\n"
 	.string "I’ve decided. I’m using it for CARRYING\l"
 	.string "things.$"
 
-CoastRoad_Movement_70:
+CoastRoad_Movement_75:
 	walk_in_place_faster_right
 	step_end
 
-CoastRoad_Text_71:
+CoastRoad_Text_76:
 	.string "He came past me this morning. He’d got\n"
 	.string "no bag. He asked if there was a quick\l"
 	.string "way to Balugaon, and I said, “You LIVE\l"
 	.string "there.” And he laughed, and he said, “So\l"
 	.string "I do.”$"
 
-CoastRoad_Text_72:
+CoastRoad_Text_77:
 	.string "He’s going to do something, isn’t he?$"
 
-CoastRoad_Text_73:
+CoastRoad_Text_78:
 	.string "The sun goes in. Neither of you says\n"
 	.string "anything, for exactly as long as it\l"
 	.string "takes.$"
 
-CoastRoad_Text_74:
+CoastRoad_Text_79:
 	.string "Last one home washes up! TIGER! Come\n"
 	.string "ON!$"
 
-CoastRoad_Text_75:
+CoastRoad_Text_80:
 	.string "A bench, looking the right way.\n"
 	.string "Somebody’s carved “M + TIGER” on it,\l"
 	.string "and somebody’s added a paw.$"

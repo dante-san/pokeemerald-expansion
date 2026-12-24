@@ -1501,6 +1501,10 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
                 ScriptContext_SetupScript(KhordhaCentre_EventScript_WhiteOut);
             }
 // [chakra whiteout] written by world/build.py
+            else if (gMapHeader.regionMapSectionId == MAPSEC_KHORDHA_ROAD)
+            {
+                ScriptContext_SetupScript(KhordhaRoad_EventScript_WhiteOut);
+            }
             else if (gMapHeader.regionMapSectionId == MAPSEC_BHUBANESWAR)
             {
                 ScriptContext_SetupScript(BhubaneswarCentre_EventScript_WhiteOut);
@@ -1509,13 +1513,25 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             {
                 ScriptContext_SetupScript(CuttackCentre_EventScript_WhiteOut);
             }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_DELTA_ROAD)
+            {
+                ScriptContext_SetupScript(DeltaRoad_EventScript_WhiteOut);
+            }
             else if (gMapHeader.regionMapSectionId == MAPSEC_PARADIP)
             {
                 ScriptContext_SetupScript(ParadipCentre_EventScript_WhiteOut);
             }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_SIMLIPAL_HILLS)
+            {
+                ScriptContext_SetupScript(SimlipalRoad_EventScript_WhiteOut);
+            }
             else if (gMapHeader.regionMapSectionId == MAPSEC_SIMLIPAL)
             {
                 ScriptContext_SetupScript(SimlipalCentre_EventScript_WhiteOut);
+            }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_PALASH_PLATEAU)
+            {
+                ScriptContext_SetupScript(RourkelaRoad_EventScript_WhiteOut);
             }
             else if (gMapHeader.regionMapSectionId == MAPSEC_ROURKELA)
             {
@@ -1528,6 +1544,10 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             else if (gMapHeader.regionMapSectionId == MAPSEC_KORAPUT)
             {
                 ScriptContext_SetupScript(KoraputCentre_EventScript_WhiteOut);
+            }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_COAST_ROAD)
+            {
+                ScriptContext_SetupScript(CoastRoad_EventScript_WhiteOut);
             }
             else if (gMapHeader.regionMapSectionId == MAPSEC_ROUTE_127)
             {

@@ -2362,6 +2362,10 @@ Rourkela_Movement_223:
 	walk_left
 	walk_left
 	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
 	step_end
 
 Rourkela_Text_224:

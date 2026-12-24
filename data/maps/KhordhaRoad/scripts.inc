@@ -1,15 +1,28 @@
 @ [chakra life] written by world/build.py
+KhordhaRoad_EventScript_WhiteOut::
+	lockall
+	setspeaker Name_Tea
+	msgbox KhordhaRoad_Text_1, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	setspeaker Name_Tea
+	msgbox KhordhaRoad_Text_2, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	releaseall
+	end
+
 KhordhaRoad_EventScript_Natabar::
 	lock
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, KhordhaRoad_EventScript_Natabar_c0
 	setspeaker Name_Natabar
-	msgbox KhordhaRoad_Text_1, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_3, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Natabar_c0::
 	setspeaker Name_Natabar
-	msgbox KhordhaRoad_Text_2, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_4, MSGBOX_DEFAULT
 	release
 	end
 
@@ -18,12 +31,12 @@ KhordhaRoad_EventScript_Gouri::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, KhordhaRoad_EventScript_Gouri_c0
 	setspeaker Name_Gouri
-	msgbox KhordhaRoad_Text_3, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_5, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Gouri_c0::
 	setspeaker Name_Gouri
-	msgbox KhordhaRoad_Text_4, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_6, MSGBOX_DEFAULT
 	release
 	end
 
@@ -34,7 +47,7 @@ KhordhaRoad_EventScript_Plough::
 	playmoncry SPECIES_TAUROS, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_5, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_7, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -44,12 +57,12 @@ KhordhaRoad_EventScript_Chiku::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, KhordhaRoad_EventScript_Chiku_c0
 	setspeaker Name_Chiku
-	msgbox KhordhaRoad_Text_6, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_8, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Chiku_c0::
 	setspeaker Name_Chiku
-	msgbox KhordhaRoad_Text_7, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_9, MSGBOX_DEFAULT
 	release
 	end
 
@@ -60,7 +73,7 @@ KhordhaRoad_EventScript_Pinch::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_8, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_10, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -72,7 +85,7 @@ KhordhaRoad_EventScript_Mast::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_9, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_11, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -82,12 +95,12 @@ KhordhaRoad_EventScript_Daya::
 	faceplayer
 	goto_if_set FLAG_BADGE01_GET, KhordhaRoad_EventScript_Daya_c0
 	setspeaker Name_Daya
-	msgbox KhordhaRoad_Text_10, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_12, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Daya_c0::
 	setspeaker Name_Daya
-	msgbox KhordhaRoad_Text_11, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_13, MSGBOX_DEFAULT
 	release
 	end
 
@@ -98,7 +111,7 @@ KhordhaRoad_EventScript_Moti::
 	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_12, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_14, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -108,12 +121,12 @@ KhordhaRoad_EventScript_Jhunu::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, KhordhaRoad_EventScript_Jhunu_c0
 	setspeaker Name_Jhunu
-	msgbox KhordhaRoad_Text_13, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_15, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Jhunu_c0::
 	setspeaker Name_Jhunu
-	msgbox KhordhaRoad_Text_14, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_16, MSGBOX_DEFAULT
 	release
 	end
 
@@ -122,12 +135,12 @@ KhordhaRoad_EventScript_Babula::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, KhordhaRoad_EventScript_Babula_c0
 	setspeaker Name_Babula
-	msgbox KhordhaRoad_Text_15, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_17, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Babula_c0::
 	setspeaker Name_Babula
-	msgbox KhordhaRoad_Text_16, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_18, MSGBOX_DEFAULT
 	release
 	end
 
@@ -138,7 +151,7 @@ KhordhaRoad_EventScript_Lift::
 	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_17, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_19, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -148,12 +161,12 @@ KhordhaRoad_EventScript_Sadhu::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, KhordhaRoad_EventScript_Sadhu_c0
 	setspeaker Name_Sadhu
-	msgbox KhordhaRoad_Text_18, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_20, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Sadhu_c0::
 	setspeaker Name_Sadhu
-	msgbox KhordhaRoad_Text_19, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_21, MSGBOX_DEFAULT
 	release
 	end
 
@@ -162,12 +175,12 @@ KhordhaRoad_EventScript_Kanak::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, KhordhaRoad_EventScript_Kanak_c0
 	setspeaker Name_Kanak
-	msgbox KhordhaRoad_Text_20, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_22, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Kanak_c0::
 	setspeaker Name_Kanak
-	msgbox KhordhaRoad_Text_21, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_23, MSGBOX_DEFAULT
 	release
 	end
 
@@ -178,7 +191,7 @@ KhordhaRoad_EventScript_Drink::
 	playmoncry SPECIES_DEERLING, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_22, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_24, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -190,7 +203,7 @@ KhordhaRoad_EventScript_Seed::
 	playmoncry SPECIES_MANKEY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_23, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_25, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -202,7 +215,7 @@ KhordhaRoad_EventScript_Bee::
 	playmoncry SPECIES_COMBEE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_24, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_26, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -214,23 +227,23 @@ KhordhaRoad_EventScript_Drip::
 	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_25, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_27, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
 KhordhaRoad_EventScript_OurSign24::
-	msgbox KhordhaRoad_Text_26, MSGBOX_SIGN
+	msgbox KhordhaRoad_Text_28, MSGBOX_SIGN
 	end
 
 KhordhaRoad_EventScript_OurSign25::
-	msgbox KhordhaRoad_Text_27, MSGBOX_SIGN
+	msgbox KhordhaRoad_Text_29, MSGBOX_SIGN
 	end
 
 KhordhaRoad_EventScript_OurSwing::
 	lockall
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_28, MSGBOX_YESNO
+	msgbox KhordhaRoad_Text_30, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, KhordhaRoad_EventScript_OurSwing_no
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
@@ -245,7 +258,7 @@ KhordhaRoad_EventScript_OurSwing_go::
 	goto_if_set FLAG_CH_SWUNG, KhordhaRoad_EventScript_OurSwing_no
 	setflag FLAG_CH_SWUNG
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_29, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_31, MSGBOX_DEFAULT
 KhordhaRoad_EventScript_OurSwing_no::
 	releaseall
 	end
@@ -255,27 +268,27 @@ KhordhaRoad_EventScript_Lokanath::
 	faceplayer
 	goto_if_set FLAG_CH_POND_TOLD, KhordhaRoad_EventScript_Lokanath_again
 	setspeaker Name_Lokanath
-	msgbox KhordhaRoad_Text_30, MSGBOX_DEFAULT
-	setspeaker Name_Lokanath
-	msgbox KhordhaRoad_Text_31, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox KhordhaRoad_Text_32, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, KhordhaRoad_EventScript_Lokanath_no
+	msgbox KhordhaRoad_Text_32, MSGBOX_DEFAULT
 	setspeaker Name_Lokanath
 	msgbox KhordhaRoad_Text_33, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox KhordhaRoad_Text_34, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, KhordhaRoad_EventScript_Lokanath_no
+	setspeaker Name_Lokanath
+	msgbox KhordhaRoad_Text_35, MSGBOX_DEFAULT
 	delay 50
-	applymovement LOCALID_KHORDHA_ROAD_LOKANATH, KhordhaRoad_Movement_34
+	applymovement LOCALID_KHORDHA_ROAD_LOKANATH, KhordhaRoad_Movement_36
 	waitmovement 0
 	delay 40
 	setspeaker Name_Lokanath
-	msgbox KhordhaRoad_Text_35, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_37, MSGBOX_DEFAULT
 	setflag FLAG_CH_POND_TOLD
 KhordhaRoad_EventScript_Lokanath_no::
 	release
 	end
 KhordhaRoad_EventScript_Lokanath_again::
 	setspeaker Name_Lokanath
-	msgbox KhordhaRoad_Text_36, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_38, MSGBOX_DEFAULT
 	release
 	end
 
@@ -284,12 +297,12 @@ KhordhaRoad_EventScript_Dulu::
 	faceplayer
 	goto_if_set FLAG_CH_SWUNG, KhordhaRoad_EventScript_Dulu_c0
 	setspeaker Name_Dulu
-	msgbox KhordhaRoad_Text_37, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_39, MSGBOX_DEFAULT
 	release
 	end
 KhordhaRoad_EventScript_Dulu_c0::
 	setspeaker Name_Dulu
-	msgbox KhordhaRoad_Text_38, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_40, MSGBOX_DEFAULT
 	release
 	end
 
@@ -300,7 +313,7 @@ KhordhaRoad_EventScript_Skate::
 	playmoncry SPECIES_SURSKIT, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_39, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_41, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -312,7 +325,7 @@ KhordhaRoad_EventScript_Pads::
 	playmoncry SPECIES_LOTAD, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_40, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_42, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -321,30 +334,30 @@ KhordhaRoad_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_41
+	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_43
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_42, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_44, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, KhordhaRoad_EventScript_Sit_alone
-	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_43
+	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_45
 	waitmovement 0
-	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_44
+	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_46
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_RALTS, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_45, MSGBOX_YESNO
+	msgbox KhordhaRoad_Text_47, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, KhordhaRoad_EventScript_Sit_still
 	closemessage
-	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_46
+	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_48
 	waitmovement 0
-	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_47
+	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_49
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -354,13 +367,13 @@ KhordhaRoad_EventScript_Sit::
 	end
 KhordhaRoad_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_48, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_50, MSGBOX_DEFAULT
 	closemessage
 	delay 90
-	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_49
+	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_51
 	waitmovement 0
 KhordhaRoad_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_50
+	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_52
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -369,52 +382,61 @@ KhordhaRoad_EventScript_Sit_alone::
 	end
 
 KhordhaRoad_Text_1:
+	.string "There you are. No, don’t get up.\n"
+	.string "Somebody carried you in out of the sun,\l"
+	.string "and wouldn’t give a name.$"
+
+KhordhaRoad_Text_2:
+	.string "There, all well again. That’s two cups on\n"
+	.string "the list.$"
+
+KhordhaRoad_Text_3:
 	.string "The stream comes down off the red hill,\n"
 	.string "has a rest in the pond, and then it\l"
 	.string "comes to work.\p"
 	.string "Nobody pays it. We say thank you at\n"
 	.string "harvest.$"
 
-KhordhaRoad_Text_2:
+KhordhaRoad_Text_4:
 	.string "They ask me what I’m planting this year.\n"
 	.string "Rice. What else would I be planting?\p"
 	.string "…And one row of marigolds. For the boy’s\n"
 	.string "wedding. He doesn’t know about it yet.$"
 
-KhordhaRoad_Text_3:
+KhordhaRoad_Text_5:
 	.string "My husband talks to the rice. It’s been\n"
 	.string "growing very fast lately.\p"
 	.string "I think it’s trying to get away.$"
 
-KhordhaRoad_Text_4:
+KhordhaRoad_Text_6:
 	.string "It’s up to my waist now. He’s stopped\n"
 	.string "talking to it. He says it isn’t listening\l"
 	.string "to him any more.$"
 
-KhordhaRoad_Text_5:
+KhordhaRoad_Text_7:
 	.string "Tauros ploughs any old way until\n"
 	.string "somebody’s watching. Then he does it\l"
 	.string "beautifully.$"
 
-KhordhaRoad_Text_6:
+KhordhaRoad_Text_8:
 	.string "It’s got my biscuit! I don’t want it\n"
 	.string "BACK. I want it to say SORRY.$"
 
-KhordhaRoad_Text_7:
+KhordhaRoad_Text_9:
 	.string "It said sorry! It gave me half. The wet\n"
 	.string "half.$"
 
-KhordhaRoad_Text_8:
+KhordhaRoad_Text_10:
 	.string "Krabby is holding a biscuit over its\n"
 	.string "head. It isn’t going to eat it. It just\l"
 	.string "likes being chased.$"
 
-KhordhaRoad_Text_9:
+KhordhaRoad_Text_11:
 	.string "Wingull has decided that this is its\n"
 	.string "boat. It has decided that about all the\l"
 	.string "boats.$"
 
-KhordhaRoad_Text_10:
+KhordhaRoad_Text_12:
 	.string "Khordha? Straight on, left at the tree\n"
 	.string "that fell down, and say hello to the\l"
 	.string "banyan.\p"
@@ -423,45 +445,45 @@ KhordhaRoad_Text_10:
 	.string "to Paris. Nobody’s ever come back to\l"
 	.string "complain.$"
 
-KhordhaRoad_Text_11:
+KhordhaRoad_Text_13:
 	.string "You found it, then! You see? That’s one\n"
 	.string "for Khordha. It’s still eleven for Paris.$"
 
-KhordhaRoad_Text_12:
+KhordhaRoad_Text_14:
 	.string "This is where Deepak’s ninety litres\n"
 	.string "come from. Miltank watches him ride off\l"
 	.string "every morning with the face of\l"
 	.string "somebody who knows about the brakes.$"
 
-KhordhaRoad_Text_13:
+KhordhaRoad_Text_15:
 	.string "Every sheet I own went out to sea. Then\n"
 	.string "every sheet I own came back. Salty, but\l"
 	.string "folded.\p"
 	.string "All right, not folded. But I tell people\n"
 	.string "folded.$"
 
-KhordhaRoad_Text_14:
+KhordhaRoad_Text_16:
 	.string "I gave two of the sheets away. There’s\n"
 	.string "a family up the road that lost theirs.\l"
 	.string "They’ll dry stiff, and they’ll smell of\l"
 	.string "the sea. They said that’s all right.$"
 
-KhordhaRoad_Text_15:
+KhordhaRoad_Text_17:
 	.string "There’s a form for moving a tree. The\n"
 	.string "owner has to sign it. The hill owns the\l"
 	.string "tree. So I’ve written to the hill.$"
 
-KhordhaRoad_Text_16:
+KhordhaRoad_Text_18:
 	.string "The hill hasn’t answered. I’ve sent it a\n"
 	.string "reminder. In the meantime people have\l"
 	.string "started having lunch on the tree, so\l"
 	.string "now there’s a petition to keep it.$"
 
-KhordhaRoad_Text_17:
+KhordhaRoad_Text_19:
 	.string "Machop has lifted one end. Now it has to\n"
 	.string "decide what to do about the other end.$"
 
-KhordhaRoad_Text_18:
+KhordhaRoad_Text_20:
 	.string "Letters don’t mind the rain. Postmen do.\p"
 	.string "This one’s been going round for three\n"
 	.string "weeks. It only says, “To the girl who\l"
@@ -469,7 +491,7 @@ KhordhaRoad_Text_18:
 	.string "asked everybody. …It wasn’t you, was\l"
 	.string "it?$"
 
-KhordhaRoad_Text_19:
+KhordhaRoad_Text_21:
 	.string "I found her! She keeps a stall in\n"
 	.string "Khordha. She remembers the umbrella.\l"
 	.string "She doesn’t remember HIM. She’s written\l"
@@ -477,7 +499,7 @@ KhordhaRoad_Text_19:
 	.string "that.\p"
 	.string "I’m a very busy man now.$"
 
-KhordhaRoad_Text_20:
+KhordhaRoad_Text_22:
 	.string "All of it starts here. The pond, the\n"
 	.string "paddy, everybody’s tea.\p"
 	.string "First water’s for whoever’s thirsty.\n"
@@ -488,99 +510,99 @@ KhordhaRoad_Text_20:
 	.string "upper fall. It breathes. Deerling won’t\l"
 	.string "drink on that side.$"
 
-KhordhaRoad_Text_21:
+KhordhaRoad_Text_23:
 	.string "The pond’s a hand lower than last week.\n"
 	.string "It’ll come back. It’s waiting for the\l"
 	.string "rain, the same as everybody.$"
 
-KhordhaRoad_Text_22:
+KhordhaRoad_Text_24:
 	.string "Deerling drinks, looks up, drinks. If you\n"
 	.string "breathe quietly, it forgets to be afraid\l"
 	.string "of you.$"
 
-KhordhaRoad_Text_23:
+KhordhaRoad_Text_25:
 	.string "Mankey throws a sal seed at you. Sal\n"
 	.string "seeds have wings, so it takes a while to\l"
 	.string "arrive.$"
 
-KhordhaRoad_Text_24:
+KhordhaRoad_Text_26:
 	.string "Three faces, one hum. The cashews here\n"
 	.string "fruit twice as well as the ones across\l"
 	.string "the bay, and Sumati says that’s who to\l"
 	.string "thank.$"
 
-KhordhaRoad_Text_25:
+KhordhaRoad_Text_27:
 	.string "Wooper is letting the stream go through\n"
 	.string "its mouth and out again. It has been\l"
 	.string "doing this all day. It looks wonderful.$"
 
-KhordhaRoad_Text_26:
+KhordhaRoad_Text_28:
 	.string "Milk cans by the door, and a pair of\n"
 	.string "brakes, still in the packet.$"
 
-KhordhaRoad_Text_27:
+KhordhaRoad_Text_29:
 	.string "A line of little sal seeds on the step,\n"
 	.string "sorted by size. Somebody small is very\l"
 	.string "serious about this.$"
 
-KhordhaRoad_Text_28:
+KhordhaRoad_Text_30:
 	.string "A plank on two ropes. The bark’s worn\n"
 	.string "smooth where they go over. Have a go?$"
 
-KhordhaRoad_Text_29:
+KhordhaRoad_Text_31:
 	.string "Your shoes are wet. You didn’t notice\n"
 	.string "when.$"
 
-KhordhaRoad_Text_30:
+KhordhaRoad_Text_32:
 	.string "The frogs came by themselves. I didn’t\n"
 	.string "ask for any frogs. You dig a hole, and it\l"
 	.string "rains, and one morning somebody’s living\l"
 	.string "in it.$"
 
-KhordhaRoad_Text_31:
+KhordhaRoad_Text_33:
 	.string "Eleven years, with a spade. My wife said,\n"
 	.string "“It’s a hole.” I said, “It’s a pond.” She\l"
 	.string "said, “When?”$"
 
-KhordhaRoad_Text_32:
+KhordhaRoad_Text_34:
 	.string "Ask him why he dug it?$"
 
-KhordhaRoad_Text_33:
+KhordhaRoad_Text_35:
 	.string "My brother used to fetch the water. It\n"
 	.string "was four kilometres. So.$"
 
-KhordhaRoad_Movement_34:
+KhordhaRoad_Movement_36:
 	walk_in_place_faster_left
 	step_end
 
-KhordhaRoad_Text_35:
+KhordhaRoad_Text_37:
 	.string "He’d have liked the swing.$"
 
-KhordhaRoad_Text_36:
+KhordhaRoad_Text_38:
 	.string "It’s nine feet in the middle. I know,\n"
 	.string "because I’m five foot four, and I was\l"
 	.string "standing on a chair.$"
 
-KhordhaRoad_Text_37:
+KhordhaRoad_Text_39:
 	.string "It’s not your turn. …It’s nobody’s turn.\n"
 	.string "You can have nobody’s turn.$"
 
-KhordhaRoad_Text_38:
+KhordhaRoad_Text_40:
 	.string "You screamed! It’s all right. Everybody\n"
 	.string "does, the first time it goes out over\l"
 	.string "the water.\p"
 	.string "Dadu did. He says it was a cough.$"
 
-KhordhaRoad_Text_39:
+KhordhaRoad_Text_41:
 	.string "Surskit stands on the water, as if\n"
 	.string "nobody’s ever told it about water.$"
 
-KhordhaRoad_Text_40:
+KhordhaRoad_Text_42:
 	.string "Lotad’s come out to see who’s shouting.\n"
 	.string "It’s got a frog on. The frog doesn’t\l"
 	.string "know it’s a lift.$"
 
-KhordhaRoad_Movement_41:
+KhordhaRoad_Movement_43:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_left
@@ -588,26 +610,26 @@ KhordhaRoad_Movement_41:
 	walk_slow_left
 	step_end
 
-KhordhaRoad_Text_42:
+KhordhaRoad_Text_44:
 	.string "Under all the other sounds, the spring.\n"
 	.string "It’s been talking the whole time.$"
 
-KhordhaRoad_Movement_43:
+KhordhaRoad_Movement_45:
 	set_visible
 	step_end
 
-KhordhaRoad_Movement_44:
+KhordhaRoad_Movement_46:
 	walk_slow_down
 	step_end
 
-KhordhaRoad_Text_45:
+KhordhaRoad_Text_47:
 	.string "Ralts. It hasn’t seen you. Move?$"
 
-KhordhaRoad_Movement_46:
+KhordhaRoad_Movement_48:
 	set_invisible
 	step_end
 
-KhordhaRoad_Movement_47:
+KhordhaRoad_Movement_49:
 	walk_slow_right
 	walk_slow_right
 	walk_slow_right
@@ -615,15 +637,15 @@ KhordhaRoad_Movement_47:
 	walk_slow_down
 	step_end
 
-KhordhaRoad_Text_48:
+KhordhaRoad_Text_50:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-KhordhaRoad_Movement_49:
+KhordhaRoad_Movement_51:
 	set_invisible
 	step_end
 
-KhordhaRoad_Movement_50:
+KhordhaRoad_Movement_52:
 	walk_slow_right
 	walk_slow_right
 	walk_slow_right
@@ -744,6 +766,7 @@ KhordhaRoad_EventScript_Tea::
 	say Name_Tea, KhordhaRoad_Text_Tea1
 	closemessage
 	call Common_EventScript_OutOfCenterPartyHeal
+	setrespawn HEAL_LOCATION_KHORDHA_ROAD
 	say Name_Tea, KhordhaRoad_Text_Tea2
 	release
 	end

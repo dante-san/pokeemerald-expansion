@@ -359,7 +359,7 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 9,
+      "x": 8,
       "y": 27,
       "elevation": 3,
       "var": "VAR_ACT1_STATE",
@@ -368,8 +368,26 @@
     },
     {
       "type": "trigger",
-      "x": 9,
+      "x": 8,
       "y": 28,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_SEAL7",
+      "script": "Koraput_EventScript_Arrive"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 26,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_SEAL7",
+      "script": "Koraput_EventScript_Arrive"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 29,
       "elevation": 3,
       "var": "VAR_ACT1_STATE",
       "var_value": "ACT1_SEAL7",

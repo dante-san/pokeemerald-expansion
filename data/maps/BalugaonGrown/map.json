@@ -658,6 +658,15 @@
       "var": "VAR_ACT1_STATE",
       "var_value": "ACT1_VISITED",
       "script": "BalugaonGrown_EventScript_Mini"
+    },
+    {
+      "type": "trigger",
+      "x": 38,
+      "y": 19,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_VISITED",
+      "script": "BalugaonGrown_EventScript_Mini"
     }
   ],
   "bg_events": [

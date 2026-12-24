@@ -384,17 +384,37 @@ RourkelaRoad_EventScript_Crossing_here::
 	releaseall
 	end
 
+RourkelaRoad_EventScript_WhiteOut::
+	lockall
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_75, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_76, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	releaseall
+	end
+
 RourkelaRoad_EventScript_Sabitri::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_CROSSED, RourkelaRoad_EventScript_Sabitri_c0
+	goto_if_set FLAG_CH_CROSSED, RourkelaRoad_EventScript_Sabitri_gate
 	setspeaker Name_Sabitri
-	msgbox RourkelaRoad_Text_75, MSGBOX_DEFAULT
-	release
-	end
-RourkelaRoad_EventScript_Sabitri_c0::
+	msgbox RourkelaRoad_Text_77, MSGBOX_DEFAULT
+	goto RourkelaRoad_EventScript_Sabitri_eat
+RourkelaRoad_EventScript_Sabitri_gate::
 	setspeaker Name_Sabitri
-	msgbox RourkelaRoad_Text_76, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_78, MSGBOX_DEFAULT
+RourkelaRoad_EventScript_Sabitri_eat::
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_79, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	setrespawn HEAL_LOCATION_ROURKELA_ROAD
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_80, MSGBOX_DEFAULT
 	release
 	end
 
@@ -403,12 +423,12 @@ RourkelaRoad_EventScript_Waiter::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL6, RourkelaRoad_EventScript_Waiter_c0
 	setspeaker Name_Waiter
-	msgbox RourkelaRoad_Text_77, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_81, MSGBOX_DEFAULT
 	release
 	end
 RourkelaRoad_EventScript_Waiter_c0::
 	setspeaker Name_Waiter
-	msgbox RourkelaRoad_Text_78, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_82, MSGBOX_DEFAULT
 	release
 	end
 
@@ -419,22 +439,22 @@ RourkelaRoad_EventScript_Bench::
 	playmoncry SPECIES_SENTRET, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_79, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_83, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
 RourkelaRoad_EventScript_Xalxo::
-	trainerbattle_single TRAINER_CH_XALXO, RourkelaRoad_Text_80, RourkelaRoad_Text_81
+	trainerbattle_single TRAINER_CH_XALXO, RourkelaRoad_Text_84, RourkelaRoad_Text_85
 	setspeaker Name_Xalxo
-	msgbox RourkelaRoad_Text_82, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_86, MSGBOX_DEFAULT
 	release
 	end
 
 RourkelaRoad_EventScript_Suman::
-	trainerbattle_single TRAINER_CH_SUMAN, RourkelaRoad_Text_83, RourkelaRoad_Text_84
+	trainerbattle_single TRAINER_CH_SUMAN, RourkelaRoad_Text_87, RourkelaRoad_Text_88
 	setspeaker Name_Suman
-	msgbox RourkelaRoad_Text_85, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_89, MSGBOX_DEFAULT
 	release
 	end
 
@@ -450,50 +470,30 @@ RourkelaRoad_EventScript_Hill::
 	delay 40
 	goto_if_set FLAG_CH_RODE, RourkelaRoad_EventScript_Hill_again
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_86, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_90, MSGBOX_DEFAULT
 	closemessage
 	delay 30
-	applymovement LOCALID_ROURKELA_ROAD_PL3, RourkelaRoad_Movement_87
+	applymovement LOCALID_ROURKELA_ROAD_PL3, RourkelaRoad_Movement_91
 	waitmovement 0
 	delay 20
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_88, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_92, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_ROURKELA_ROAD_PL1, RourkelaRoad_Movement_89
-	applymovement LOCALID_ROURKELA_ROAD_PL2, RourkelaRoad_Movement_90
+	applymovement LOCALID_ROURKELA_ROAD_PL1, RourkelaRoad_Movement_93
+	applymovement LOCALID_ROURKELA_ROAD_PL2, RourkelaRoad_Movement_94
 	waitmovement 0
-	setspeaker NULL
-	msgbox RourkelaRoad_Text_91, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROURKELA_ROAD_PL4, RourkelaRoad_Movement_92
-	waitmovement 0
-	delay 30
-	setspeaker NULL
-	msgbox RourkelaRoad_Text_93, MSGBOX_DEFAULT
-	closemessage
-	delay 60
-	setspeaker NULL
-	msgbox RourkelaRoad_Text_94, MSGBOX_DEFAULT
 	setspeaker NULL
 	msgbox RourkelaRoad_Text_95, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_ROURKELA_ROAD_PL4, RourkelaRoad_Movement_96
 	waitmovement 0
-	delay 40
+	delay 30
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_96, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_97, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_ROURKELA_ROAD_PL5, RourkelaRoad_Movement_97
-	waitmovement 0
 	delay 60
 	setspeaker NULL
 	msgbox RourkelaRoad_Text_98, MSGBOX_DEFAULT
-RourkelaRoad_EventScript_Hill_root::
-	setspeaker NULL
-	giveitem ITEM_BIG_ROOT
-	setflag FLAG_CH_RODE
-	goto RourkelaRoad_EventScript_Hill_home
-RourkelaRoad_EventScript_Hill_again::
 	setspeaker NULL
 	msgbox RourkelaRoad_Text_99, MSGBOX_DEFAULT
 	closemessage
@@ -502,10 +502,30 @@ RourkelaRoad_EventScript_Hill_again::
 	delay 40
 	setspeaker NULL
 	msgbox RourkelaRoad_Text_100, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ROURKELA_ROAD_PL5, RourkelaRoad_Movement_101
+	waitmovement 0
+	delay 60
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_102, MSGBOX_DEFAULT
+RourkelaRoad_EventScript_Hill_root::
+	setspeaker NULL
+	giveitem ITEM_BIG_ROOT
+	setflag FLAG_CH_RODE
+	goto RourkelaRoad_EventScript_Hill_home
+RourkelaRoad_EventScript_Hill_again::
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_103, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	delay 40
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_104, MSGBOX_DEFAULT
 	goto_if_set FLAG_UNUSED_0x936, RourkelaRoad_EventScript_Hill_home
 	setflag FLAG_UNUSED_0x936
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_101, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_105, MSGBOX_DEFAULT
 	random 4
 	addvar VAR_RESULT, ITEM_LIECHI_BERRY
 	giveitem VAR_RESULT
@@ -522,7 +542,7 @@ RourkelaRoad_EventScript_Hill_home::
 	end
 
 RourkelaRoad_EventScript_Sign9::
-	msgbox RourkelaRoad_Text_102, MSGBOX_SIGN
+	msgbox RourkelaRoad_Text_106, MSGBOX_SIGN
 	end
 
 RourkelaRoad_EventScript_Herd::
@@ -534,31 +554,31 @@ RourkelaRoad_EventScript_Herd::
 	goto_if_set FLAG_CH_HERD, RourkelaRoad_EventScript_Herd_again
 	goto_if_set FLAG_CH_CALF, RourkelaRoad_EventScript_Herd_calf
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_103, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_107, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_104, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_108, MSGBOX_DEFAULT
 	release
 	end
 RourkelaRoad_EventScript_Herd_calf::
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_105, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_109, MSGBOX_DEFAULT
 	closemessage
 	playmoncry SPECIES_PHANPY, CRY_MODE_NORMAL
 	waitmoncry
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_106, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_110, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_107, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_111, MSGBOX_DEFAULT
 	setflag FLAG_CH_HERD
 	setspeaker Name_Tutu
-	msgbox RourkelaRoad_Text_108, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_112, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_109, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_113, MSGBOX_DEFAULT
 	setspeaker Name_Tutu
-	msgbox RourkelaRoad_Text_110, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_114, MSGBOX_DEFAULT
 RourkelaRoad_EventScript_Herd_ask::
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_111, MSGBOX_YESNO
+	msgbox RourkelaRoad_Text_115, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, RourkelaRoad_EventScript_Herd_no
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -579,7 +599,7 @@ RourkelaRoad_EventScript_Herd_no::
 	end
 RourkelaRoad_EventScript_Herd_again::
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_112, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_116, MSGBOX_DEFAULT
 	goto RourkelaRoad_EventScript_Herd_ask
 
 RourkelaRoad_EventScript_After::
@@ -587,15 +607,15 @@ RourkelaRoad_EventScript_After::
 	setvar VAR_0x8009, 0
 	goto_if_set FLAG_CH_HERD_SEEN, RourkelaRoad_EventScript_After_again
 	setspeaker Name_Tutu
-	msgbox RourkelaRoad_Text_113, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_117, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Tutu
-	msgbox RourkelaRoad_Text_114, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_118, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_115, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_119, MSGBOX_DEFAULT
 	setspeaker Name_Tutu
-	msgbox RourkelaRoad_Text_116, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_120, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_SOFT_SAND
 	goto_if_eq VAR_RESULT, FALSE, RourkelaRoad_EventScript_After_bagfull
@@ -604,13 +624,13 @@ RourkelaRoad_EventScript_After::
 	end
 RourkelaRoad_EventScript_After_again::
 	setspeaker Name_Tutu
-	msgbox RourkelaRoad_Text_117, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_121, MSGBOX_DEFAULT
 	releaseall
 	end
 RourkelaRoad_EventScript_After_bagfull::
 	setflag FLAG_CH_HERD_SEEN
 	setspeaker NULL
-	msgbox RourkelaRoad_Text_118, MSGBOX_DEFAULT
+	msgbox RourkelaRoad_Text_122, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1313,17 +1333,33 @@ RourkelaRoad_Text_74:
 	.string "Then the arm goes up.$"
 
 RourkelaRoad_Text_75:
+	.string "He brought you in. Under one arm, and\n"
+	.string "your bag under the other. He’s left the\l"
+	.string "gate to look at you. He’s never done\l"
+	.string "that.$"
+
+RourkelaRoad_Text_76:
+	.string "There. He’s put his arm up. You can go.$"
+
+RourkelaRoad_Text_77:
 	.string "If he’s got his arm down, you wait. If\n"
 	.string "he’s got it up, you go. He’s never been\l"
 	.string "wrong. I’ve been wrong twice.$"
 
-RourkelaRoad_Text_76:
+RourkelaRoad_Text_78:
 	.string "They sent me a new gate, in 2011. It’s in\n"
 	.string "the shed. He looked at it for a whole\l"
 	.string "evening, and then he looked at ME.\p"
 	.string "So it’s in the shed.$"
 
-RourkelaRoad_Text_77:
+RourkelaRoad_Text_79:
+	.string "I cook for the 4:10, and it never stops.\n"
+	.string "So it’s yours. Bring your lot round.$"
+
+RourkelaRoad_Text_80:
+	.string "There. He’s put his arm up. You can go.$"
+
+RourkelaRoad_Text_81:
 	.string "The 4:10. It’s never missed. It’s been\n"
 	.string "Tuesday’s once, on a Wednesday, but it’s\l"
 	.string "never missed.\p"
@@ -1332,198 +1368,198 @@ RourkelaRoad_Text_77:
 	.string "full, and nobody’s ever got a ticket for\l"
 	.string "it.$"
 
-RourkelaRoad_Text_78:
+RourkelaRoad_Text_82:
 	.string "It went through! I was reading. It’s all\n"
 	.string "right. There’s one tomorrow. It’s the\l"
 	.string "SAME one, I think.$"
 
-RourkelaRoad_Text_79:
+RourkelaRoad_Text_83:
 	.string "Sentret’s waiting for the train, too.\n"
 	.string "It’s got nothing with it but an acorn.\l"
 	.string "It’s travelling light.$"
 
-RourkelaRoad_Text_80:
+RourkelaRoad_Text_84:
 	.string "{SPEAKER SP_NAME_XALXO}Don’t step on the- no, you’re fine.\n"
 	.string "There’s a signal wire. It’s the length of\l"
 	.string "the hill, and I’ve lost one end of it.\l"
 	.string "Give me a battle, I need to look at\l"
 	.string "something that isn’t wire.$"
 
-RourkelaRoad_Text_81:
+RourkelaRoad_Text_85:
 	.string "That’s where it goes!$"
 
-RourkelaRoad_Text_82:
+RourkelaRoad_Text_86:
 	.string "Found it. It was tied to a tree. The\n"
 	.string "tree’s been telling the Rajdhani when\l"
 	.string "to stop since March, and I’ve got to\l"
 	.string "say, it’s been doing it very well.$"
 
-RourkelaRoad_Text_83:
+RourkelaRoad_Text_87:
 	.string "{SPEAKER SP_NAME_SUMAN}I run to the crossing and back before\n"
 	.string "practice, and today I’m EARLY! That’s\l"
 	.string "never happened! Quick, battle me, or I’ll\l"
 	.string "have to help put the cones out!$"
 
-RourkelaRoad_Text_84:
+RourkelaRoad_Text_88:
 	.string "Now I’m late. Perfect.$"
 
-RourkelaRoad_Text_85:
+RourkelaRoad_Text_89:
 	.string "You play? No? You will. Nobody gets out\n"
 	.string "of Rourkela without somebody putting a\l"
 	.string "stick in their hand. My grandmother’s\l"
 	.string "got a slapshot.$"
 
-RourkelaRoad_Text_86:
+RourkelaRoad_Text_90:
 	.string "It’s the red hill. It’s the old mine.\n"
 	.string "You’ve walked up it in the daytime, past\l"
 	.string "eleven hundred little trees, and\l"
 	.string "thought how many people it must have\l"
 	.string "taken.$"
 
-RourkelaRoad_Movement_87:
+RourkelaRoad_Movement_91:
 	jump_up
 	jump_in_place_up
 	step_end
 
-RourkelaRoad_Text_88:
+RourkelaRoad_Text_92:
 	.string "Rockruff digs. It’s the only thing it’s\n"
 	.string "ever been told off for, and here it’s\l"
 	.string "the whole JOB.$"
 
-RourkelaRoad_Movement_89:
+RourkelaRoad_Movement_93:
 	jump_up
 	step_end
 
-RourkelaRoad_Movement_90:
+RourkelaRoad_Movement_94:
 	jump_up
 	step_end
 
-RourkelaRoad_Text_91:
+RourkelaRoad_Text_95:
 	.string "A Sentret puts an acorn in. It pats the\n"
 	.string "earth down, twice, with both hands. It\l"
 	.string "leans over, and it says something to it,\l"
 	.string "very quietly.$"
 
-RourkelaRoad_Movement_92:
+RourkelaRoad_Movement_96:
 	walk_left
 	step_end
 
-RourkelaRoad_Text_93:
+RourkelaRoad_Text_97:
 	.string "Skiddo breathes on it.$"
 
-RourkelaRoad_Text_94:
+RourkelaRoad_Text_98:
 	.string "Nobody looks at you. Then somebody\n"
 	.string "puts something in your hand. It’s small,\l"
 	.string "and it’s still a bit warm.$"
 
-RourkelaRoad_Text_95:
+RourkelaRoad_Text_99:
 	.string "There’s a hole next to it, just your\n"
 	.string "size.$"
 
-RourkelaRoad_Text_96:
+RourkelaRoad_Text_100:
 	.string "You put it in. You pat it down, twice,\n"
 	.string "with both hands. You don’t know what\l"
 	.string "they say to it. So you say thank you.$"
 
-RourkelaRoad_Movement_97:
+RourkelaRoad_Movement_101:
 	jump_up
 	step_end
 
-RourkelaRoad_Text_98:
+RourkelaRoad_Text_102:
 	.string "They used to live here. Somebody’s\n"
 	.string "great-great-grandmother had the tree\l"
 	.string "at the top. They’re only putting it\l"
 	.string "back.$"
 
-RourkelaRoad_Text_99:
+RourkelaRoad_Text_103:
 	.string "Same hill, one row further on.\n"
 	.string "Rockruff’s dug yours already. It’s a bit\l"
 	.string "big. It always thinks you’ve grown.$"
 
-RourkelaRoad_Text_100:
+RourkelaRoad_Text_104:
 	.string "In. Pat, pat. Thank you.$"
 
-RourkelaRoad_Text_101:
+RourkelaRoad_Text_105:
 	.string "A Sentret holds out both hands. It’s\n"
 	.string "had a good year.$"
 
-RourkelaRoad_Text_102:
+RourkelaRoad_Text_106:
 	.string "PALASH No. 1. An arrow, pointing west.\p"
 	.string "Under it, in new paint: “It isn’t scary.\n"
 	.string "You can come and see. ETWARI, class 6.”$"
 
-RourkelaRoad_Text_103:
+RourkelaRoad_Text_107:
 	.string "Donphan looks at you, from the shoes\n"
 	.string "up. Then she looks past you, up the hill.\l"
 	.string "She’s facing the road, but she hasn’t\l"
 	.string "put a foot on it. None of them have.$"
 
-RourkelaRoad_Text_104:
+RourkelaRoad_Text_108:
 	.string "She counts the calves. You can see her\n"
 	.string "do it. She gets to the end, and she\l"
 	.string "starts again.$"
 
-RourkelaRoad_Text_105:
+RourkelaRoad_Text_109:
 	.string "There’s a trunk down the back of your\n"
 	.string "shirt. It’s just gone very stiff.$"
 
-RourkelaRoad_Text_106:
+RourkelaRoad_Text_110:
 	.string "Donphan doesn’t make a sound. She\n"
 	.string "comes over, and she puts her forehead\l"
 	.string "down against the top of your head, and\l"
 	.string "it’s like being leaned on by a house.$"
 
-RourkelaRoad_Text_107:
+RourkelaRoad_Text_111:
 	.string "Phanpy goes from your shoulder to her\n"
 	.string "back without touching the ground. It’s\l"
 	.string "telling her EVERYTHING.$"
 
-RourkelaRoad_Text_108:
+RourkelaRoad_Text_112:
 	.string "…a hundred and ninety-nine. A hundred\n"
 	.string "and ninety-nine! It’s been a hundred\l"
 	.string "and ninety-nine for a WEEK, and there’s\l"
 	.string "two hundred on the form, and I thought\l"
 	.string "it was ME!$"
 
-RourkelaRoad_Text_109:
+RourkelaRoad_Text_113:
 	.string "They’ve all got up. All of them, all at\n"
 	.string "once. The pond’s gone quiet.$"
 
-RourkelaRoad_Text_110:
+RourkelaRoad_Text_114:
 	.string "That’s what they were waiting for! They\n"
 	.string "wouldn’t go without it! …They’re going.\l"
 	.string "They’ll go at sundown. D’you want to-$"
 
-RourkelaRoad_Text_111:
+RourkelaRoad_Text_115:
 	.string "Wait for sundown, with Tutu?$"
 
-RourkelaRoad_Text_112:
+RourkelaRoad_Text_116:
 	.string "She knows your shoes. She moves over.\n"
 	.string "There’s a dent beside her in the mud\l"
 	.string "that’s just about the size of you.$"
 
-RourkelaRoad_Text_113:
+RourkelaRoad_Text_117:
 	.string "Two hundred.$"
 
-RourkelaRoad_Text_114:
+RourkelaRoad_Text_118:
 	.string "I wrote it down. I got it right. There\n"
 	.string "was a gap, about halfway, and I thought,\l"
 	.string "oh no. And then there it was. It was\l"
 	.string "walking UNDERNEATH her.$"
 
-RourkelaRoad_Text_115:
+RourkelaRoad_Text_119:
 	.string "His pencil’s snapped. He’s been holding\n"
 	.string "it with both hands.$"
 
-RourkelaRoad_Text_116:
+RourkelaRoad_Text_120:
 	.string "Here. They leave these, where they’ve\n"
 	.string "slept. I was going to put it on the form.\l"
 	.string "You have it.$"
 
-RourkelaRoad_Text_117:
+RourkelaRoad_Text_121:
 	.string "Two hundred. EVERY time. I just like to\n"
 	.string "check.$"
 
-RourkelaRoad_Text_118:
+RourkelaRoad_Text_122:
 	.string "You haven’t got a pocket left. He puts\n"
 	.string "it down by the milestone, and pats it.$"

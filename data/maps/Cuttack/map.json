@@ -944,6 +944,33 @@
       "var": "VAR_ACT1_STATE",
       "var_value": "ACT1_CUTTACK",
       "script": "Cuttack_EventScript_East"
+    },
+    {
+      "type": "trigger",
+      "x": 57,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_CUTTACK",
+      "script": "Cuttack_EventScript_East"
+    },
+    {
+      "type": "trigger",
+      "x": 57,
+      "y": 41,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_CUTTACK",
+      "script": "Cuttack_EventScript_East"
+    },
+    {
+      "type": "trigger",
+      "x": 57,
+      "y": 42,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_CUTTACK",
+      "script": "Cuttack_EventScript_East"
     }
   ],
   "bg_events": [

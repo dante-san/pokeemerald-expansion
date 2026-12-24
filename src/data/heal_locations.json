@@ -579,6 +579,56 @@
       "respawn_npc": "LOCALID_ERSAMA_CENTRE_NURSE_SNEHALATA",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_DELTA_ROAD",
+      "map": "MAP_DELTA_ROAD",
+      "x": 37,
+      "y": 21,
+      "respawn_map": "MAP_DELTA_ROAD",
+      "respawn_npc": "LOCALID_DELTA_ROAD_BANSI",
+      "respawn_x": 37,
+      "respawn_y": 21
+    },
+    {
+      "id": "HEAL_LOCATION_SIMLIPAL_ROAD",
+      "map": "MAP_SIMLIPAL_ROAD",
+      "x": 9,
+      "y": 38,
+      "respawn_map": "MAP_SIMLIPAL_ROAD",
+      "respawn_npc": "LOCALID_SIMLIPAL_ROAD_BERRY",
+      "respawn_x": 9,
+      "respawn_y": 38
+    },
+    {
+      "id": "HEAL_LOCATION_ROURKELA_ROAD",
+      "map": "MAP_ROURKELA_ROAD",
+      "x": 28,
+      "y": 25,
+      "respawn_map": "MAP_ROURKELA_ROAD",
+      "respawn_npc": "LOCALID_ROURKELA_ROAD_SABITRI",
+      "respawn_x": 28,
+      "respawn_y": 25
+    },
+    {
+      "id": "HEAL_LOCATION_COAST_ROAD",
+      "map": "MAP_COAST_ROAD",
+      "x": 60,
+      "y": 15,
+      "respawn_map": "MAP_COAST_ROAD",
+      "respawn_npc": "LOCALID_COAST_ROAD_SEBATI",
+      "respawn_x": 60,
+      "respawn_y": 15
+    },
+    {
+      "id": "HEAL_LOCATION_KHORDHA_ROAD",
+      "map": "MAP_KHORDHA_ROAD",
+      "x": 15,
+      "y": 31,
+      "respawn_map": "MAP_KHORDHA_ROAD",
+      "respawn_npc": "7",
+      "respawn_x": 15,
+      "respawn_y": 31
     }
   ]
 }

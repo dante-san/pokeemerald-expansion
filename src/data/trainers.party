@@ -16260,40 +16260,39 @@ Double Battle: No
 AI: Basic Trainer
 
 Leavanny
-Level: 52
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 50
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leaf Blade
 - X-Scissor
-- Swords Dance
+- Protect
 
 Araquanid
-Level: 52
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 50
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Liquidation
 - Leech Life
 - Mirror Coat
 
 Galvantula
-Level: 53
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 51
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Thunderbolt
 - Bug Buzz
 - Sticky Web
 
 Golisopod
-Level: 53
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 51
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - First Impression
 - Liquidation
 - Sucker Punch
 
 Volcarona @ Sitrus Berry
-Level: 55
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 53
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Fiery Dance
 - Bug Buzz
 - Quiver Dance
-- Giga Drain
 
 === TRAINER_CH_KITBOK2 ===
 Name: Kitbok

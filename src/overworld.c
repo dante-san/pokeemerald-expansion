@@ -2251,7 +2251,46 @@ static void FieldCB_FadeTryShowMapPopup(void)
     FieldCB_WarpExitFadeFromBlack();
 }
 
-// A house or a pond may stand now where somebody saved. They wake on the nearest open ground instead.
+static bool32 ChakraOpenGround(const struct MapLayout *map, s32 x, s32 y)
+{
+    u32 block;
+
+    if (x < 0 || y < 0 || x >= map->width || y >= map->height)
+        return FALSE;
+    block = map->map[x + y * map->width];
+    return !(block & MAPGRID_COLLISION_MASK) && UNPACK_ELEVATION(block) != 1;
+}
+
+// Can you walk on from here, or is it one of a few cells left open inside a wood?
+static bool32 ChakraLeadsSomewhere(const struct MapLayout *map, s32 x, s32 y)
+{
+    static const s8 sWay[][2] = {{0, 1}, {0, -1}, {1, 0}, {-1, 0}};
+    s16 cells[8][2];
+    u32 i, j, k, n = 1;
+
+    if (!ChakraOpenGround(map, x, y))
+        return FALSE;
+    cells[0][0] = x, cells[0][1] = y;
+    for (i = 0; i < n; i++)
+    {
+        for (j = 0; j < ARRAY_COUNT(sWay); j++)
+        {
+            s32 nx = cells[i][0] + sWay[j][0], ny = cells[i][1] + sWay[j][1];
+            if (!ChakraOpenGround(map, nx, ny))
+                continue;
+            for (k = 0; k < n && (cells[k][0] != nx || cells[k][1] != ny); k++)
+                ;
+            if (k < n)
+                continue;
+            if (n == ARRAY_COUNT(cells))
+                return TRUE;
+            cells[n][0] = nx, cells[n][1] = ny, n++;
+        }
+    }
+    return FALSE;
+}
+
+// A house or a pond may stand now where somebody saved, or trees all round. They wake on the nearest ground that leads somewhere.
 static void ChakraFirmGround(s16 *px, s16 *py)
 {
     const struct MapLayout *map = gMapHeader.mapLayout;
@@ -2265,11 +2304,8 @@ static void ChakraFirmGround(s16 *px, s16 *py)
         {
             for (i = *px - r; i <= *px + r; i++)
             {
-                u32 block, d = abs(i - *px) + abs(j - *py);
-                if (i < 0 || j < 0 || i >= map->width || j >= map->height)
-                    continue;
-                block = map->map[i + j * map->width];
-                if (d < best && !(block & MAPGRID_COLLISION_MASK) && UNPACK_ELEVATION(block) != 1)
+                s32 d = abs(i - *px) + abs(j - *py);
+                if (d < best && ChakraLeadsSomewhere(map, i, j))
                     best = d, bx = i, by = j;
             }
         }

@@ -654,13 +654,18 @@ extern const u8 EventScript_AfterWhiteOutHeal[];
 extern const u8 BalugaonHomeMend_EventScript_WhiteOut[];
 extern const u8 KhordhaCentre_EventScript_WhiteOut[];
 // [chakra whiteout] written by world/build.py
+extern const u8 KhordhaRoad_EventScript_WhiteOut[];
 extern const u8 BhubaneswarCentre_EventScript_WhiteOut[];
 extern const u8 CuttackCentre_EventScript_WhiteOut[];
+extern const u8 DeltaRoad_EventScript_WhiteOut[];
 extern const u8 ParadipCentre_EventScript_WhiteOut[];
+extern const u8 SimlipalRoad_EventScript_WhiteOut[];
 extern const u8 SimlipalCentre_EventScript_WhiteOut[];
+extern const u8 RourkelaRoad_EventScript_WhiteOut[];
 extern const u8 RourkelaCentre_EventScript_WhiteOut[];
 extern const u8 SambalpurCentre_EventScript_WhiteOut[];
 extern const u8 KoraputCentre_EventScript_WhiteOut[];
+extern const u8 CoastRoad_EventScript_WhiteOut[];
 extern const u8 SundarbansCentre_EventScript_WhiteOut[];
 extern const u8 MajuliCentre_EventScript_WhiteOut[];
 extern const u8 MeghalayaCentre_EventScript_WhiteOut[];

@@ -98,17 +98,37 @@ DeltaRoad_EventScript_Blue::
 	release
 	end
 
+DeltaRoad_EventScript_WhiteOut::
+	lockall
+	setspeaker Name_Bansi
+	msgbox DeltaRoad_Text_27, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	setspeaker Name_Bansi
+	msgbox DeltaRoad_Text_28, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	releaseall
+	end
+
 DeltaRoad_EventScript_Bansi::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, DeltaRoad_EventScript_Bansi_c0
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, DeltaRoad_EventScript_Bansi_sea
 	setspeaker Name_Bansi
-	msgbox DeltaRoad_Text_27, MSGBOX_DEFAULT
-	release
-	end
-DeltaRoad_EventScript_Bansi_c0::
+	msgbox DeltaRoad_Text_29, MSGBOX_DEFAULT
+	goto DeltaRoad_EventScript_Bansi_sit
+DeltaRoad_EventScript_Bansi_sea::
 	setspeaker Name_Bansi
-	msgbox DeltaRoad_Text_28, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_30, MSGBOX_DEFAULT
+DeltaRoad_EventScript_Bansi_sit::
+	setspeaker Name_Bansi
+	msgbox DeltaRoad_Text_31, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	setrespawn HEAL_LOCATION_DELTA_ROAD
+	setspeaker Name_Bansi
+	msgbox DeltaRoad_Text_32, MSGBOX_DEFAULT
 	release
 	end
 
@@ -119,7 +139,7 @@ DeltaRoad_EventScript_Slow::
 	playmoncry SPECIES_SLOWPOKE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_29, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_33, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -131,7 +151,7 @@ DeltaRoad_EventScript_Pinch::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_30, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_34, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -143,7 +163,7 @@ DeltaRoad_EventScript_Pinch2::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_31, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_35, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -155,7 +175,7 @@ DeltaRoad_EventScript_Pinch3::
 	playmoncry SPECIES_KRABBY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_32, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_36, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -167,7 +187,7 @@ DeltaRoad_EventScript_Hop::
 	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_33, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_37, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -179,7 +199,7 @@ DeltaRoad_EventScript_Tern::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_34, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_38, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -191,7 +211,7 @@ DeltaRoad_EventScript_Tern2::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox DeltaRoad_Text_35, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_39, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -199,19 +219,19 @@ DeltaRoad_EventScript_Tern2::
 DeltaRoad_EventScript_Float::
 	lockall
 	setspeaker NULL
-	msgbox DeltaRoad_Text_36, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_40, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox DeltaRoad_Text_37, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_41, MSGBOX_DEFAULT
 	setflag FLAG_CH_FLOAT
 	removeobject LOCALID_DELTA_ROAD_FLOAT
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_ITEM
-	message DeltaRoad_Text_38
+	message DeltaRoad_Text_42
 	waitfanfare
 	waitmessage
 	waitbuttonpress
 	setspeaker NULL
-	msgbox DeltaRoad_Text_39, MSGBOX_DEFAULT
+	msgbox DeltaRoad_Text_43, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -348,59 +368,73 @@ DeltaRoad_Text_26:
 	.string "at once, as far as you can tell.$"
 
 DeltaRoad_Text_27:
+	.string "You were walking fast, weren’t you? I\n"
+	.string "said. Drink this first.$"
+
+DeltaRoad_Text_28:
+	.string "That’s it. Now go slowly.$"
+
+DeltaRoad_Text_29:
 	.string "I’m not lost. I’m having a sit. When\n"
 	.string "you’re lost, you walk FASTER. That’s how\l"
 	.string "you can tell.$"
 
-DeltaRoad_Text_28:
+DeltaRoad_Text_30:
 	.string "Still not lost. I went to have a look at\n"
 	.string "the sea. It’s that way. It was there the\l"
 	.string "whole time.$"
 
-DeltaRoad_Text_29:
+DeltaRoad_Text_31:
+	.string "I’ve cut too many coconuts. One for\n"
+	.string "you, and one for each of them.$"
+
+DeltaRoad_Text_32:
+	.string "That’s it. Now go slowly.$"
+
+DeltaRoad_Text_33:
 	.string "Slowpoke has had its tail in the shrimp\n"
 	.string "pond since morning. Something’s been\l"
 	.string "holding it for an hour. They both seem\l"
 	.string "all right about it.$"
 
-DeltaRoad_Text_30:
+DeltaRoad_Text_34:
 	.string "Krabby waves one claw. It’s either hello\n"
 	.string "or the other thing.$"
 
-DeltaRoad_Text_31:
+DeltaRoad_Text_35:
 	.string "Krabby waves one claw. It’s either hello\n"
 	.string "or the other thing.$"
 
-DeltaRoad_Text_32:
+DeltaRoad_Text_36:
 	.string "Krabby waves one claw. It’s either hello\n"
 	.string "or the other thing.$"
 
-DeltaRoad_Text_33:
+DeltaRoad_Text_37:
 	.string "Wooper has found the exact edge of the\n"
 	.string "rain, and it’s jumping in and out of it.$"
 
-DeltaRoad_Text_34:
+DeltaRoad_Text_38:
 	.string "Wingull’s looking at the ponds the way\n"
 	.string "you’d look at a sweet shop.$"
 
-DeltaRoad_Text_35:
+DeltaRoad_Text_39:
 	.string "Wingull’s looking at the ponds the way\n"
 	.string "you’d look at a sweet shop.$"
 
-DeltaRoad_Text_36:
+DeltaRoad_Text_40:
 	.string "Something round, half in the sand, where\n"
 	.string "the last high tide stopped. It isn’t a\l"
 	.string "ball. It’s a net float, the old sort,\l"
 	.string "blown out of green glass.$"
 
-DeltaRoad_Text_37:
+DeltaRoad_Text_41:
 	.string "It’s been in the water a long time. The\n"
 	.string "rope on it has gone hard as wood. But\l"
 	.string "you can still read what somebody\l"
 	.string "painted round the middle: SAGARIKA.$"
 
-DeltaRoad_Text_38:
+DeltaRoad_Text_42:
 	.string "{PLAYER} picked up the old glass float.$"
 
-DeltaRoad_Text_39:
+DeltaRoad_Text_43:
 	.string "Somebody’ll know that name.$"
