@@ -684,5 +684,25 @@ const u16 gMetatiles_GlassWalk[] = INCBIN_U16("data/tilesets/primary/glass_walk/
 const u16 gMetatileAttributes_GlassWalk[] = INCBIN_U16("data/tilesets/primary/glass_walk/metatile_attributes.bin");
 const u16 gMetatiles_GlassWalkB[] = INCBIN_U16("data/tilesets/secondary/glass_walk_b/metatiles.bin");
 const u16 gMetatileAttributes_GlassWalkB[] = INCBIN_U16("data/tilesets/secondary/glass_walk_b/metatile_attributes.bin");
+const u16 gMetatiles_SambalpurIn[] = INCBIN_U16("data/tilesets/primary/sambalpur_in/metatiles.bin");
+const u16 gMetatileAttributes_SambalpurIn[] = INCBIN_U16("data/tilesets/primary/sambalpur_in/metatile_attributes.bin");
+const u16 gMetatiles_SambalpurInB[] = INCBIN_U16("data/tilesets/secondary/sambalpur_in_b/metatiles.bin");
+const u16 gMetatileAttributes_SambalpurInB[] = INCBIN_U16("data/tilesets/secondary/sambalpur_in_b/metatile_attributes.bin");
+const u16 gMetatiles_IbGorge[] = INCBIN_U16("data/tilesets/primary/ib_gorge/metatiles.bin");
+const u16 gMetatileAttributes_IbGorge[] = INCBIN_U16("data/tilesets/primary/ib_gorge/metatile_attributes.bin");
+const u16 gMetatiles_IbGorgeB[] = INCBIN_U16("data/tilesets/secondary/ib_gorge_b/metatiles.bin");
+const u16 gMetatileAttributes_IbGorgeB[] = INCBIN_U16("data/tilesets/secondary/ib_gorge_b/metatile_attributes.bin");
+const u16 gMetatiles_SambalpurGym[] = INCBIN_U16("data/tilesets/primary/sambalpur_gym/metatiles.bin");
+const u16 gMetatileAttributes_SambalpurGym[] = INCBIN_U16("data/tilesets/primary/sambalpur_gym/metatile_attributes.bin");
+const u16 gMetatiles_SambalpurGymB[] = INCBIN_U16("data/tilesets/secondary/sambalpur_gym_b/metatiles.bin");
+const u16 gMetatileAttributes_SambalpurGymB[] = INCBIN_U16("data/tilesets/secondary/sambalpur_gym_b/metatile_attributes.bin");
+const u16 gMetatiles_IbValley[] = INCBIN_U16("data/tilesets/primary/ib_valley/metatiles.bin");
+const u16 gMetatileAttributes_IbValley[] = INCBIN_U16("data/tilesets/primary/ib_valley/metatile_attributes.bin");
+const u16 gMetatiles_IbValleyB[] = INCBIN_U16("data/tilesets/secondary/ib_valley_b/metatiles.bin");
+const u16 gMetatileAttributes_IbValleyB[] = INCBIN_U16("data/tilesets/secondary/ib_valley_b/metatile_attributes.bin");
+const u16 gMetatiles_Sambalpur[] = INCBIN_U16("data/tilesets/primary/sambalpur/metatiles.bin");
+const u16 gMetatileAttributes_Sambalpur[] = INCBIN_U16("data/tilesets/primary/sambalpur/metatile_attributes.bin");
+const u16 gMetatiles_SambalpurB[] = INCBIN_U16("data/tilesets/secondary/sambalpur_b/metatiles.bin");
+const u16 gMetatileAttributes_SambalpurB[] = INCBIN_U16("data/tilesets/secondary/sambalpur_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

@@ -675,6 +675,13 @@ static const u8 sSteps_NuaDipajalaWood_Last[] = {15, 21, 2, 2, 16, 21, 2, 2, 13,
 static const u8 sSteps_NuaDipajalaWood_Gard[] = {13, 21, 10, 10, 19, 20, 22, 9, 21, 10, 10, 0};
 static const u8 sSteps_NuaDipajalaWood_Last2[] = {16, 21, 4, 4, 18, 17, 21, 8, 8, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_NuaDipajalaWood_X3[] = {17, 21, 6, 6, 13, 21, 10, 10, 17, 21, 12, 12, 0};
+static const u8 sSteps_IbValley_Basumati[] = {14, 21, 16, 20, 16, 21, 6, 6, 14, 21, 14, 14, 0};
+static const u8 sSteps_IbValley_Tukulu[] = {15, 21, 10, 10, 13, 21, 6, 6, 16, 21, 8, 8, 13, 21, 4, 4, 0};
+static const u8 sSteps_Sambalpur_Achyut[] = {15, 21, 20, 20, 22, 5, 21, 8, 8, 14, 21, 10, 10, 0};
+static const u8 sSteps_Sambalpur_Suhasini[] = {14, 21, 24, 24, 22, 5, 21, 8, 8, 14, 21, 12, 12, 0};
+static const u8 sSteps_Sambalpur_Banamali[] = {13, 21, 16, 16, 15, 21, 6, 6, 22, 5, 21, 8, 8, 13, 21, 10, 10, 0};
+static const u8 sSteps_Sambalpur_Ghanashyam[] = {14, 21, 30, 30, 15, 21, 10, 10, 14, 21, 20, 20, 16, 21, 10, 10, 0};
+static const u8 sSteps_Sambalpur_Chhabi[] = {4, 3, 16, 21, 8, 8, 4, 4, 3, 3, 13, 21, 6, 6, 0};
 
 static const struct Life sLives[] =
 {
@@ -1365,4 +1372,11 @@ static const struct Life sLives[] =
     {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_GARD, 0, 0, 1, sSteps_NuaDipajalaWood_Gard},
     {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_LAST2, 0, 0, 4, sSteps_NuaDipajalaWood_Last2},
     {MAP_NUA_DIPAJALA_WOOD, LOCALID_NUA_DIPAJALA_WOOD_X3, 0, 0, 1, sSteps_NuaDipajalaWood_X3},
+    {MAP_IB_VALLEY, LOCALID_IB_VALLEY_BASUMATI, 0, 0, 2, sSteps_IbValley_Basumati},
+    {MAP_IB_VALLEY, LOCALID_IB_VALLEY_TUKULU, 0, 0, 3, sSteps_IbValley_Tukulu},
+    {MAP_SAMBALPUR, LOCALID_SAMBALPUR_ACHYUT, 0, 0, 3, sSteps_Sambalpur_Achyut},
+    {MAP_SAMBALPUR, LOCALID_SAMBALPUR_SUHASINI, 0, 0, 2, sSteps_Sambalpur_Suhasini},
+    {MAP_SAMBALPUR, LOCALID_SAMBALPUR_BANAMALI, 0, 0, 1, sSteps_Sambalpur_Banamali},
+    {MAP_SAMBALPUR, LOCALID_SAMBALPUR_GHANASHYAM, 0, 0, 2, sSteps_Sambalpur_Ghanashyam},
+    {MAP_SAMBALPUR, LOCALID_SAMBALPUR_CHHABI, 0, 0, 4, sSteps_Sambalpur_Chhabi},
 };

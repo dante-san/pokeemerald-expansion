@@ -248,7 +248,7 @@ Name_Guide::
 Name_Trilochan::
 	.string "Trilochan$"
 Name_Purna2::
-	.string "Purna$"
+	.string "Arabinda$"
 Name_Kaka::
 	.string "Kaka$"
 Name_Kundan::
@@ -849,3 +849,67 @@ Name_Saroj::
 	.string "Saroj$"
 Name_Birsa::
 	.string "Birsa$"
+Name_Kanchan::
+	.string "Kanchan$"
+Name_Narottam::
+	.string "Narottam$"
+Name_Basumati::
+	.string "Basumati$"
+Name_Tukulu::
+	.string "Tukulu$"
+Name_Latika::
+	.string "Latika$"
+Name_Achyut::
+	.string "Achyut$"
+Name_Suhasini::
+	.string "Suhasini$"
+Name_Itishree::
+	.string "Itishree$"
+Name_Ranjan::
+	.string "Ranjan$"
+Name_Banamali::
+	.string "Banamali$"
+Name_Ghanashyam::
+	.string "Ghanashyam$"
+Name_Namita::
+	.string "Namita$"
+Name_Bhagabati::
+	.string "Bhagabati$"
+Name_NurseRina::
+	.string "Nurse Rina$"
+Name_Umakanta::
+	.string "Umakanta$"
+Name_Dusmanta::
+	.string "Dusmanta$"
+Name_Lambodar::
+	.string "Lambodar$"
+Name_Sudhira::
+	.string "Sudhira$"
+Name_Debasmita::
+	.string "Debasmita$"
+Name_Duryodhan::
+	.string "Duryodhan$"
+Name_Gourahari::
+	.string "Gourahari$"
+Name_Jhilik::
+	.string "Jhilik$"
+Name_Chhabi::
+	.string "Chhabi$"
+Name_Purna::
+	.string "Purna$"
+Name_Dusmanta7::
+	.string "Dusmanta$"
+Name_Sudhira7::
+	.string "Sudhira$"
+Name_Lambodar7::
+	.string "Lambodar$"
+Name_Debasmita7::
+	.string "Debasmita$"
+Name_Duryodhan7::
+	.string "Duryodhan$"
+Name_Jhilik7::
+	.string "Jhilik$"
+Name_Gourahari7::
+	.string "Gourahari$"
+Name_Purna7::
+	.string "Purna$"

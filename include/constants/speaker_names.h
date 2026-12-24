@@ -94,6 +94,13 @@ enum SpeakerNames {
     SP_NAME_MEGHJI,
     SP_NAME_DAWA,
     SP_NAME_KANJI,
+    SP_NAME_DUSMANTA,
+    SP_NAME_SUDHIRA,
+    SP_NAME_LAMBODAR,
+    SP_NAME_DEBASMITA,
+    SP_NAME_DURYODHAN,
+    SP_NAME_JHILIK,
+    SP_NAME_GOURAHARI,
 // [/chakra names]
     SP_NAME_COUNT
 };

@@ -343,5 +343,7 @@
 #define VAR_CH_BANK                              0x4055
 #define VAR_CH_ON_BRIDGE                         0x4056
 #define VAR_CH_NEEM                              0x4059
+#define VAR_CH_PATTERN                           0x405B
+#define VAR_CH_GATES                             0x405C
 // [/chakra saved numbers]
 #endif // GUARD_CONSTANTS_VARS_H

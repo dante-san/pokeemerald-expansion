@@ -1541,6 +1541,14 @@ enum NationalDexOrder
     F(SANDILE) \
     F(KROKOROK) \
     F(KROOKODILE) \
+    F(GROOKEY) \
+    F(THWACKEY) \
+    F(RILLABOOM) \
+    F(BIDOOF) \
+    F(BIBAREL) \
+    F(DRAMPA) \
+    F(CARVANHA) \
+    F(SHARPEDO) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

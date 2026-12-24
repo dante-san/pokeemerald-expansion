@@ -2715,6 +2715,10 @@ static const struct SpriteFrameImage sPicTable_ChFishboatB[] = {
     overworld_frame(gObjectEventPic_ChFishboatB, 8, 8, 0),
     overworld_frame(gObjectEventPic_ChFishboatB, 8, 8, 1),
 };
+static const struct SpriteFrameImage sPicTable_ChRaft[] = {
+    overworld_frame(gObjectEventPic_ChRaft, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChRaft, 8, 8, 1),
+};
 // [/chakra things]
 // [chakra ball] written by world/build.py
 static const struct SpriteFrameImage sPicTable_ChBall[] = {
@@ -3008,5 +3012,8 @@ static const struct SpriteFrameImage sPicTable_ChNeel[] = {
 };
 static const struct SpriteFrameImage sPicTable_ChHugh[] = {
     overworld_ascending_frames(gObjectEventPic_ChHugh, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKanchan[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKanchan, 2, 4),
 };
 // [/chakra cast]

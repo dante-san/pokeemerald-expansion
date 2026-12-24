@@ -10577,6 +10577,94 @@
       "border_filepath": "data/layouts/GlassWalk/border.bin",
       "blockdata_filepath": "data/layouts/GlassWalk/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAMBALPUR_CENTRE",
+      "name": "SambalpurCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_SambalpurIn",
+      "secondary_tileset": "gTileset_SambalpurInB",
+      "border_filepath": "data/layouts/SambalpurCentre/border.bin",
+      "blockdata_filepath": "data/layouts/SambalpurCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAMBALPUR_LOOM",
+      "name": "SambalpurLoom_Layout",
+      "width": 17,
+      "height": 11,
+      "primary_tileset": "gTileset_SambalpurIn",
+      "secondary_tileset": "gTileset_SambalpurInB",
+      "border_filepath": "data/layouts/SambalpurLoom/border.bin",
+      "blockdata_filepath": "data/layouts/SambalpurLoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAMBALPUR_FARM",
+      "name": "SambalpurFarm_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_SambalpurIn",
+      "secondary_tileset": "gTileset_SambalpurInB",
+      "border_filepath": "data/layouts/SambalpurFarm/border.bin",
+      "blockdata_filepath": "data/layouts/SambalpurFarm/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAMBALPUR_LEDGER",
+      "name": "SambalpurLedger_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_SambalpurIn",
+      "secondary_tileset": "gTileset_SambalpurInB",
+      "border_filepath": "data/layouts/SambalpurLedger/border.bin",
+      "blockdata_filepath": "data/layouts/SambalpurLedger/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_IB_GORGE",
+      "name": "IbGorge_Layout",
+      "width": 33,
+      "height": 104,
+      "primary_tileset": "gTileset_IbGorge",
+      "secondary_tileset": "gTileset_IbGorgeB",
+      "border_filepath": "data/layouts/IbGorge/border.bin",
+      "blockdata_filepath": "data/layouts/IbGorge/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAMBALPUR_GYM",
+      "name": "SambalpurGym_Layout",
+      "width": 36,
+      "height": 50,
+      "primary_tileset": "gTileset_SambalpurGym",
+      "secondary_tileset": "gTileset_SambalpurGymB",
+      "border_filepath": "data/layouts/SambalpurGym/border.bin",
+      "blockdata_filepath": "data/layouts/SambalpurGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_IB_VALLEY",
+      "name": "IbValley_Layout",
+      "width": 56,
+      "height": 50,
+      "primary_tileset": "gTileset_IbValley",
+      "secondary_tileset": "gTileset_IbValleyB",
+      "border_filepath": "data/layouts/IbValley/border.bin",
+      "blockdata_filepath": "data/layouts/IbValley/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAMBALPUR",
+      "name": "Sambalpur_Layout",
+      "width": 78,
+      "height": 68,
+      "primary_tileset": "gTileset_Sambalpur",
+      "secondary_tileset": "gTileset_SambalpurB",
+      "border_filepath": "data/layouts/Sambalpur/border.bin",
+      "blockdata_filepath": "data/layouts/Sambalpur/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

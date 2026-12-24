@@ -8130,6 +8130,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatB = {
     .anims = sAnimTable_Afloat,
     .images = sPicTable_ChFishboatB,
 };
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRaft = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_CH_BOAT,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 2048,
+    .width = 64,
+    .height = 64,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_NONE,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_64x64,
+    .subspriteTables = sOamTables_64x64,
+    .anims = sAnimTable_Afloat,
+    .images = sPicTable_ChRaft,
+};
 // [/chakra things]
 // [chakra ball] written by world/build.py
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBall = {
@@ -9652,5 +9669,22 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHugh = {
     .subspriteTables = sOamTables_16x32,
     .anims = sAnimTable_Standard,
     .images = sPicTable_ChHugh,
+};
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKanchan = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_1,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_ChKanchan,
 };
 // [/chakra cast]

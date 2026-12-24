@@ -8,6 +8,8 @@ RourkelaTurf_OnTransition:
 	call_if_unset FLAG_CH_MET, RourkelaTurf_EventScript_Show_TEMP_12
 	setflag FLAG_TEMP_13
 	call_if_ge VAR_ACT1_STATE, ACT1_HOME, RourkelaTurf_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_ge VAR_ACT1_STATE, ACT1_HOME, RourkelaTurf_EventScript_Show_TEMP_14
 	setvar VAR_TEMP_7, 0
 	call_if_unset FLAG_CH_MET, RourkelaTurf_EventScript_New
 	setflag FLAG_CH_NOTEAM
@@ -24,6 +26,14 @@ RourkelaTurf_EventScript_Show_TEMP_13::
 	return
 
 RourkelaTurf_EventScript_Show_TEMP_13No::
+	return
+
+RourkelaTurf_EventScript_Show_TEMP_14::
+	goto_if_ge VAR_ACT1_STATE, ACT1_MINI6, RourkelaTurf_EventScript_Show_TEMP_14No
+	clearflag FLAG_TEMP_14
+	return
+
+RourkelaTurf_EventScript_Show_TEMP_14No::
 	return
 
 RourkelaTurf_EventScript_Sign1::
@@ -573,6 +583,26 @@ RourkelaTurf_EventScript_Closed::
 	release
 	end
 
+RourkelaTurf_EventScript_RoadMan::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox RourkelaTurf_Text_66, MSGBOX_DEFAULT
+	release
+	end
+
+RourkelaTurf_EventScript_RoadMon::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MACHOKE, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox RourkelaTurf_Text_67, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
 RourkelaTurf_Text_1:
 	.string "THE STADIUM. POKéMON GYM.\p"
 	.string "Leader: Salome Minz. Nobody goes in\n"
@@ -585,9 +615,9 @@ RourkelaTurf_Text_2:
 
 RourkelaTurf_Text_3:
 	.string "THE HILL ROAD. SAMBALPUR 160.\p"
-	.string "A card on a string: “SHUT. One day more.\n"
-	.string "(Sorry. It was one day more yesterday,\l"
-	.string "too.)”$"
+	.string "A card on a string: “SHUT. One day more.”\n"
+	.string "It’s been crossed out, and put back,\l"
+	.string "and crossed out.$"
 
 RourkelaTurf_Text_4:
 	.string "The scoreboard. It’s still showing the\n"
@@ -919,3 +949,16 @@ RourkelaTurf_Text_65:
 	.string "come and look at it.\p"
 	.string "One day more. I’ve got a card that says\n"
 	.string "so. I made it in October.$"
+
+RourkelaTurf_Text_66:
+	.string "One day more! There’s a bit of hill on it.\n"
+	.string "We take the bit of hill off, and there’s\l"
+	.string "another bit of hill.\p"
+	.string "Come back when you’ve got the big\n"
+	.string "lady’s seal, and when that little girl\l"
+	.string "with the dog’s stopped asking me about\l"
+	.string "WHEELS.$"
+
+RourkelaTurf_Text_67:
+	.string "It’s got the whole road on its shoulder,\n"
+	.string "rolled up. No. It’s a carpet.$"

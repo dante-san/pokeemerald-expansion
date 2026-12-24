@@ -80,6 +80,9 @@ void InitTilesetAnim_RourkelaRoof(void);
 void InitTilesetAnim_MineHead(void);
 void InitTilesetAnim_ChandiShore(void);
 void InitTilesetAnim_BirdIsle(void);
+void InitTilesetAnim_SambalpurGym(void);
+void InitTilesetAnim_IbValley(void);
+void InitTilesetAnim_Sambalpur(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

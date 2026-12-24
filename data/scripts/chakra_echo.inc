@@ -38,6 +38,7 @@ Chakra_EventScript_DhwaniLit::
 	call_if_eq VAR_0x8009, 19, CuttackWall_EventScript_RingD
 	call_if_eq VAR_0x8009, 20, CuttackWall_EventScript_RingE
 	call_if_eq VAR_0x8009, 21, CuttackHall_EventScript_Ring
+	call_if_eq VAR_0x8009, 22, Sambalpur_EventScript_Song
 	goto Chakra_EventScript_DhwaniEnd
 Chakra_EventScript_DhwaniQuiet::
 	goto_if_ge VAR_0x8008, 2, Chakra_EventScript_DhwaniEnd

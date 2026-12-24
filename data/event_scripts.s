@@ -603,6 +603,14 @@ gStdScripts_End::
 	.include "data/maps/DipajalaThen/scripts.inc"
 	.include "data/maps/NuaDipajalaWater/scripts.inc"
 	.include "data/maps/NuaDipajalaWood/scripts.inc"
+	.include "data/maps/IbValley/scripts.inc"
+	.include "data/maps/IbGorge/scripts.inc"
+	.include "data/maps/Sambalpur/scripts.inc"
+	.include "data/maps/SambalpurCentre/scripts.inc"
+	.include "data/maps/SambalpurLoom/scripts.inc"
+	.include "data/maps/SambalpurLedger/scripts.inc"
+	.include "data/maps/SambalpurFarm/scripts.inc"
+	.include "data/maps/SambalpurGym/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

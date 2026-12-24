@@ -419,6 +419,16 @@
       "respawn_npc": "LOCALID_ROURKELA_CENTRE_NURSE_JYOTI",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_SAMBALPUR",
+      "map": "MAP_SAMBALPUR",
+      "x": 30,
+      "y": 24,
+      "respawn_map": "MAP_SAMBALPUR_CENTRE",
+      "respawn_npc": "LOCALID_SAMBALPUR_CENTRE_NURSE_RINA",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

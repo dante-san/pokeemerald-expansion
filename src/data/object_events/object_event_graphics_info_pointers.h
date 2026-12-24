@@ -105,6 +105,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMotoUncle
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRowboat;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatA;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatB;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRaft;
 // [/chakra things-extern]
 // [chakra ball-extern] written by world/build.py
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBall;
@@ -204,6 +205,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSaji;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMarit;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNeel;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHugh;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKanchan;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -614,6 +616,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_ROWBOAT] = &gObjectEventGraphicsInfo_ChRowboat,
     [OBJ_EVENT_GFX_CH_FISHBOAT_A] = &gObjectEventGraphicsInfo_ChFishboatA,
     [OBJ_EVENT_GFX_CH_FISHBOAT_B] = &gObjectEventGraphicsInfo_ChFishboatB,
+    [OBJ_EVENT_GFX_CH_RAFT] = &gObjectEventGraphicsInfo_ChRaft,
 // [/chakra things]
 // [chakra ball] written by world/build.py
     [OBJ_EVENT_GFX_CH_BALL] = &gObjectEventGraphicsInfo_ChBall,
@@ -713,6 +716,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_MARIT] = &gObjectEventGraphicsInfo_ChMarit,
     [OBJ_EVENT_GFX_CH_NEEL] = &gObjectEventGraphicsInfo_ChNeel,
     [OBJ_EVENT_GFX_CH_HUGH] = &gObjectEventGraphicsInfo_ChHugh,
+    [OBJ_EVENT_GFX_CH_KANCHAN] = &gObjectEventGraphicsInfo_ChKanchan,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

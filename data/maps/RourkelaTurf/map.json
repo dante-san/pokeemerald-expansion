@@ -212,6 +212,34 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_ROURKELA_TURF_ROAD_MAN",
+      "graphics_id": "OBJ_EVENT_GFX_CH_STEELWORKER",
+      "x": 53,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RourkelaTurf_EventScript_RoadMan",
+      "flag": "FLAG_TEMP_14"
+    },
+    {
+      "local_id": "LOCALID_ROURKELA_TURF_ROAD_MON",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MACHOKE)",
+      "x": 53,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RourkelaTurf_EventScript_RoadMon",
+      "flag": "FLAG_TEMP_14"
+    },
+    {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 25,
       "y": 22,
@@ -305,6 +333,20 @@
       "elevation": 0,
       "dest_map": "MAP_ROURKELA_GYM",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 54,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_IB_VALLEY",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 54,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_IB_VALLEY",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [

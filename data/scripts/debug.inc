@@ -8,6 +8,12 @@ Debug_ShowFieldMessageStringVar4::
 	special ShowFieldMessageStringVar4
 	goto Debug_MessageEnd
 
+#if DEBUG_OVERWORLD_MENU == TRUE
+Debug_TeamAtLevel::                                             @ for the test robot: the team as it would be at level VAR_0x8004
+	callnative ChakraTest_Level
+	end
+#endif
+
 Debug_CheatStart::
 	setflag FLAG_SYS_POKEMON_GET
 	setflag FLAG_RESCUED_BIRCH

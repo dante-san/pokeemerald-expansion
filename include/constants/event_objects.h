@@ -518,6 +518,7 @@ enum
     OBJ_EVENT_GFX_CH_MARIT,
     OBJ_EVENT_GFX_CH_NEEL,
     OBJ_EVENT_GFX_CH_HUGH,
+    OBJ_EVENT_GFX_CH_KANCHAN,
 // [/chakra cast]
 // [chakra sleepers] written by world/build.py
     OBJ_EVENT_GFX_CH_SLEEP_SNORLAX,
@@ -548,6 +549,7 @@ enum
     OBJ_EVENT_GFX_CH_ROWBOAT,
     OBJ_EVENT_GFX_CH_FISHBOAT_A,
     OBJ_EVENT_GFX_CH_FISHBOAT_B,
+    OBJ_EVENT_GFX_CH_RAFT,
 // [/chakra things]
 // [chakra rides] written by world/build.py
     OBJ_EVENT_GFX_CH_CYC_BOY,

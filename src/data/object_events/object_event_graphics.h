@@ -695,6 +695,7 @@ const u32 gObjectEventPic_ChMotoUncle[] = INCGFX_U32("graphics/object_events/pic
 const u32 gObjectEventPic_ChRowboat[] = INCGFX_U32("graphics/object_events/pics/people/chakra/rowboat.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u32 gObjectEventPic_ChFishboatA[] = INCGFX_U32("graphics/object_events/pics/people/chakra/fishboat_a.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u32 gObjectEventPic_ChFishboatB[] = INCGFX_U32("graphics/object_events/pics/people/chakra/fishboat_b.png", ".4bpp", "-mwidth 8 -mheight 8");
+const u32 gObjectEventPic_ChRaft[] = INCGFX_U32("graphics/object_events/pics/people/chakra/raft.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u16 gObjectEventPal_ChBoat[] = INCGFX_U16("graphics/object_events/palettes/ch_boat.pal", ".gbapal");
 // [/chakra things]
 // [chakra ball] written by world/build.py
@@ -808,4 +809,5 @@ const u32 gObjectEventPic_ChSaji[] = INCGFX_U32("graphics/object_events/pics/peo
 const u32 gObjectEventPic_ChMarit[] = INCGFX_U32("graphics/object_events/pics/people/chakra/marit.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChNeel[] = INCGFX_U32("graphics/object_events/pics/people/chakra/neel.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChHugh[] = INCGFX_U32("graphics/object_events/pics/people/chakra/hugh.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChKanchan[] = INCGFX_U32("graphics/object_events/pics/people/chakra/kanchan.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

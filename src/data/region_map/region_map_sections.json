@@ -1886,6 +1886,10 @@
       "y": 3,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_IB_VALLEY",
+      "name": "Ib Valley"
     }
   ]
 }
