@@ -205,7 +205,6 @@ BalugaonHall_EventScript_After::
 	waitbuttonpress
 	setflag FLAG_SYS_POKEDEX_GET
 	special SetUnlockedPokedexFlags
-	say Name_Aja, BalugaonHall_Text_After2
 	say Name_Registrar, BalugaonHall_Text_After3
 	closemessage
 	setvar VAR_ACT1_STATE, ACT1_CHOSEN
@@ -244,18 +243,13 @@ BalugaonHall_EventScript_InnerDoor::
 
 BalugaonHall_Text_Aja1:
 	.string "The Professor used to say a shelter is\n"
-	.string "five jobs.\p"
-	.string "Light the lamp, so people can find you.\n"
-	.string "Keep the water, so they can drink. Hold\l"
-	.string "the bank, so the ground stays.\p"
-	.string "Sound the siren, so nobody sleeps\n"
-	.string "through it. And stand at the door.$"
+	.string "five jobs. The lamp, the water, the bank,\l"
+	.string "the siren, and the door.$"
 
 BalugaonHall_Text_Aja2:
 	.string "She was raising one young Pokémon for\n"
-	.string "each. That’s why there are five.\p"
-	.string "They were up in the loft that night.\n"
-	.string "Hers, every one.$"
+	.string "each. They were up in the loft that\l"
+	.string "night.$"
 
 BalugaonHall_Text_Registrar1:
 	.string "And they’ve stayed at their posts? For\n"
@@ -263,9 +257,7 @@ BalugaonHall_Text_Registrar1:
 
 BalugaonHall_Text_Aja3:
 	.string "Four can keep the hall. One can walk\n"
-	.string "with you.\p"
-	.string "Go and say hello to them. All five. Then\n"
-	.string "choose, and don’t rush it.$"
+	.string "with you. Don’t rush it.$"
 
 BalugaonHall_Text_Registrar2:
 	.string "I’ve filled in two hundred of these\n"
@@ -339,11 +331,9 @@ BalugaonHall_Text_Got:
 	.string "stand beside {PLAYER}!$"
 
 BalugaonHall_Text_After1:
-	.string "Good. Good. She’d have grumbled for a\n"
-	.string "week and been pleased for a year.\p"
-	.string "Now this. It was hers. Thirty-one years\n"
-	.string "of research. The first page is Phanpy,\l"
-	.string "and the drawing is terrible.$"
+	.string "She’d have grumbled for a week, and\n"
+	.string "been pleased for a year. Here. This was\l"
+	.string "hers.$"
 
 BalugaonHall_Text_GotPokedex:
 	.string "{PLAYER} received Professor Ketaki’s\n"
@@ -355,12 +345,8 @@ BalugaonHall_Text_After2:
 	.string "the news.$"
 
 BalugaonHall_Text_After3:
-	.string "Khordha is thirty-four kilometres up\n"
-	.string "the road. Kalpana Paikaray teaches at\l"
-	.string "the akhada there.\p"
-	.string "She’s never been easy on anyone, so\n"
-	.string "begin with her. When you have her seal,\l"
-	.string "bring it to my office.$"
+	.string "Begin in Khordha, with Kalpana Paikaray.\n"
+	.string "Then bring her seal to my office.$"
 
 BalugaonHall_Text_InnerDoor:
 	.string "The great door. The new bar is sal wood,\n"

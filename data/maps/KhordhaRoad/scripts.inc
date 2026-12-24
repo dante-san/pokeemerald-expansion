@@ -774,11 +774,9 @@ KhordhaRoad_EventScript_Banyan::
 KhordhaRoad_Text_Mini1:
 	.string "STOP! You’re {PLAYER}! You asked the\n"
 	.string "League for the gym! To its FACE!\p"
-	.string "I’m Mini. This is Tiger. He rode out the\n"
-	.string "storm in my uncle’s auto, and he’s not\l"
-	.string "scared of anything. Except brinjal.\p"
-	.string "You need practice and I need lunch.\n"
-	.string "Quick, before lunch!$"
+	.string "I’m Mini. This is Tiger. He’s not scared\n"
+	.string "of anything. Except brinjal. Quick,\l"
+	.string "before lunch!$"
 
 KhordhaRoad_Text_MiniLose:
 	.string "Tiger! That was so good! We lost, but\n"
@@ -789,10 +787,8 @@ KhordhaRoad_Text_MiniWin:
 
 KhordhaRoad_Text_MiniWon:
 	.string "That one doesn’t count. You’ve had a\n"
-	.string "Pokémon for an hour. I’ve had Tiger\l"
-	.string "since he was a puppy.\p"
-	.string "Hold still. Bananas first, then you go\n"
-	.string "again.$"
+	.string "Pokémon for an hour! Hold still. Bananas\l"
+	.string "first, then you go again.$"
 
 KhordhaRoad_Text_Mini2:
 	.string "Hold still. I’ve got two bananas and a\n"

@@ -204,6 +204,11 @@ Balugaon_EventScript_Opening::
 	closemessage
 	applymovement LOCALID_PLAYER, Balugaon_Movement_PanToLake
 	waitmovement 0
+	say Name_Babuli, Balugaon_Text_OpeningBabuli
+	say Name_Mitu, Balugaon_Text_OpeningMitu
+	closemessage
+	delay 30
+	setspeaker NULL
 	msgbox Balugaon_Text_Opening3, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_BALUGAON_STATE, 1
@@ -242,7 +247,15 @@ Balugaon_EventScript_Ketaki::
 	faceplayer
 	goto_if_ge VAR_BALUGAON_STATE, 2, Balugaon_EventScript_KetakiHurry
 	say Name_Ketaki, Balugaon_Text_Ketaki1
+	closemessage
+	playmoncry SPECIES_PHANPY, CRY_MODE_WEAK
+	applymovement LOCALID_BALUGAON_PHANPY, Balugaon_Movement_PhanpyHears
+	waitmovement 0
+	waitmoncry
+	delay 20
 	say Name_Ketaki, Balugaon_Text_Ketaki2
+	closemessage
+	delay 20
 	say Name_Ketaki, Balugaon_Text_Ketaki3
 	closemessage
 	setvar VAR_BALUGAON_STATE, 2
@@ -251,6 +264,14 @@ Balugaon_EventScript_Ketaki::
 	waitmovement 0
 	release
 	end
+
+@ One foot, up and down, and then she holds still. It means: shh.
+Balugaon_Movement_PhanpyHears:
+	walk_in_place_slow_left
+	delay_16
+	emote_exclamation_mark
+	delay_16
+	step_end
 
 Balugaon_EventScript_KetakiHurry::
 	say Name_Ketaki, Balugaon_Text_KetakiHurry
@@ -468,103 +489,77 @@ Balugaon_Text_Opening2:
 	.string "Balugaon. Two hundred and fourteen\n"
 	.string "people, one road, one gym.$"
 
+Balugaon_Text_OpeningBabuli:
+	.string "I counted nine Krabby!\p"
+	.string "…Ten. That one’s my toe.$"
+
+Balugaon_Text_OpeningMitu:
+	.string "When I’m big I’ll be a gym leader AND a\n"
+	.string "boat driver!$"
+
 Balugaon_Text_Opening3:
 	.string "It is the last bright afternoon\n"
 	.string "before the storm.$"
 
 Balugaon_Text_Ketaki1:
-	.string "{PLAYER}! Good. You’re number one\n"
-	.string "hundred and sixty in my book.\p"
-	.string "Before every storm I write down who\n"
-	.string "lives here. Afterwards I count heads.\l"
-	.string "In thirty-one years, the two numbers\l"
-	.string "have always matched.$"
+	.string "{PLAYER}! Good. That’s everybody. After\n"
+	.string "a storm I count heads. In thirty-one\l"
+	.string "years, the two numbers have always\l"
+	.string "matched.$"
 
 Balugaon_Text_Ketaki2:
-	.string "In Bhubaneswar they trust the\n"
-	.string "satellites. I trust Phanpy. She hears a\l"
-	.string "storm through the soles of her feet,\l"
-	.string "hours before anybody’s radio.\p"
-	.string "She hasn’t lifted that ear since noon.\n"
-	.string "So it’s tonight, child. It isn’t tomorrow.\l"
-	.string "It’s TONIGHT.\p"
-	.string "Look at this building. The bottom’s\n"
-	.string "nothing but pillars. Let the lake come!\l"
-	.string "It’ll go straight through underneath,\l"
-	.string "and we’ll all be sitting on top of it.$"
+	.string "Tonight, then.$"
 
 Balugaon_Text_Ketaki3:
-	.string "So here’s what you do. Go HOME. It’s the\n"
-	.string "red roof, back along the road to your\l"
-	.string "left. Go to your room, and get your bag\l"
-	.string "out of the BLUE TRUNK.\p"
-	.string "Then come straight back up these\n"
-	.string "steps. I’ll keep the door open for you.$"
+	.string "Go home, get your bag out of the BLUE\n"
+	.string "TRUNK, and run back. I’ll hold the door\l"
+	.string "for you.$"
 
 Balugaon_Text_KetakiHurry:
 	.string "The BLUE TRUNK, {PLAYER}! Red roof,\n"
-	.string "along the road to your left. Get your\l"
-	.string "bag, and then run back to me.\p"
-	.string "I’m holding the door.$"
+	.string "along the road to your left. I’m holding\l"
+	.string "the door.$"
 
 Balugaon_Text_Prasanta:
-	.string "See that line where the water goes\n"
-	.string "dark? This morning it was a mile further\l"
-	.string "out.\p"
 	.string "Gyarados won’t eat. He just keeps\n"
 	.string "looking at the bay.\p"
-	.string "I’m checking every house tonight. Every\n"
-	.string "one. If you hear knocking, it’s only me.\l"
-	.string "Open up!\p"
-	.string "Now go. The Professor’s asking for you,\n"
-	.string "up at the gym.$"
+	.string "I’m checking every house tonight. If\n"
+	.string "you hear knocking, it’s only me.$"
 
 Balugaon_Text_Gyarados:
 	.string "Gyarados is staring out to sea.\n"
 	.string "It does not blink.$"
 
 Balugaon_Text_Sujata:
-	.string "Have you eaten? There’s pakhala, fried\n"
-	.string "fish, and mango pickle.\p"
-	.string "Prasanta will forget his dinner again.\n"
-	.string "He’ll run to every door in the village\l"
-	.string "before his own.\p"
-	.string "That’s the man I married. I knew it when\n"
-	.string "I married him.$"
+	.string "He’ll run to every door in the village\n"
+	.string "before his own. That’s the man I\l"
+	.string "married. I knew it when I married him.$"
 
 Balugaon_Text_Mitu:
 	.string "Baba says our boat is the fastest on\n"
-	.string "the whole lake!\p"
-	.string "When I’m big I’ll be a gym leader AND a\n"
-	.string "boat driver.$"
+	.string "the whole lake! I’m going to drive it\l"
+	.string "when I’m ten. He says twelve. So, eleven.$"
 
 Balugaon_Text_Babuli:
-	.string "I counted nine Krabby!\p"
-	.string "…Ten. That one’s my toe.$"
+	.string "My toe’s not a Krabby. I asked it.$"
 
 Balugaon_Text_Aja:
-	.string "I sat on these temple steps as a boy,\n"
-	.string "and my Aja before me.\p"
-	.string "The lake was cooler then. Storms came,\n"
-	.string "but they came like guests. Now the\l"
-	.string "sea’s as warm as tea, and they come like\l"
-	.string "thieves.\p"
-	.string "Go and ask the Professor what her\n"
-	.string "Phanpy says. I only ever ask my knee,\l"
-	.string "and my knee’s saying RUN.$"
+	.string "The lake was cooler once. Storms came\n"
+	.string "like guests. Now the sea’s as warm as\l"
+	.string "tea, and they come like thieves.\p"
+	.string "I only ever ask my knee, and my knee’s\n"
+	.string "saying RUN.$"
 
 Balugaon_Text_Mausi:
-	.string "I made chhena poda! Burnt on top, soft\n"
-	.string "inside, the proper way.\p"
-	.string "Two whole trays for the shelter.\n"
-	.string "Nobody’s brave when they’re hungry.$"
+	.string "Two whole trays of chhena poda, for the\n"
+	.string "shelter. Nobody’s brave when they’re\l"
+	.string "hungry.$"
 
 Balugaon_Text_Weaver:
-	.string "Careful, these are still wet! Sambalpuri.\n"
-	.string "It’s my mother’s pattern.\p"
-	.string "We tie and dye each thread before the\n"
-	.string "loom ever sees it. The picture’s hidden\l"
-	.string "in there from the start.$"
+	.string "Careful, it’s still wet! It’s my mother’s\n"
+	.string "pattern. We dye each thread before the\l"
+	.string "loom sees it, so the picture’s in there\l"
+	.string "from the start.$"
 
 Balugaon_Text_Farmer:
 	.string "Another ten days and this paddy would\n"
@@ -573,16 +568,14 @@ Balugaon_Text_Farmer:
 	.string "monsoon takes. Mostly, it gives.$"
 
 Balugaon_Text_Fisher:
-	.string "Nets in, boats up on the sand. The\n"
-	.string "Finizen came close to shore today. They\l"
-	.string "always know first. Them, and the\l"
+	.string "The Finizen came close to shore today.\n"
+	.string "They always know first. Them, and the\l"
 	.string "Professor’s Phanpy.$"
 
 Balugaon_Text_Driver:
 	.string "Last trip to the shelter in one hour!\n"
-	.string "Grandmothers ride free.\p"
-	.string "Grandfathers too. Fine. FINE. Everybody\n"
-	.string "rides free.$"
+	.string "Grandmothers ride free. Grandfathers\l"
+	.string "too. Fine. FINE. Everybody rides free.$"
 
 Balugaon_Text_Bride:
 	.string "My wedding’s in the cool season, right\n"
@@ -631,23 +624,18 @@ Balugaon_Text_Barrier:
 	.string "board that says TURN BACK. It means it.$"
 
 Balugaon_Text_KetakiCall:
-	.string "{PLAYER}! Up here! At the gym! I need\n"
-	.string "you in my book before that sky gets any\l"
-	.string "closer.$"
+	.string "{PLAYER}! Up here! At the gym!$"
 
 Balugaon_Text_Prasanta2:
-	.string "She sent you for your bag? So why are\n"
-	.string "you down here with ME? Red roof, blue\l"
-	.string "trunk. Go!\p"
+	.string "Why are you down here with ME? Get your\n"
+	.string "bag. Go!\p"
 	.string "And I’ll still knock tonight. I like to be\n"
 	.string "sure.$"
 
 Balugaon_Text_Sujata2:
-	.string "Packing a bag? Take biscuits. Take a\n"
-	.string "torch. Take a second pair of socks.\p"
-	.string "Nobody ever sat through a storm\n"
-	.string "thinking, oh no, I’ve got too many\l"
-	.string "socks.$"
+	.string "Take a second pair of socks. Nobody\n"
+	.string "ever sat through a storm thinking, oh\l"
+	.string "no, I’ve got too many socks.$"
 
 Balugaon_Text_Mitu2:
 	.string "Are you going to the shelter? Save me\n"
@@ -660,11 +648,9 @@ Balugaon_Text_Babuli2:
 	.string "…That one’s Mitu.$"
 
 Balugaon_Text_Aja2:
-	.string "She’s sending everyone home for a bag?\n"
-	.string "In ’71 we took one goat and one\l"
-	.string "umbrella.\p"
-	.string "The goat ate the umbrella. TAKE YOUR\n"
-	.string "BAG, child. It’s in the blue trunk.$"
+	.string "In ’71 we took one goat and one\n"
+	.string "umbrella. The goat ate the umbrella.\l"
+	.string "TAKE YOUR BAG, child.$"
 
 Balugaon_Text_Mausi2:
 	.string "You haven’t got your bag yet? And\n"
@@ -682,10 +668,9 @@ Balugaon_Text_Farmer2:
 	.string "listens better than my son.$"
 
 Balugaon_Text_Fisher2:
-	.string "I’ve put forty knots on that boat.\n"
-	.string "Forty! Then I went home, and I couldn’t\l"
-	.string "sit down, so I came back and did one\l"
-	.string "more.$"
+	.string "I’ve put forty knots on that boat. Then\n"
+	.string "I went home, and I couldn’t sit down, so\l"
+	.string "I came back and did one more.$"
 
 Balugaon_Text_Driver2:
 	.string "Get your bag, and I’ll drive you to the\n"

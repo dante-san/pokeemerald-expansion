@@ -24,7 +24,6 @@ BalugaonHome_EventScript_SeeTrunk::
 	playse SE_PIN
 	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
 	waitmovement 0
-	msgbox BalugaonHome_Text_SeeTrunk, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -58,23 +57,15 @@ BalugaonHome_EventScript_TakeBag::
 	end
 
 BalugaonHome_Text_Radio1:
-	.string "…we repeat. The super cyclone has\n"
-	.string "turned towards Chilika. It comes ashore\l"
-	.string "TONIGHT, soon after dark. Not tomorrow.\l"
-	.string "TONIGHT.\p"
-	.string "Winds of two hundred and sixty\n"
-	.string "kilometres an hour. If you are near the\l"
-	.string "shore, go to a shelter NOW. Do not wait\l"
-	.string "to see it.$"
+	.string "…the super cyclone has turned towards\n"
+	.string "Chilika. It comes ashore TONIGHT. Go to\l"
+	.string "a shelter NOW.$"
 
 BalugaonHome_Text_Letter:
-	.string "Ma and Bapa are at a wedding in Khordha.\n"
-	.string "The road’s shut, and they can’t get\l"
-	.string "back.\p"
+	.string "Ma and Bapa are stuck in Khordha. The\n"
+	.string "road’s shut.\p"
 	.string "They made you promise one thing. “Go to\n"
-	.string "Professor Ketaki, up at the gym. It’s\l"
-	.string "the big yellow one with the flag. Do\l"
-	.string "what she says.”$"
+	.string "Professor Ketaki, up at the gym.”$"
 
 BalugaonHome_Text_Radio2:
 	.string "…tonight, soon after dark. Do not wait\n"
@@ -91,16 +82,11 @@ BalugaonHome_Text_Trunk:
 	.string "first, up at the gym.$"
 
 BalugaonHome_Text_TakeBag:
-	.string "You shut the windows and take your\n"
-	.string "bag out of the blue trunk.\p"
-	.string "The light under the door has turned\n"
-	.string "violet.$"
+	.string "You take your bag. The light under the\n"
+	.string "door has turned violet.$"
 
 BalugaonHome_Text_TooFast:
 	.string "The wind did not wait for dark.$"
-
-BalugaonHome_Text_SeeTrunk:
-	.string "There it is, by the wall. The blue trunk.$"
 
 BalugaonHome_EventScript_TV::
 	goto_if_eq VAR_BALUGAON_STATE, 2, BalugaonHome_EventScript_TVSnow

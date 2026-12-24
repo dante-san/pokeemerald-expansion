@@ -122,11 +122,9 @@ BalugaonHomeMend_Text_Wake2:
 	.string "and ten, and then you start from one.$"
 
 BalugaonHomeMend_Text_Wake3:
-	.string "Bapa is outside with the last of the\n"
-	.string "roof tiles. There’s pakhala and fried\l"
-	.string "fish. Eat first.\p"
-	.string "Then go up to the gym. A car came from\n"
-	.string "Khordha this morning. From the League.$"
+	.string "Eat first. Then go up to the gym. A car\n"
+	.string "came from Khordha this morning. From\l"
+	.string "the League.$"
 
 BalugaonHomeMend_Text_MaEarly:
 	.string "Two people from the League are at the\n"

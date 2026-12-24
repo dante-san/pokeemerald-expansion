@@ -1,9 +1,8 @@
 @ Professor Ketaki fills in the shelter register. Label names are the engine's.
 gText_Birch_Welcome::
-	.string "One moment. Let me find the page…\p"
-	.string "There! I’m Professor Ketaki. I study\n"
-	.string "Pokémon, and what they know about\l"
-	.string "the weather that we don’t.\p"
+	.string "I’m Professor Ketaki. I lead the gym\n"
+	.string "here, and I study what Pokémon know\l"
+	.string "about the weather.\p"
 	.string "$"
 
 gText_Birch_Pokemon::
@@ -16,18 +15,9 @@ gText_Birch_Pokemon::
 	.string "$"
 
 gText_Birch_MainSpeech::
-	.string "She hears a storm through the soles\n"
-	.string "of her feet, a day before I do.\p"
-	.string "I've written eleven papers on it.\n"
-	.string "She's sat on nine of them.\p"
-	.string "I’m the gym leader, too, here in\n"
-	.string "Balugaon, on the shore of Chilika\l"
-	.string "lake.\p"
-	.string "Our people fish beside Pokémon, plant\n"
-	.string "beside them, and shelter beside them\l"
-	.string "when the wind comes.\p"
-	.string "So before every storm, everyone goes\n"
-	.string "in my book. Everyone gets counted.\p"
+	.string "She hears a storm a day before I do.\p"
+	.string "So before every storm, everyone goes in\n"
+	.string "my book. Everyone gets counted.\p"
 	.string "$"
 
 gText_Birch_AndYouAre::
@@ -45,16 +35,13 @@ gText_Birch_SoItsPlayer::
 	.string "{PLAYER}. Have I written it right?$"
 
 gText_Birch_YourePlayer::
-	.string "Of course, {PLAYER}! From the house\n"
-	.string "with the red roof.\p"
-	.string "I’ve known you since you were this\n"
-	.string "high.\p"
+	.string "Of course! From the house with the red\n"
+	.string "roof.\p"
 	.string "$"
 
 gText_Birch_AreYouReady::
-	.string "Number one hundred and sixty.\p"
-	.string "Now you’re in the book, {PLAYER}, and\n"
-	.string "that means one thing.\p"
+	.string "Number one hundred and sixty. Now\n"
+	.string "you’re in the book, {PLAYER}.\p"
 	.string "Whatever comes, somebody will come\n"
 	.string "looking for you.\p"
 	.string "$"

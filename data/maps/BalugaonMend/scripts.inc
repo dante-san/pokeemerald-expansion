@@ -328,8 +328,6 @@ BalugaonMend_EventScript_Offer::
 	delay 40
 	say Name_Registrar, BalugaonMend_Text_Registrar4
 	say Name_Registrar, BalugaonMend_Text_Registrar5
-	say Name_Aja, BalugaonMend_Text_Aja2
-	say Name_Registrar, BalugaonMend_Text_Registrar6
 	closemessage
 	playse SE_CLICK
 	delay 40
@@ -521,10 +519,9 @@ BalugaonMend_Text_Clerk:
 	.string "form.$"
 
 BalugaonMend_Text_Registrar1:
-	.string "Good morning. Ananya Mohanty,\n"
-	.string "registrar of the League at Khordha.\p"
-	.string "I’m sorry to come like this. I’m here to\n"
-	.string "close the Balugaon gym. For good.$"
+	.string "Ananya Mohanty, from the League. I’m\n"
+	.string "sorry. I’m here to close this gym. For\l"
+	.string "good.$"
 
 BalugaonMend_Text_Clerk1:
 	.string "Leader, deceased. Successor, none. It’s\n"
@@ -536,24 +533,19 @@ BalugaonMend_Text_Aja1:
 
 BalugaonMend_Text_Registrar2:
 	.string "I know what this building did. I’ve read\n"
-	.string "every page of it. Twice.\p"
-	.string "But the League pays for a gym’s doors,\n"
-	.string "its lamps, its siren. With no leader, the\l"
-	.string "money stops.\p"
-	.string "That’s the rule. I don’t like it. I can’t\n"
-	.string "bend it.$"
+	.string "every page. Twice.\p"
+	.string "But no leader, no money. That’s the rule.\n"
+	.string "I can’t bend it.$"
 
 BalugaonMend_Text_OpenBook:
 	.string "Professor Ketaki’s book is in your bag.\n"
 	.string "It is always in your bag.\p"
-	.string "You open it to the first page, and hold\n"
-	.string "it out.$"
+	.string "You hold it out, open at the first page.$"
 
 BalugaonMend_Text_Registrar3:
-	.string "LEADER. She crossed out her own name.\p"
-	.string "…And she left a space.\p"
-	.string "You’re the one who kept the count that\n"
-	.string "night. What is it you’re asking me?$"
+	.string "She crossed out her own name. …And she\n"
+	.string "left a space.\p"
+	.string "What is it you’re asking me?$"
 
 BalugaonMend_Text_Ask:
 	.string "Ask for the chance to earn it?$"
@@ -570,32 +562,21 @@ BalugaonMend_Text_Registrar4:
 	.string "…Ranjan. Put the pen down.$"
 
 BalugaonMend_Text_Registrar5:
-	.string "Then hear what it costs. Eight seals,\n"
-	.string "from eight leaders, in eight towns. Not\l"
-	.string "one of them will give you anything.\p"
-	.string "After that you come home, and the\n"
-	.string "League tests you here. At this door. In\l"
-	.string "front of everyone.$"
-
-BalugaonMend_Text_Aja2:
-	.string "And if the child does it?$"
-
-BalugaonMend_Text_Registrar6:
-	.string "Then it stays a gym, and it stays a\n"
-	.string "shelter, and I burn this form myself.$"
+	.string "Eight seals, then, from eight leaders.\n"
+	.string "Then the League tests you here, at this\l"
+	.string "door.\p"
+	.string "Do that, and I burn this form myself.$"
 
 BalugaonMend_Text_Pencil:
 	.string "She writes your name in the space. She\n"
 	.string "writes it in pencil.$"
 
 BalugaonMend_Text_Registrar7:
-	.string "That’s all I can do, {PLAYER}. You ink it.\p"
-	.string "Now. A challenger needs a Pokémon. Have\n"
-	.string "you got one?$"
+	.string "That’s all I can do, {PLAYER}. You ink it.$"
 
 BalugaonMend_Text_Aja3:
-	.string "Come inside, both of you. The Professor\n"
-	.string "had five.$"
+	.string "You’ll want a Pokémon beside you. Come\n"
+	.string "inside. The Professor had five.$"
 
 BalugaonMend_Text_Ma1:
 	.string "Eight towns.$"
@@ -620,15 +601,13 @@ BalugaonMend_Text_Ma4:
 	.string "too.$"
 
 BalugaonMend_Text_NotYet:
-	.string "Whoa, whoa! The road’s open, but the\n"
-	.string "grass isn’t empty.\p"
-	.string "You don’t walk to Khordha without a\n"
-	.string "Pokémon beside you. Not while I’m\l"
-	.string "standing here.$"
+	.string "Whoa, whoa! You don’t walk to Khordha\n"
+	.string "without a Pokémon beside you. Not while\l"
+	.string "I’m standing here.$"
 
 BalugaonMend_Text_Driver:
 	.string "I’d drive you, but there’s still salt in\n"
-	.string "the engine. It coughs like my father.\p"
+	.string "the engine.\p"
 	.string "My niece Mini is just up the road. She\n"
 	.string "battles everyone. Everyone. You’ve\l"
 	.string "been warned!$"
