@@ -219,11 +219,11 @@ KhordhaRoad_EventScript_Drip::
 	release
 	end
 
-KhordhaRoad_EventScript_OurSign326::
+KhordhaRoad_EventScript_OurSign334::
 	msgbox KhordhaRoad_Text_26, MSGBOX_SIGN
 	end
 
-KhordhaRoad_EventScript_OurSign327::
+KhordhaRoad_EventScript_OurSign335::
 	msgbox KhordhaRoad_Text_27, MSGBOX_SIGN
 	end
 

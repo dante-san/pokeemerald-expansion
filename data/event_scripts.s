@@ -1225,6 +1225,9 @@ gStdScripts_End::
 
 	.include "data/scripts/config.inc"
 	.include "data/scripts/debug.inc"
+@ [chakra jump] written by world/build.py
+	.include "data/scripts/chakra_jump.inc"
+@ [/chakra jump]
 
 EventScript_WhiteOut::
 	call EverGrandeCity_HallOfFame_EventScript_ResetEliteFour

@@ -1,0 +1,1014 @@
+@ Written by world/jump.py: R + Start, "Jump to a seal". Test builds only.
+#if DEBUG_OVERWORLD_MENU == TRUE
+Chakra_EventScript_Jump::
+	lock
+	message Chakra_Text_JumpWhere
+	waitmessage
+	dynmultipush Chakra_Text_JumpTo0, 0
+	dynmultipush Chakra_Text_JumpTo1, 1
+	dynmultipush Chakra_Text_JumpTo2, 2
+	dynmultipush Chakra_Text_JumpTo3, 3
+	dynmultipush Chakra_Text_JumpTo4, 4
+	dynmultipush Chakra_Text_JumpTo5, 5
+	dynmultipush Chakra_Text_JumpTo6, 6
+	dynmultipush Chakra_Text_JumpTo7, 7
+	dynmultipush Chakra_Text_JumpTo8, 8
+	dynmultipush Chakra_Text_JumpTo9, 9
+	dynmultipush Chakra_Text_JumpTo10, 10
+	dynmultipush Chakra_Text_JumpTo11, 11
+	dynmultipush Chakra_Text_JumpTo12, 12
+	dynmultipush Chakra_Text_JumpTo13, 13
+	dynmultipush Chakra_Text_JumpTo14, 14
+	dynmultipush Chakra_Text_JumpTo15, 15
+	dynmultipush Chakra_Text_JumpTo16, 16
+	dynmultistack 0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Chakra_EventScript_JumpNo
+	copyvar VAR_0x8006, VAR_RESULT
+	setvar VAR_0x8007, 0
+	getpartysize
+	goto_if_eq VAR_RESULT, 0, Chakra_EventScript_JumpNew
+	msgbox Chakra_Text_JumpKeep, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Chakra_EventScript_JumpGo
+Chakra_EventScript_JumpNew::
+	message Chakra_Text_JumpStarter
+	waitmessage
+	dynmultipush Chakra_Text_JumpS0, 0
+	dynmultipush Chakra_Text_JumpS1, 1
+	dynmultipush Chakra_Text_JumpS2, 2
+	dynmultipush Chakra_Text_JumpS3, 3
+	dynmultipush Chakra_Text_JumpS4, 4
+	dynmultistack 0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Chakra_EventScript_JumpNo
+	copyvar VAR_0x8005, VAR_RESULT
+	setvar VAR_0x8007, 1
+	callnative ZeroPlayerPartyMons
+	call_if_eq VAR_0x8005, 0, Chakra_EventScript_JumpS0
+	call_if_eq VAR_0x8005, 1, Chakra_EventScript_JumpS1
+	call_if_eq VAR_0x8005, 2, Chakra_EventScript_JumpS2
+	call_if_eq VAR_0x8005, 3, Chakra_EventScript_JumpS3
+	call_if_eq VAR_0x8005, 4, Chakra_EventScript_JumpS4
+Chakra_EventScript_JumpGo::
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setvar VAR_BALUGAON_STATE, 9
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_SYS_POKEDEX_GET
+	setflag FLAG_SYS_B_DASH
+	setflag FLAG_HIDE_MEND_MA
+	setflag FLAG_HIDE_MEND_LEAGUE
+	setflag FLAG_HIDE_OFFICE_CROWD
+	setflag FLAG_BALUGAON_HEARD_RADIO
+	checkitem ITEM_DOWSING_MACHINE
+	call_if_eq VAR_RESULT, FALSE, Chakra_EventScript_JumpDhwani
+	checkitem ITEM_MACH_BIKE
+	call_if_eq VAR_RESULT, FALSE, Chakra_EventScript_JumpEka
+	additem ITEM_ULTRA_BALL, 20
+	additem ITEM_HYPER_POTION, 10
+	additem ITEM_FULL_HEAL, 5
+	additem ITEM_REVIVE, 5
+	additem ITEM_MAX_REPEL, 5
+	goto_if_eq VAR_0x8006, 0, Chakra_EventScript_JumpTo0
+	goto_if_eq VAR_0x8006, 1, Chakra_EventScript_JumpTo1
+	goto_if_eq VAR_0x8006, 2, Chakra_EventScript_JumpTo2
+	goto_if_eq VAR_0x8006, 3, Chakra_EventScript_JumpTo3
+	goto_if_eq VAR_0x8006, 4, Chakra_EventScript_JumpTo4
+	goto_if_eq VAR_0x8006, 5, Chakra_EventScript_JumpTo5
+	goto_if_eq VAR_0x8006, 6, Chakra_EventScript_JumpTo6
+	goto_if_eq VAR_0x8006, 7, Chakra_EventScript_JumpTo7
+	goto_if_eq VAR_0x8006, 8, Chakra_EventScript_JumpTo8
+	goto_if_eq VAR_0x8006, 9, Chakra_EventScript_JumpTo9
+	goto_if_eq VAR_0x8006, 10, Chakra_EventScript_JumpTo10
+	goto_if_eq VAR_0x8006, 11, Chakra_EventScript_JumpTo11
+	goto_if_eq VAR_0x8006, 12, Chakra_EventScript_JumpTo12
+	goto_if_eq VAR_0x8006, 13, Chakra_EventScript_JumpTo13
+	goto_if_eq VAR_0x8006, 14, Chakra_EventScript_JumpTo14
+	goto_if_eq VAR_0x8006, 15, Chakra_EventScript_JumpTo15
+	goto_if_eq VAR_0x8006, 16, Chakra_EventScript_JumpTo16
+Chakra_EventScript_JumpNo::
+	closemessage
+	release
+	end
+
+Chakra_EventScript_JumpDhwani::
+	additem ITEM_DOWSING_MACHINE
+	setflag FLAG_CH_DHWANI
+	return
+
+Chakra_EventScript_JumpEka::
+	additem ITEM_MACH_BIKE
+	setflag FLAG_CH_EKA
+	return
+
+Chakra_EventScript_JumpGrown::
+	givemon SPECIES_LUCARIO, 5
+	return
+
+Chakra_EventScript_JumpS0::
+	givemon SPECIES_CHARMANDER, 5
+	return
+
+Chakra_EventScript_JumpS1::
+	givemon SPECIES_MUDKIP, 5
+	return
+
+Chakra_EventScript_JumpS2::
+	givemon SPECIES_TURTWIG, 5
+	return
+
+Chakra_EventScript_JumpS3::
+	givemon SPECIES_SHINX, 5
+	return
+
+Chakra_EventScript_JumpS4::
+	goto_if_ge VAR_0x8006, 6, Chakra_EventScript_JumpGrown
+	givemon SPECIES_RIOLU, 5
+	return
+
+Chakra_EventScript_JumpTo0::
+	setvar VAR_ACT1_STATE, ACT1_BEAT_MINI
+	clearflag FLAG_BADGE01_GET
+	clearflag FLAG_BADGE02_GET
+	clearflag FLAG_BADGE03_GET
+	clearflag FLAG_BADGE04_GET
+	clearflag FLAG_BADGE05_GET
+	clearflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setrespawn HEAL_LOCATION_KHORDHA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam0
+	msgbox Chakra_Text_JumpNow0, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_KHORDHA, 29, 23
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam0::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	setvar VAR_0x8004, 12
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo1::
+	setvar VAR_ACT1_STATE, ACT1_BBSR
+	setflag FLAG_BADGE01_GET
+	clearflag FLAG_BADGE02_GET
+	clearflag FLAG_BADGE03_GET
+	clearflag FLAG_BADGE04_GET
+	clearflag FLAG_BADGE05_GET
+	clearflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setrespawn HEAL_LOCATION_BHUBANESWAR
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam1
+	msgbox Chakra_Text_JumpNow1, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_BHUBANESWAR, 57, 32
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam1::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	setvar VAR_0x8004, 17
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo2::
+	setvar VAR_ACT1_STATE, ACT1_MINI2
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	clearflag FLAG_BADGE03_GET
+	clearflag FLAG_BADGE04_GET
+	clearflag FLAG_BADGE05_GET
+	clearflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setrespawn HEAL_LOCATION_CUTTACK
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam2
+	msgbox Chakra_Text_JumpNow2, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_CUTTACK, 29, 38
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam2::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	setvar VAR_0x8004, 20
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo3::
+	setvar VAR_ACT1_STATE, ACT1_SEAL3
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	clearflag FLAG_BADGE04_GET
+	clearflag FLAG_BADGE05_GET
+	clearflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setrespawn HEAL_LOCATION_PARADIP
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam3
+	msgbox Chakra_Text_JumpNow3, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_PARADIP, 25, 22
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam3::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	setvar VAR_0x8004, 24
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo4::
+	setvar VAR_ACT1_STATE, ACT1_MINI4
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	clearflag FLAG_BADGE05_GET
+	clearflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setrespawn HEAL_LOCATION_SIMLIPAL
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam4
+	msgbox Chakra_Text_JumpNow4, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_SIMLIPAL, 24, 60
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam4::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	setvar VAR_0x8004, 29
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo5::
+	setvar VAR_ACT1_STATE, ACT1_SIMLIPAL
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	clearflag FLAG_BADGE05_GET
+	clearflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setrespawn HEAL_LOCATION_SIMLIPAL
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam5
+	msgbox Chakra_Text_JumpNow5, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_SIMLIPAL_UP, 32, 55
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam5::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	setvar VAR_0x8004, 29
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo6::
+	setvar VAR_ACT1_STATE, ACT1_SEAL5
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	clearflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setrespawn HEAL_LOCATION_ROURKELA
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam6
+	msgbox Chakra_Text_JumpNow6, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_ROURKELA, 40, 63
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam6::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 33
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo7::
+	setvar VAR_ACT1_STATE, ACT1_MINI6
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setrespawn HEAL_LOCATION_ROURKELA
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam7
+	msgbox Chakra_Text_JumpNow7, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_IB_VALLEY, 9, 15
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam7::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 35
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo8::
+	setvar VAR_ACT1_STATE, ACT1_SAMBALPUR
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	clearflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setrespawn HEAL_LOCATION_SAMBALPUR
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam8
+	msgbox Chakra_Text_JumpNow8, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_SAMBALPUR, 30, 30
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam8::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 37
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo9::
+	setvar VAR_ACT1_STATE, ACT1_SEAL7
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	clearflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setrespawn HEAL_LOCATION_KORAPUT
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam9
+	msgbox Chakra_Text_JumpNow9, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_KORAPUT, 16, 27
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam9::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 40
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo10::
+	setvar VAR_ACT1_STATE, ACT1_SEAL8
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setflag FLAG_CH_SEEN_KORAPUT
+	setrespawn HEAL_LOCATION_KORAPUT
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam10
+	msgbox Chakra_Text_JumpNow10, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_COAST_ROAD, 9, 13
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam10::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 43
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo11::
+	setvar VAR_ACT1_STATE, ACT1_DONE
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	clearflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setflag FLAG_CH_SEEN_KORAPUT
+	setrespawn HEAL_LOCATION_PARADIP
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_CH_GYMTYPE, 0, Chakra_EventScript_JumpType
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam11
+	msgbox Chakra_Text_JumpNow11, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_PARADIP, 43, 20
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam11::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 49
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo12::
+	setvar VAR_ACT1_STATE, ACT1_SEAL9
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_CH_SEAL9
+	clearflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setflag FLAG_CH_SEEN_KORAPUT
+	setrespawn HEAL_LOCATION_SUNDARBANS
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_CH_GYMTYPE, 0, Chakra_EventScript_JumpType
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam12
+	msgbox Chakra_Text_JumpNow12, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_SUNDARBANS, 22, 17
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam12::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 52
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo13::
+	setvar VAR_ACT1_STATE, ACT1_SEAL10
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_CH_SEAL9
+	setflag FLAG_CH_SEAL10
+	clearflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setflag FLAG_CH_SEEN_KORAPUT
+	setrespawn HEAL_LOCATION_MAJULI
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_CH_GYMTYPE, 0, Chakra_EventScript_JumpType
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam13
+	msgbox Chakra_Text_JumpNow13, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_MAJULI, 14, 13
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam13::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 55
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo14::
+	setvar VAR_ACT1_STATE, ACT1_SEAL11
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_CH_SEAL9
+	setflag FLAG_CH_SEAL10
+	setflag FLAG_CH_SEAL11
+	clearflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setflag FLAG_CH_SEEN_KORAPUT
+	setrespawn HEAL_LOCATION_MEGHALAYA
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_CH_GYMTYPE, 0, Chakra_EventScript_JumpType
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam14
+	msgbox Chakra_Text_JumpNow14, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_MEGHALAYA, 15, 21
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam14::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 57
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo15::
+	setvar VAR_ACT1_STATE, ACT1_SEAL12
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_CH_SEAL9
+	setflag FLAG_CH_SEAL10
+	setflag FLAG_CH_SEAL11
+	setflag FLAG_CH_SEAL12
+	clearflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setflag FLAG_CH_SEEN_KORAPUT
+	setrespawn HEAL_LOCATION_MUNSIYARI
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_CH_GYMTYPE, 0, Chakra_EventScript_JumpType
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam15
+	msgbox Chakra_Text_JumpNow15, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_MUNSIYARI, 14, 52
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam15::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 60
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo16::
+	setvar VAR_ACT1_STATE, ACT1_SEAL13
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_CH_SEAL9
+	setflag FLAG_CH_SEAL10
+	setflag FLAG_CH_SEAL11
+	setflag FLAG_CH_SEAL12
+	setflag FLAG_CH_SEAL13
+	clearflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setflag FLAG_CH_SEEN_KORAPUT
+	setrespawn HEAL_LOCATION_KUTCH
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_CH_GYMTYPE, 0, Chakra_EventScript_JumpType
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam16
+	msgbox Chakra_Text_JumpNow16, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_KUTCH, 11, 56
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam16::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 62
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpType::
+	setvar VAR_CH_GYMTYPE, 1
+	return
+
+Chakra_Text_JumpWhere:
+	.string "Where to? The number is the seal ahead\n"
+	.string "of you.$"
+
+Chakra_Text_JumpKeep:
+	.string "Keep your own team? “No” gives you a\n"
+	.string "new one, and yours is GONE.$"
+
+Chakra_Text_JumpStarter:
+	.string "Who’s your partner?$"
+
+Chakra_Text_JumpNow0:
+	.string "Kalpana’s akhada is the big yard in the\n"
+	.string "middle of town.$"
+
+Chakra_Text_JumpNow1:
+	.string "Barsha’s gym is the weather station\n"
+	.string "with the dome.$"
+
+Chakra_Text_JumpNow2:
+	.string "Dibakar’s gym is by the river wall.$"
+
+Chakra_Text_JumpNow3:
+	.string "Dipti’s gym is the lighthouse.$"
+
+Chakra_Text_JumpNow4:
+	.string "Budhan is up in the trees. The stair is\n"
+	.string "on the hill road, south of the village.$"
+
+Chakra_Text_JumpNow5:
+	.string "Budhan’s gym is at the top, two maps up.$"
+
+Chakra_Text_JumpNow6:
+	.string "Salome’s gym is by the turf, to the east.$"
+
+Chakra_Text_JumpNow7:
+	.string "Go east, down to the landing.$"
+
+Chakra_Text_JumpNow8:
+	.string "Purna’s gym is inside the dam.$"
+
+Chakra_Text_JumpNow9:
+	.string "Jamuna’s gym is up in the cloud.$"
+
+Chakra_Text_JumpNow10:
+	.string "Go east. This is the end of the first\n"
+	.string "act.$"
+
+Chakra_Text_JumpNow11:
+	.string "Talk to Rukmini, by the crane.$"
+
+Chakra_Text_JumpNow12:
+	.string "Rokeya’s clinic is on the water.$"
+
+Chakra_Text_JumpNow13:
+	.string "Hiren’s gym is the silk house.$"
+
+Chakra_Text_JumpNow14:
+	.string "Banri is out on the bridge that’s still\n"
+	.string "growing.$"
+
+Chakra_Text_JumpNow15:
+	.string "Dolma is up by the lake, through the\n"
+	.string "tunnel.$"
+
+Chakra_Text_JumpNow16:
+	.string "Ramji’s school is out on the salt, to the\n"
+	.string "north.$"
+
+Chakra_Text_JumpTo0:
+	.string "1 Khordha$"
+
+Chakra_Text_JumpTo1:
+	.string "2 Bhubaneswar$"
+
+Chakra_Text_JumpTo2:
+	.string "3 Cuttack$"
+
+Chakra_Text_JumpTo3:
+	.string "4 Paradip$"
+
+Chakra_Text_JumpTo4:
+	.string "5 Simlipal, the village$"
+
+Chakra_Text_JumpTo5:
+	.string "5 Simlipal, the treetops$"
+
+Chakra_Text_JumpTo6:
+	.string "6 Rourkela$"
+
+Chakra_Text_JumpTo7:
+	.string "The raft$"
+
+Chakra_Text_JumpTo8:
+	.string "7 Sambalpur$"
+
+Chakra_Text_JumpTo9:
+	.string "8 Koraput$"
+
+Chakra_Text_JumpTo10:
+	.string "The road home$"
+
+Chakra_Text_JumpTo11:
+	.string "9 The dark ship$"
+
+Chakra_Text_JumpTo12:
+	.string "10 Sundarbans$"
+
+Chakra_Text_JumpTo13:
+	.string "11 Majuli$"
+
+Chakra_Text_JumpTo14:
+	.string "12 Meghalaya$"
+
+Chakra_Text_JumpTo15:
+	.string "13 Munsiyari$"
+
+Chakra_Text_JumpTo16:
+	.string "14 Kutch$"
+
+Chakra_Text_JumpS0:
+	.string "Charmander$"
+
+Chakra_Text_JumpS1:
+	.string "Mudkip$"
+
+Chakra_Text_JumpS2:
+	.string "Turtwig$"
+
+Chakra_Text_JumpS3:
+	.string "Shinx$"
+
+Chakra_Text_JumpS4:
+	.string "Riolu$"
+
+#endif
