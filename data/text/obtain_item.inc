@@ -55,3 +55,7 @@ gText_CoinCaseIsFull::
 gText_NothingToPutThemIn::
 	.string "Too bad!\n"
 	.string "There's nothing to put them in…$"
+
+gText_BagFullSentToPC::
+	.string "Your BAG is full, so it was sent\n"
+	.string "to your PC.$"

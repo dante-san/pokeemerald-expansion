@@ -5,7 +5,20 @@ Std_ObtainItem::
 	copyvar VAR_0x8006, ITEMID
 	additem ITEMID, AMOUNT
 	copyvar VAR_0x8007, VAR_RESULT
+	goto_if_eq VAR_0x8007, FALSE, EventScript_ObtainItemInPC
 	call EventScript_ObtainItemMessage
+	return
+
+@ Chakra: a gift is never lost. With no room in the bag it goes to the player's PC
+EventScript_ObtainItemInPC::
+	addpcitem ITEMID, AMOUNT
+	goto_if_eq VAR_RESULT, FALSE, EventScript_NoRoomForItem
+	bufferitemnameplural STR_VAR_2, ITEMID, AMOUNT
+	playfanfare MUS_OBTAIN_ITEM
+	message gText_ObtainedTheItem
+	waitfanfare
+	msgbox gText_BagFullSentToPC, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
 	return
 
 EventScript_ObtainItemMessage::
