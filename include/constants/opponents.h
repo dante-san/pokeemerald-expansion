@@ -1109,6 +1109,8 @@
 #define TRAINER_CH_NILIM3                    TRAINER_LILA_AND_ROY_3
 #define TRAINER_CH_JIVAN3                    TRAINER_LILA_AND_ROY_4
 #define TRAINER_CH_PEMA3                     TRAINER_LILA_AND_ROY_5
+#define TRAINER_CH_BUDHAN8                   TRAINER_ROXANNE_2
+#define TRAINER_CH_BAHA8                     TRAINER_ROXANNE_3
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

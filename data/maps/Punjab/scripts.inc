@@ -18,6 +18,9 @@ Punjab_EventScript_Sign2::
 Punjab_EventScript_Gurnam::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_JEET, Punjab_EventScript_Gurnam_no_SonAfter
+	goto Punjab_EventScript_SonAfter
+Punjab_EventScript_Gurnam_no_SonAfter::
 	goto_if_ge VAR_ACT1_STATE, ACT1_SAFE, Punjab_EventScript_Gurnam_c0
 	setspeaker Name_Gurnam
 	msgbox Punjab_Text_3, MSGBOX_DEFAULT
@@ -32,6 +35,9 @@ Punjab_EventScript_Gurnam_c0::
 Punjab_EventScript_Simran::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_JEET, Punjab_EventScript_Simran_no_LorryAfter
+	goto Punjab_EventScript_LorryAfter
+Punjab_EventScript_Simran_no_LorryAfter::
 	goto_if_ge VAR_ACT1_STATE, ACT1_SAFE, Punjab_EventScript_Simran_c0
 	setspeaker Name_Simran
 	msgbox Punjab_Text_5, MSGBOX_DEFAULT
@@ -74,6 +80,20 @@ Punjab_EventScript_Stout::
 	setspeaker NULL
 	msgbox Punjab_Text_10, MSGBOX_DEFAULT
 	waitmoncry
+	release
+	end
+
+Punjab_EventScript_SonAfter::
+	setspeaker Name_Gurnam
+	msgbox Punjab_Text_11, MSGBOX_DEFAULT
+	release
+	end
+
+Punjab_EventScript_LorryAfter::
+	setspeaker Name_Simran
+	msgbox Punjab_Text_12, MSGBOX_DEFAULT
+	setspeaker Name_Simran
+	msgbox Punjab_Text_13, MSGBOX_DEFAULT
 	release
 	end
 
@@ -140,3 +160,19 @@ Punjab_Text_9:
 Punjab_Text_10:
 	.string "It’s lying in the only shade there is.\n"
 	.string "It’s under the tractor. It moves over.$"
+
+Punjab_Text_11:
+	.string "He’s flown back. He rang me from the\n"
+	.string "seat. He said, “Papa, I can see it. It’s\l"
+	.string "got the right number of windows.”$"
+
+Punjab_Text_12:
+	.string "He’d walked it from the STATION. I\n"
+	.string "stopped, and I put the window down, and\l"
+	.string "he shook his head. He couldn’t talk. He\l"
+	.string "was in the middle of a breath.$"
+
+Punjab_Text_13:
+	.string "So I drove behind him, with the lamps on.\n"
+	.string "Dad’s lorry. “BACK SOON.” All the way to\l"
+	.string "the door.$"

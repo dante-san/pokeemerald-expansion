@@ -19,7 +19,9 @@ Cuttack_OnTransition:
 	setflag FLAG_TEMP_17
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Show_TEMP_17
 	setflag FLAG_TEMP_18
-	call_if_set FLAG_CH_GUEST, Cuttack_EventScript_Show_TEMP_18
+	call_if_set FLAG_CH_MET_BOAT, Cuttack_EventScript_Show_TEMP_18
+	setflag FLAG_TEMP_19
+	call_if_set FLAG_CH_GUEST, Cuttack_EventScript_Show_TEMP_19
 	setflag FLAG_CH_SEEN_CUTTACK
 	call_if_eq VAR_ACT1_STATE, ACT1_MINI2, Cuttack_EventScript_Arrive
 	end
@@ -54,6 +56,10 @@ Cuttack_EventScript_Show_TEMP_17::
 
 Cuttack_EventScript_Show_TEMP_18::
 	clearflag FLAG_TEMP_18
+	return
+
+Cuttack_EventScript_Show_TEMP_19::
+	clearflag FLAG_TEMP_19
 	return
 
 Cuttack_EventScript_Arrive::
@@ -442,6 +448,27 @@ Cuttack_EventScript_Hadu_again::
 Cuttack_EventScript_Nata2::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_BOAT, Cuttack_EventScript_Nata2_no_LaunchAfter
+	goto Cuttack_EventScript_LaunchAfter
+Cuttack_EventScript_Nata2_no_LaunchAfter::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Nata2_no_NoPush
+	goto_if_unset FLAG_CH_BELLS, Cuttack_EventScript_Nata2_no_NoPush
+	goto_if_unset FLAG_CH_DOOR14, Cuttack_EventScript_Nata2_no_NoPush
+	goto_if_set FLAG_CH_LUNCH, Cuttack_EventScript_Nata2_no_NoPush
+	goto Cuttack_EventScript_NoPush
+Cuttack_EventScript_Nata2_no_NoPush::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Nata2_no_NoDeck
+	goto_if_unset FLAG_CH_BELLS, Cuttack_EventScript_Nata2_no_NoDeck
+	goto_if_set FLAG_CH_DOOR14, Cuttack_EventScript_Nata2_no_NoDeck
+	goto Cuttack_EventScript_NoDeck
+Cuttack_EventScript_Nata2_no_NoDeck::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL3, Cuttack_EventScript_Nata2_no_Launch
+	goto_if_unset FLAG_CH_BELLS, Cuttack_EventScript_Nata2_no_Launch
+	goto_if_unset FLAG_CH_DOOR14, Cuttack_EventScript_Nata2_no_Launch
+	goto_if_unset FLAG_CH_LUNCH, Cuttack_EventScript_Nata2_no_Launch
+	goto_if_set FLAG_CH_MET_BOAT, Cuttack_EventScript_Nata2_no_Launch
+	goto Cuttack_EventScript_Launch
+Cuttack_EventScript_Nata2_no_Launch::
 	goto_if_set FLAG_CH_BELLS, Cuttack_EventScript_Nata2_after
 	setspeaker Name_Nata
 	msgbox Cuttack_Text_63, MSGBOX_DEFAULT
@@ -479,6 +506,9 @@ Cuttack_EventScript_Nata2_after::
 Cuttack_EventScript_Hadu2::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_BOAT, Cuttack_EventScript_Hadu2_no_HaduAfter
+	goto Cuttack_EventScript_HaduAfter
+Cuttack_EventScript_Hadu2_no_HaduAfter::
 	goto_if_set FLAG_CH_BELLS, Cuttack_EventScript_Hadu2_after
 	setspeaker Name_Hadu
 	msgbox Cuttack_Text_73, MSGBOX_DEFAULT
@@ -920,32 +950,78 @@ Cuttack_EventScript_Madhia_c0::
 	release
 	end
 
+Cuttack_EventScript_Launch::
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_144, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Cuttack_Text_145, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Cuttack_EventScript_Launch_no
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 40
+	hidefollower
+	warp MAP_CUTTACK_LAUNCH, 31, 13
+	waitstate
+	release
+	end
+Cuttack_EventScript_Launch_no::
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_146, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_NoDeck::
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_147, MSGBOX_DEFAULT
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_148, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_NoPush::
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_149, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_LaunchAfter::
+	setspeaker Name_Nata
+	msgbox Cuttack_Text_150, MSGBOX_DEFAULT
+	release
+	end
+
+Cuttack_EventScript_HaduAfter::
+	setspeaker Name_Hadu
+	msgbox Cuttack_Text_151, MSGBOX_DEFAULT
+	release
+	end
+
 Cuttack_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Cuttack_Movement_144
+	applymovement LOCALID_CAMERA, Cuttack_Movement_152
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Cuttack_Text_145, MSGBOX_DEFAULT
+	msgbox Cuttack_Text_153, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Cuttack_EventScript_Sit_alone
 	addobject LOCALID_CUTTACK_GUEST
-	applymovement LOCALID_CUTTACK_GUEST, Cuttack_Movement_146
+	applymovement LOCALID_CUTTACK_GUEST, Cuttack_Movement_154
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_ESPURR, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Cuttack_Text_147, MSGBOX_YESNO
+	msgbox Cuttack_Text_155, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Cuttack_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_CUTTACK_GUEST
-	applymovement LOCALID_CAMERA, Cuttack_Movement_148
+	applymovement LOCALID_CAMERA, Cuttack_Movement_156
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -955,12 +1031,12 @@ Cuttack_EventScript_Sit::
 	end
 Cuttack_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Cuttack_Text_149, MSGBOX_DEFAULT
+	msgbox Cuttack_Text_157, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_CUTTACK_GUEST
 Cuttack_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Cuttack_Movement_150
+	applymovement LOCALID_CAMERA, Cuttack_Movement_158
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -1694,37 +1770,78 @@ Cuttack_Text_143:
 	.string "only me. Now I’ll have to tell her the\l"
 	.string "other thing.$"
 
-Cuttack_Movement_144:
+Cuttack_Text_144:
+	.string "She’s done! She’s blue. She’s got\n"
+	.string "everything but a deck. We’ve measured\l"
+	.string "it twice, and we got two different\l"
+	.string "answers.$"
+
+Cuttack_Text_145:
+	.string "“We’re putting her in tonight. Will you\n"
+	.string "push?”$"
+
+Cuttack_Text_146:
+	.string "Then she’ll wait. She’s better at it than\n"
+	.string "I am.$"
+
+Cuttack_Text_147:
+	.string "We’re building another. He’s doing the\n"
+	.string "knots. She’s all there but the deck.\l"
+	.string "Where do you get a plank that wide?$"
+
+Cuttack_Text_148:
+	.string "Dibakar says there’s a man out on the\n"
+	.string "sandbanks, on the old road, with a whole\l"
+	.string "front DOOR. He says that some days it’s\l"
+	.string "there, and some days it isn’t.$"
+
+Cuttack_Text_149:
+	.string "She’s done! But it takes a dozen to\n"
+	.string "push. Do you know anybody with a big\l"
+	.string "FAMILY? There’s that house in the\l"
+	.string "lanes, with the twenty-two. You can\l"
+	.string "hear their lunch from here.$"
+
+Cuttack_Text_150:
+	.string "She doesn’t leak. Not a drop. He’s\n"
+	.string "checked. He’s very upset about it.$"
+
+Cuttack_Text_151:
+	.string "He lets me tie her up at night. He goes\n"
+	.string "and sits with his back to it, so that I\l"
+	.string "can see he isn’t looking.$"
+
+Cuttack_Movement_152:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
 	step_end
 
-Cuttack_Text_145:
+Cuttack_Text_153:
 	.string "Nine hundred years of people have\n"
 	.string "looked at the river from here. It’s\l"
 	.string "never once looked back.$"
 
-Cuttack_Movement_146:
+Cuttack_Movement_154:
 	walk_slow_left
 	step_end
 
-Cuttack_Text_147:
+Cuttack_Text_155:
 	.string "Espurr. It hasn’t seen you. Move?$"
 
-Cuttack_Movement_148:
+Cuttack_Movement_156:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
 	step_end
 
-Cuttack_Text_149:
+Cuttack_Text_157:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Cuttack_Movement_150:
+Cuttack_Movement_158:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up

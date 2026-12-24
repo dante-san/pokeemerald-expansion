@@ -26,6 +26,7 @@ Chakra_EventScript_Bus::
 	call_if_eq VAR_ACT1_STATE, ACT1_SAFE, Chakra_EventScript_NewsSAFE
 	call_if_eq VAR_ACT1_STATE, ACT1_CHAKRA, Chakra_EventScript_NewsCHAKRA
 	call_if_eq VAR_ACT1_STATE, ACT1_CHAMPION, Chakra_EventScript_NewsCHAMPION
+	call Chakra_EventScript_Meet0
 	msgbox Chakra_Text_Bus, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Chakra_EventScript_BusNo
 	message Chakra_Text_BusWhere
@@ -717,6 +718,113 @@ Chakra_EventScript_NewsCHAMPION::
 Chakra_Text_NewsCHAMPION:
 	.string "Where to? Go on. You tell ME, for once.\n"
 	.string "I’ve got a full tank, and a goat.$"
+
+Chakra_EventScript_Meet0::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL2, Chakra_EventScript_Meet1
+	goto_if_unset FLAG_CH_BULLETIN, Chakra_EventScript_Meet1
+	goto_if_unset FLAG_CH_LAMP, Chakra_EventScript_Meet1
+	goto_if_set FLAG_CH_MET_NEWS, Chakra_EventScript_Meet1
+	msgbox Chakra_Text_Meet0, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_Meet0:
+	.string "There’s a man reading out the news in\n"
+	.string "the park, in Bhubaneswar. Down by the\l"
+	.string "paper lamps. He’s got no microphone.\l"
+	.string "He’s got a CROWD.$"
+
+Chakra_EventScript_Meet1::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL3, Chakra_EventScript_Meet2
+	goto_if_unset FLAG_CH_BELLS, Chakra_EventScript_Meet2
+	goto_if_unset FLAG_CH_DOOR14, Chakra_EventScript_Meet2
+	goto_if_unset FLAG_CH_LUNCH, Chakra_EventScript_Meet2
+	goto_if_set FLAG_CH_MET_BOAT, Chakra_EventScript_Meet2
+	msgbox Chakra_Text_Meet1, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_Meet1:
+	.string "They’re putting a boat in the river, at\n"
+	.string "Cuttack. Two brothers. One’s shouting,\l"
+	.string "and the other one’s tying things. They\l"
+	.string "want pushers. See the shouting one, on\l"
+	.string "the south wall.$"
+
+Chakra_EventScript_Meet2::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL9, Chakra_EventScript_Meet3
+	goto_if_unset FLAG_CH_BIJU_TOLD, Chakra_EventScript_Meet3
+	goto_if_unset FLAG_CH_SHARED, Chakra_EventScript_Meet3
+	goto_if_set FLAG_CH_MET_SONG, Chakra_EventScript_Meet3
+	msgbox Chakra_Text_Meet2, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_Meet2:
+	.string "Basanti’s asking after you, in Paradip.\n"
+	.string "She wants somebody to carry baskets,\l"
+	.string "at first light. She says there’s a\l"
+	.string "FOURTH one. She wouldn’t say who it’s\l"
+	.string "for.$"
+
+Chakra_EventScript_Meet3::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL8, Chakra_EventScript_Meet4
+	goto_if_unset FLAG_CH_JDONE, Chakra_EventScript_Meet4
+	goto_if_unset FLAG_CH_GHASI, Chakra_EventScript_Meet4
+	goto_if_unset FLAG_CH_EARTHED, Chakra_EventScript_Meet4
+	goto_if_unset FLAG_CH_LIFT, Chakra_EventScript_Meet4
+	goto_if_set FLAG_CH_MET_LAMPS, Chakra_EventScript_Meet4
+	msgbox Chakra_Text_Meet3, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_Meet3:
+	.string "It’s the lamps festival, in Simlipal!\n"
+	.string "They’ve cleared the grass by the lift.\l"
+	.string "There’s nine people practising with a\l"
+	.string "ROPE, and they won’t tell anybody why.$"
+
+Chakra_EventScript_Meet4::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL6, Chakra_EventScript_Meet5
+	goto_if_unset FLAG_CH_COOKED, Chakra_EventScript_Meet5
+	goto_if_unset FLAG_CH_MINE_HOME, Chakra_EventScript_Meet5
+	goto_if_set FLAG_CH_MET_PLATES, Chakra_EventScript_Meet5
+	msgbox Chakra_Text_Meet4, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_Meet4:
+	.string "Annapurna’s laying the big table, in\n"
+	.string "Rourkela, by the hostel. She’s borrowed\l"
+	.string "nineteen plates off the RAILWAY. She\l"
+	.string "counted them out loud, and she didn’t\l"
+	.string "say why.$"
+
+Chakra_EventScript_Meet5::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL8, Chakra_EventScript_Meet6
+	goto_if_unset FLAG_CH_SEEDS, Chakra_EventScript_Meet6
+	goto_if_set FLAG_CH_BLUENAME, Chakra_EventScript_Meet6
+	msgbox Chakra_Text_Meet5, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_Meet5:
+	.string "You’ve still got that blue seed, haven’t\n"
+	.string "you? Try the old ones. Try the\l"
+	.string "ferrywoman, at Sambalpur. She can’t see\l"
+	.string "it, but she’s never been wrong about\l"
+	.string "anything I’ve put in her hand.$"
+
+Chakra_EventScript_Meet6::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SAFE, Chakra_EventScript_Meet7
+	goto_if_unset FLAG_CH_TM_HARPREET, Chakra_EventScript_Meet7
+	goto_if_set FLAG_CH_MET_JEET, Chakra_EventScript_Meet7
+	msgbox Chakra_Text_Meet6, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_Meet6:
+	.string "Harpreet’s asked for you, in the Punjab.\n"
+	.string "She says, come for the late sitting. She\l"
+	.string "says it’s the PHONE. It’s rung twice\l"
+	.string "more, and it’s only breathing, and it’s\l"
+	.string "getting nearer.$"
+
+Chakra_EventScript_Meet7::
+	return
 
 Chakra_Text_Bus:
 	.string "Balugaon Express! Same bus, same horn.\n"

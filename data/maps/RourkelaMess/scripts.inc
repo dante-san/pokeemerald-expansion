@@ -29,7 +29,7 @@ RourkelaMess_EventScript_Woke::
 RourkelaMess_EventScript_Kuntala2::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_LUNCH, RourkelaMess_EventScript_Kuntala2_c0
+	goto_if_set FLAG_CH_COOKED, RourkelaMess_EventScript_Kuntala2_c0
 	setspeaker Name_Kuntala2
 	msgbox RourkelaMess_Text_1, MSGBOX_DEFAULT
 	release

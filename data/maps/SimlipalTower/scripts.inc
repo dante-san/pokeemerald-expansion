@@ -127,6 +127,9 @@ SimlipalTower_EventScript_Doubt_c0::
 SimlipalTower_EventScript_Barun2::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_LAMPS, SimlipalTower_EventScript_Barun2_no_SevenAfter
+	goto SimlipalTower_EventScript_SevenAfter
+SimlipalTower_EventScript_Barun2_no_SevenAfter::
 	goto_if_set FLAG_UNUSED_0x926, SimlipalTower_EventScript_Barun2_after
 	setspeaker Name_Barun
 	msgbox SimlipalTower_Text_24, MSGBOX_DEFAULT
@@ -242,6 +245,12 @@ SimlipalTower_EventScript_Barun2_after::
 	msgbox SimlipalTower_Text_53, MSGBOX_DEFAULT
 	setspeaker Name_Barun
 	msgbox SimlipalTower_Text_54, MSGBOX_DEFAULT
+	release
+	end
+
+SimlipalTower_EventScript_SevenAfter::
+	setspeaker Name_Barun
+	msgbox SimlipalTower_Text_55, MSGBOX_DEFAULT
 	release
 	end
 
@@ -617,3 +626,8 @@ SimlipalTower_Text_54:
 	.string "…No, I’ve never gone down to look.\n"
 	.string "Whoever it is, they’re very good at it.\l"
 	.string "They’ve never once been late.$"
+
+SimlipalTower_Text_55:
+	.string "I’ve ruled a new line in the book. Under\n"
+	.string "the six. It’s mostly empty. …It’s a good\l"
+	.string "straight line, though.$"

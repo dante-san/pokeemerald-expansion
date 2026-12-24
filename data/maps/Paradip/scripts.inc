@@ -191,6 +191,15 @@ Paradip_EventScript_Post::
 Paradip_EventScript_Basanti::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_SONG, Paradip_EventScript_Basanti_no_SongAfter
+	goto Paradip_EventScript_SongAfter
+Paradip_EventScript_Basanti_no_SongAfter::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL9, Paradip_EventScript_Basanti_no_SongAsk
+	goto_if_unset FLAG_CH_BIJU_TOLD, Paradip_EventScript_Basanti_no_SongAsk
+	goto_if_unset FLAG_CH_SHARED, Paradip_EventScript_Basanti_no_SongAsk
+	goto_if_set FLAG_CH_MET_SONG, Paradip_EventScript_Basanti_no_SongAsk
+	goto Paradip_EventScript_SongAsk
+Paradip_EventScript_Basanti_no_SongAsk::
 	goto_if_set FLAG_CH_SHARED, Paradip_EventScript_Basanti_after
 	goto_if_set FLAG_CH_SHARE, Paradip_EventScript_Basanti_wait
 	setspeaker Name_Basanti
@@ -1046,6 +1055,9 @@ Paradip_EventScript_Boats::
 Paradip_EventScript_Biswa::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_SONG, Paradip_EventScript_Biswa_no_SongAfter2
+	goto Paradip_EventScript_SongAfter2
+Paradip_EventScript_Biswa_no_SongAfter2::
 	goto_if_unset FLAG_CH_BISWA, Paradip_EventScript_Biswa_first
 	goto_if_set FLAG_CH_LIGHT, Paradip_EventScript_Biswa_lit
 Paradip_EventScript_Biswa_first::
@@ -1683,32 +1695,59 @@ Paradip_EventScript_Quay_no::
 	release
 	end
 
+Paradip_EventScript_SongAsk::
+	setspeaker Name_Basanti
+	msgbox Paradip_Text_270, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Paradip_Text_271, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Basanti_no_SongAsk
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 40
+	hidefollower
+	warp MAP_PARADIP_SONG, 17, 52
+	waitstate
+	release
+	end
+
+Paradip_EventScript_SongAfter::
+	setspeaker Name_Basanti
+	msgbox Paradip_Text_272, MSGBOX_DEFAULT
+	release
+	end
+
+Paradip_EventScript_SongAfter2::
+	setspeaker Name_Biswa
+	msgbox Paradip_Text_273, MSGBOX_DEFAULT
+	release
+	end
+
 Paradip_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Paradip_Movement_270
+	applymovement LOCALID_CAMERA, Paradip_Movement_274
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Paradip_Text_271, MSGBOX_DEFAULT
+	msgbox Paradip_Text_275, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Paradip_EventScript_Sit_alone
 	addobject LOCALID_PARADIP_GUEST
-	applymovement LOCALID_PARADIP_GUEST, Paradip_Movement_272
+	applymovement LOCALID_PARADIP_GUEST, Paradip_Movement_276
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_FRILLISH, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Paradip_Text_273, MSGBOX_YESNO
+	msgbox Paradip_Text_277, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_PARADIP_GUEST
-	applymovement LOCALID_CAMERA, Paradip_Movement_274
+	applymovement LOCALID_CAMERA, Paradip_Movement_278
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -1718,12 +1757,12 @@ Paradip_EventScript_Sit::
 	end
 Paradip_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Paradip_Text_275, MSGBOX_DEFAULT
+	msgbox Paradip_Text_279, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_PARADIP_GUEST
 Paradip_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Paradip_Movement_276
+	applymovement LOCALID_CAMERA, Paradip_Movement_280
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -3043,35 +3082,55 @@ Paradip_Text_269:
 	.string "not a thing to do with your laces\l"
 	.string "undone.$"
 
-Paradip_Movement_270:
-	walk_slow_down
-	walk_slow_down
-	walk_slow_down
-	step_end
+Paradip_Text_270:
+	.string "You’ve got good arms. Come down to the\n"
+	.string "sand with me tomorrow, before it’s light.\l"
+	.string "Jhuna’s coming. She says it’s only for\l"
+	.string "the walk.$"
 
 Paradip_Text_271:
-	.string "The light goes round. You don’t notice\n"
-	.string "you’re breathing with it till you stop.$"
+	.string "Sleep here, and go down with them?$"
 
-Paradip_Movement_272:
-	walk_slow_left
-	walk_slow_left
-	step_end
+Paradip_Text_272:
+	.string "Four baskets. It’s always four, now. I\n"
+	.string "leave the last one at the end of the\l"
+	.string "sand. It’s gone by six, and the basket\l"
+	.string "comes back clean.$"
 
 Paradip_Text_273:
-	.string "Frillish. It hasn’t seen you. Move?$"
+	.string "There isn’t a gap, any more. It’s a\n"
+	.string "dreadful noise, where the gap was. I\l"
+	.string "wouldn’t change it.$"
 
 Paradip_Movement_274:
-	walk_slow_up
-	walk_slow_up
-	walk_slow_up
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
 	step_end
 
 Paradip_Text_275:
+	.string "The light goes round. You don’t notice\n"
+	.string "you’re breathing with it till you stop.$"
+
+Paradip_Movement_276:
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+Paradip_Text_277:
+	.string "Frillish. It hasn’t seen you. Move?$"
+
+Paradip_Movement_278:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+Paradip_Text_279:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Paradip_Movement_276:
+Paradip_Movement_280:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up

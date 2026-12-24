@@ -5,6 +5,9 @@ CuttackHouse_MapScripts::
 CuttackHouse_EventScript_Badama::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_BOAT, CuttackHouse_EventScript_Badama_no_BoatAfter
+	goto CuttackHouse_EventScript_BoatAfter
+CuttackHouse_EventScript_Badama_no_BoatAfter::
 	goto_if_set FLAG_CH_LUNCH, CuttackHouse_EventScript_Badama_after
 	setspeaker Name_Badama
 	msgbox CuttackHouse_Text_1, MSGBOX_DEFAULT
@@ -78,6 +81,12 @@ CuttackHouse_EventScript_Keys::
 	release
 	end
 
+CuttackHouse_EventScript_BoatAfter::
+	setspeaker Name_Badama
+	msgbox CuttackHouse_Text_13, MSGBOX_DEFAULT
+	release
+	end
+
 CuttackHouse_Text_1:
 	.string "You’re late. Wash your hands. Which one\n"
 	.string "are you? You’re one of Bapi’s.$"
@@ -126,3 +135,8 @@ CuttackHouse_Text_12:
 	.string "gives you the right one before you’ve\l"
 	.string "asked. If it doesn’t like you, it gives\l"
 	.string "you the one for the shed.$"
+
+CuttackHouse_Text_13:
+	.string "There you are! That’s twenty-three. The\n"
+	.string "new one does the milk. He’s never late\l"
+	.string "with it. I keep telling him he is.$"

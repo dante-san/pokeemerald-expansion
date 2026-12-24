@@ -5,6 +5,9 @@ SimlipalNani_MapScripts::
 SimlipalNani_EventScript_Titli::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_LAMPS, SimlipalNani_EventScript_Titli_no_GroundAfter
+	goto SimlipalNani_EventScript_GroundAfter
+SimlipalNani_EventScript_Titli_no_GroundAfter::
 	goto_if_set FLAG_CH_EARTHED, SimlipalNani_EventScript_Titli_done
 	goto_if_set FLAG_CH_EARTH, SimlipalNani_EventScript_Titli_give
 	setspeaker Name_Titli
@@ -65,6 +68,12 @@ SimlipalNani_EventScript_Sign1::
 
 SimlipalNani_EventScript_Sign2::
 	msgbox SimlipalNani_Text_15, MSGBOX_SIGN
+	end
+
+SimlipalNani_EventScript_GroundAfter::
+	setspeaker Name_Titli
+	msgbox SimlipalNani_Text_16, MSGBOX_DEFAULT
+	release
 	end
 
 SimlipalNani_Text_1:
@@ -140,3 +149,8 @@ SimlipalNani_Text_15:
 	.string "pair of sandals on the top. They’ve\l"
 	.string "never been worn, and they’re the size\l"
 	.string "people were in 1960.$"
+
+SimlipalNani_Text_16:
+	.string "I go down on Fridays, now. And I come\n"
+	.string "back up, and I say, “Well, there was a\l"
+	.string "man with a hat…”$"

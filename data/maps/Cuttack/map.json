@@ -674,6 +674,20 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_CUTTACK_NEW_BOAT",
+      "graphics_id": "OBJ_EVENT_GFX_CH_FISHBOAT_DECK",
+      "x": 31,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_18"
+    },
+    {
       "local_id": "LOCALID_CUTTACK_GUEST",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(ESPURR)",
       "x": 11,
@@ -685,7 +699,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_18"
+      "flag": "FLAG_TEMP_19"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",

@@ -1,11 +1,21 @@
 @ Written by world/build.py. Edit world/, not this file.
 PunjabGym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PunjabGym_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, PunjabGym_OnLoad
 	.byte 0
+
+PunjabGym_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_set FLAG_CH_MET_JEET, PunjabGym_EventScript_Show_TEMP_12
+	end
 
 PunjabGym_OnLoad:
 	call PunjabGym_EventScript_Gate
 	end
+
+PunjabGym_EventScript_Show_TEMP_12::
+	clearflag FLAG_TEMP_12
+	return
 
 PunjabGym_EventScript_Gate::
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL18, PunjabGym_EventScript_Gate_open
@@ -95,6 +105,14 @@ PunjabGym_EventScript_Jeeto::
 PunjabGym_EventScript_Harpreet::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_JEET, PunjabGym_EventScript_Harpreet_no_LateAfter
+	goto PunjabGym_EventScript_LateAfter
+PunjabGym_EventScript_Harpreet_no_LateAfter::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SAFE, PunjabGym_EventScript_Harpreet_no_Late
+	goto_if_unset FLAG_CH_TM_HARPREET, PunjabGym_EventScript_Harpreet_no_Late
+	goto_if_set FLAG_CH_MET_JEET, PunjabGym_EventScript_Harpreet_no_Late
+	goto PunjabGym_EventScript_Late
+PunjabGym_EventScript_Harpreet_no_Late::
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL18, PunjabGym_EventScript_Harpreet_after
 	setspeaker NULL
 	msgbox PunjabGym_Text_15, MSGBOX_DEFAULT
@@ -183,6 +201,42 @@ PunjabGym_EventScript_Harpreet_green::
 	delay 40
 	setspeaker Name_Harpreet
 	msgbox PunjabGym_Text_38, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_Late::
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_39, MSGBOX_DEFAULT
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_40, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox PunjabGym_Text_41, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PunjabGym_EventScript_Late_no
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 40
+	hidefollower
+	warp MAP_PUNJAB_LATE, 16, 14
+	waitstate
+	release
+	end
+PunjabGym_EventScript_Late_no::
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_42, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_LateAfter::
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_43, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_Jeet::
+	lock
+	faceplayer
+	setspeaker Name_Jeet
+	msgbox PunjabGym_Text_44, MSGBOX_DEFAULT
 	release
 	end
 
@@ -364,3 +418,30 @@ PunjabGym_Text_37:
 
 PunjabGym_Text_38:
 	.string "I said, “It’s all right. Take your time.”$"
+
+PunjabGym_Text_39:
+	.string "It’s up to my KNEE, outside. Somebody’s\n"
+	.string "cow’s been at it, and I didn’t even\l"
+	.string "shout.$"
+
+PunjabGym_Text_40:
+	.string "The phone went again. It’s just\n"
+	.string "breathing. I can hear lorries, behind it.\l"
+	.string "OUR lorries.$"
+
+PunjabGym_Text_41:
+	.string "Stay for the late sitting?$"
+
+PunjabGym_Text_42:
+	.string "I’ll keep you a plate. I’m good at that.$"
+
+PunjabGym_Text_43:
+	.string "He’s washing up. He’s terrible at it. I go\n"
+	.string "round after him and do them again, and I\l"
+	.string "don’t say a WORD.$"
+
+PunjabGym_Text_44:
+	.string "She makes me go out and come in again.\n"
+	.string "Three times a day. Everybody cheers.\p"
+	.string "…I don’t mind. I’d thought about it such\n"
+	.string "a lot. The coming in.$"

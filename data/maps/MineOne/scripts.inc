@@ -14,7 +14,7 @@ MineOne_OnTransition:
 	setflag FLAG_TEMP_14
 	call_if_unset FLAG_CH_MINE_CRANK, MineOne_EventScript_Show_TEMP_14
 	setflag FLAG_TEMP_15
-	call_if_unset FLAG_CH_CALF, MineOne_EventScript_Show_TEMP_15
+	call_if_unset FLAG_CH_MINECALF, MineOne_EventScript_Show_TEMP_15
 	call MineOne_EventScript_Dark
 	setflashlevel VAR_0x8005
 	setflag FLAG_CH_NOTAGS
@@ -398,7 +398,7 @@ MineOne_EventScript_Calf::
 	waitmovement 0
 	playse SE_LAVARIDGE_FALL_WARP
 	delay 40
-	setflag FLAG_CH_CALF
+	setflag FLAG_CH_MINECALF
 	removeobject LOCALID_MINE_ONE_CALF
 	setspeaker NULL
 	msgbox MineOne_Text_53, MSGBOX_DEFAULT

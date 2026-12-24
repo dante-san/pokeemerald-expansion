@@ -430,8 +430,8 @@ ChakraHall_EventScript_Up_no::
 ChakraHall_EventScript_Come::
 	lockall
 	setvar VAR_TEMP_5, 1
-	goto_if_set FLAG_CH_WHEEL, ChakraHall_EventScript_Come_x
-	setflag FLAG_CH_WHEEL
+	goto_if_set FLAG_CH_LEAGUEWHEEL, ChakraHall_EventScript_Come_x
+	setflag FLAG_CH_LEAGUEWHEEL
 	applymovement LOCALID_PLAYER, ChakraHall_Movement_75
 	waitmovement 0
 	delay 50

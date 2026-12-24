@@ -5,6 +5,9 @@ ParadipHouse_MapScripts::
 ParadipHouse_EventScript_Jhuna::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_SONG, ParadipHouse_EventScript_Jhuna_no_SongAfter
+	goto ParadipHouse_EventScript_SongAfter
+ParadipHouse_EventScript_Jhuna_no_SongAfter::
 	goto_if_set FLAG_CH_BIJU_TOLD, ParadipHouse_EventScript_Jhuna_warm
 	goto_if_set FLAG_CH_BIJU, ParadipHouse_EventScript_Jhuna_biju
 	goto_if_set FLAG_CH_SHARE_C, ParadipHouse_EventScript_Jhuna_met
@@ -169,6 +172,14 @@ ParadipHouse_EventScript_Wick::
 
 ParadipHouse_EventScript_Sign1::
 	msgbox ParadipHouse_Text_42, MSGBOX_SIGN
+	end
+
+ParadipHouse_EventScript_SongAfter::
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_43, MSGBOX_DEFAULT
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_44, MSGBOX_DEFAULT
+	release
 	end
 
 ParadipHouse_Text_1:
@@ -357,3 +368,11 @@ ParadipHouse_Text_42:
 	.string "One plate, one cup. And one more plate,\n"
 	.string "and one more cup, washed and turned\l"
 	.string "over.$"
+
+ParadipHouse_Text_43:
+	.string "I go down, some mornings. Only when I’m\n"
+	.string "up. He’s still flat.$"
+
+ParadipHouse_Text_44:
+	.string "I’ve got my good sari out. It’s only\n"
+	.string "airing.$"

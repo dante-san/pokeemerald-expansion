@@ -386,6 +386,9 @@ SimlipalUp_EventScript_Sign5::
 SimlipalUp_EventScript_Dolu::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_LAMPS, SimlipalUp_EventScript_Dolu_no_CupAfter
+	goto SimlipalUp_EventScript_CupAfter
+SimlipalUp_EventScript_Dolu_no_CupAfter::
 	setspeaker Name_Dolu
 	msgbox SimlipalUp_Text_54, MSGBOX_DEFAULT
 	release
@@ -481,6 +484,12 @@ SimlipalUp_EventScript_Sign9::
 
 SimlipalUp_EventScript_Sign10::
 	msgbox SimlipalUp_Text_66, MSGBOX_SIGN
+	end
+
+SimlipalUp_EventScript_CupAfter::
+	setspeaker Name_Dolu
+	msgbox SimlipalUp_Text_67, MSGBOX_DEFAULT
+	release
 	end
 
 SimlipalUp_Movement_1:
@@ -886,3 +895,7 @@ SimlipalUp_Text_66:
 	.string "DOLU’S WATER”. It’s got forty names on\l"
 	.string "it, and Dolu’s has been crossed out in\l"
 	.string "somebody else’s writing, seven times.$"
+
+SimlipalUp_Text_67:
+	.string "I’ve broken four cups. He’s delighted.\n"
+	.string "He keeps bringing me another one.$"

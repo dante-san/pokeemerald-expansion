@@ -1603,3 +1603,13 @@ Name_Jamuna98::
 	.string "Jamuna$"
 Name_Mini98::
 	.string "Mini$"
+Name_Jeet::
+	.string "Jeet$"
+Name_Manvir::
+	.string "Manvir$"
+Name_Homecomer::
+	.string "A man$"
+Name_Budhan8::
+	.string "Budhan$"
+Name_Baha8::
+	.string "Baha$"

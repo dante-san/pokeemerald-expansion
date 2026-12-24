@@ -2723,6 +2723,22 @@ static const struct SpriteFrameImage sPicTable_ChTrolley[] = {
     overworld_frame(gObjectEventPic_ChTrolley, 8, 8, 0),
     overworld_frame(gObjectEventPic_ChTrolley, 8, 8, 1),
 };
+static const struct SpriteFrameImage sPicTable_ChFishboatNew[] = {
+    overworld_frame(gObjectEventPic_ChFishboatNew, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChFishboatNew, 8, 8, 1),
+};
+static const struct SpriteFrameImage sPicTable_ChFishboatDeck[] = {
+    overworld_frame(gObjectEventPic_ChFishboatDeck, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChFishboatDeck, 8, 8, 1),
+};
+static const struct SpriteFrameImage sPicTable_ChFishboatKite[] = {
+    overworld_frame(gObjectEventPic_ChFishboatKite, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChFishboatKite, 8, 8, 1),
+};
+static const struct SpriteFrameImage sPicTable_ChFishboatDark[] = {
+    overworld_frame(gObjectEventPic_ChFishboatDark, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChFishboatDark, 8, 8, 1),
+};
 // [/chakra things]
 // [chakra ball] written by world/build.py
 static const struct SpriteFrameImage sPicTable_ChBall[] = {
@@ -3172,5 +3188,8 @@ static const struct SpriteFrameImage sPicTable_ChEngineerF[] = {
 };
 static const struct SpriteFrameImage sPicTable_ChRangerM[] = {
     overworld_ascending_frames(gObjectEventPic_ChRangerM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChJeet[] = {
+    overworld_ascending_frames(gObjectEventPic_ChJeet, 2, 4),
 };
 // [/chakra cast]

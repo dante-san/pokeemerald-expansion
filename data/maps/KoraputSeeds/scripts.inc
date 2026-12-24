@@ -5,6 +5,13 @@ KoraputSeeds_MapScripts::
 KoraputSeeds_EventScript_Kusuma::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_BLUE, KoraputSeeds_EventScript_Kusuma_no_NamedAfter
+	goto KoraputSeeds_EventScript_NamedAfter
+KoraputSeeds_EventScript_Kusuma_no_NamedAfter::
+	goto_if_unset FLAG_CH_BLUENAME, KoraputSeeds_EventScript_Kusuma_no_Named
+	goto_if_set FLAG_CH_MET_BLUE, KoraputSeeds_EventScript_Kusuma_no_Named
+	goto KoraputSeeds_EventScript_Named
+KoraputSeeds_EventScript_Kusuma_no_Named::
 	goto_if_set FLAG_CH_SEEDS, KoraputSeeds_EventScript_Kusuma_done
 	setspeaker Name_Kusuma
 	msgbox KoraputSeeds_Text_1, MSGBOX_DEFAULT
@@ -63,6 +70,55 @@ KoraputSeeds_EventScript_Sign5::
 
 KoraputSeeds_EventScript_Sign6::
 	msgbox KoraputSeeds_Text_15, MSGBOX_SIGN
+	end
+
+KoraputSeeds_EventScript_Named::
+	setspeaker Name_Kusuma
+	msgbox KoraputSeeds_Text_16, MSGBOX_DEFAULT
+	closemessage
+	delay 40
+	applymovement LOCALID_KORAPUT_SEEDS_KUSUMA, KoraputSeeds_Movement_17
+	waitmovement 0
+	delay 40
+	setspeaker NULL
+	msgbox KoraputSeeds_Text_18, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	setspeaker Name_Kusuma
+	msgbox KoraputSeeds_Text_19, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox KoraputSeeds_Text_20, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	applymovement LOCALID_KORAPUT_SEEDS_KUSUMA, KoraputSeeds_Movement_21
+	waitmovement 0
+	delay 40
+	setspeaker NULL
+	msgbox KoraputSeeds_Text_22, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox KoraputSeeds_Text_23, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	setspeaker NULL
+	msgbox KoraputSeeds_Text_24, MSGBOX_DEFAULT
+	closemessage
+	delay 70
+	applymovement LOCALID_KORAPUT_SEEDS_KUSUMA, KoraputSeeds_Movement_25
+	waitmovement 0
+	setspeaker Name_Kusuma
+	msgbox KoraputSeeds_Text_26, MSGBOX_DEFAULT
+	closemessage
+	delay 50
+	setspeaker Name_Kusuma
+	msgbox KoraputSeeds_Text_27, MSGBOX_DEFAULT
+	setflag FLAG_CH_MET_BLUE
+	release
+	end
+
+KoraputSeeds_EventScript_NamedAfter::
+	setspeaker Name_Kusuma
+	msgbox KoraputSeeds_Text_28, MSGBOX_DEFAULT
+	release
 	end
 
 KoraputSeeds_Text_1:
@@ -152,3 +208,54 @@ KoraputSeeds_Text_15:
 	.string "under the name, there’s another name.\l"
 	.string "The first one’s the millet. The second\l"
 	.string "one’s whose.$"
+
+KoraputSeeds_Text_16:
+	.string "Did anybody’s face-$"
+
+KoraputSeeds_Movement_17:
+	emote_exclamation_mark
+	step_end
+
+KoraputSeeds_Text_18:
+	.string "You tell her what it’s called.$"
+
+KoraputSeeds_Text_19:
+	.string "…Say it again.$"
+
+KoraputSeeds_Text_20:
+	.string "“Megha mandia.”$"
+
+KoraputSeeds_Movement_21:
+	walk_in_place_faster_up
+	step_end
+
+KoraputSeeds_Text_22:
+	.string "She says it to the pot. She says it\n"
+	.string "twice, so that it’ll know.$"
+
+KoraputSeeds_Text_23:
+	.string "She writes it on a bit of rag, and ties it\n"
+	.string "on. And then there’s the other line.\l"
+	.string "That’s for whose it is.$"
+
+KoraputSeeds_Text_24:
+	.string "“KANCHAN’S GRAN,” she writes. “THIRD\n"
+	.string "LAMP, HIRAKUD.”$"
+
+KoraputSeeds_Movement_25:
+	walk_in_place_faster_down
+	step_end
+
+KoraputSeeds_Text_26:
+	.string "He’d walked for two days, that old man. I\n"
+	.string "always thought he’d died before he\l"
+	.string "could tell me.$"
+
+KoraputSeeds_Text_27:
+	.string "He wasn’t telling. He was ASKING. He\n"
+	.string "didn’t know either.$"
+
+KoraputSeeds_Text_28:
+	.string "I shouted it at a child, this morning.\n"
+	.string "“Get OUT of the megha mandia!” Oh, it\l"
+	.string "was LOVELY.$"

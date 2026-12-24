@@ -691,6 +691,12 @@ gStdScripts_End::
 	.include "data/maps/FourBell/scripts.inc"
 	.include "data/maps/FourBus/scripts.inc"
 	.include "data/maps/ChakraTop/scripts.inc"
+	.include "data/maps/BhubaneswarNews/scripts.inc"
+	.include "data/maps/CuttackLaunch/scripts.inc"
+	.include "data/maps/ParadipSong/scripts.inc"
+	.include "data/maps/SimlipalLamps/scripts.inc"
+	.include "data/maps/RourkelaPlates/scripts.inc"
+	.include "data/maps/PunjabLate/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

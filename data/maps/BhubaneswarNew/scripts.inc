@@ -308,6 +308,15 @@ BhubaneswarNew_EventScript_Sign17::
 BhubaneswarNew_EventScript_Phula::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_NEWS, BhubaneswarNew_EventScript_Phula_no_NewsAfter
+	goto BhubaneswarNew_EventScript_NewsAfter
+BhubaneswarNew_EventScript_Phula_no_NewsAfter::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL2, BhubaneswarNew_EventScript_Phula_no_News
+	goto_if_unset FLAG_CH_BULLETIN, BhubaneswarNew_EventScript_Phula_no_News
+	goto_if_unset FLAG_CH_LAMP, BhubaneswarNew_EventScript_Phula_no_News
+	goto_if_set FLAG_CH_MET_NEWS, BhubaneswarNew_EventScript_Phula_no_News
+	goto BhubaneswarNew_EventScript_News
+BhubaneswarNew_EventScript_Phula_no_News::
 	goto_if_set FLAG_CH_LAMP, BhubaneswarNew_EventScript_Phula_after
 	gettimeofday
 	goto_if_eq VAR_0x8000, TIME_NIGHT, BhubaneswarNew_EventScript_Phula_lamp
@@ -351,6 +360,27 @@ BhubaneswarNew_EventScript_Phula_after::
 BhubaneswarNew_EventScript_Phula_no::
 	setspeaker Name_Phula
 	msgbox BhubaneswarNew_Text_68, MSGBOX_DEFAULT
+	release
+	end
+
+BhubaneswarNew_EventScript_News::
+	setspeaker Name_Phula
+	msgbox BhubaneswarNew_Text_69, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BhubaneswarNew_Text_70, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BhubaneswarNew_EventScript_Phula_no_News
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 40
+	hidefollower
+	warp MAP_BHUBANESWAR_NEWS, 66, 38
+	waitstate
+	release
+	end
+
+BhubaneswarNew_EventScript_NewsAfter::
+	setspeaker Name_Phula
+	msgbox BhubaneswarNew_Text_71, MSGBOX_DEFAULT
 	release
 	end
 
@@ -674,3 +704,15 @@ BhubaneswarNew_Text_67:
 BhubaneswarNew_Text_68:
 	.string "That’s all right. Some nights you’ve only\n"
 	.string "got “hello”. That’s plenty, too.$"
+
+BhubaneswarNew_Text_69:
+	.string "Udayanath Babu’s coming down at dusk,\n"
+	.string "to read out the news. Nobody asked him.\l"
+	.string "He’s ironed a shirt.$"
+
+BhubaneswarNew_Text_70:
+	.string "Stay and listen?$"
+
+BhubaneswarNew_Text_71:
+	.string "He’s here every evening, now. Last night\n"
+	.string "it was mostly about a goat.$"

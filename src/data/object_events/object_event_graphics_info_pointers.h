@@ -107,6 +107,10 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatA
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatB;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRaft;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTrolley;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatNew;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatDeck;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatKite;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFishboatDark;
 // [/chakra things-extern]
 // [chakra ball-extern] written by world/build.py
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBall;
@@ -258,6 +262,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChStudentF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTrekkerF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChEngineerF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRangerM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChJeet;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -670,6 +675,10 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_FISHBOAT_B] = &gObjectEventGraphicsInfo_ChFishboatB,
     [OBJ_EVENT_GFX_CH_RAFT] = &gObjectEventGraphicsInfo_ChRaft,
     [OBJ_EVENT_GFX_CH_TROLLEY] = &gObjectEventGraphicsInfo_ChTrolley,
+    [OBJ_EVENT_GFX_CH_FISHBOAT_NEW] = &gObjectEventGraphicsInfo_ChFishboatNew,
+    [OBJ_EVENT_GFX_CH_FISHBOAT_DECK] = &gObjectEventGraphicsInfo_ChFishboatDeck,
+    [OBJ_EVENT_GFX_CH_FISHBOAT_KITE] = &gObjectEventGraphicsInfo_ChFishboatKite,
+    [OBJ_EVENT_GFX_CH_FISHBOAT_DARK] = &gObjectEventGraphicsInfo_ChFishboatDark,
 // [/chakra things]
 // [chakra ball] written by world/build.py
     [OBJ_EVENT_GFX_CH_BALL] = &gObjectEventGraphicsInfo_ChBall,
@@ -821,6 +830,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_TREKKER_F] = &gObjectEventGraphicsInfo_ChTrekkerF,
     [OBJ_EVENT_GFX_CH_ENGINEER_F] = &gObjectEventGraphicsInfo_ChEngineerF,
     [OBJ_EVENT_GFX_CH_RANGER_M] = &gObjectEventGraphicsInfo_ChRangerM,
+    [OBJ_EVENT_GFX_CH_JEET] = &gObjectEventGraphicsInfo_ChJeet,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

@@ -18,7 +18,7 @@ RourkelaHall_EventScript_Show_TEMP_12::
 RourkelaHall_EventScript_Master2::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_RODE, RourkelaHall_EventScript_Master2_c0
+	goto_if_set FLAG_CH_NIGHTMAIL, RourkelaHall_EventScript_Master2_c0
 	setspeaker Name_Master2
 	msgbox RourkelaHall_Text_1, MSGBOX_DEFAULT
 	release

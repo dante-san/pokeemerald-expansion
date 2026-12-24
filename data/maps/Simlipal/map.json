@@ -674,6 +674,34 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SIMLIPAL_BAPU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
+      "x": 45,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Simlipal_EventScript_Bapu",
+      "flag": "FLAG_TEMP_1E"
+    },
+    {
+      "local_id": "LOCALID_SIMLIPAL_DOLU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SIT_MAN",
+      "x": 46,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Simlipal_EventScript_Dolu",
+      "flag": "FLAG_TEMP_1E"
+    },
+    {
       "local_id": "LOCALID_SIMLIPAL_GUEST",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(GOOMY)",
       "x": 29,
@@ -685,7 +713,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1E"
+      "flag": "FLAG_TEMP_1F"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",

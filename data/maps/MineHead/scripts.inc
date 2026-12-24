@@ -236,6 +236,9 @@ MineHead_EventScript_Sukanti_home::
 MineHead_EventScript_Naba::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_PLATES, MineHead_EventScript_Naba_no_PlatesAfter
+	goto MineHead_EventScript_PlatesAfter
+MineHead_EventScript_Naba_no_PlatesAfter::
 	goto_if_set FLAG_CH_MINE_HOME, MineHead_EventScript_Naba_home
 	goto_if_set FLAG_CH_MINE_THREE, MineHead_EventScript_Naba_three
 	goto_if_set FLAG_CH_MINE_KARMA, MineHead_EventScript_Naba_asked
@@ -590,6 +593,12 @@ MineHead_EventScript_Left_full::
 	msgbox MineHead_Text_102, MSGBOX_DEFAULT
 MineHead_EventScript_Left_no::
 	releaseall
+	end
+
+MineHead_EventScript_PlatesAfter::
+	setspeaker Name_Naba
+	msgbox MineHead_Text_103, MSGBOX_DEFAULT
+	release
 	end
 
 MineHead_Text_1:
@@ -1110,3 +1119,8 @@ MineHead_Text_102:
 	.string "There isn’t any room. It can see that.\n"
 	.string "It sits down on the boot, to keep it\l"
 	.string "warm for later.$"
+
+MineHead_Text_103:
+	.string "She makes two lunches. I’ve told her\n"
+	.string "that it’s too much jaggery. She says,\l"
+	.string "“Good.”$"

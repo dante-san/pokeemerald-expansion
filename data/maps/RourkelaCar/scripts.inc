@@ -96,7 +96,7 @@ RourkelaCar_EventScript_Ride::
 	setvar VAR_0x8009, 0
 	delay 40
 	playse SE_TRUCK_MOVE
-	goto_if_set FLAG_CH_RODE, RourkelaCar_EventScript_Ride_again
+	goto_if_set FLAG_CH_NIGHTMAIL, RourkelaCar_EventScript_Ride_again
 	setspeaker NULL
 	msgbox RourkelaCar_Text_8, MSGBOX_DEFAULT
 	setspeaker Name_Guard

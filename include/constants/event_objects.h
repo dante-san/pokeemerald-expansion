@@ -570,6 +570,7 @@ enum
     OBJ_EVENT_GFX_CH_TREKKER_F,
     OBJ_EVENT_GFX_CH_ENGINEER_F,
     OBJ_EVENT_GFX_CH_RANGER_M,
+    OBJ_EVENT_GFX_CH_JEET,
 // [/chakra cast]
 // [chakra sleepers] written by world/build.py
     OBJ_EVENT_GFX_CH_SLEEP_SNORLAX,
@@ -602,6 +603,10 @@ enum
     OBJ_EVENT_GFX_CH_FISHBOAT_B,
     OBJ_EVENT_GFX_CH_RAFT,
     OBJ_EVENT_GFX_CH_TROLLEY,
+    OBJ_EVENT_GFX_CH_FISHBOAT_NEW,
+    OBJ_EVENT_GFX_CH_FISHBOAT_DECK,
+    OBJ_EVENT_GFX_CH_FISHBOAT_KITE,
+    OBJ_EVENT_GFX_CH_FISHBOAT_DARK,
 // [/chakra things]
 // [chakra rides] written by world/build.py
     OBJ_EVENT_GFX_CH_CYC_BOY,

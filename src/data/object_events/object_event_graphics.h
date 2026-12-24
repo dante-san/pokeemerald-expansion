@@ -697,6 +697,10 @@ const u32 gObjectEventPic_ChFishboatA[] = INCGFX_U32("graphics/object_events/pic
 const u32 gObjectEventPic_ChFishboatB[] = INCGFX_U32("graphics/object_events/pics/people/chakra/fishboat_b.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u32 gObjectEventPic_ChRaft[] = INCGFX_U32("graphics/object_events/pics/people/chakra/raft.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u32 gObjectEventPic_ChTrolley[] = INCGFX_U32("graphics/object_events/pics/people/chakra/trolley.png", ".4bpp", "-mwidth 8 -mheight 8");
+const u32 gObjectEventPic_ChFishboatNew[] = INCGFX_U32("graphics/object_events/pics/people/chakra/fishboat_new.png", ".4bpp", "-mwidth 8 -mheight 8");
+const u32 gObjectEventPic_ChFishboatDeck[] = INCGFX_U32("graphics/object_events/pics/people/chakra/fishboat_deck.png", ".4bpp", "-mwidth 8 -mheight 8");
+const u32 gObjectEventPic_ChFishboatKite[] = INCGFX_U32("graphics/object_events/pics/people/chakra/fishboat_kite.png", ".4bpp", "-mwidth 8 -mheight 8");
+const u32 gObjectEventPic_ChFishboatDark[] = INCGFX_U32("graphics/object_events/pics/people/chakra/fishboat_dark.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u16 gObjectEventPal_ChBoat[] = INCGFX_U16("graphics/object_events/palettes/ch_boat.pal", ".gbapal");
 // [/chakra things]
 // [chakra ball] written by world/build.py
@@ -862,4 +866,5 @@ const u32 gObjectEventPic_ChStudentF[] = INCGFX_U32("graphics/object_events/pics
 const u32 gObjectEventPic_ChTrekkerF[] = INCGFX_U32("graphics/object_events/pics/people/chakra/trekker_f.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChEngineerF[] = INCGFX_U32("graphics/object_events/pics/people/chakra/engineer_f.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChRangerM[] = INCGFX_U32("graphics/object_events/pics/people/chakra/ranger_m.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChJeet[] = INCGFX_U32("graphics/object_events/pics/people/chakra/jeet.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

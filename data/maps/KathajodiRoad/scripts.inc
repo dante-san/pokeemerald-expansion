@@ -16,6 +16,7 @@ KathajodiRoad_OnTransition:
 
 KathajodiRoad_OnLoad:
 	call KathajodiRoad_EventScript_Bank
+	call_if_set FLAG_CH_MET_BOAT, KathajodiRoad_EventScript_NoDoor
 	end
 
 KathajodiRoad_EventScript_Show_TEMP_12::
@@ -268,6 +269,10 @@ KathajodiRoad_EventScript_Bank38_15_x::
 KathajodiRoad_EventScript_Sarathi::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_BOAT, KathajodiRoad_EventScript_Sarathi_no_BoatAfter
+	goto_if_unset FLAG_CH_SARATHI_GIFT, KathajodiRoad_EventScript_Sarathi_no_BoatAfter
+	goto KathajodiRoad_EventScript_BoatAfter
+KathajodiRoad_EventScript_Sarathi_no_BoatAfter::
 	goto_if_set FLAG_CH_DOOR14, KathajodiRoad_EventScript_Sarathi_after
 	goto_if_set FLAG_CH_SARATHI, KathajodiRoad_EventScript_Sarathi_door
 	setspeaker Name_Sarathi
@@ -326,6 +331,7 @@ KathajodiRoad_EventScript_Sarathi_after::
 	end
 
 KathajodiRoad_EventScript_Bank41_12::
+	goto_if_set FLAG_CH_MET_BOAT, KathajodiRoad_EventScript_Bank41_12_x
 	goto_if_ne VAR_CH_TODAY, 2, KathajodiRoad_EventScript_Bank41_12_x
 	lockall
 	setspeaker NULL
@@ -365,6 +371,25 @@ KathajodiRoad_EventScript_Dig2::
 KathajodiRoad_EventScript_Sign13::
 	msgbox KathajodiRoad_Text_64, MSGBOX_SIGN
 	end
+
+KathajodiRoad_EventScript_BoatAfter::
+	setspeaker Name_Sarathi
+	msgbox KathajodiRoad_Text_65, MSGBOX_DEFAULT
+	setspeaker Name_Sarathi
+	msgbox KathajodiRoad_Text_66, MSGBOX_DEFAULT
+	release
+	end
+
+KathajodiRoad_EventScript_NoDoor::
+	goto_if_ne VAR_CH_TODAY, 2, KathajodiRoad_EventScript_NoDoor_x
+	setmetatile 41, 10, 31, 0
+	setmetatile 42, 10, 32, 0
+	setmetatile 41, 11, 31, 0
+	setmetatile 42, 11, 31, 0
+	setmetatile 41, 12, 31, 0
+	setmetatile 42, 12, 31, 0
+KathajodiRoad_EventScript_NoDoor_x::
+	return
 
 KathajodiRoad_EventScript_Alt_bank_a::
 	setmetatile 27, 7, 15, 1
@@ -2040,3 +2065,10 @@ KathajodiRoad_Text_64:
 	.string "only the one foot. On the brick, in white\l"
 	.string "paint: “DANGER”, and in chalk, a good\l"
 	.string "deal later: “no, it’s nice”.$"
+
+KathajodiRoad_Text_65:
+	.string "I’ve seen number 14 go past twice this\n"
+	.string "morning. They wave from it.$"
+
+KathajodiRoad_Text_66:
+	.string "I can’t stop. I’ve got the milk.$"

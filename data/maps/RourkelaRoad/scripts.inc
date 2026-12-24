@@ -468,7 +468,7 @@ RourkelaRoad_EventScript_Hill::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	delay 40
-	goto_if_set FLAG_CH_RODE, RourkelaRoad_EventScript_Hill_again
+	goto_if_set FLAG_CH_NIGHTMAIL, RourkelaRoad_EventScript_Hill_again
 	setspeaker NULL
 	msgbox RourkelaRoad_Text_90, MSGBOX_DEFAULT
 	closemessage
@@ -511,7 +511,7 @@ RourkelaRoad_EventScript_Hill::
 RourkelaRoad_EventScript_Hill_root::
 	setspeaker NULL
 	giveitem ITEM_BIG_ROOT
-	setflag FLAG_CH_RODE
+	setflag FLAG_CH_NIGHTMAIL
 	goto RourkelaRoad_EventScript_Hill_home
 RourkelaRoad_EventScript_Hill_again::
 	setspeaker NULL
@@ -551,8 +551,8 @@ RourkelaRoad_EventScript_Herd::
 	waitse
 	playmoncry SPECIES_DONPHAN, CRY_MODE_NORMAL
 	waitmoncry
-	goto_if_set FLAG_CH_HERD, RourkelaRoad_EventScript_Herd_again
-	goto_if_set FLAG_CH_CALF, RourkelaRoad_EventScript_Herd_calf
+	goto_if_set FLAG_CH_MINEHERD, RourkelaRoad_EventScript_Herd_again
+	goto_if_set FLAG_CH_MINECALF, RourkelaRoad_EventScript_Herd_calf
 	setspeaker NULL
 	msgbox RourkelaRoad_Text_107, MSGBOX_DEFAULT
 	setspeaker NULL
@@ -569,7 +569,7 @@ RourkelaRoad_EventScript_Herd_calf::
 	msgbox RourkelaRoad_Text_110, MSGBOX_DEFAULT
 	setspeaker NULL
 	msgbox RourkelaRoad_Text_111, MSGBOX_DEFAULT
-	setflag FLAG_CH_HERD
+	setflag FLAG_CH_MINEHERD
 	setspeaker Name_Tutu
 	msgbox RourkelaRoad_Text_112, MSGBOX_DEFAULT
 	setspeaker NULL

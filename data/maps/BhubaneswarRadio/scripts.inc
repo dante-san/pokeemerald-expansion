@@ -13,6 +13,9 @@ BhubaneswarRadio_EventScript_Sign2::
 BhubaneswarRadio_EventScript_Udaya::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CH_MET_NEWS, BhubaneswarRadio_EventScript_Udaya_no_NewsAfter
+	goto BhubaneswarRadio_EventScript_NewsAfter
+BhubaneswarRadio_EventScript_Udaya_no_NewsAfter::
 	goto_if_set FLAG_CH_BULLETIN, BhubaneswarRadio_EventScript_Udaya_after
 	goto_if_set FLAG_CH_ONAIR, BhubaneswarRadio_EventScript_Udaya_air
 	goto_if_set FLAG_CH_PAGE, BhubaneswarRadio_EventScript_Udaya_wait
@@ -88,6 +91,12 @@ BhubaneswarRadio_EventScript_Udaya_air::
 BhubaneswarRadio_EventScript_Udaya_after::
 	setspeaker Name_Udaya
 	msgbox BhubaneswarRadio_Text_22, MSGBOX_DEFAULT
+	release
+	end
+
+BhubaneswarRadio_EventScript_NewsAfter::
+	setspeaker Name_Udaya
+	msgbox BhubaneswarRadio_Text_23, MSGBOX_DEFAULT
 	release
 	end
 
@@ -184,3 +193,8 @@ BhubaneswarRadio_Text_22:
 	.string "Eleven people have rung. One of them\n"
 	.string "was at sea that night. He said, “I’m\l"
 	.string "home, Babu.” Just that.$"
+
+BhubaneswarRadio_Text_23:
+	.string "He comes on Thursdays. He brings a fish.\n"
+	.string "We don’t say much. We’ve got twenty-six\l"
+	.string "years of not much to get through.$"

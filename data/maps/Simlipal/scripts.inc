@@ -39,7 +39,9 @@ Simlipal_OnTransition:
 	call_if_eq VAR_0x8000, TIME_DAY, Simlipal_EventScript_Show_TEMP_1D
 	call_if_eq VAR_0x8000, TIME_NIGHT, Simlipal_EventScript_Show_TEMP_1D
 	setflag FLAG_TEMP_1E
-	call_if_set FLAG_CH_GUEST, Simlipal_EventScript_Show_TEMP_1E
+	call Simlipal_EventScript_Show_TEMP_1E
+	setflag FLAG_TEMP_1F
+	call_if_set FLAG_CH_GUEST, Simlipal_EventScript_Show_TEMP_1F
 	setflag FLAG_CH_SEEN_SIMLIPAL
 	call_if_eq VAR_ACT1_STATE, ACT1_MINI4, Simlipal_EventScript_Arrive
 	setflag FLAG_CH_NOWALL
@@ -114,7 +116,18 @@ Simlipal_EventScript_Show_TEMP_1D::
 	return
 
 Simlipal_EventScript_Show_TEMP_1E::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL8, Simlipal_EventScript_Show_TEMP_1ENo
+	goto_if_unset FLAG_CH_JDONE, Simlipal_EventScript_Show_TEMP_1ENo
+	goto_if_unset FLAG_CH_GHASI, Simlipal_EventScript_Show_TEMP_1ENo
+	goto_if_unset FLAG_CH_EARTHED, Simlipal_EventScript_Show_TEMP_1ENo
+	goto_if_unset FLAG_CH_LIFT, Simlipal_EventScript_Show_TEMP_1ENo
+	goto_if_set FLAG_CH_MET_LAMPS, Simlipal_EventScript_Show_TEMP_1ENo
 	clearflag FLAG_TEMP_1E
+Simlipal_EventScript_Show_TEMP_1ENo:
+	return
+
+Simlipal_EventScript_Show_TEMP_1F::
+	clearflag FLAG_TEMP_1F
 	return
 
 Simlipal_EventScript_Arrive::
@@ -1572,32 +1585,70 @@ Simlipal_EventScript_Jema_c0::
 	release
 	end
 
+Simlipal_EventScript_Bapu::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_LAMPS_HALF, Simlipal_EventScript_Bapu_again
+	setspeaker Name_Bapu
+	msgbox Simlipal_Text_236, MSGBOX_DEFAULT
+	setspeaker Name_Bapu
+	msgbox Simlipal_Text_237, MSGBOX_DEFAULT
+Simlipal_EventScript_Bapu_ask::
+	setspeaker NULL
+	msgbox Simlipal_Text_238, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Bapu_no
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 40
+	hidefollower
+	warp MAP_SIMLIPAL_LAMPS, 47, 32
+	waitstate
+	release
+	end
+Simlipal_EventScript_Bapu_no::
+	setspeaker Name_Bapu
+	msgbox Simlipal_Text_239, MSGBOX_DEFAULT
+	release
+	end
+Simlipal_EventScript_Bapu_again::
+	setspeaker Name_Bapu
+	msgbox Simlipal_Text_240, MSGBOX_DEFAULT
+	goto Simlipal_EventScript_Bapu_ask
+
+Simlipal_EventScript_Dolu::
+	lock
+	faceplayer
+	setspeaker Name_Dolu
+	msgbox Simlipal_Text_241, MSGBOX_DEFAULT
+	release
+	end
+
 Simlipal_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Simlipal_Movement_236
+	applymovement LOCALID_CAMERA, Simlipal_Movement_242
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Simlipal_Text_237, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_243, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Simlipal_EventScript_Sit_alone
 	addobject LOCALID_SIMLIPAL_GUEST
-	applymovement LOCALID_SIMLIPAL_GUEST, Simlipal_Movement_238
+	applymovement LOCALID_SIMLIPAL_GUEST, Simlipal_Movement_244
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_GOOMY, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Simlipal_Text_239, MSGBOX_YESNO
+	msgbox Simlipal_Text_245, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_SIMLIPAL_GUEST
-	applymovement LOCALID_CAMERA, Simlipal_Movement_240
+	applymovement LOCALID_CAMERA, Simlipal_Movement_246
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -1607,12 +1658,12 @@ Simlipal_EventScript_Sit::
 	end
 Simlipal_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Simlipal_Text_241, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_247, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_SIMLIPAL_GUEST
 Simlipal_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Simlipal_Movement_242
+	applymovement LOCALID_CAMERA, Simlipal_Movement_248
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -2851,7 +2902,34 @@ Simlipal_Text_235:
 	.string "again. They only wanted to know that\l"
 	.string "somebody else had noticed.$"
 
-Simlipal_Movement_236:
+Simlipal_Text_236:
+	.string "Dad’s on the ground! He came down in the\n"
+	.string "basket. He’s never come down in the\l"
+	.string "basket. I checked it FIVE times.$"
+
+Simlipal_Text_237:
+	.string "It’s the lamps, tonight. And there’s an\n"
+	.string "old lady who’s asked for something.\l"
+	.string "She’s eighty-eight. She’s asked for it\l"
+	.string "very politely.$"
+
+Simlipal_Text_238:
+	.string "Stay till it’s dark?$"
+
+Simlipal_Text_239:
+	.string "We can’t start without you. Well. We can.\n"
+	.string "But I’ll say that we can’t.$"
+
+Simlipal_Text_240:
+	.string "You’re back! They’ve kept your place.\n"
+	.string "Baha’s been standing in it, so nobody’d\l"
+	.string "sit down.$"
+
+Simlipal_Text_241:
+	.string "The same nine. I only asked one of them.\n"
+	.string "I turned round, and there they all were.$"
+
+Simlipal_Movement_242:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
@@ -2859,18 +2937,18 @@ Simlipal_Movement_236:
 	walk_slow_up
 	step_end
 
-Simlipal_Text_237:
+Simlipal_Text_243:
 	.string "Something calls, a long way in. After a\n"
 	.string "time, something else says yes.$"
 
-Simlipal_Movement_238:
+Simlipal_Movement_244:
 	walk_slow_down
 	step_end
 
-Simlipal_Text_239:
+Simlipal_Text_245:
 	.string "Goomy. It hasn’t seen you. Move?$"
 
-Simlipal_Movement_240:
+Simlipal_Movement_246:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
@@ -2878,11 +2956,11 @@ Simlipal_Movement_240:
 	walk_slow_down
 	step_end
 
-Simlipal_Text_241:
+Simlipal_Text_247:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Simlipal_Movement_242:
+Simlipal_Movement_248:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down

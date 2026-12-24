@@ -24,6 +24,7 @@ Rourkela_OnTransition:
 	setflag FLAG_CH_SEEN_ROURKELA
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL5, Rourkela_EventScript_Arrive
 	setvar VAR_TEMP_7, 0
+	call_if_set FLAG_CH_LUNCHBELL, Rourkela_EventScript_OldCooks
 	setflag FLAG_CH_NOEATERS
 	setflag FLAG_CH_NOSTARS
 	setflag FLAG_CH_NOTRAIN
@@ -102,7 +103,7 @@ Rourkela_EventScript_Sign8::
 Rourkela_EventScript_Kuntala::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Kuntala_c0
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Kuntala_c0
 	setspeaker Name_Kuntala
 	msgbox Rourkela_Text_9, MSGBOX_DEFAULT
 	release
@@ -117,7 +118,7 @@ Rourkela_EventScript_Pot0::
 	lockall
 	gettimeofday
 	goto_if_eq VAR_0x8000, TIME_NIGHT, Rourkela_EventScript_Pot0_night
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Pot0_after
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Pot0_after
 	goto_if_eq VAR_TEMP_1, 1, Rourkela_EventScript_Pot0_again
 	applymovement LOCALID_ROURKELA_KUNTALA, Rourkela_Movement_11
 	waitmovement 0
@@ -149,7 +150,7 @@ Rourkela_EventScript_Pot0_night::
 Rourkela_EventScript_Shampa::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Shampa_c0
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Shampa_c0
 	setspeaker Name_Shampa
 	msgbox Rourkela_Text_18, MSGBOX_DEFAULT
 	release
@@ -164,7 +165,7 @@ Rourkela_EventScript_Pot1::
 	lockall
 	gettimeofday
 	goto_if_eq VAR_0x8000, TIME_NIGHT, Rourkela_EventScript_Pot1_night
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Pot1_after
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Pot1_after
 	goto_if_eq VAR_TEMP_2, 1, Rourkela_EventScript_Pot1_again
 	applymovement LOCALID_ROURKELA_SHAMPA, Rourkela_Movement_20
 	waitmovement 0
@@ -196,7 +197,7 @@ Rourkela_EventScript_Pot1_night::
 Rourkela_EventScript_Munna::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Munna_c0
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Munna_c0
 	setspeaker Name_Munna
 	msgbox Rourkela_Text_27, MSGBOX_DEFAULT
 	release
@@ -211,7 +212,7 @@ Rourkela_EventScript_Pot2::
 	lockall
 	gettimeofday
 	goto_if_eq VAR_0x8000, TIME_NIGHT, Rourkela_EventScript_Pot2_night
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Pot2_after
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Pot2_after
 	goto_if_eq VAR_TEMP_3, 1, Rourkela_EventScript_Pot2_again
 	applymovement LOCALID_ROURKELA_MUNNA, Rourkela_Movement_29
 	waitmovement 0
@@ -243,7 +244,7 @@ Rourkela_EventScript_Pot2_night::
 Rourkela_EventScript_Selvi::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Selvi_c0
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Selvi_c0
 	setspeaker Name_Selvi
 	msgbox Rourkela_Text_36, MSGBOX_DEFAULT
 	release
@@ -258,7 +259,7 @@ Rourkela_EventScript_Pot3::
 	lockall
 	gettimeofday
 	goto_if_eq VAR_0x8000, TIME_NIGHT, Rourkela_EventScript_Pot3_night
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Pot3_after
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Pot3_after
 	goto_if_eq VAR_TEMP_4, 1, Rourkela_EventScript_Pot3_again
 	applymovement LOCALID_ROURKELA_SELVI, Rourkela_Movement_38
 	waitmovement 0
@@ -290,7 +291,7 @@ Rourkela_EventScript_Pot3_night::
 Rourkela_EventScript_Manjula::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Manjula_c0
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Manjula_c0
 	setspeaker Name_Manjula
 	msgbox Rourkela_Text_45, MSGBOX_DEFAULT
 	release
@@ -305,7 +306,7 @@ Rourkela_EventScript_Pot4::
 	lockall
 	gettimeofday
 	goto_if_eq VAR_0x8000, TIME_NIGHT, Rourkela_EventScript_Pot4_night
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Pot4_after
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Pot4_after
 	goto_if_eq VAR_TEMP_5, 1, Rourkela_EventScript_Pot4_again
 	applymovement LOCALID_ROURKELA_MANJULA, Rourkela_Movement_47
 	waitmovement 0
@@ -337,7 +338,7 @@ Rourkela_EventScript_Pot4_night::
 Rourkela_EventScript_Jignesh::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Jignesh_c0
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Jignesh_c0
 	setspeaker Name_Jignesh
 	msgbox Rourkela_Text_54, MSGBOX_DEFAULT
 	release
@@ -352,7 +353,7 @@ Rourkela_EventScript_Pot5::
 	lockall
 	gettimeofday
 	goto_if_eq VAR_0x8000, TIME_NIGHT, Rourkela_EventScript_Pot5_night
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Pot5_after
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Pot5_after
 	goto_if_eq VAR_TEMP_6, 1, Rourkela_EventScript_Pot5_again
 	applymovement LOCALID_ROURKELA_JIGNESH, Rourkela_Movement_56
 	waitmovement 0
@@ -381,10 +382,23 @@ Rourkela_EventScript_Pot5_night::
 	releaseall
 	end
 
+Rourkela_EventScript_OldCooks::
+	setflag FLAG_CH_COOKED
+	return
+
 Rourkela_EventScript_Agnes::
 	lock
 	faceplayer
-	goto_if_set FLAG_CH_LUNCH, Rourkela_EventScript_Agnes_after
+	goto_if_unset FLAG_CH_MET_PLATES, Rourkela_EventScript_Agnes_no_PlatesAfter
+	goto Rourkela_EventScript_PlatesAfter
+Rourkela_EventScript_Agnes_no_PlatesAfter::
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL6, Rourkela_EventScript_Agnes_no_Plates
+	goto_if_unset FLAG_CH_COOKED, Rourkela_EventScript_Agnes_no_Plates
+	goto_if_unset FLAG_CH_MINE_HOME, Rourkela_EventScript_Agnes_no_Plates
+	goto_if_set FLAG_CH_MET_PLATES, Rourkela_EventScript_Agnes_no_Plates
+	goto Rourkela_EventScript_Plates
+Rourkela_EventScript_Agnes_no_Plates::
+	goto_if_set FLAG_CH_COOKED, Rourkela_EventScript_Agnes_after
 	goto_if_eq VAR_TEMP_1, 0, Rourkela_EventScript_Agnes_more
 	goto_if_eq VAR_TEMP_2, 0, Rourkela_EventScript_Agnes_more
 	goto_if_eq VAR_TEMP_3, 0, Rourkela_EventScript_Agnes_more
@@ -471,7 +485,7 @@ Rourkela_EventScript_Agnes_siren::
 	msgbox Rourkela_Text_93, MSGBOX_DEFAULT
 	setspeaker Name_Agnes
 	msgbox Rourkela_Text_94, MSGBOX_DEFAULT
-	setflag FLAG_CH_LUNCH
+	setflag FLAG_CH_COOKED
 	closemessage
 	applymovement LOCALID_ROURKELA_EATER1, Rourkela_Movement_95
 	applymovement LOCALID_ROURKELA_EATER3, Rourkela_Movement_96
@@ -1003,7 +1017,7 @@ Rourkela_EventScript_Master::
 	goto_if_set FLAG_CH_L_RAIL, Rourkela_EventScript_Master_train
 	goto Rourkela_EventScript_Master_lamps
 Rourkela_EventScript_Master_train::
-	goto_if_set FLAG_CH_RODE, Rourkela_EventScript_Master_again
+	goto_if_set FLAG_CH_NIGHTMAIL, Rourkela_EventScript_Master_again
 	setspeaker Name_Master
 	msgbox Rourkela_Text_189, MSGBOX_DEFAULT
 	playse SE_RG_SS_ANNE_HORN
@@ -1071,7 +1085,7 @@ Rourkela_EventScript_Boards::
 	waitmovement 0
 	playse SE_TRUCK_STOP
 	delay 40
-	goto_if_set FLAG_CH_RODE, Rourkela_EventScript_Boards_known
+	goto_if_set FLAG_CH_NIGHTMAIL, Rourkela_EventScript_Boards_known
 	setspeaker NULL
 	msgbox Rourkela_Text_202, MSGBOX_DEFAULT
 	setspeaker Name_Master
@@ -1223,32 +1237,53 @@ Rourkela_EventScript_Birsa_c0::
 	release
 	end
 
+Rourkela_EventScript_Plates::
+	setspeaker Name_Agnes
+	msgbox Rourkela_Text_233, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Rourkela_Text_234, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Rourkela_EventScript_Agnes_no_Plates
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 40
+	hidefollower
+	warp MAP_ROURKELA_PLATES, 17, 37
+	waitstate
+	release
+	end
+
+Rourkela_EventScript_PlatesAfter::
+	setspeaker Name_Agnes
+	msgbox Rourkela_Text_235, MSGBOX_DEFAULT
+	release
+	end
+
 Rourkela_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Rourkela_Movement_233
+	applymovement LOCALID_CAMERA, Rourkela_Movement_236
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Rourkela_Text_234, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_237, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Rourkela_EventScript_Sit_alone
 	addobject LOCALID_ROURKELA_GUEST
-	applymovement LOCALID_ROURKELA_GUEST, Rourkela_Movement_235
+	applymovement LOCALID_ROURKELA_GUEST, Rourkela_Movement_238
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_BELDUM, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Rourkela_Text_236, MSGBOX_YESNO
+	msgbox Rourkela_Text_239, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Rourkela_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_ROURKELA_GUEST
-	applymovement LOCALID_CAMERA, Rourkela_Movement_237
+	applymovement LOCALID_CAMERA, Rourkela_Movement_240
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -1258,12 +1293,12 @@ Rourkela_EventScript_Sit::
 	end
 Rourkela_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Rourkela_Text_238, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_241, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_ROURKELA_GUEST
 Rourkela_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Rourkela_Movement_239
+	applymovement LOCALID_CAMERA, Rourkela_Movement_242
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -2416,7 +2451,23 @@ Rourkela_Text_232:
 	.string "There’s a D shift. I TOLD them there was\n"
 	.string "a D shift. …Who’s ON it?$"
 
-Rourkela_Movement_233:
+Rourkela_Text_233:
+	.string "We’re a hundred and ninety, tonight, and\n"
+	.string "I’ve put out two hundred and nine. You\l"
+	.string "were down there. You know who the rest\l"
+	.string "are for.$"
+
+Rourkela_Text_234:
+	.string "Stay for dinner?$"
+
+Rourkela_Text_235:
+	.string "I tried to give the railway its plates\n"
+	.string "back. The Station Master says they’re\l"
+	.string "not his. He says he’s never seen them\l"
+	.string "before in his life. He was CRYING, the\l"
+	.string "silly man.$"
+
+Rourkela_Movement_236:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
@@ -2424,18 +2475,18 @@ Rourkela_Movement_233:
 	walk_slow_up
 	step_end
 
-Rourkela_Text_234:
+Rourkela_Text_237:
 	.string "The hum’s so big you’d stopped hearing\n"
 	.string "it. Now you can hear it, it’s got a tune.$"
 
-Rourkela_Movement_235:
+Rourkela_Movement_238:
 	walk_slow_left
 	step_end
 
-Rourkela_Text_236:
+Rourkela_Text_239:
 	.string "Beldum. It hasn’t seen you. Move?$"
 
-Rourkela_Movement_237:
+Rourkela_Movement_240:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
@@ -2443,11 +2494,11 @@ Rourkela_Movement_237:
 	walk_slow_down
 	step_end
 
-Rourkela_Text_238:
+Rourkela_Text_241:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Rourkela_Movement_239:
+Rourkela_Movement_242:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
