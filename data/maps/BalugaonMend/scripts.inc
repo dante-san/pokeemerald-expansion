@@ -388,6 +388,23 @@ BalugaonMend_EventScript_Goodbye::
 	waitmovement 0
 	setflag FLAG_HIDE_MEND_MA
 	removeobject LOCALID_MEND_MA
+	delay 20
+	setobjectxyperm LOCALID_MEND_BAPA, 23, 16
+	addobject LOCALID_MEND_BAPA
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_MEND_BAPA, BalugaonMend_Movement_BapaComes
+	waitmovement 0
+	say Name_Bapa, BalugaonMend_Text_BapaGift1
+	setspeaker NULL
+	giveitem ITEM_EXP_SHARE
+	setflag FLAG_CH_EXP_SHARE
+	setflag FLAG_CH_EXP_ON
+	say Name_Bapa, BalugaonMend_Text_BapaGift2
+	closemessage
+	applymovement LOCALID_MEND_BAPA, BalugaonMend_Movement_MaLeaves
+	waitmovement 0
+	setobjectxyperm LOCALID_MEND_BAPA, 12, 15
+	removeobject LOCALID_MEND_BAPA
 	releaseall
 	end
 
@@ -398,6 +415,17 @@ BalugaonMend_EventScript_Ma::
 BalugaonMend_Movement_DownSteps:
 	walk_down
 	walk_down
+	step_end
+
+@ Bapa said no, so he can't come out with her. He waits till she's gone.
+BalugaonMend_Movement_BapaComes:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
 	step_end
 
 BalugaonMend_Movement_MaLeaves:
@@ -630,10 +658,20 @@ BalugaonMend_Text_Bapa:
 	.string "again. Your mother’s promised a feast.\p"
 	.string "Careful of the wet lime.$"
 
-BalugaonMend_Text_BapaRoad:
+BalugaonMend_Text_BapaGift1:
 	.string "The strap was loose. I only fixed the\n"
 	.string "strap.\p"
+	.string "…And this goes in the side pocket.$"
+
+BalugaonMend_Text_BapaGift2:
+	.string "When one of yours learns something, the\n"
+	.string "rest learn a little too. Nobody gets\l"
+	.string "left behind.\p"
 	.string "…Keep your feet dry.$"
+
+BalugaonMend_Text_BapaRoad:
+	.string "I told your mother you’d be gone by now.\p"
+	.string "…Your feet are dry. Good.$"
 
 BalugaonMend_Text_Mausi:
 	.string "First chhena poda since the storm! The\n"

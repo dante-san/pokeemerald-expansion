@@ -72,6 +72,7 @@
       "flag": "FLAG_HIDE_MEND_MA"
     },
     {
+      "local_id": "LOCALID_MEND_BAPA",
       "graphics_id": "OBJ_EVENT_GFX_BAPA",
       "x": 12,
       "y": 15,

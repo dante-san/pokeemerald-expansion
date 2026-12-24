@@ -839,6 +839,7 @@
 #define FLAG_CH_BLUENAME                         0x3030
 #define FLAG_CH_MET_BLUE                         0x3031
 #define FLAG_CH_MET_JEET                         0x3032
+#define FLAG_CH_CLERK_GAVE                       0x3033
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.
