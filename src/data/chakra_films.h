@@ -228,6 +228,19 @@ static const struct Shot sPourShots[] =
     {.picture = &sPour, .caption = COMPOUND_STRING("Two hundred and six people breathe in\nat the same time.$"), .frames = 40, .panFrom = 24, .panTo = 24, .fadeOut = RGB_WHITE},
 };
 
+// Who made it. Over things the player has already stood in front of.
+static const struct Shot sCreditsShots[] =
+{
+    {.picture = &sWindow, .credit = COMPOUND_STRING("POKéMON CHAKRA\nThe one who holds the door"), .frames = 280, .bands = sWindowBands, .parade = sWindowParade, .fadeOut = RGB_BLACK, .music = MUS_RG_SLOW_PALLET},
+    {.picture = &sHerd, .credit = COMPOUND_STRING("Story and direction\nLaxmidhar Maharana"), .frames = 340, .bands = sHerdBands, .parade = sHerdParade, .fadeOut = RGB_BLACK},
+    {.picture = &sBoita, .credit = COMPOUND_STRING("Built with\nClaude"), .frames = 300, .bands = sBoitaBands, .parade = sBoitaParade, .fadeOut = RGB_BLACK},
+    {.picture = &sYard, .credit = COMPOUND_STRING("Engine: pokeemerald-expansion\nROM Hacking Hideout (RHH)"), .frames = 300, .bands = sYardBands, .parade = sYardParade, .fadeOut = RGB_BLACK},
+    {.picture = &sTide, .credit = COMPOUND_STRING("POKéMON Emerald decompilation\npret"), .frames = 300, .bands = sTideBands, .parade = sTideParade, .fadeOut = RGB_BLACK},
+    {.picture = &sSails, .credit = COMPOUND_STRING("A free game, made by a fan\nNot for sale"), .frames = 280, .bands = sSailsBands, .fadeOut = RGB_BLACK},
+    {.picture = &sStars, .credit = COMPOUND_STRING("POKéMON belongs to\nNintendo, Creatures and GAME FREAK"), .frames = 340, .panFrom = 128, .panTo = 40, .fadeOut = RGB_BLACK},
+    {.picture = &sSwingDark, .credit = COMPOUND_STRING("Thank you\nfor playing"), .frames = 340, .panFrom = 128, .panTo = 40, .parade = sSwingGlow, .fadeOut = RGB_BLACK},
+};
+
 static const struct Film sFieldFilms[] =
 {
     [FILM_HERD]   = {sHerdShots, ARRAY_COUNT(sHerdShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
@@ -240,5 +253,6 @@ static const struct Film sFieldFilms[] =
     [FILM_DOME] = {sDomeShots, ARRAY_COUNT(sDomeShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_BOITA] = {sBoitaShots, ARRAY_COUNT(sBoitaShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_SAILS] = {sSailsShots, ARRAY_COUNT(sSailsShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
+    [FILM_CREDITS] = {sCreditsShots, ARRAY_COUNT(sCreditsShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_POUR]   = {sPourShots, ARRAY_COUNT(sPourShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
 };

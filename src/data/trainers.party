@@ -12436,7 +12436,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Focus Energy
 
 Falinks
-Level: 9
+Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 - Protect
@@ -12931,7 +12931,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Roggenrola
-Level: 18
+Level: 19
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Rock Smash
 - Sand Attack
@@ -12939,14 +12939,14 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Headbutt
 
 Dwebble
-Level: 19
+Level: 20
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Rock Blast
 - Bug Bite
 - Sand Attack
 
 Onix @ Oran Berry
-Level: 20
+Level: 21
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Rock Tomb
 - Bind
@@ -13163,21 +13163,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Litwick
-Level: 21
+Level: 22
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Hex
 - Smog
 - Ember
 
 Growlithe
-Level: 22
+Level: 23
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Flame Wheel
 - Bite
 - Howl
 
 Torkoal @ Sitrus Berry
-Level: 24
+Level: 25
 IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 - Ember
 - Smog
@@ -15257,28 +15257,28 @@ Double Battle: No
 AI: Basic Trainer
 
 Druddigon
-Level: 38
+Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Dragon Claw
 - Slash
 - Rock Tomb
 
 Drampa
-Level: 38
+Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Dragon Breath
 - Extrasensory
 - Glare
 
 Tyrantrum
-Level: 38
+Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Dragon Tail
 - Rock Slide
 - Bulldoze
 
 Altaria @ Sitrus Berry
-Level: 40
+Level: 41
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Dragon Pulse
 - Disarming Voice
@@ -15593,14 +15593,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Dusclops
-Level: 45
+Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Shadow Punch
 - Bind
 - Will-O-Wisp
 
 Drifblim
-Level: 45
+Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Ominous Wind
 - Gust
@@ -15616,14 +15616,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Lampent
-Level: 45
+Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Hex
 - Flame Burst
 - Smog
 
 Golurk
-Level: 46
+Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Shadow Punch
 - Bulldoze
@@ -15639,14 +15639,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Polteageist
-Level: 46
+Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Shadow Ball
 - Giga Drain
 - Aromatherapy
 
 Gourgeist
-Level: 45
+Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Seed Bomb
 - Shadow Sneak
@@ -15662,14 +15662,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Rotom
-Level: 46
+Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Discharge
 - Hex
 - Confuse Ray
 
 Banette
-Level: 46
+Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Shadow Claw
 - Screech
@@ -15685,14 +15685,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Linoone
-Level: 45
+Level: 42
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Slash
 - Headbutt
 - Hone Claws
 
 Quagsire
-Level: 45
+Level: 42
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Muddy Water
 - Slam
@@ -15708,20 +15708,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Lanturn
-Level: 45
+Level: 42
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Surf
 - Discharge
 
 Floatzel
-Level: 45
+Level: 42
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Aqua Jet
 - Crunch
 - Swift
 
 Mightyena
-Level: 45
+Level: 42
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Crunch
 - Howl
@@ -15737,28 +15737,28 @@ Double Battle: No
 AI: Basic Trainer
 
 Floatzel
-Level: 47
+Level: 43
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Aqua Jet
 - Crunch
 - Ice Fang
 
 Palossand
-Level: 47
+Level: 43
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Earth Power
 - Shadow Ball
 - Giga Drain
 
 Klefki
-Level: 47
+Level: 43
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Dazzling Gleam
 - Foul Play
 - Reflect
 
 Wishiwashi @ Sitrus Berry
-Level: 48
+Level: 44
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Aqua Tail
 - Take Down
@@ -15774,7 +15774,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Dhelmise @ Leftovers
-Level: 50
+Level: 45
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Anchor Shot
 - Phantom Force
@@ -15791,28 +15791,28 @@ Double Battle: No
 AI: Basic Trainer
 
 Drifblim
-Level: 47
+Level: 43
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Shadow Ball
 - Air Slash
 - Will-O-Wisp
 
 Cofagrigus
-Level: 48
+Level: 44
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Hex
 - Will-O-Wisp
 - Protect
 
 Mismagius
-Level: 48
+Level: 44
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Shadow Ball
 - Dazzling Gleam
 - Confuse Ray
 
 Jellicent @ Sitrus Berry
-Level: 50
+Level: 45
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Scald
 - Hex
@@ -15829,14 +15829,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Skuntank
-Level: 48
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Venoshock
 - Slash
 - Screech
 
 Roselia
-Level: 48
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Giga Drain
 - Toxic Spikes
@@ -15852,14 +15852,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Vespiquen
-Level: 49
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Attack Order
 - Air Slash
 - Defend Order
 
 Carnivine
-Level: 49
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Power Whip
 - Crunch
@@ -15875,20 +15875,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Wigglytuff
-Level: 48
+Level: 44
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Hyper Voice
 - Play Rough
 
 Toxapex
-Level: 48
+Level: 44
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Venoshock
 - Liquidation
 - Recover
 
 Seviper
-Level: 49
+Level: 45
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Poison Jab
 - Crunch
@@ -15904,14 +15904,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Dragalge
-Level: 49
+Level: 45
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Sludge Bomb
 - Dragon Pulse
 - Water Pulse
 
 Toxicroak
-Level: 49
+Level: 45
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Poison Jab
 - Brick Break
@@ -15927,35 +15927,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Clodsire
-Level: 50
+Level: 46
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Poison Jab
 - Earthquake
 - Yawn
 
 Arbok
-Level: 50
+Level: 46
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Poison Fang
 - Crunch
 - Glare
 
 Vileplume
-Level: 50
+Level: 46
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Sludge Bomb
 - Petal Dance
 - Moonlight
 
 Salazzle
-Level: 50
+Level: 46
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Flamethrower
 - Sludge Bomb
 - Dragon Pulse
 
 Drapion @ Sitrus Berry
-Level: 52
+Level: 48
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Cross Poison
 - Crunch
@@ -15972,14 +15972,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Ariados
-Level: 51
+Level: 48
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Poison Jab
 - Bug Bite
 - Night Shade
 
 Masquerain
-Level: 51
+Level: 48
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bug Buzz
 - Air Slash
@@ -15995,14 +15995,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Vivillon
-Level: 51
+Level: 48
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bug Buzz
 - Sleep Powder
 - Psybeam
 
 Lokix
-Level: 52
+Level: 49
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - First Impression
 - Sucker Punch
@@ -16018,14 +16018,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Kricketune
-Level: 51
+Level: 49
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Bug Bite
 - Slash
 - Sing
 
 Pinsir
-Level: 52
+Level: 50
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - X-Scissor
 - Brick Break
@@ -16041,35 +16041,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Leavanny
-Level: 50
+Level: 48
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leaf Blade
 - X-Scissor
 - Protect
 
 Araquanid
-Level: 50
+Level: 48
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Liquidation
 - Leech Life
 - Mirror Coat
 
 Galvantula
-Level: 51
+Level: 49
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Thunderbolt
 - Bug Buzz
 - Sticky Web
 
 Golisopod
-Level: 51
+Level: 49
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - First Impression
 - Liquidation
 - Sucker Punch
 
 Volcarona @ Sitrus Berry
-Level: 53
+Level: 51
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Fiery Dance
 - Bug Buzz
@@ -16085,14 +16085,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Granbull
-Level: 53
+Level: 50
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Play Rough
 - Crunch
 - Fire Fang
 
 Grimmsnarl
-Level: 53
+Level: 50
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Spirit Break
 - Sucker Punch
@@ -16108,21 +16108,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Ribombee
-Level: 53
+Level: 50
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Pollen Puff
 - Moonblast
 - Stun Spore
 
 Shiinotic
-Level: 53
+Level: 50
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Moonblast
 - Giga Drain
 - Spore
 
 Whimsicott
-Level: 54
+Level: 51
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leech Seed
 - Moonblast
@@ -16138,13 +16138,13 @@ Double Battle: No
 AI: Basic Trainer
 
 Toxapex
-Level: 53
+Level: 50
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Liquidation
 - Poison Jab
 
 Mawile
-Level: 53
+Level: 50
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Iron Head
 - Crunch
@@ -16160,35 +16160,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Azumarill
-Level: 54
+Level: 51
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Liquidation
 - Play Rough
 - Aqua Jet
 
 Gardevoir
-Level: 55
+Level: 52
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Psychic
 - Moonblast
 - Calm Mind
 
 Hatterene
-Level: 55
+Level: 52
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Dazzling Gleam
 - Psychic
 - Mystical Fire
 
 Comfey
-Level: 55
+Level: 52
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Draining Kiss
 - Giga Drain
 - Calm Mind
 
 Togekiss @ Sitrus Berry
-Level: 57
+Level: 54
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Air Slash
 - Dazzling Gleam
@@ -16205,13 +16205,13 @@ Double Battle: No
 AI: Basic Trainer
 
 Arctibax
-Level: 54
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Icicle Spear
 - Dragon Claw
 
 Sneasel
-Level: 55
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Ice Punch
 - Night Slash
@@ -16226,13 +16226,13 @@ Double Battle: No
 AI: Basic Trainer
 
 Glalie
-Level: 55
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Ice Beam
 - Crunch
 
 Cloyster
-Level: 55
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Icicle Spear
 - Razor Shell
@@ -16247,13 +16247,13 @@ Double Battle: No
 AI: Basic Trainer
 
 Cetitan
-Level: 56
+Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Ice Spinner
 - Body Slam
 
 Froslass
-Level: 56
+Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Ice Beam
 - Shadow Ball
@@ -16269,35 +16269,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Abomasnow
-Level: 57
+Level: 55
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Wood Hammer
 - Blizzard
 - Ice Shard
 
 Weavile
-Level: 57
+Level: 55
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Ice Punch
 - Night Slash
 - Fake Out
 
 Mamoswine
-Level: 57
+Level: 55
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Earthquake
 - Icicle Crash
 - Ice Shard
 
 Froslass
-Level: 58
+Level: 56
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Ice Beam
 - Shadow Ball
 - Will-O-Wisp
 
 Baxcalibur @ Sitrus Berry
-Level: 59
+Level: 57
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Icicle Crash
 - Dragon Claw
@@ -16313,13 +16313,13 @@ Double Battle: No
 AI: Basic Trainer
 
 Numel
-Level: 56
+Level: 55
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Earth Power
 - Lava Plume
 
 Sandaconda
-Level: 57
+Level: 56
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Earthquake
 - Glare
@@ -16335,14 +16335,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Clodsire
-Level: 57
+Level: 56
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Earthquake
 - Poison Jab
 - Yawn
 
 Dugtrio
-Level: 57
+Level: 56
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Earthquake
 - Sucker Punch
@@ -16357,13 +16357,13 @@ Double Battle: No
 AI: Basic Trainer
 
 Mudsdale
-Level: 57
+Level: 56
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - High Horsepower
 - Heavy Slam
 
 Gliscor
-Level: 58
+Level: 57
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Earthquake
 - Acrobatics
@@ -16379,35 +16379,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Garganacl
-Level: 59
+Level: 58
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Salt Cure
 - Body Press
 - Recover
 
 Camerupt
-Level: 59
+Level: 58
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Earth Power
 - Lava Plume
 - Yawn
 
 Krookodile
-Level: 60
+Level: 59
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Earthquake
 - Crunch
 - Rock Slide
 
 Hippowdon
-Level: 60
+Level: 59
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Earthquake
 - Crunch
 - Slack Off
 
 Rhyperior @ Sitrus Berry
-Level: 61
+Level: 60
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Earthquake
 - Rock Wrecker
@@ -16533,20 +16533,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Bruxish
-Level: 61
+Level: 62
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Psychic Fangs
 - Crunch
 - Aqua Jet
 
 Kingler
-Level: 61
+Level: 62
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Crabhammer
 - X-Scissor
 
 Pelipper
-Level: 61
+Level: 62
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Hurricane
 - Surf
@@ -16561,14 +16561,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Raticate_Alola
-Level: 61
+Level: 62
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Crunch
 - Hyper Fang
 - Sucker Punch
 
 Skuntank
-Level: 61
+Level: 62
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Night Slash
 - Poison Jab
@@ -16584,14 +16584,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Liepard
-Level: 61
+Level: 62
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Night Slash
 - Play Rough
 - Fake Out
 
 Honchkrow
-Level: 62
+Level: 63
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Night Slash
 - Drill Peck
@@ -16606,35 +16606,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Umbreon
-Level: 62
+Level: 63
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Foul Play
 - Toxic
 - Moonlight
 
 Honchkrow
-Level: 63
+Level: 64
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Night Slash
 - Air Slash
 - Taunt
 
 Bisharp
-Level: 63
+Level: 64
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Iron Head
 - Night Slash
 - Sucker Punch
 
 Grimmsnarl
-Level: 63
+Level: 64
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Play Rough
 - Crunch
 - Bulk Up
 
 Hydreigon @ Sitrus Berry
-Level: 65
+Level: 66
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Dark Pulse
 - Dragon Pulse
@@ -16650,20 +16650,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Camerupt
-Level: 63
+Level: 64
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Earth Power
 - Lava Plume
 - Rock Slide
 
 Krookodile
-Level: 63
+Level: 64
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Crunch
 - Earthquake
 
 Cacturne
-Level: 63
+Level: 64
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Needle Arm
 - Sucker Punch
@@ -16678,20 +16678,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Quagsire
-Level: 63
+Level: 64
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Earthquake
 - Aqua Tail
 - Yawn
 
 Whiscash
-Level: 63
+Level: 64
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Muddy Water
 - Earth Power
 
 Ludicolo
-Level: 64
+Level: 65
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Giga Drain
 - Surf
@@ -16706,19 +16706,19 @@ Double Battle: No
 AI: Basic Trainer
 
 Vibrava
-Level: 62
+Level: 63
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Dragon Claw
 - Bug Buzz
 
 Araquanid
-Level: 64
+Level: 65
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Liquidation
 - Leech Life
 
 Sandaconda
-Level: 64
+Level: 65
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Earthquake
 - Glare
@@ -16733,35 +16733,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Seismitoad
-Level: 65
+Level: 66
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Muddy Water
 - Earth Power
 - Sludge Bomb
 
 Araquanid
-Level: 65
+Level: 66
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Liquidation
 - Leech Life
 - Crunch
 
 Lanturn
-Level: 66
+Level: 67
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Discharge
 - Surf
 - Ice Beam
 
 Gastrodon
-Level: 66
+Level: 67
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Muddy Water
 - Earth Power
 - Recover
 
 Milotic @ Sitrus Berry
-Level: 68
+Level: 69
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Surf
 - Ice Beam
@@ -16778,14 +16778,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Passimian
-Level: 65
+Level: 67
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Close Combat
 - Rock Slide
 - Gunk Shot
 
 Hitmontop
-Level: 65
+Level: 67
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Triple Kick
 - Sucker Punch
@@ -16800,14 +16800,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Hariyama
-Level: 65
+Level: 67
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Force Palm
 - Knock Off
 - Heavy Slam
 
 Machamp
-Level: 66
+Level: 68
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Cross Chop
 - Bullet Punch
@@ -16822,14 +16822,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Medicham
-Level: 65
+Level: 67
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - High Jump Kick
 - Zen Headbutt
 - Ice Punch
 
 Breloom
-Level: 66
+Level: 68
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Mach Punch
 - Seed Bomb
@@ -16845,35 +16845,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Passimian
-Level: 67
+Level: 69
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Close Combat
 - Rock Slide
 - U-turn
 
 Mienshao
-Level: 67
+Level: 69
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - High Jump Kick
 - Stone Edge
 - Fake Out
 
 Conkeldurr
-Level: 68
+Level: 70
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Hammer Arm
 - Mach Punch
 - Stone Edge
 
 Annihilape
-Level: 68
+Level: 70
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rage Fist
 - Drain Punch
 - Bulk Up
 
 Machamp @ Sitrus Berry
-Level: 70
+Level: 72
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Dynamic Punch
 - Bullet Punch
@@ -16890,21 +16890,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Ambipom
-Level: 67
+Level: 70
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Double Hit
 - Fake Out
 - U-turn
 
 Persian
-Level: 67
+Level: 70
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Slash
 - Play Rough
 - Power Gem
 
 Bibarel
-Level: 67
+Level: 70
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Hyper Fang
 - Aqua Jet
@@ -16919,21 +16919,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Stoutland
-Level: 67
+Level: 70
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Facade
 - Crunch
 - Ice Fang
 
 Indeedee_F
-Level: 67
+Level: 70
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psychic
 - Hyper Voice
 - Moonblast
 
 Girafarig
-Level: 68
+Level: 71
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Hyper Voice
 - Psychic
@@ -16948,33 +16948,33 @@ Double Battle: No
 AI: Basic Trainer
 
 Ditto @ Choice Scarf
-Level: 69
+Level: 72
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Transform
 
 Cinccino
-Level: 69
+Level: 72
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Tail Slap
 - Rock Blast
 - Bullet Seed
 
 Porygon_Z
-Level: 70
+Level: 73
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Tri Attack
 - Thunderbolt
 - Dark Pulse
 
 Blissey
-Level: 70
+Level: 73
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Hyper Voice
 - Ice Beam
 - Soft-Boiled
 
 Slaking @ Sitrus Berry
-Level: 72
+Level: 75
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Body Slam
 - Earthquake
@@ -16990,21 +16990,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Solrock
-Level: 68
+Level: 72
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Zen Headbutt
 - Rock Slide
 - Flare Blitz
 
 Lunatone
-Level: 68
+Level: 72
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psychic
 - Power Gem
 - Moonblast
 
 Xatu
-Level: 69
+Level: 73
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psychic
 - Air Slash
@@ -17020,21 +17020,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Grumpig
-Level: 69
+Level: 73
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psychic
 - Power Gem
 - Shadow Ball
 
 Hypno
-Level: 69
+Level: 73
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psychic
 - Hypnosis
 - Dream Eater
 
 Slowking
-Level: 69
+Level: 73
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Surf
 - Psychic
@@ -17050,35 +17050,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Claydol
-Level: 71
+Level: 75
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Earth Power
 - Psychic
 - Reflect
 
 Reuniclus
-Level: 71
+Level: 75
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
 - Focus Blast
 - Recover
 
 Starmie
-Level: 72
+Level: 76
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Surf
 - Psychic
 - Thunderbolt
 
 Bronzong
-Level: 72
+Level: 76
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Gyro Ball
 - Zen Headbutt
 - Light Screen
 
 Metagross @ Sitrus Berry
-Level: 74
+Level: 78
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Meteor Mash
 - Zen Headbutt
@@ -17095,20 +17095,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Pelipper
-Level: 70
+Level: 76
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Hurricane
 - Surf
 - Protect
 
 Cramorant
-Level: 70
+Level: 76
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Drill Peck
 - Dive
 
 Swanna
-Level: 70
+Level: 76
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Brave Bird
 - Surf
@@ -17124,19 +17124,19 @@ Double Battle: No
 AI: Basic Trainer
 
 Oricorio
-Level: 70
+Level: 76
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Revelation Dance
 - Air Slash
 
 Talonflame
-Level: 70
+Level: 76
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Brave Bird
 - Flare Blitz
 
 Noctowl
-Level: 71
+Level: 77
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Hyper Voice
 - Air Slash
@@ -17152,35 +17152,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Swellow
-Level: 72
+Level: 78
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Facade
 - Brave Bird
 - Quick Attack
 
 Drifblim
-Level: 73
+Level: 79
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 - Air Slash
 - Thunderbolt
 
 Skarmory
-Level: 73
+Level: 79
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Steel Wing
 - Drill Peck
 - Spikes
 
 Togekiss
-Level: 73
+Level: 79
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Air Slash
 - Aura Sphere
 - Dazzling Gleam
 
 Altaria @ Sitrus Berry
-Level: 75
+Level: 81
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Dragon Claw
 - Brave Bird
@@ -17197,14 +17197,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Magcargo
-Level: 71
+Level: 78
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Lava Plume
 - Earth Power
 - Recover
 
 Torkoal
-Level: 72
+Level: 79
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Lava Plume
 - Body Press
@@ -17220,14 +17220,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Camerupt
-Level: 72
+Level: 79
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Earth Power
 - Lava Plume
 - Rock Slide
 
 Turtonator
-Level: 72
+Level: 79
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Dragon Pulse
 - Flamethrower
@@ -17243,14 +17243,14 @@ Double Battle: No
 AI: Basic Trainer
 
 Coalossal
-Level: 72
+Level: 79
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Heat Crash
 - Stone Edge
 - Tar Shot
 
 Salazzle
-Level: 73
+Level: 80
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Flamethrower
 - Sludge Bomb
@@ -17266,35 +17266,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Torkoal
-Level: 74
+Level: 81
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Lava Plume
 - Body Press
 - Yawn
 
 Heatran
-Level: 74
+Level: 81
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Earth Power
 - Flash Cannon
 - Protect
 
 Arcanine
-Level: 75
+Level: 82
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flare Blitz
 - Extreme Speed
 - Wild Charge
 
 Volcarona
-Level: 75
+Level: 82
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Bug Buzz
 - Heat Wave
 - Quiver Dance
 
 Marowak_Alola @ Sitrus Berry
-Level: 77
+Level: 84
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flare Blitz
 - Shadow Bone
@@ -17311,21 +17311,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Lucario
-Level: 73
+Level: 81
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Aura Sphere
 - Flash Cannon
 - Extreme Speed
 
 Gallade
-Level: 73
+Level: 81
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psycho Cut
 - Sacred Sword
 - Leaf Blade
 
 Kommo_O
-Level: 74
+Level: 82
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Clanging Scales
 - Close Combat
@@ -17341,21 +17341,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Torterra
-Level: 74
+Level: 82
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Wood Hammer
 - Earthquake
 - Synthesis
 
 Swampert
-Level: 74
+Level: 82
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Waterfall
 - Earthquake
 - Ice Punch
 
 Infernape
-Level: 74
+Level: 82
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Flare Blitz
 - Close Combat
@@ -17371,21 +17371,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Umbreon
-Level: 74
+Level: 82
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Dark Pulse
 - Moonlight
 - Confuse Ray
 
 Espeon
-Level: 74
+Level: 82
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psychic
 - Shadow Ball
 - Morning Sun
 
 Sylveon
-Level: 75
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Moonblast
 - Hyper Voice
@@ -17401,42 +17401,42 @@ Double Battle: No
 AI: Basic Trainer
 
 Lanturn
-Level: 76
+Level: 84
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
 - Surf
 - Confuse Ray
 
 Bastiodon
-Level: 77
+Level: 85
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Heavy Slam
 - Stone Edge
 - Iron Defense
 
 Tsareena
-Level: 77
+Level: 85
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Trop Kick
 - High Jump Kick
 - Play Rough
 
 Froslass
-Level: 77
+Level: 85
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Ice Beam
 - Shadow Ball
 - Confuse Ray
 
 Dragonite
-Level: 78
+Level: 86
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Dragon Claw
 - Fly
 - Extreme Speed
 
 Chandelure @ Sitrus Berry
-Level: 79
+Level: 87
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flamethrower
 - Shadow Ball
@@ -17453,21 +17453,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Wailord
-Level: 76
+Level: 82
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Surf
 - Body Slam
 - Ice Beam
 
 Sharpedo
-Level: 77
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Crunch
 - Liquidation
 - Protect
 
 Cloyster
-Level: 77
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Icicle Spear
 - Hydro Pump
@@ -17482,21 +17482,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Slowking
-Level: 77
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psychic
 - Surf
 - Slack Off
 
 Ludicolo
-Level: 77
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Giga Drain
 - Surf
 - Rain Dance
 
 Politoed
-Level: 77
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Hyper Voice
 - Scald
@@ -17511,20 +17511,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Kingler
-Level: 77
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Crabhammer
 - Superpower
 - X-Scissor
 
 Whiscash
-Level: 77
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Earthquake
 - Aqua Tail
 
 Barraskewda
-Level: 78
+Level: 84
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Liquidation
 - Close Combat
@@ -17539,21 +17539,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Starmie
-Level: 78
+Level: 84
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Surf
 - Psychic
 - Thunderbolt
 
 Vaporeon
-Level: 78
+Level: 84
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Surf
 - Aqua Ring
 - Ice Beam
 
 Tentacruel
-Level: 77
+Level: 83
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Sludge Bomb
 - Surf
@@ -17568,42 +17568,42 @@ Double Battle: No
 AI: Basic Trainer
 
 Pelipper
-Level: 78
+Level: 84
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Hurricane
 - Surf
 - Roost
 
 Toxapex
-Level: 78
+Level: 84
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Poison Jab
 - Liquidation
 - Recover
 
 Jellicent
-Level: 79
+Level: 85
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Scald
 - Shadow Ball
 - Will-O-Wisp
 
 Dhelmise
-Level: 79
+Level: 85
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Anchor Shot
 - Power Whip
 - Shadow Claw
 
 Basculegion
-Level: 80
+Level: 86
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Liquidation
 - Shadow Ball
 - Aqua Jet
 
 Cursola @ Leftovers
-Level: 81
+Level: 87
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 - Power Gem
@@ -17620,35 +17620,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Quagsire
-Level: 78
+Level: 84
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Earthquake
 - Waterfall
 - Yawn
 
 Azumarill
-Level: 78
+Level: 84
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Play Rough
 - Aqua Tail
 - Bounce
 
 Lanturn
-Level: 79
+Level: 85
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
 - Surf
 - Confuse Ray
 
 Pelipper
-Level: 79
+Level: 85
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Hurricane
 - Surf
 - Roost
 
 Gyarados @ Sitrus Berry
-Level: 82
+Level: 88
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Waterfall
 - Ice Fang
@@ -17665,28 +17665,28 @@ Double Battle: No
 AI: Basic Trainer
 
 Swanna
-Level: 50
+Level: 47
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Hurricane
 - Surf
 - Roost
 
 Bibarel
-Level: 51
+Level: 48
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Aqua Tail
 - Crunch
 - Yawn
 
 Seismitoad
-Level: 51
+Level: 48
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Muddy Water
 - Drain Punch
 - Supersonic
 
 Rhyperior @ Sitrus Berry
-Level: 53
+Level: 50
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Rock Slide
 - Earthquake
@@ -17790,28 +17790,28 @@ Double Battle: No
 AI: Basic Trainer
 
 Swanna
-Level: 64
+Level: 65
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Hurricane
 - Surf
 - Roost
 
 Bibarel
-Level: 64
+Level: 65
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Aqua Tail
 - Crunch
 - Yawn
 
 Seismitoad
-Level: 65
+Level: 66
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Muddy Water
 - Drain Punch
 - Supersonic
 
 Rhyperior @ Sitrus Berry
-Level: 66
+Level: 67
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Rock Slide
 - Earthquake
@@ -17827,27 +17827,27 @@ Double Battle: No
 AI: Basic Trainer
 
 Conkeldurr
-Level: 68
+Level: 71
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Hammer Arm
 - Rock Slide
 - Bulk Up
 
 Mudsdale
-Level: 68
+Level: 71
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - High Horsepower
 - Heavy Slam
 
 Garganacl
-Level: 69
+Level: 72
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Rock Slide
 - Earthquake
 - Recover
 
 Copperajah @ Sitrus Berry
-Level: 70
+Level: 73
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Iron Head
 - High Horsepower
@@ -17863,28 +17863,28 @@ Double Battle: No
 AI: Basic Trainer
 
 Corviknight
-Level: 70
+Level: 73
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Drill Peck
 - Iron Head
 - Roost
 
 Cryogonal
-Level: 71
+Level: 74
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Ice Beam
 - Recover
 - Reflect
 
 Cetitan
-Level: 71
+Level: 74
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Ice Spinner
 - Body Slam
 - Earthquake
 
 Froslass @ Sitrus Berry
-Level: 73
+Level: 76
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Ice Beam
 - Shadow Ball
@@ -17900,28 +17900,28 @@ Double Battle: No
 AI: Basic Trainer
 
 Flamigo
-Level: 78
+Level: 86
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Close Combat
 - Brave Bird
 - Throat Chop
 
 Kilowattrel
-Level: 78
+Level: 86
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Thunderbolt
 - Hurricane
 - Roost
 
 Bombirdier
-Level: 79
+Level: 87
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Rock Slide
 - Sucker Punch
 - Brave Bird
 
 Swanna
-Level: 79
+Level: 87
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Surf
 - Hurricane
@@ -17929,7 +17929,7 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Roost
 
 Pelipper @ Sitrus Berry
-Level: 80
+Level: 88
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Hurricane
 - Surf
@@ -17946,7 +17946,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Breloom
-Level: 79
+Level: 86
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Spore
 - Close Combat
@@ -17954,7 +17954,7 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Mach Punch
 
 Komala
-Level: 79
+Level: 86
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Double-Edge
 - Sucker Punch
@@ -17962,21 +17962,21 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Yawn
 
 Shiinotic
-Level: 79
+Level: 86
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Moonblast
 - Giga Drain
 - Sleep Powder
 
 Leavanny
-Level: 80
+Level: 87
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Leaf Blade
 - X-Scissor
 - Sticky Web
 
 Snorlax @ Leftovers
-Level: 81
+Level: 88
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Body Slam
 - Crunch
@@ -17993,35 +17993,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Chimecho
-Level: 80
+Level: 87
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Psychic
 - Dazzling Gleam
 - Recover
 
 Kingler
-Level: 80
+Level: 87
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Crabhammer
 - Superpower
 - Rock Slide
 
 Dhelmise
-Level: 80
+Level: 87
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Power Whip
 - Shadow Claw
 - Anchor Shot
 
 Crawdaunt
-Level: 81
+Level: 88
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Crabhammer
 - Knock Off
 - Aqua Jet
 
 Bronzong @ Leftovers
-Level: 82
+Level: 89
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Gyro Ball
 - Earthquake
@@ -18038,35 +18038,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Revavroom
-Level: 81
+Level: 88
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Gunk Shot
 - Iron Head
 - Shift Gear
 
 Mudsdale
-Level: 81
+Level: 88
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Earthquake
 - Heavy Slam
 - Close Combat
 
 Cyclizar
-Level: 81
+Level: 88
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Dragon Claw
 - U-turn
 - Knock Off
 
 Coalossal
-Level: 81
+Level: 88
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Heat Crash
 - Stone Edge
 - Rapid Spin
 
 Gogoat @ Sitrus Berry
-Level: 82
+Level: 89
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Horn Leech
 - Earthquake
@@ -18083,7 +18083,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Gliscor @ Leftovers
-Level: 83
+Level: 89
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Earthquake
 - Acrobatics
@@ -18091,21 +18091,21 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Roost
 
 Magnezone
-Level: 83
+Level: 89
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Thunderbolt
 - Flash Cannon
 - Tri Attack
 
 Sinistcha
-Level: 83
+Level: 89
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Matcha Gotcha
 - Shadow Ball
 - Calm Mind
 
 Incineroar
-Level: 83
+Level: 89
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Flare Blitz
 - Knock Off
@@ -18113,7 +18113,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Drain Punch
 
 Lanturn
-Level: 83
+Level: 89
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Surf
 - Thunderbolt
@@ -18121,7 +18121,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Thunder Wave
 
 Vikavolt @ Sitrus Berry
-Level: 84
+Level: 90
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Thunderbolt
 - Bug Buzz
@@ -18139,35 +18139,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Hariyama
-Level: 47
+Level: 42
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Force Palm
 - Knock Off
 - Fake Out
 
 Medicham
-Level: 47
+Level: 42
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Zen Headbutt
 - High Jump Kick
 - Bullet Punch
 
 Poliwrath
-Level: 48
+Level: 43
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Waterfall
 - Circle Throw
 - Hypnosis
 
 Machamp
-Level: 48
+Level: 43
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Cross Chop
 - Rock Slide
 - Bullet Punch
 
 Passimian @ Sitrus Berry
-Level: 50
+Level: 45
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Close Combat
 - U-turn
@@ -18184,35 +18184,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Staraptor
-Level: 52
+Level: 47
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Brave Bird
 - Close Combat
 - Quick Attack
 
 Swellow
-Level: 52
+Level: 47
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Facade
 - Aerial Ace
 - U-turn
 
 Altaria
-Level: 53
+Level: 48
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Dragon Pulse
 - Moonblast
 - Cotton Guard
 
 Pelipper
-Level: 53
+Level: 48
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Hurricane
 - Scald
 - Roost
 
 Corviknight @ Leftovers
-Level: 55
+Level: 50
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Brave Bird
 - Iron Head
@@ -18230,35 +18230,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Rhyperior
-Level: 54
+Level: 50
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Rock Slide
 - Earthquake
 - Hammer Arm
 
 Gigalith
-Level: 54
+Level: 50
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Rock Slide
 - Superpower
 - Stealth Rock
 
 Crustle
-Level: 55
+Level: 51
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - X-Scissor
 - Rock Slide
 - Shell Smash
 
 Cradily
-Level: 55
+Level: 51
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Power Gem
 - Giga Drain
 - Recover
 
 Steelix @ Leftovers
-Level: 57
+Level: 53
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Gyro Ball
 - Earthquake
@@ -18276,21 +18276,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Chandelure
-Level: 56
+Level: 53
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Shadow Ball
 - Heat Wave
 - Energy Ball
 
 Arcanine
-Level: 57
+Level: 54
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Flare Blitz
 - Extreme Speed
 - Crunch
 
 Torkoal
-Level: 57
+Level: 54
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Lava Plume
 - Yawn
@@ -18298,14 +18298,14 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Protect
 
 Ninetales
-Level: 57
+Level: 54
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Heat Wave
 - Will-O-Wisp
 - Extrasensory
 
 Volcarona @ Sitrus Berry
-Level: 59
+Level: 56
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Fiery Dance
 - Bug Buzz
@@ -18461,35 +18461,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Druddigon
-Level: 68
+Level: 71
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Dragon Claw
 - Fire Punch
 - Sucker Punch
 
 Drampa
-Level: 68
+Level: 71
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Dragon Pulse
 - Hyper Voice
 - Glare
 
 Tyrantrum
-Level: 69
+Level: 72
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Head Smash
 - Dragon Claw
 - Earthquake
 
 Flygon
-Level: 69
+Level: 72
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Earthquake
 - Dragon Claw
 - U-turn
 
 Altaria @ Leftovers
-Level: 71
+Level: 74
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Dragon Pulse
 - Moonblast
@@ -18507,42 +18507,42 @@ Double Battle: No
 AI: Basic Trainer
 
 Furret
-Level: 72
+Level: 76
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Double-Edge
 - Sucker Punch
 - U-turn
 
 Azumarill
-Level: 73
+Level: 77
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Play Rough
 - Aqua Jet
 - Superpower
 
 Ampharos
-Level: 73
+Level: 77
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Discharge
 - Dragon Pulse
 - Cotton Guard
 
 Flygon
-Level: 73
+Level: 77
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Earthquake
 - Dragon Claw
 - Rock Slide
 
 Lucario
-Level: 74
+Level: 78
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Close Combat
 - Iron Head
 - Extreme Speed
 
 Tiger (Stoutland) @ Sitrus Berry
-Level: 76
+Level: 80
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Double-Edge
 - Crunch

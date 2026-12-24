@@ -245,7 +245,7 @@ AndamansGym_EventScript_Moltres::
 	playmoncry SPECIES_MOLTRES, CRY_MODE_ENCOUNTER
 	waitmoncry
 	delay 20
-	setwildbattle SPECIES_MOLTRES, 75
+	setwildbattle SPECIES_MOLTRES, 82
 	callnative ChakraFall_Battle
 	waitstate
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, AndamansGym_EventScript_Moltres_caught

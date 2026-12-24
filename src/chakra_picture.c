@@ -8,6 +8,7 @@
 #include "event_data.h"
 #include "gpu_regs.h"
 #include "graphics.h"
+#include "international_string_util.h"
 #include "intro.h"
 #include "m4a.h"
 #include "gba/m4a_internal.h"
@@ -93,6 +94,7 @@ struct Shot
 {
     const struct Picture *picture; // NULL is black
     const u8 *caption;             // waits for the player
+    const u8 *credit;              // two lines on the picture: what, and who. Goes on by itself, or with A
     const u16 *paletteTo;          // the picture's colours move to these
     u16 frames;
     s16 panFrom, panTo;            // for tall pictures
@@ -239,6 +241,19 @@ static const struct WindowTemplate sCaptionWindow[] =
     {.bg = 0, .tilemapLeft = 2, .tilemapTop = 15, .width = 27, .height = 4, .paletteNum = 15, .baseBlock = CAPTION_WINDOW_TILE},
     DUMMY_WIN_TEMPLATE,
 };
+
+#define CREDIT_TOP 14
+#define CREDIT_HEIGHT 4
+
+static const struct WindowTemplate sCreditWindow[] =
+{
+    {.bg = 0, .tilemapLeft = 1, .tilemapTop = CREDIT_TOP, .width = 28, .height = CREDIT_HEIGHT, .paletteNum = 15, .baseBlock = CAPTION_TILE},
+    DUMMY_WIN_TEMPLATE,
+};
+
+static const u16 sCreditColors[16] = {RGB_BLACK, RGB(31, 31, 31), RGB(4, 3, 8), RGB(31, 25, 13)};
+static const u8 sCreditWhat[] = {0, 3, 2};
+static const u8 sCreditWho[] = {0, 1, 2};
 
 static const struct CompressedSpriteSheet sRainSheet = {sRainTiles, 8 * 32 / 2, TAG_RAIN};
 static const struct SpritePalette sRainPalette = {sRainPal, TAG_RAIN};
@@ -611,6 +626,41 @@ static void HideCaption(void)
     UnsetBgTilemapBuffer(0); // freed with the windows: the next caption asks for a new one
 }
 
+// The strip behind the words is the picture itself, only darker.
+static void ShowCredit(const u8 *text)
+{
+    u8 line[64];
+    u32 n = 0;
+
+    InitWindows(sCreditWindow);
+    FillBgTilemapBufferRect(0, CAPTION_BLANK_TILE, 0, 0, 32, 32, 0);
+    DeactivateAllTextPrinters();
+    LoadPalette(sCreditColors, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+    FillWindowPixelBuffer(0, PIXEL_FILL(0));
+    PutWindowTilemap(0);
+    for (u32 row = 0; row < 2; row++)
+    {
+        u32 length = 0;
+
+        while (text[n] != EOS && text[n] != CHAR_NEWLINE && length < sizeof(line) - 1)
+            line[length++] = text[n++];
+        line[length] = EOS;
+        if (text[n] == CHAR_NEWLINE)
+            n++;
+        AddTextPrinterParameterized3(0, FONT_NORMAL, GetStringCenterAlignXOffset(FONT_NORMAL, line, 28 * 8), row * 16, row == 0 ? sCreditWhat : sCreditWho, TEXT_SKIP_DRAW, line);
+    }
+    CopyWindowToVram(0, COPYWIN_FULL);
+    CopyBgTilemapBufferToVram(0);
+    SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(0, DISPLAY_WIDTH));
+    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(CREDIT_TOP * 8 - 4, (CREDIT_TOP + CREDIT_HEIGHT) * 8 + 4));
+    SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_ALL);
+    SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ);
+    SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_DARKEN);
+    SetGpuReg(REG_OFFSET_BLDY, 9);
+    SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON);
+    ShowBg(0);
+}
+
 static void Task_Film(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
@@ -639,6 +689,8 @@ static void Task_Film(u8 taskId)
         }
         break;
     case STATE_MOVE:
+        if (shot->credit != NULL && JOY_NEW(A_BUTTON | B_BUTTON | START_BUTTON))
+            tTimer = shot->frames;
         if (tTimer < shot->frames)
         {
             u32 step;
@@ -702,6 +754,8 @@ static void Task_Film(u8 taskId)
         FreeAllWindowBuffers();
         SetGpuReg(REG_OFFSET_BLDCNT, 0);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
+        SetGpuReg(REG_OFFSET_BLDY, 0);
+        ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON);
         if (++sShotId < sFilm->count)
             SetMainCallback2(CB2_InitShot);
         else
@@ -720,6 +774,8 @@ static void CB2_InitShot(void)
     BeginNormalPaletteFade(PALETTES_ALL, 1, 16, 0, before);
     CreateTask(Task_Film, 0);
     OpenShot(sShot);
+    if (sShot->credit != NULL)
+        ShowCredit(sShot->credit);
     if (sShot->music != 0)
         PlayBGM(sShot->music);
     SetMainCallback2(CB2_Film);

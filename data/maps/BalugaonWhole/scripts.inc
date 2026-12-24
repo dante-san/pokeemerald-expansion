@@ -1625,6 +1625,12 @@ BalugaonWhole_EventScript_Home::
 	setspeaker NULL
 	msgbox BalugaonWhole_Text_290, MSGBOX_DEFAULT
 	closemessage
+	delay 30
+	fadescreen FADE_TO_BLACK
+	setvar VAR_0x8004, FILM_CREDITS
+	callnative ChakraPicture_Show
+	waitstate
+	delay 30
 	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_291
 	waitmovement 0
 	applymovement LOCALID_BALUGAON_WHOLE_TIKILI, BalugaonWhole_Movement_292

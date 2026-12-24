@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x31D7      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x3407      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -853,5 +853,6 @@
 #define FILM_DOME   8
 #define FILM_BOITA  9
 #define FILM_SAILS  10
+#define FILM_CREDITS 11
 
 #endif // GUARD_CONSTANTS_CHAKRA_H
