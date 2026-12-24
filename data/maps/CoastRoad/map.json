@@ -213,7 +213,7 @@
     },
     {
       "local_id": "LOCALID_COAST_ROAD_JYOTSNA",
-      "graphics_id": "OBJ_EVENT_GFX_CH_STUDENT",
+      "graphics_id": "OBJ_EVENT_GFX_CH_STUDENT_F",
       "x": 45,
       "y": 24,
       "elevation": 3,

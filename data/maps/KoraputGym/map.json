@@ -73,7 +73,7 @@
     },
     {
       "local_id": "LOCALID_KORAPUT_GYM_RAILA",
-      "graphics_id": "OBJ_EVENT_GFX_CH_TREKKER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TREKKER_F",
       "x": 34,
       "y": 26,
       "elevation": 3,

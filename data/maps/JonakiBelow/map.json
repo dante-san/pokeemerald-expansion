@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_JONAKI_BELOW_TAPAS",
-      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_M",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER2_M",
       "x": 20,
       "y": 21,
       "elevation": 3,
@@ -31,7 +31,7 @@
     },
     {
       "local_id": "LOCALID_JONAKI_BELOW_LIPIKA",
-      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_F",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER2_F",
       "x": 10,
       "y": 29,
       "elevation": 3,

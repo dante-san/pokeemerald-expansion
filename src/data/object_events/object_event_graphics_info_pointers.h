@@ -249,6 +249,15 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChUmbFarmer
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChUmbCollege;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChUmbMarigold;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChUmbStudent;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChAnswer2M;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChAnswer2F;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChOfficer;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChVamsi;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChIravati;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChStudentF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTrekkerF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChEngineerF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRangerM;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -803,6 +812,15 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_UMB_COLLEGE] = &gObjectEventGraphicsInfo_ChUmbCollege,
     [OBJ_EVENT_GFX_CH_UMB_MARIGOLD] = &gObjectEventGraphicsInfo_ChUmbMarigold,
     [OBJ_EVENT_GFX_CH_UMB_STUDENT] = &gObjectEventGraphicsInfo_ChUmbStudent,
+    [OBJ_EVENT_GFX_CH_ANSWER2_M] = &gObjectEventGraphicsInfo_ChAnswer2M,
+    [OBJ_EVENT_GFX_CH_ANSWER2_F] = &gObjectEventGraphicsInfo_ChAnswer2F,
+    [OBJ_EVENT_GFX_CH_OFFICER] = &gObjectEventGraphicsInfo_ChOfficer,
+    [OBJ_EVENT_GFX_CH_VAMSI] = &gObjectEventGraphicsInfo_ChVamsi,
+    [OBJ_EVENT_GFX_CH_IRAVATI] = &gObjectEventGraphicsInfo_ChIravati,
+    [OBJ_EVENT_GFX_CH_STUDENT_F] = &gObjectEventGraphicsInfo_ChStudentF,
+    [OBJ_EVENT_GFX_CH_TREKKER_F] = &gObjectEventGraphicsInfo_ChTrekkerF,
+    [OBJ_EVENT_GFX_CH_ENGINEER_F] = &gObjectEventGraphicsInfo_ChEngineerF,
+    [OBJ_EVENT_GFX_CH_RANGER_M] = &gObjectEventGraphicsInfo_ChRangerM,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

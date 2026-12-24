@@ -3146,4 +3146,31 @@ static const struct SpriteFrameImage sPicTable_ChUmbMarigold[] = {
 static const struct SpriteFrameImage sPicTable_ChUmbStudent[] = {
     overworld_ascending_frames(gObjectEventPic_ChUmbStudent, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_ChAnswer2M[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAnswer2M, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChAnswer2F[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAnswer2F, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChOfficer[] = {
+    overworld_ascending_frames(gObjectEventPic_ChOfficer, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChVamsi[] = {
+    overworld_ascending_frames(gObjectEventPic_ChVamsi, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChIravati[] = {
+    overworld_ascending_frames(gObjectEventPic_ChIravati, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChStudentF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChStudentF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChTrekkerF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChTrekkerF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChEngineerF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChEngineerF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChRangerM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChRangerM, 2, 4),
+};
 // [/chakra cast]

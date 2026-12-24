@@ -12824,7 +12824,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_KARTIK ===
 Name: Kartik
 Class: Forest Ranger
-Pic: Chakra Ranger
+Pic: Chakra Ranger M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -13050,7 +13050,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_BIDU ===
 Name: Bidu
 Class: Villager
-Pic: Chakra Picker
+Pic: Chakra Picker M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -13267,7 +13267,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_KUNA ===
 Name: Kuna
 Class: Villager
-Pic: Chakra Picker
+Pic: Chakra Picker M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -13564,7 +13564,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_SUMI ===
 Name: Sumi
 Class: Trekker
-Pic: Chakra Trekker
+Pic: Chakra Trekker F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -13577,7 +13577,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_BARUN ===
 Name: Barun
 Class: Forest Ranger
-Pic: Chakra Ranger
+Pic: Chakra Ranger M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -13617,7 +13617,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_LAKHAN ===
 Name: Lakhan
 Class: Forest Ranger
-Pic: Chakra Ranger
+Pic: Chakra Ranger M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -13703,7 +13703,7 @@ IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
 === TRAINER_CH_GELHI ===
 Name: Gelhi
 Class: Trekker
-Pic: Chakra Trekker
+Pic: Chakra Trekker F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -13760,7 +13760,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_JOGI ===
 Name: Jogi
 Class: Forest Ranger
-Pic: Chakra Ranger
+Pic: Chakra Ranger M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -14480,7 +14480,7 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 === TRAINER_CH_WHEELS ===
 Name: Rinky
 Class: Student
-Pic: Chakra Student
+Pic: Chakra Student F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -14546,7 +14546,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_MARIT ===
 Name: Manjari
 Class: Birdwatcher
-Pic: Chakra Trekker
+Pic: Chakra Trekker F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -14567,7 +14567,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_ILA ===
 Name: Ila
 Class: Trekker
-Pic: Chakra Trekker
+Pic: Chakra Trekker F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -14793,7 +14793,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_CH_KABITA ===
 Name: Kabita
 Class: Dam Engineer
-Pic: Chakra Engineer
+Pic: Chakra Engineer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -14908,7 +14908,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 === TRAINER_CH_SWAGATA ===
 Name: Swagata
 Class: Student
-Pic: Chakra Student
+Pic: Chakra Student F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -15152,7 +15152,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 === TRAINER_CH_DEBASMITA7 ===
 Name: Debasmita
 Class: Dam Engineer
-Pic: Chakra Engineer
+Pic: Chakra Engineer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -15337,7 +15337,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_CH_TULARAM8 ===
 Name: Tularam
 Class: Forest Ranger
-Pic: Chakra Ranger
+Pic: Chakra Ranger M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -15458,7 +15458,7 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 === TRAINER_CH_RAILA8 ===
 Name: Raila
 Class: Trekker
-Pic: Chakra Trekker
+Pic: Chakra Trekker F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -15570,7 +15570,7 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 === TRAINER_CH_JYOTSNA8 ===
 Name: Jyotsna
 Class: Student
-Pic: Chakra Student
+Pic: Chakra Student F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -15909,7 +15909,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_CH_TAPAS9 ===
 Name: Tapas
 Class: Answerer
-Pic: Chakra Answerer
+Pic: Chakra Answerer2
 Gender: Male
 Music: Male
 Double Battle: No
@@ -15932,7 +15932,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 === TRAINER_CH_LIPIKA9 ===
 Name: Lipika
 Class: Answerer
-Pic: Chakra Answerer F
+Pic: Chakra Answerer2 F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -16093,7 +16093,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_CH_ANJALI2 ===
 Name: Anjali
 Class: Answerer
-Pic: Chakra Answerer F
+Pic: Chakra Answerer2 F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -16116,7 +16116,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 === TRAINER_CH_SUBIR2 ===
 Name: Subir
 Class: Answerer
-Pic: Chakra Answerer
+Pic: Chakra Answerer2
 Gender: Male
 Music: Male
 Double Battle: No
@@ -16230,7 +16230,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_CH_JITEN2 ===
 Name: Jiten
 Class: Answerer
-Pic: Chakra Answerer
+Pic: Chakra Answerer2
 Gender: Male
 Music: Male
 Double Battle: No
@@ -16350,7 +16350,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_CH_NEIL2 ===
 Name: Nalin
 Class: Answerer
-Pic: Chakra Answerer
+Pic: Chakra Answerer2
 Gender: Male
 Music: Male
 Double Battle: No
@@ -16547,7 +16547,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_CH_MEENA2 ===
 Name: Meena
 Class: Student
-Pic: Chakra Student
+Pic: Chakra Student F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -16657,7 +16657,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_CH_ANNAMMA2 ===
 Name: Devayani
 Class: Dam Engineer
-Pic: Chakra Engineer
+Pic: Chakra Engineer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -16796,7 +16796,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_CH_LORNA2 ===
 Name: Mugdha
 Class: Student
-Pic: Chakra Student
+Pic: Chakra Student F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -16990,7 +16990,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 === TRAINER_CH_SUKHI2 ===
 Name: Sukhi
 Class: Student
-Pic: Chakra Student
+Pic: Chakra Student F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -17202,7 +17202,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 === TRAINER_CH_DISKET2 ===
 Name: Disket
 Class: Student
-Pic: Chakra Student
+Pic: Chakra Student F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -17409,7 +17409,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 === TRAINER_CH_NAW2 ===
 Name: Naw Paw
 Class: Student
-Pic: Chakra Student
+Pic: Chakra Student F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -17432,7 +17432,7 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 === TRAINER_CH_PRAKASH2 ===
 Name: Prakash
 Class: Local
-Pic: Chakra Ranger
+Pic: Chakra Ranger M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17665,7 +17665,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 === TRAINER_CH_KELUMANI23 ===
 Name: Keluni
 Class: Answerer
-Pic: Chakra Answerer F
+Pic: Chakra Answerer2 F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -17694,7 +17694,7 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 === TRAINER_CH_SASMI23 ===
 Name: Sasmi
 Class: Answerer
-Pic: Chakra Answerer F
+Pic: Chakra Answerer2 F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -17723,7 +17723,7 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 === TRAINER_CH_DAMO23 ===
 Name: Gokul
 Class: Answerer
-Pic: Chakra Answerer
+Pic: Chakra Answerer2
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17751,7 +17751,7 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 === TRAINER_CH_KABITA23 ===
 Name: Kabita
 Class: Answerer
-Pic: Chakra Answerer F
+Pic: Chakra Answerer2 F
 Gender: Female
 Music: Female
 Double Battle: No

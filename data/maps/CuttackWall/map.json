@@ -31,7 +31,7 @@
     },
     {
       "local_id": "LOCALID_CUTTACK_WALL_KABITA",
-      "graphics_id": "OBJ_EVENT_GFX_CH_ENGINEER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ENGINEER_F",
       "x": 50,
       "y": 33,
       "elevation": 3,

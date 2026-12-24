@@ -31,7 +31,7 @@
     },
     {
       "local_id": "LOCALID_THE_DEEP_KELUMANI",
-      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_F",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER2_F",
       "x": 20,
       "y": 30,
       "elevation": 3,
@@ -45,7 +45,7 @@
     },
     {
       "local_id": "LOCALID_THE_DEEP_SASMI",
-      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_F",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER2_F",
       "x": 12,
       "y": 23,
       "elevation": 3,
@@ -59,7 +59,7 @@
     },
     {
       "local_id": "LOCALID_THE_DEEP_DAMO",
-      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_M",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER2_M",
       "x": 37,
       "y": 29,
       "elevation": 3,
@@ -73,7 +73,7 @@
     },
     {
       "local_id": "LOCALID_THE_DEEP_KABITA",
-      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_F",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER2_F",
       "x": 46,
       "y": 23,
       "elevation": 3,
