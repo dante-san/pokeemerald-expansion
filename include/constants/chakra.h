@@ -805,6 +805,15 @@
 #define FLAG_CH_SAFENIGHT                        0x300E
 #define FLAG_CH_PRASTALK                         0x300F
 #define FLAG_CH_BINATEA                          0x3010
+#define FLAG_CH_VISIT_KALPANA                    0x3011
+#define FLAG_CH_VISIT_BARSHA                     0x3012
+#define FLAG_CH_VISIT_DIBAKAR                    0x3013
+#define FLAG_CH_VISIT_DIPTI                      0x3014
+#define FLAG_CH_VISIT_BUDHAN                     0x3015
+#define FLAG_CH_VISIT_SALOME                     0x3016
+#define FLAG_CH_VISIT_PURNA                      0x3017
+#define FLAG_CH_VISIT_JAMUNA                     0x3018
+#define FLAG_CH_VISIT_MINI                       0x3019
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.

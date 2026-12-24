@@ -59,6 +59,7 @@
 #include "move.h"
 #include "constants/abilities.h"
 #include "constants/battle_anim.h"
+#include "constants/chakra.h"
 #include "constants/battle_move_effects.h"
 #include "constants/battle_string_ids.h"
 #include "constants/battle_partner.h"
@@ -9223,6 +9224,8 @@ void ApplyExperienceMultipliers(s32 *expAmount, u8 expGetterMonId, u8 faintedBat
         *expAmount = (*expAmount * 4915) / 4096;
     if (GetConfig(B_AFFECTION_MECHANICS) == TRUE && GetMonAffectionHearts(&gParties[B_TRAINER_PLAYER][expGetterMonId]) >= AFFECTION_FOUR_HEARTS)
         *expAmount = (*expAmount * 4915) / 4096;
+    if (VarGet(VAR_ACT1_STATE) >= ACT1_DONE && (gBattleTypeFlags & BATTLE_TYPE_TRAINER)) // Chakra: the second half has bigger steps and fewer people to practise on
+        *expAmount = (*expAmount * 150) / 100;
     if (CheckBagHasItem(ITEM_EXP_CHARM, 1)) //is also for other exp boosting Powers if/when implemented
         *expAmount = (*expAmount * 150) / 100;
     if (GetConfig(B_SCALED_EXP) >= GEN_5 && GetConfig(B_SCALED_EXP) != GEN_6)

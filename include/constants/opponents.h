@@ -1093,6 +1093,15 @@
 #define TRAINER_CH_BAIDHAR25                 TRAINER_TRENT_3
 #define TRAINER_CH_BIKASH25                  TRAINER_TRENT_4
 #define TRAINER_CH_BINA25                    TRAINER_TRENT_5
+#define TRAINER_CH_KALPANA98                 TRAINER_KIRA_AND_DAN_2
+#define TRAINER_CH_BARSHA98                  TRAINER_KIRA_AND_DAN_3
+#define TRAINER_CH_DIBAKAR98                 TRAINER_KIRA_AND_DAN_4
+#define TRAINER_CH_DIPTI98                   TRAINER_KIRA_AND_DAN_5
+#define TRAINER_CH_BUDHAN98                  TRAINER_WALLY_VR_2
+#define TRAINER_CH_SALOME98                  TRAINER_WALLY_VR_3
+#define TRAINER_CH_PURNA98                   TRAINER_WALLY_VR_4
+#define TRAINER_CH_JAMUNA98                  TRAINER_WALLY_VR_5
+#define TRAINER_CH_MINI98                    TRAINER_JOHN_AND_JAY_2
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

@@ -24,19 +24,21 @@ BalugaonWhole_OnTransition:
 	setflag FLAG_TEMP_19
 	call_if_ge VAR_ACT1_STATE, ACT1_RETURNED, BalugaonWhole_EventScript_Show_TEMP_19
 	setflag FLAG_TEMP_1A
-	call BalugaonWhole_EventScript_Show_TEMP_1A
+	call_if_ge VAR_ACT1_STATE, ACT1_DONE, BalugaonWhole_EventScript_Show_TEMP_1A
 	setflag FLAG_TEMP_1B
 	call BalugaonWhole_EventScript_Show_TEMP_1B
 	setflag FLAG_TEMP_1C
 	call BalugaonWhole_EventScript_Show_TEMP_1C
 	setflag FLAG_TEMP_1D
-	call_if_ge VAR_ACT1_STATE, ACT1_LAMPS, BalugaonWhole_EventScript_Show_TEMP_1D
+	call BalugaonWhole_EventScript_Show_TEMP_1D
 	setflag FLAG_TEMP_1E
-	call BalugaonWhole_EventScript_Show_TEMP_1E
+	call_if_ge VAR_ACT1_STATE, ACT1_LAMPS, BalugaonWhole_EventScript_Show_TEMP_1E
 	setflag FLAG_TEMP_1F
-	call_if_ge VAR_ACT1_STATE, ACT1_SAFE, BalugaonWhole_EventScript_Show_TEMP_1F
+	call BalugaonWhole_EventScript_Show_TEMP_1F
 	setflag FLAG_TEMP_1
-	call_if_ge VAR_ACT1_STATE, ACT1_CHAMPION, BalugaonWhole_EventScript_Show_TEMP_1
+	call_if_ge VAR_ACT1_STATE, ACT1_SAFE, BalugaonWhole_EventScript_Show_TEMP_1
+	setflag FLAG_TEMP_2
+	call_if_ge VAR_ACT1_STATE, ACT1_CHAMPION, BalugaonWhole_EventScript_Show_TEMP_2
 	call_if_eq VAR_ACT1_STATE, ACT1_TEST1, BalugaonWhole_EventScript_At8
 	call_if_eq VAR_ACT1_STATE, ACT1_TEST2, BalugaonWhole_EventScript_At11
 	call_if_eq VAR_ACT1_STATE, ACT1_TEST3, BalugaonWhole_EventScript_At14
@@ -121,25 +123,20 @@ BalugaonWhole_EventScript_Show_TEMP_19No::
 	return
 
 BalugaonWhole_EventScript_Show_TEMP_1A::
-	goto_if_lt VAR_ACT1_STATE, ACT1_RETURNED, BalugaonWhole_EventScript_Show_TEMP_1ANo
-	goto_if_set FLAG_CH_SAHOO_OUT, BalugaonWhole_EventScript_Show_TEMP_1ANo
 	clearflag FLAG_TEMP_1A
-BalugaonWhole_EventScript_Show_TEMP_1ANo:
 	return
 
 BalugaonWhole_EventScript_Show_TEMP_1B::
 	goto_if_lt VAR_ACT1_STATE, ACT1_RETURNED, BalugaonWhole_EventScript_Show_TEMP_1BNo
-	goto_if_eq VAR_0x8000, TIME_DAY, BalugaonWhole_EventScript_Show_TEMP_1B1
-	goto_if_eq VAR_0x8000, TIME_EVENING, BalugaonWhole_EventScript_Show_TEMP_1B1
-	goto BalugaonWhole_EventScript_Show_TEMP_1BNo
-BalugaonWhole_EventScript_Show_TEMP_1B1:
+	goto_if_set FLAG_CH_SAHOO_OUT, BalugaonWhole_EventScript_Show_TEMP_1BNo
 	clearflag FLAG_TEMP_1B
 BalugaonWhole_EventScript_Show_TEMP_1BNo:
 	return
 
 BalugaonWhole_EventScript_Show_TEMP_1C::
 	goto_if_lt VAR_ACT1_STATE, ACT1_RETURNED, BalugaonWhole_EventScript_Show_TEMP_1CNo
-	goto_if_eq VAR_0x8000, TIME_MORNING, BalugaonWhole_EventScript_Show_TEMP_1C1
+	goto_if_eq VAR_0x8000, TIME_DAY, BalugaonWhole_EventScript_Show_TEMP_1C1
+	goto_if_eq VAR_0x8000, TIME_EVENING, BalugaonWhole_EventScript_Show_TEMP_1C1
 	goto BalugaonWhole_EventScript_Show_TEMP_1CNo
 BalugaonWhole_EventScript_Show_TEMP_1C1:
 	clearflag FLAG_TEMP_1C
@@ -147,27 +144,36 @@ BalugaonWhole_EventScript_Show_TEMP_1CNo:
 	return
 
 BalugaonWhole_EventScript_Show_TEMP_1D::
-	goto_if_ge VAR_ACT1_STATE, ACT1_DONE, BalugaonWhole_EventScript_Show_TEMP_1DNo
+	goto_if_lt VAR_ACT1_STATE, ACT1_RETURNED, BalugaonWhole_EventScript_Show_TEMP_1DNo
+	goto_if_eq VAR_0x8000, TIME_MORNING, BalugaonWhole_EventScript_Show_TEMP_1D1
+	goto BalugaonWhole_EventScript_Show_TEMP_1DNo
+BalugaonWhole_EventScript_Show_TEMP_1D1:
 	clearflag FLAG_TEMP_1D
-	return
-
-BalugaonWhole_EventScript_Show_TEMP_1DNo::
+BalugaonWhole_EventScript_Show_TEMP_1DNo:
 	return
 
 BalugaonWhole_EventScript_Show_TEMP_1E::
-	goto_if_lt VAR_ACT1_STATE, ACT1_LAMPS, BalugaonWhole_EventScript_Show_TEMP_1ENo
 	goto_if_ge VAR_ACT1_STATE, ACT1_DONE, BalugaonWhole_EventScript_Show_TEMP_1ENo
-	goto_if_unset FLAG_CH_SAHOO_ON, BalugaonWhole_EventScript_Show_TEMP_1ENo
 	clearflag FLAG_TEMP_1E
-BalugaonWhole_EventScript_Show_TEMP_1ENo:
+	return
+
+BalugaonWhole_EventScript_Show_TEMP_1ENo::
 	return
 
 BalugaonWhole_EventScript_Show_TEMP_1F::
+	goto_if_lt VAR_ACT1_STATE, ACT1_LAMPS, BalugaonWhole_EventScript_Show_TEMP_1FNo
+	goto_if_ge VAR_ACT1_STATE, ACT1_DONE, BalugaonWhole_EventScript_Show_TEMP_1FNo
+	goto_if_unset FLAG_CH_SAHOO_ON, BalugaonWhole_EventScript_Show_TEMP_1FNo
 	clearflag FLAG_TEMP_1F
+BalugaonWhole_EventScript_Show_TEMP_1FNo:
 	return
 
 BalugaonWhole_EventScript_Show_TEMP_1::
 	clearflag FLAG_TEMP_1
+	return
+
+BalugaonWhole_EventScript_Show_TEMP_2::
+	clearflag FLAG_TEMP_2
 	return
 
 BalugaonWhole_EventScript_At8::
@@ -816,23 +822,37 @@ BalugaonWhole_EventScript_Wooper::
 	release
 	end
 
-BalugaonWhole_EventScript_Kuku::
+BalugaonWhole_EventScript_Kuku3::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_CHAMPION, BalugaonWhole_EventScript_Kuku_c0
-	goto_if_ge VAR_ACT1_STATE, ACT1_TEST1, BalugaonWhole_EventScript_Kuku_c1
+	goto_if_ge VAR_ACT1_STATE, ACT1_CHAMPION, BalugaonWhole_EventScript_Kuku3_c0
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL9, BalugaonWhole_EventScript_Kuku3_c1
 	setspeaker Name_Kuku
 	msgbox BalugaonWhole_Text_120, MSGBOX_DEFAULT
 	release
 	end
-BalugaonWhole_EventScript_Kuku_c0::
+BalugaonWhole_EventScript_Kuku3_c0::
 	setspeaker Name_Kuku
 	msgbox BalugaonWhole_Text_121, MSGBOX_DEFAULT
 	release
 	end
-BalugaonWhole_EventScript_Kuku_c1::
+BalugaonWhole_EventScript_Kuku3_c1::
 	setspeaker Name_Kuku
 	msgbox BalugaonWhole_Text_122, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonWhole_EventScript_Kuku::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_TEST1, BalugaonWhole_EventScript_Kuku_c0
+	setspeaker Name_Kuku
+	msgbox BalugaonWhole_Text_123, MSGBOX_DEFAULT
+	release
+	end
+BalugaonWhole_EventScript_Kuku_c0::
+	setspeaker Name_Kuku
+	msgbox BalugaonWhole_Text_124, MSGBOX_DEFAULT
 	release
 	end
 
@@ -843,7 +863,7 @@ BalugaonWhole_EventScript_Phanpy::
 	playmoncry SPECIES_PHANPY, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_123, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_125, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -856,27 +876,27 @@ BalugaonWhole_EventScript_Sahoo::
 	goto_if_ge VAR_ACT1_STATE, ACT1_NORAIN, BalugaonWhole_EventScript_Sahoo_c2
 	goto_if_ge VAR_ACT1_STATE, ACT1_DONE, BalugaonWhole_EventScript_Sahoo_c3
 	setspeaker Name_Sahoo
-	msgbox BalugaonWhole_Text_124, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_126, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Sahoo_c0::
 	setspeaker Name_Sahoo
-	msgbox BalugaonWhole_Text_125, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_127, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Sahoo_c1::
 	setspeaker Name_Sahoo
-	msgbox BalugaonWhole_Text_126, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_128, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Sahoo_c2::
 	setspeaker Name_Sahoo
-	msgbox BalugaonWhole_Text_127, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_129, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Sahoo_c3::
 	setspeaker Name_Sahoo
-	msgbox BalugaonWhole_Text_128, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_130, MSGBOX_DEFAULT
 	release
 	end
 
@@ -887,7 +907,7 @@ BalugaonWhole_EventScript_Miltank::
 	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_129, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_131, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -900,27 +920,27 @@ BalugaonWhole_EventScript_Boatman::
 	goto_if_ge VAR_ACT1_STATE, ACT1_NORAIN, BalugaonWhole_EventScript_Boatman_c2
 	goto_if_ge VAR_ACT1_STATE, ACT1_DONE, BalugaonWhole_EventScript_Boatman_c3
 	setspeaker Name_Boatman
-	msgbox BalugaonWhole_Text_130, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_132, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Boatman_c0::
 	setspeaker Name_Boatman
-	msgbox BalugaonWhole_Text_131, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_133, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Boatman_c1::
 	setspeaker Name_Boatman
-	msgbox BalugaonWhole_Text_132, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_134, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Boatman_c2::
 	setspeaker Name_Boatman
-	msgbox BalugaonWhole_Text_133, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_135, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Boatman_c3::
 	setspeaker Name_Boatman
-	msgbox BalugaonWhole_Text_134, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_136, MSGBOX_DEFAULT
 	release
 	end
 
@@ -931,31 +951,31 @@ BalugaonWhole_EventScript_Gull::
 	playmoncry SPECIES_WINGULL, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_135, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_137, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
 BalugaonWhole_EventScript_Sign2::
-	msgbox BalugaonWhole_Text_136, MSGBOX_SIGN
+	msgbox BalugaonWhole_Text_138, MSGBOX_SIGN
 	end
 
 BalugaonWhole_EventScript_PrasDoor::
 	lockall
 	goto_if_set FLAG_CH_DOORHOME, BalugaonWhole_EventScript_PrasDoor_his
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_137, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_139, MSGBOX_DEFAULT
 	releaseall
 	end
 BalugaonWhole_EventScript_PrasDoor_his::
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_138, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_140, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_139, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_141, MSGBOX_DEFAULT
 	goto_if_lt VAR_ACT1_STATE, ACT1_DONE, BalugaonWhole_EventScript_PrasDoor_end
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_140, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_142, MSGBOX_DEFAULT
 BalugaonWhole_EventScript_PrasDoor_end::
 	releaseall
 	end
@@ -963,24 +983,24 @@ BalugaonWhole_EventScript_PrasDoor_end::
 BalugaonWhole_EventScript_West::
 	lockall
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_141, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_143, MSGBOX_DEFAULT
 	releaseall
 	end
 
 BalugaonWhole_EventScript_Lamps::
 	lockall
 	setvar VAR_0x8009, 0
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_142
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_144
 	waitmovement 0
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_143, MSGBOX_DEFAULT
-	setspeaker Name_Voice
-	msgbox BalugaonWhole_Text_144, MSGBOX_DEFAULT
-	setspeaker Name_Voice
 	msgbox BalugaonWhole_Text_145, MSGBOX_DEFAULT
-	setspeaker Name_Tukuna
+	setspeaker Name_Voice
 	msgbox BalugaonWhole_Text_146, MSGBOX_DEFAULT
+	setspeaker Name_Voice
+	msgbox BalugaonWhole_Text_147, MSGBOX_DEFAULT
+	setspeaker Name_Tukuna
+	msgbox BalugaonWhole_Text_148, MSGBOX_DEFAULT
 	closemessage
 	delay 30
 	playse SE_CLICK
@@ -990,18 +1010,18 @@ BalugaonWhole_EventScript_Lamps::
 	playse SE_CLICK
 	delay 60
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_147, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_149, MSGBOX_DEFAULT
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
 	setspeaker Name_Ma
-	msgbox BalugaonWhole_Text_148, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_150, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_BALUGAON_WHOLE_BIKASH2, BalugaonWhole_Movement_149
+	applymovement LOCALID_BALUGAON_WHOLE_BIKASH2, BalugaonWhole_Movement_151
 	waitmovement 0
 	setspeaker Name_Bikash2
-	msgbox BalugaonWhole_Text_150, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_152, MSGBOX_DEFAULT
 	setspeaker Name_Aja
-	msgbox BalugaonWhole_Text_151, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_153, MSGBOX_DEFAULT
 	closemessage
 	releaseall
 	end
@@ -1010,7 +1030,7 @@ BalugaonWhole_EventScript_Bikash2::
 	lock
 	faceplayer
 	setspeaker Name_Bikash2
-	msgbox BalugaonWhole_Text_152, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_154, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1018,7 +1038,7 @@ BalugaonWhole_EventScript_Mini::
 	lock
 	faceplayer
 	setspeaker Name_Mini
-	msgbox BalugaonWhole_Text_153, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_155, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1029,7 +1049,7 @@ BalugaonWhole_EventScript_Tiger::
 	playmoncry SPECIES_STOUTLAND, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_154, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_156, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -1038,7 +1058,7 @@ BalugaonWhole_EventScript_AnanyaN::
 	lock
 	faceplayer
 	setspeaker Name_Ananya
-	msgbox BalugaonWhole_Text_155, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_157, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1047,21 +1067,21 @@ BalugaonWhole_EventScript_Boat::
 	goto_if_set FLAG_CH_PAPERHOME, BalugaonWhole_EventScript_Boat_x
 	goto_if_unset FLAG_CH_PAPERBOAT, BalugaonWhole_EventScript_Boat_x
 	setflag FLAG_CH_PAPERHOME
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_156
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_158
 	waitmovement 0
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_157, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_159, MSGBOX_DEFAULT
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_158, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox BalugaonWhole_Text_159, MSGBOX_DEFAULT
-	setspeaker NULL
 	msgbox BalugaonWhole_Text_160, MSGBOX_DEFAULT
-	delay 60
 	setspeaker NULL
 	msgbox BalugaonWhole_Text_161, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_162, MSGBOX_DEFAULT
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_163, MSGBOX_DEFAULT
 	closemessage
 BalugaonWhole_EventScript_Boat_x::
 	releaseall
@@ -1085,11 +1105,11 @@ BalugaonWhole_EventScript_Whale::
 	goto_if_set FLAG_CH_WHALE, BalugaonWhole_EventScript_Whale_more
 	setflag FLAG_CH_WHALE
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_162, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox BalugaonWhole_Text_163, MSGBOX_DEFAULT
-	setspeaker NULL
 	msgbox BalugaonWhole_Text_164, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_165, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_166, MSGBOX_DEFAULT
 	goto BalugaonWhole_EventScript_Whale_down
 BalugaonWhole_EventScript_Whale_more::
 	goto_if_set FLAG_CH_SONG_ALL, BalugaonWhole_EventScript_Whale_known
@@ -1103,9 +1123,9 @@ BalugaonWhole_EventScript_Whale_more::
 	goto_if_unset FLAG_CH_SONG_KORAPUT, BalugaonWhole_EventScript_Whale_part
 	setflag FLAG_CH_SONG_ALL
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_165, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_167, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_166, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_168, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playmoncry SPECIES_WAILORD, CRY_MODE_NORMAL
@@ -1114,23 +1134,23 @@ BalugaonWhole_EventScript_Whale_more::
 	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
 	waitmoncry
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_167, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox BalugaonWhole_Text_168, MSGBOX_DEFAULT
-	delay 40
-	setspeaker NULL
 	msgbox BalugaonWhole_Text_169, MSGBOX_DEFAULT
 	setspeaker NULL
 	msgbox BalugaonWhole_Text_170, MSGBOX_DEFAULT
+	delay 40
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_171, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_172, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	giveitem ITEM_SHELL_BELL
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_171, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_173, MSGBOX_DEFAULT
 	goto BalugaonWhole_EventScript_Whale_down
 BalugaonWhole_EventScript_Whale_known::
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_172, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_174, MSGBOX_DEFAULT
 	goto BalugaonWhole_EventScript_Whale_down
 BalugaonWhole_EventScript_Whale_part::
 	goto_if_unset FLAG_CH_SONG_KHORDHA, BalugaonWhole_EventScript_Whale_few
@@ -1142,21 +1162,21 @@ BalugaonWhole_EventScript_Whale_part::
 	goto_if_set FLAG_CH_SONG_SIX, BalugaonWhole_EventScript_Whale_few
 	setflag FLAG_CH_SONG_SIX
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_173, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_175, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_174, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_176, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playmoncry SPECIES_WAILORD, CRY_MODE_NORMAL
 	waitmoncry
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_175, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_177, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_176, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_178, MSGBOX_DEFAULT
 	goto BalugaonWhole_EventScript_Whale_down
 BalugaonWhole_EventScript_Whale_few::
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_177, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_179, MSGBOX_DEFAULT
 BalugaonWhole_EventScript_Whale_down::
 	closemessage
 	delay 40
@@ -1166,7 +1186,7 @@ BalugaonWhole_EventScript_Whale_down::
 	return
 BalugaonWhole_EventScript_Whale_day::
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_178, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_180, MSGBOX_DEFAULT
 	return
 
 BalugaonWhole_EventScript_Speech0::
@@ -1182,46 +1202,46 @@ BalugaonWhole_EventScript_Prasanta::
 	lock
 	faceplayer
 	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_179, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_180, MSGBOX_DEFAULT
-	delay 30
-	goto_if_set FLAG_CH_DOORHOME, BalugaonWhole_EventScript_Prasanta_his
-	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_181, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_182, MSGBOX_DEFAULT
-	goto BalugaonWhole_EventScript_Prasanta_both
-BalugaonWhole_EventScript_Prasanta_his::
-	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_183
-	waitmovement 0
+	delay 30
+	goto_if_set FLAG_CH_DOORHOME, BalugaonWhole_EventScript_Prasanta_his
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_183, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_184, MSGBOX_DEFAULT
-	delay 50
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_185, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox BalugaonWhole_Text_186, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_187, MSGBOX_DEFAULT
-	delay 60
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_188, MSGBOX_DEFAULT
-BalugaonWhole_EventScript_Prasanta_both::
-	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_189
+	goto BalugaonWhole_EventScript_Prasanta_both
+BalugaonWhole_EventScript_Prasanta_his::
+	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_185
 	waitmovement 0
 	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_190, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_186, MSGBOX_DEFAULT
+	delay 50
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_187, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_191, MSGBOX_YESNO
+	msgbox BalugaonWhole_Text_188, MSGBOX_DEFAULT
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_189, MSGBOX_DEFAULT
+	delay 60
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_190, MSGBOX_DEFAULT
+BalugaonWhole_EventScript_Prasanta_both::
+	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_191
+	waitmovement 0
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_192, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_193, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, BalugaonWhole_EventScript_Prasanta_wait
 	setflag FLAG_CH_STOODWITH
 	goto BalugaonWhole_EventScript_Prasanta_go
 BalugaonWhole_EventScript_Prasanta_wait::
 	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_192, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_194, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_193, MSGBOX_YESNO
+	msgbox BalugaonWhole_Text_195, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, BalugaonWhole_EventScript_Prasanta_later
 	clearflag FLAG_CH_STOODWITH
 BalugaonWhole_EventScript_Prasanta_go::
@@ -1237,7 +1257,7 @@ BalugaonWhole_EventScript_Prasanta_go::
 	end
 BalugaonWhole_EventScript_Prasanta_later::
 	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_194, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_196, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1245,113 +1265,113 @@ BalugaonWhole_EventScript_Speech::
 	lockall
 	setvar VAR_0x8009, 0
 	playbgm MUS_DUMMY, FALSE
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_195
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_197
 	waitmovement 0
-	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_196
+	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_198
 	waitmovement 0
 	delay 60
 	setspeaker Name_Sahoo
-	msgbox BalugaonWhole_Text_197, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_198, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_199, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_200, MSGBOX_DEFAULT
-	delay 50
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_201, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_202, MSGBOX_DEFAULT
+	delay 50
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_203, MSGBOX_DEFAULT
-	delay 60
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_204, MSGBOX_DEFAULT
-	delay 90
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_205, MSGBOX_DEFAULT
+	delay 60
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_206, MSGBOX_DEFAULT
+	delay 90
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_207, MSGBOX_DEFAULT
 	closemessage
 	delay 120
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_206, MSGBOX_DEFAULT
-	delay 40
-	applymovement LOCALID_BALUGAON_WHOLE_KALIA_N, BalugaonWhole_Movement_207
-	waitmovement 0
-	setspeaker Name_Kalia
 	msgbox BalugaonWhole_Text_208, MSGBOX_DEFAULT
-	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_209
+	delay 40
+	applymovement LOCALID_BALUGAON_WHOLE_KALIA_N, BalugaonWhole_Movement_209
 	waitmovement 0
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_210, MSGBOX_DEFAULT
 	setspeaker Name_Kalia
-	msgbox BalugaonWhole_Text_211, MSGBOX_DEFAULT
-	delay 50
+	msgbox BalugaonWhole_Text_210, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_211
+	waitmovement 0
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_212, MSGBOX_DEFAULT
+	setspeaker Name_Kalia
+	msgbox BalugaonWhole_Text_213, MSGBOX_DEFAULT
+	delay 50
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_214, MSGBOX_DEFAULT
 	closemessage
 	delay 150
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_213, MSGBOX_DEFAULT
-	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_214
+	msgbox BalugaonWhole_Text_215, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_216
 	waitmovement 0
 	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_215, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_217, MSGBOX_DEFAULT
 	closemessage
 	playse SE_CLICK
 	delay 60
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_216, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_218, MSGBOX_DEFAULT
 	delay 40
-	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_217
+	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_219
 	waitmovement 0
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_218
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_220
 	waitmovement 0
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_219, MSGBOX_DEFAULT
-	goto_if_unset FLAG_CH_STOODWITH, BalugaonWhole_EventScript_Speech_far
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_220, MSGBOX_DEFAULT
-BalugaonWhole_EventScript_Speech_far::
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_221, MSGBOX_DEFAULT
+	goto_if_unset FLAG_CH_STOODWITH, BalugaonWhole_EventScript_Speech_far
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_222, MSGBOX_DEFAULT
+BalugaonWhole_EventScript_Speech_far::
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_223, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_222, MSGBOX_YESNO
+	msgbox BalugaonWhole_Text_224, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, BalugaonWhole_EventScript_Speech_quiet
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_223, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_225, MSGBOX_DEFAULT
 	delay 60
 	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_224, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_226, MSGBOX_DEFAULT
 	setflag FLAG_CH_TOLDHIMNO
 	goto BalugaonWhole_EventScript_Speech_on
 BalugaonWhole_EventScript_Speech_quiet::
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_225, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_226, MSGBOX_DEFAULT
-BalugaonWhole_EventScript_Speech_on::
-	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_227, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_228, MSGBOX_DEFAULT
-	delay 40
+BalugaonWhole_EventScript_Speech_on::
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_229, MSGBOX_DEFAULT
-	closemessage
-	delay 60
-	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_230
-	waitmovement 0
-	setspeaker NULL
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_230, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_231, MSGBOX_DEFAULT
 	closemessage
+	delay 60
 	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_232
 	waitmovement 0
-	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_233
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_233, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_234
+	waitmovement 0
+	applymovement LOCALID_BALUGAON_WHOLE_PRASANTA, BalugaonWhole_Movement_235
 	waitmovement 0
 	delay 30
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_234, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_236, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	setvar VAR_0x8004, FILM_SAILS
@@ -1373,26 +1393,26 @@ BalugaonWhole_EventScript_Speech_on::
 BalugaonWhole_EventScript_After::
 	lockall
 	setvar VAR_0x8009, 0
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_235
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_237
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_236, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_238, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_237, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_239, MSGBOX_DEFAULT
 	closemessage
 	delay 60
-	applymovement LOCALID_BALUGAON_WHOLE_PHANPY, BalugaonWhole_Movement_238
+	applymovement LOCALID_BALUGAON_WHOLE_PHANPY, BalugaonWhole_Movement_240
 	waitmovement 0
 	playmoncry SPECIES_PHANPY, CRY_MODE_NORMAL
 	waitmoncry
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_239, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_241, MSGBOX_DEFAULT
 	closemessage
 	playfanfare MUS_LEVEL_UP
 	waitfanfare
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_240, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_242, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1405,31 +1425,31 @@ BalugaonWhole_EventScript_Dry_end::
 BalugaonWhole_EventScript_Morning::
 	lockall
 	setvar VAR_0x8009, 0
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_241
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_243
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_242, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_244, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_243, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_245, MSGBOX_DEFAULT
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_244, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_246, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_245, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_247, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_246, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_248, MSGBOX_DEFAULT
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_247, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_249, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playfanfare MUS_LEVEL_UP
 	waitfanfare
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_248, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_250, MSGBOX_DEFAULT
 	closemessage
 	releaseall
 	end
@@ -1440,29 +1460,29 @@ BalugaonWhole_EventScript_Prasanta7::
 	goto_if_set FLAG_CH_PRASTALK, BalugaonWhole_EventScript_Prasanta7_after
 	setflag FLAG_CH_PRASTALK
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_249, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_250, MSGBOX_DEFAULT
-	delay 40
-	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_251, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_252, MSGBOX_DEFAULT
 	delay 40
-	setspeaker NULL
+	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_253, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox BalugaonWhole_Text_254, MSGBOX_DEFAULT
 	delay 40
 	setspeaker NULL
 	msgbox BalugaonWhole_Text_255, MSGBOX_DEFAULT
+	setspeaker Name_Prasanta
+	msgbox BalugaonWhole_Text_256, MSGBOX_DEFAULT
+	delay 40
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_257, MSGBOX_DEFAULT
 	release
 	end
 BalugaonWhole_EventScript_Prasanta7_after::
 	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_256, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_258, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox BalugaonWhole_Text_257, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_259, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1470,56 +1490,56 @@ BalugaonWhole_EventScript_Home::
 	lockall
 	setvar VAR_CH_ENDING, 2
 	setobjectxy LOCALID_BALUGAON_WHOLE_TIKILI, 31, 14
-	applymovement LOCALID_BALUGAON_WHOLE_TIKILI, BalugaonWhole_Movement_258
+	applymovement LOCALID_BALUGAON_WHOLE_TIKILI, BalugaonWhole_Movement_260
 	waitmovement 0
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_259
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_261
 	waitmovement 0
 	delay 80
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_260, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_262, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_261, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_263, MSGBOX_DEFAULT
 	closemessage
 	delay 60
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_262
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_264
 	waitmovement 0
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_263, MSGBOX_DEFAULT
-	setspeaker Name_Tikili
-	msgbox BalugaonWhole_Text_264, MSGBOX_DEFAULT
-	delay 30
-	setspeaker Name_Tikili
 	msgbox BalugaonWhole_Text_265, MSGBOX_DEFAULT
 	setspeaker Name_Tikili
 	msgbox BalugaonWhole_Text_266, MSGBOX_DEFAULT
-	delay 40
+	delay 30
 	setspeaker Name_Tikili
 	msgbox BalugaonWhole_Text_267, MSGBOX_DEFAULT
-	delay 40
 	setspeaker Name_Tikili
 	msgbox BalugaonWhole_Text_268, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Tikili
+	msgbox BalugaonWhole_Text_269, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Tikili
+	msgbox BalugaonWhole_Text_270, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_269, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_271, MSGBOX_DEFAULT
 	delay 60
-	setspeaker NULL
-	msgbox BalugaonWhole_Text_270, MSGBOX_DEFAULT
-	closemessage
-	delay 60
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_271
-	waitmovement 0
 	setspeaker NULL
 	msgbox BalugaonWhole_Text_272, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_273
+	waitmovement 0
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_274, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	playse SE_DOOR
 	delay 60
-	applymovement LOCALID_BALUGAON_WHOLE_TIKILI, BalugaonWhole_Movement_273
+	applymovement LOCALID_BALUGAON_WHOLE_TIKILI, BalugaonWhole_Movement_275
 	waitmovement 0
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_274, MSGBOX_DEFAULT
+	msgbox BalugaonWhole_Text_276, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	fadescreen FADE_TO_BLACK
@@ -1528,15 +1548,15 @@ BalugaonWhole_EventScript_Home::
 	waitstate
 	delay 30
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_275, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox BalugaonWhole_Text_276, MSGBOX_DEFAULT
-	setspeaker NULL
 	msgbox BalugaonWhole_Text_277, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_278, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonWhole_Text_279, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_278
+	applymovement LOCALID_PLAYER, BalugaonWhole_Movement_280
 	waitmovement 0
-	applymovement LOCALID_BALUGAON_WHOLE_TIKILI, BalugaonWhole_Movement_279
+	applymovement LOCALID_BALUGAON_WHOLE_TIKILI, BalugaonWhole_Movement_281
 	waitmovement 0
 	delay 60
 	releaseall
@@ -1545,11 +1565,11 @@ BalugaonWhole_EventScript_Home::
 BalugaonWhole_EventScript_Tikili::
 	lock
 	setspeaker NULL
-	msgbox BalugaonWhole_Text_280, MSGBOX_DEFAULT
-	setspeaker Name_Tikili
-	msgbox BalugaonWhole_Text_281, MSGBOX_DEFAULT
-	setspeaker Name_Tikili
 	msgbox BalugaonWhole_Text_282, MSGBOX_DEFAULT
+	setspeaker Name_Tikili
+	msgbox BalugaonWhole_Text_283, MSGBOX_DEFAULT
+	setspeaker Name_Tikili
+	msgbox BalugaonWhole_Text_284, MSGBOX_DEFAULT
 	release
 	end
 
@@ -2517,8 +2537,9 @@ BalugaonWhole_Text_119:
 	.string "shoe. It’s got a foot in it. It’s Kuku’s.$"
 
 BalugaonWhole_Text_120:
-	.string "When I’m eight, I’m going to be the gym,\n"
-	.string "too.$"
+	.string "There’s a lady in there. She came on the\n"
+	.string "MILK. She’s been walking up and down\l"
+	.string "your hall, counting.$"
 
 BalugaonWhole_Text_121:
 	.string "I’ve got my big tooth coming. It’s\n"
@@ -2526,39 +2547,51 @@ BalugaonWhole_Text_121:
 	.string "people that it was the storm.$"
 
 BalugaonWhole_Text_122:
+	.string "I’m doing the chair. For people who’ve\n"
+	.string "come to fight you. They’ve come on\l"
+	.string "BUSES. There’s nearly always one in\l"
+	.string "there.\p"
+	.string "I say, “Name, please.” And then I say,\n"
+	.string "“Wipe your feet.”$"
+
+BalugaonWhole_Text_123:
+	.string "When I’m eight, I’m going to be the gym,\n"
+	.string "too.$"
+
+BalugaonWhole_Text_124:
 	.string "I’m in the FRONT. I’ve been here since\n"
 	.string "four. I’ve got to be excused, but I’m\l"
 	.string "not going.$"
 
-BalugaonWhole_Text_123:
+BalugaonWhole_Text_125:
 	.string "The Professor’s Phanpy. She’s back on\n"
 	.string "the step, on the left side, where the\l"
 	.string "Professor’s foot used to be. She moves\l"
 	.string "over. She’s never moved over before.$"
 
-BalugaonWhole_Text_124:
+BalugaonWhole_Text_126:
 	.string "I came for nine days, in September.\n"
 	.string "They’ve given me a house. I didn’t ASK\l"
 	.string "for a house, I only said I liked the\l"
 	.string "window.$"
 
-BalugaonWhole_Text_125:
+BalugaonWhole_Text_127:
 	.string "They asked me for the picture of the\n"
 	.string "year. I sent them the door. Just the\l"
 	.string "door, shut. They sent it back and said,\l"
 	.string "“There’s nobody in it.”\p"
 	.string "I said, “There’s four hundred and six.”$"
 
-BalugaonWhole_Text_126:
+BalugaonWhole_Text_128:
 	.string "I didn’t film it. I was holding one end of\n"
 	.string "a bed.$"
 
-BalugaonWhole_Text_127:
+BalugaonWhole_Text_129:
 	.string "I’ve got nothing to film. It’s the same\n"
 	.string "picture, every day. That IS the story.\l"
 	.string "Nobody’ll print it.$"
 
-BalugaonWhole_Text_128:
+BalugaonWhole_Text_130:
 	.string "Eleven million. I’ve got it here. Eleven\n"
 	.string "million people, and there’s eight\l"
 	.string "seconds in the middle of it where\l"
@@ -2566,156 +2599,156 @@ BalugaonWhole_Text_128:
 	.string "They want me in Delhi. I said, I’ve got a\n"
 	.string "wall to finish.$"
 
-BalugaonWhole_Text_129:
+BalugaonWhole_Text_131:
 	.string "Miltank’s got a marigold behind one ear.\n"
 	.string "It’s eaten the one behind the other.$"
 
-BalugaonWhole_Text_130:
+BalugaonWhole_Text_132:
 	.string "Seventh coat. She’s wider than she was.\n"
 	.string "It’s all paint.$"
 
-BalugaonWhole_Text_131:
+BalugaonWhole_Text_133:
 	.string "I took her out this morning. With the\n"
 	.string "oars. All the birds went up at once, and\l"
 	.string "then they thought about it, and they\l"
 	.string "came down again.$"
 
-BalugaonWhole_Text_132:
+BalugaonWhole_Text_134:
 	.string "Eighth coat! She needs an EIGHTH coat!$"
 
-BalugaonWhole_Text_133:
+BalugaonWhole_Text_135:
 	.string "I’m in the right place. It’s the lake\n"
 	.string "that’s moved.$"
 
-BalugaonWhole_Text_134:
+BalugaonWhole_Text_136:
 	.string "Mine’s still here. They didn’t ask. I left\n"
 	.string "her where they could see her, too.\p"
 	.string "I don’t know what I’d have said.$"
 
-BalugaonWhole_Text_135:
+BalugaonWhole_Text_137:
 	.string "Three eggs, and then three more, right\n"
 	.string "beside the siren. They’re going to be\l"
 	.string "the deafest Wingull in Odisha.$"
 
-BalugaonWhole_Text_136:
+BalugaonWhole_Text_138:
 	.string "THE BALUGAON GYM.\p"
 	.string "Eight chalk boxes, eight ticks. Under\n"
 	.string "them somebody’s drawn a ninth, and then\l"
 	.string "a lot more, right along the wall and\l"
 	.string "round the corner.$"
 
-BalugaonWhole_Text_137:
+BalugaonWhole_Text_139:
 	.string "The door of Prasanta’s house. It isn’t\n"
 	.string "locked. There’s a pair of his old sandals\l"
 	.string "on the step, and somebody’s mended the\l"
 	.string "strap.$"
 
-BalugaonWhole_Text_138:
+BalugaonWhole_Text_140:
 	.string "It came on Bulia’s father’s cart,\n"
 	.string "standing up, the whole forty-one\l"
 	.string "kilometres. They took the new one off,\l"
 	.string "and they hung this. Nobody said a word\l"
 	.string "the whole time, except “left a bit”.$"
 
-BalugaonWhole_Text_139:
+BalugaonWhole_Text_141:
 	.string "“MITU 9.” There’s a lot of post above it.$"
 
-BalugaonWhole_Text_140:
+BalugaonWhole_Text_142:
 	.string "There’s a new mark, right up at the top,\n"
 	.string "by the frame. “BAPA. TIPTOES.” The\l"
 	.string "pencil’s on the step.$"
 
-BalugaonWhole_Text_141:
+BalugaonWhole_Text_143:
 	.string "There isn’t a barrier. There’s a stick in\n"
 	.string "the ground where it used to be, and a\l"
 	.string "page on the stick, in crayon. “IT’S FINE.\l"
 	.string "TOLD YOU. M.”$"
 
-BalugaonWhole_Movement_142:
+BalugaonWhole_Movement_144:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_143:
+BalugaonWhole_Text_145:
 	.string "Nobody’s doing anything. Two hundred\n"
 	.string "and ten people are standing in the dark,\l"
 	.string "looking at the sky, not doing anything\l"
 	.string "as hard as they can.$"
 
-BalugaonWhole_Text_144:
+BalugaonWhole_Text_146:
 	.string "…Is it now?$"
 
-BalugaonWhole_Text_145:
+BalugaonWhole_Text_147:
 	.string "NO! Wait! He’s not STRAIGHT!$"
 
-BalugaonWhole_Text_146:
+BalugaonWhole_Text_148:
 	.string "I’m on the LADDER! Everybody look! I’m\n"
 	.string "up the LADDER!$"
 
-BalugaonWhole_Text_147:
+BalugaonWhole_Text_149:
 	.string "All along the roof, and down the rail,\n"
 	.string "and round the door, and then the next\l"
 	.string "house, and the next one. And then the\l"
 	.string "pier, and then the water.$"
 
-BalugaonWhole_Text_148:
+BalugaonWhole_Text_150:
 	.string "That’s from everybody. It was going to\n"
 	.string "be a cake.$"
 
-BalugaonWhole_Movement_149:
+BalugaonWhole_Movement_151:
 	emote_exclamation_mark
 	step_end
 
-BalugaonWhole_Text_150:
+BalugaonWhole_Text_152:
 	.string "He’s come. …He’s been at his own gate\n"
 	.string "since it got dark. He won’t go in.$"
 
-BalugaonWhole_Text_151:
+BalugaonWhole_Text_153:
 	.string "Let him be a minute. Go and see your\n"
 	.string "lamps, child. Go right down to the end.\l"
 	.string "He’ll be there when you come back. He\l"
 	.string "said so.$"
 
-BalugaonWhole_Text_152:
+BalugaonWhole_Text_154:
 	.string "They asked me to do the horn. I said,\n"
 	.string "not tonight.$"
 
-BalugaonWhole_Text_153:
+BalugaonWhole_Text_155:
 	.string "One of them’s Tiger’s. He did it with his\n"
 	.string "nose. It’s the one that’s going round\l"
 	.string "and round.\p"
 	.string "I’m not going to put my hand up tonight.\n"
 	.string "I’ve got it full.$"
 
-BalugaonWhole_Text_154:
+BalugaonWhole_Text_156:
 	.string "Tiger’s watching one lamp, and no\n"
 	.string "others.$"
 
-BalugaonWhole_Text_155:
+BalugaonWhole_Text_157:
 	.string "I’m not here. The last bus went at six.\n"
 	.string "Officially, I’m on it.\p"
 	.string "I put one out. It’s for eleven\n"
 	.string "kilometres in.$"
 
-BalugaonWhole_Movement_156:
+BalugaonWhole_Movement_158:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_157:
+BalugaonWhole_Text_159:
 	.string "There’s one lamp coming the wrong way.$"
 
-BalugaonWhole_Text_158:
+BalugaonWhole_Text_160:
 	.string "All the others are going out, and this\n"
 	.string "one’s coming in. It bumps against the\l"
 	.string "pier, just by your foot.$"
 
-BalugaonWhole_Text_159:
+BalugaonWhole_Text_161:
 	.string "It’s paper. It leaks. It’s the one you\n"
 	.string "put on the river at Cuttack, with the\l"
 	.string "light still going. That’s two hundred\l"
 	.string "kilometres. That’s all the way round, by\l"
 	.string "sea.$"
 
-BalugaonWhole_Text_160:
+BalugaonWhole_Text_162:
 	.string "There’s something folded up in the\n"
 	.string "bottom of it. It’s a page from a sum\l"
 	.string "book. Somebody’s written, very round,\l"
@@ -2725,38 +2758,38 @@ BalugaonWhole_Text_160:
 	.string "RAJU, PURI.” And under that: “LAMP\l"
 	.string "CHANGED AT KONARK.”$"
 
-BalugaonWhole_Text_161:
+BalugaonWhole_Text_163:
 	.string "You put it back on the water. It goes.$"
 
-BalugaonWhole_Text_162:
+BalugaonWhole_Text_164:
 	.string "Something turns over in the lake, the\n"
 	.string "way you turn over in bed. All along the\l"
 	.string "shore, the boats knock together.$"
 
-BalugaonWhole_Text_163:
+BalugaonWhole_Text_165:
 	.string "It’s white with age. It’s got one eye\n"
 	.string "out of the water, and you’re in it.$"
 
-BalugaonWhole_Text_164:
+BalugaonWhole_Text_166:
 	.string "It sings a line. Then it stops, for as\n"
 	.string "long as another line would take.$"
 
-BalugaonWhole_Text_165:
+BalugaonWhole_Text_167:
 	.string "It came. It sings its line, and leaves\n"
 	.string "the gap.$"
 
-BalugaonWhole_Text_166:
+BalugaonWhole_Text_168:
 	.string "You put the drum to the water, and you\n"
 	.string "give it everything. The pinwheels, and\l"
 	.string "the wall, and the anchor. The tree, and\l"
 	.string "the hooter, and the drowned school. The\l"
 	.string "thread. The cloud.$"
 
-BalugaonWhole_Text_167:
+BalugaonWhole_Text_169:
 	.string "It doesn’t stop. It goes straight on,\n"
 	.string "over the gap, and out at the other side.$"
 
-BalugaonWhole_Text_168:
+BalugaonWhole_Text_170:
 	.string "It’s a very simple song. It says, “I’m in\n"
 	.string "front. Where are you?” And what you’ve\l"
 	.string "been carrying about, all this time, in\l"
@@ -2764,362 +2797,362 @@ BalugaonWhole_Text_168:
 	.string "the boats used to sing back. “We’re\l"
 	.string "here. We’re here. We’re behind you.”$"
 
-BalugaonWhole_Text_169:
+BalugaonWhole_Text_171:
 	.string "Every twelfth night, up every river, for\n"
 	.string "as long as anybody’s got a name for it.\l"
 	.string "And nobody’s ever said, “We’re here.”$"
 
-BalugaonWhole_Text_170:
+BalugaonWhole_Text_172:
 	.string "It comes right in. It looks along the\n"
 	.string "pier, and it looks along the beach. It’s\l"
 	.string "looking for the sails.$"
 
-BalugaonWhole_Text_171:
+BalugaonWhole_Text_173:
 	.string "It’s left something on the bottom step.\n"
 	.string "It’s a bell, made out of a shell. There’s\l"
 	.string "a hole worn in it, where a rope went. It’s\l"
 	.string "off the front boat.$"
 
-BalugaonWhole_Text_172:
+BalugaonWhole_Text_174:
 	.string "It came. It sings, and you sing. It holds\n"
 	.string "still for a bit, and listens for the\l"
 	.string "others.$"
 
-BalugaonWhole_Text_173:
+BalugaonWhole_Text_175:
 	.string "It came. It sings its line, and leaves\n"
 	.string "the gap.$"
 
-BalugaonWhole_Text_174:
+BalugaonWhole_Text_176:
 	.string "You put the drum to the water, and give\n"
 	.string "it what you’ve got. A street of\l"
 	.string "pinwheels. A wall. An anchor. A tree, a\l"
 	.string "hooter, a hill.$"
 
-BalugaonWhole_Text_175:
+BalugaonWhole_Text_177:
 	.string "It holds completely still. Nobody’s ever\n"
 	.string "sung it that before.$"
 
-BalugaonWhole_Text_176:
+BalugaonWhole_Text_178:
 	.string "It isn’t all of it. You both know it isn’t.\n"
 	.string "But when it goes down it goes slowly,\l"
 	.string "and it looks back.$"
 
-BalugaonWhole_Text_177:
+BalugaonWhole_Text_179:
 	.string "It came. It sings its line, and leaves\n"
 	.string "the gap, and waits.$"
 
-BalugaonWhole_Text_178:
+BalugaonWhole_Text_180:
 	.string "The note goes out along the top of the\n"
 	.string "water, a long way. A Wingull looks round.\l"
 	.string "Nothing else does. Not in this light.$"
 
-BalugaonWhole_Text_179:
+BalugaonWhole_Text_181:
 	.string "{PLAYER}. …Leader. Listen to that.\n"
 	.string "LEADER.$"
 
-BalugaonWhole_Text_180:
+BalugaonWhole_Text_182:
 	.string "I heard it from up the road. All of them\n"
 	.string "shouting. I thought, that’s a goal. And\l"
 	.string "then I thought, no. That’s a door that’s\l"
 	.string "stayed shut.$"
 
-BalugaonWhole_Text_181:
+BalugaonWhole_Text_183:
 	.string "They’ve put a door on it. I swept that\n"
 	.string "floor, and there wasn’t one. And now\l"
 	.string "there is.$"
 
-BalugaonWhole_Text_182:
+BalugaonWhole_Text_184:
 	.string "I’ve been standing here since it got\n"
 	.string "dark. I can’t seem to do the last two\l"
 	.string "steps.$"
 
-BalugaonWhole_Movement_183:
+BalugaonWhole_Movement_185:
 	walk_in_place_faster_up
 	step_end
 
-BalugaonWhole_Text_184:
+BalugaonWhole_Text_186:
 	.string "That’s my door.$"
 
-BalugaonWhole_Text_185:
+BalugaonWhole_Text_187:
 	.string "That’s… she wrote those. She’d lick the\n"
 	.string "pencil. He used to go up on his toes, and\l"
 	.string "she’d say, “I can SEE you.”$"
 
-BalugaonWhole_Text_186:
+BalugaonWhole_Text_188:
 	.string "He puts his hand out flat, at the top\n"
 	.string "mark. Then he moves it up. About so\l"
 	.string "much.$"
 
-BalugaonWhole_Text_187:
+BalugaonWhole_Text_189:
 	.string "She’d be ten, in January.$"
 
-BalugaonWhole_Text_188:
+BalugaonWhole_Text_190:
 	.string "Somebody told me it was standing on the\n"
 	.string "beach. All that way. Nothing else of\l"
 	.string "ours, not a cup. Just that, and it was\l"
 	.string "still STANDING.$"
 
-BalugaonWhole_Movement_189:
+BalugaonWhole_Movement_191:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_190:
+BalugaonWhole_Text_192:
 	.string "I asked your reporter if he’d bring the\n"
 	.string "camera. I want to say something, and I\l"
 	.string "only want to have to say it the once.$"
 
-BalugaonWhole_Text_191:
+BalugaonWhole_Text_193:
 	.string "Stand with him while he says it?$"
 
-BalugaonWhole_Text_192:
+BalugaonWhole_Text_194:
 	.string "That’s all right. Stand where I can see\n"
 	.string "you, then.$"
 
-BalugaonWhole_Text_193:
+BalugaonWhole_Text_195:
 	.string "Is it time?$"
 
-BalugaonWhole_Text_194:
+BalugaonWhole_Text_196:
 	.string "Go and look at your lamps. I’ll be here.\n"
 	.string "I’m getting good at gates.$"
 
-BalugaonWhole_Movement_195:
+BalugaonWhole_Movement_197:
 	walk_in_place_faster_up
 	step_end
 
-BalugaonWhole_Movement_196:
+BalugaonWhole_Movement_198:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_197:
+BalugaonWhole_Text_199:
 	.string "It’s going out live. It’s on all of them.\n"
 	.string "Just… talk to me, dada. Don’t look at\l"
 	.string "the red light.$"
 
-BalugaonWhole_Text_198:
+BalugaonWhole_Text_200:
 	.string "Is it on? …Hello.$"
 
-BalugaonWhole_Text_199:
+BalugaonWhole_Text_201:
 	.string "I’m Prasanta Behera. I mend nets. That’s\n"
 	.string "my house. They put the roof on it while\l"
 	.string "I was out.$"
 
-BalugaonWhole_Text_200:
+BalugaonWhole_Text_202:
 	.string "I only want to say one thing, and then\n"
 	.string "you can all have your dinner.$"
 
-BalugaonWhole_Text_201:
+BalugaonWhole_Text_203:
 	.string "I’ve been going round since June,\n"
 	.string "asking people what’s right. You’ve been\l"
 	.string "ever so kind. Some of you walked with\l"
 	.string "me. And nobody knew. So I’m not asking,\l"
 	.string "tonight.$"
 
-BalugaonWhole_Text_202:
+BalugaonWhole_Text_204:
 	.string "It comes up every year. You’ve all seen\n"
 	.string "the pictures. It’s big, and it’s blue, and\l"
 	.string "it isn’t wicked. It’s never even looked\l"
 	.string "at us. And behind it there’s the rain,\l"
 	.string "and out of the rain we get the rice.$"
 
-BalugaonWhole_Text_203:
+BalugaonWhole_Text_205:
 	.string "And every few years, it takes somebody.\n"
 	.string "And we say, well. That’s the bargain. I\l"
 	.string "said it. I said it every year of my life,\l"
 	.string "with a plate in my hand.$"
 
-BalugaonWhole_Text_204:
+BalugaonWhole_Text_206:
 	.string "I’ve got the other half of the bargain\n"
 	.string "here. He was six. He was a good swimmer.$"
 
-BalugaonWhole_Text_205:
+BalugaonWhole_Text_207:
 	.string "So I’m not keeping it. I’m going to go\n"
 	.string "out there, and I’m going to find Kyogre,\l"
 	.string "and I’m going to stop it. I don’t mean\l"
 	.string "ask.$"
 
-BalugaonWhole_Text_206:
+BalugaonWhole_Text_208:
 	.string "Nobody moves. You can hear the lamps.$"
 
-BalugaonWhole_Movement_207:
+BalugaonWhole_Movement_209:
 	walk_up
 	step_end
 
-BalugaonWhole_Text_208:
+BalugaonWhole_Text_210:
 	.string "Prasanta. …The rice.$"
 
-BalugaonWhole_Movement_209:
+BalugaonWhole_Movement_211:
 	walk_in_place_faster_right
 	step_end
 
-BalugaonWhole_Text_210:
+BalugaonWhole_Text_212:
 	.string "I know, Kalia. I know about the rice.$"
 
-BalugaonWhole_Text_211:
+BalugaonWhole_Text_213:
 	.string "I’ve got two of mine asleep in there.$"
 
-BalugaonWhole_Text_212:
+BalugaonWhole_Text_214:
 	.string "So had I.$"
 
-BalugaonWhole_Text_213:
+BalugaonWhole_Text_215:
 	.string "A long way down the beach, somebody\n"
 	.string "starts to clap. It isn’t anybody from\l"
 	.string "here. Then there’s another one. And\l"
 	.string "then you can hear it coming out of all\l"
 	.string "the phones.$"
 
-BalugaonWhole_Movement_214:
+BalugaonWhole_Movement_216:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_215:
+BalugaonWhole_Text_217:
 	.string "No. Don’t. Don’t clap. Go home. If you’ve\n"
 	.string "got somebody, go home to them.$"
 
-BalugaonWhole_Text_216:
+BalugaonWhole_Text_218:
 	.string "The red light goes out.$"
 
-BalugaonWhole_Movement_217:
+BalugaonWhole_Movement_219:
 	walk_in_place_faster_left
 	step_end
 
-BalugaonWhole_Movement_218:
+BalugaonWhole_Movement_220:
 	walk_in_place_faster_up
 	step_end
 
-BalugaonWhole_Text_219:
+BalugaonWhole_Text_221:
 	.string "…You didn’t clap.$"
 
-BalugaonWhole_Text_220:
+BalugaonWhole_Text_222:
 	.string "You were standing right by me. I could\n"
 	.string "feel you not doing it.$"
 
-BalugaonWhole_Text_221:
+BalugaonWhole_Text_223:
 	.string "Go on, then. It’s why I asked you to\n"
 	.string "come.$"
 
-BalugaonWhole_Text_222:
+BalugaonWhole_Text_224:
 	.string "Tell him no?$"
 
-BalugaonWhole_Text_223:
+BalugaonWhole_Text_225:
 	.string "You say it. It’s a very small word.$"
 
-BalugaonWhole_Text_224:
+BalugaonWhole_Text_226:
 	.string "There. Thank you. All those people, and\n"
 	.string "that’s the only one that’s any use to\l"
 	.string "me.$"
 
-BalugaonWhole_Text_225:
+BalugaonWhole_Text_227:
 	.string "You can’t make it come out.$"
 
-BalugaonWhole_Text_226:
+BalugaonWhole_Text_228:
 	.string "That’s all right. It’s all over your face.\n"
 	.string "It’s the most honest face in Odisha.$"
 
-BalugaonWhole_Text_227:
+BalugaonWhole_Text_229:
 	.string "I might be wrong. I’ve thought about it.\n"
 	.string "I’ve thought about it a lot more than\l"
 	.string "they have.$"
 
-BalugaonWhole_Text_228:
+BalugaonWhole_Text_230:
 	.string "If I’m wrong, somebody’s got to be at\n"
 	.string "the door when we all come back. I don’t\l"
 	.string "want it to be anybody else.$"
 
-BalugaonWhole_Text_229:
+BalugaonWhole_Text_231:
 	.string "Hold it for me. Will you? …It’s a good\n"
 	.string "door.$"
 
-BalugaonWhole_Movement_230:
+BalugaonWhole_Movement_232:
 	walk_in_place_faster_up
 	step_end
 
-BalugaonWhole_Text_231:
+BalugaonWhole_Text_233:
 	.string "He shuts his own, very carefully, the\n"
 	.string "way you do when somebody’s asleep. He\l"
 	.string "puts the old sandals on. He doesn’t lock\l"
 	.string "it.$"
 
-BalugaonWhole_Movement_232:
+BalugaonWhole_Movement_234:
 	walk_down
 	step_end
 
-BalugaonWhole_Movement_233:
+BalugaonWhole_Movement_235:
 	walk_left
 	step_end
 
-BalugaonWhole_Text_234:
+BalugaonWhole_Text_236:
 	.string "Forty boats come round the point, and\n"
 	.string "not one of them’s got a light. And then\l"
 	.string "they all have.$"
 
-BalugaonWhole_Movement_235:
+BalugaonWhole_Movement_237:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_236:
+BalugaonWhole_Text_238:
 	.string "You’re at the door. You’ve been at the\n"
 	.string "door all night. Nobody told you to.$"
 
-BalugaonWhole_Text_237:
+BalugaonWhole_Text_239:
 	.string "Some of the lamps are still going.$"
 
-BalugaonWhole_Movement_238:
+BalugaonWhole_Movement_240:
 	walk_in_place_faster_right
 	step_end
 
-BalugaonWhole_Text_239:
+BalugaonWhole_Text_241:
 	.string "Phanpy leans on your leg. She’s heavier\n"
 	.string "than she looks.$"
 
-BalugaonWhole_Text_240:
+BalugaonWhole_Text_242:
 	.string "THE END OF THE FIRST ACT. The Balugaon\n"
 	.string "Gym is open.$"
 
-BalugaonWhole_Movement_241:
+BalugaonWhole_Movement_243:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_242:
+BalugaonWhole_Text_244:
 	.string "It’s still raining. It’s the ordinary\n"
 	.string "kind.$"
 
-BalugaonWhole_Text_243:
+BalugaonWhole_Text_245:
 	.string "The road’s got the lake in it, and the\n"
 	.string "lake’s got somebody’s bed in it. There’s\l"
 	.string "a boat in the banyan. The roofs are on.\l"
 	.string "You count them. They’re all on.$"
 
-BalugaonWhole_Text_244:
+BalugaonWhole_Text_246:
 	.string "Behind you, somebody’s laughing at\n"
 	.string "something. You can smell potatoes.$"
 
-BalugaonWhole_Text_245:
+BalugaonWhole_Text_247:
 	.string "You’ve got the book. There’s a page for\n"
 	.string "last night. There’s a column for who\l"
 	.string "went in, and there’s a column for who\l"
 	.string "came out.$"
 
-BalugaonWhole_Text_246:
+BalugaonWhole_Text_248:
 	.string "You write it twice. It’s the same number.$"
 
-BalugaonWhole_Text_247:
+BalugaonWhole_Text_249:
 	.string "You turn back, and look. She’d filled in\n"
 	.string "eleven of these. It had never once been\l"
 	.string "the same number.$"
 
-BalugaonWhole_Text_248:
+BalugaonWhole_Text_250:
 	.string "THE END OF THE THIRD ACT. Four hundred\n"
 	.string "and six.$"
 
-BalugaonWhole_Text_249:
+BalugaonWhole_Text_251:
 	.string "He’s sitting on his own step. It’s wet.\n"
 	.string "He doesn’t seem to mind.$"
 
-BalugaonWhole_Text_250:
+BalugaonWhole_Text_252:
 	.string "It’s a good step. It’s high. I always\n"
 	.string "said so.$"
 
-BalugaonWhole_Text_251:
+BalugaonWhole_Text_253:
 	.string "I’ve got to go round, you know.\n"
 	.string "Everywhere it didn’t rain. There are\l"
 	.string "four hundred and something villages.\l"
@@ -3127,64 +3160,64 @@ BalugaonWhole_Text_251:
 	.string "say it was me. They can say what they\l"
 	.string "like. They ought to get to say it.$"
 
-BalugaonWhole_Text_252:
+BalugaonWhole_Text_254:
 	.string "Bikash says that he’ll take me. He says\n"
 	.string "he’s going that way. He’s not going that\l"
 	.string "way. NOBODY’S going that way.$"
 
-BalugaonWhole_Text_253:
+BalugaonWhole_Text_255:
 	.string "He’s got his thumb on the door post, on\n"
 	.string "the pencil marks.$"
 
-BalugaonWhole_Text_254:
+BalugaonWhole_Text_256:
 	.string "I used to stop there. At nine. I couldn’t\n"
 	.string "look above it. …It’s just wood, above it.\l"
 	.string "There’s a lot of it. Somebody else could\l"
 	.string "have a go.$"
 
-BalugaonWhole_Text_255:
+BalugaonWhole_Text_257:
 	.string "A small voice inside says, “Is it MY\n"
 	.string "turn? Am I taller than Kuku?”$"
 
-BalugaonWhole_Text_256:
+BalugaonWhole_Text_258:
 	.string "Mangalajodi, first. That’s Tuesday. Then\n"
 	.string "the salt people.$"
 
-BalugaonWhole_Text_257:
+BalugaonWhole_Text_259:
 	.string "I’m going to be told off by the whole of\n"
 	.string "India. It’ll take about nine years. …I\l"
 	.string "don’t mind. It’s somewhere to go.$"
 
-BalugaonWhole_Movement_258:
+BalugaonWhole_Movement_260:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Movement_259:
+BalugaonWhole_Movement_261:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_260:
+BalugaonWhole_Text_262:
 	.string "Bikash puts you down at the end of the\n"
 	.string "road. He was going that way.$"
 
-BalugaonWhole_Text_261:
+BalugaonWhole_Text_263:
 	.string "Nobody’s got any bunting up. Ma’s\n"
 	.string "shouting at a saucepan. Somebody’s put\l"
 	.string "a bed out to dry.$"
 
-BalugaonWhole_Movement_262:
+BalugaonWhole_Movement_264:
 	walk_in_place_faster_up
 	step_end
 
-BalugaonWhole_Text_263:
+BalugaonWhole_Text_265:
 	.string "There’s a girl on the step. She’s got one\n"
 	.string "bag, and one Magikarp, in a pot. She’s\l"
 	.string "been here since six.$"
 
-BalugaonWhole_Text_264:
+BalugaonWhole_Text_266:
 	.string "Is this the gym?$"
 
-BalugaonWhole_Text_265:
+BalugaonWhole_Text_267:
 	.string "A man came to our village. It didn’t rain\n"
 	.string "there for four months. He stood in the\l"
 	.string "middle of the road, and he said that it\l"
@@ -3192,72 +3225,72 @@ BalugaonWhole_Text_265:
 	.string "said it to everybody, one at a time. It\l"
 	.string "took him two days.$"
 
-BalugaonWhole_Text_266:
+BalugaonWhole_Text_268:
 	.string "My father threw a shoe at him. He gave\n"
 	.string "it back. And then he mended our pump.$"
 
-BalugaonWhole_Text_267:
+BalugaonWhole_Text_269:
 	.string "I asked him what you do. So that it\n"
 	.string "doesn’t happen to people. And he had a\l"
 	.string "think. He said, there’s somebody in\l"
 	.string "Balugaon.$"
 
-BalugaonWhole_Text_268:
+BalugaonWhole_Text_270:
 	.string "Is it you? Are you the strongest one?$"
 
-BalugaonWhole_Text_269:
+BalugaonWhole_Text_271:
 	.string "The sea’s very flat, this morning.\n"
 	.string "Phanpy’s got one ear on the floor.$"
 
-BalugaonWhole_Text_270:
+BalugaonWhole_Text_272:
 	.string "You think about what somebody told\n"
 	.string "you, in there, when you were about as\l"
 	.string "big as that.$"
 
-BalugaonWhole_Movement_271:
+BalugaonWhole_Movement_273:
 	walk_up
 	step_end
 
-BalugaonWhole_Text_272:
+BalugaonWhole_Text_274:
 	.string "“No,” you say. “Here. Hold this.”$"
 
-BalugaonWhole_Movement_273:
+BalugaonWhole_Movement_275:
 	walk_in_place_faster_up
 	step_end
 
-BalugaonWhole_Text_274:
+BalugaonWhole_Text_276:
 	.string "It’s heavier than it looks. She gets\n"
 	.string "both of her hands on it.$"
 
-BalugaonWhole_Text_275:
+BalugaonWhole_Text_277:
 	.string "POKEMON CHAKRA$"
 
-BalugaonWhole_Text_276:
+BalugaonWhole_Text_278:
 	.string "Two hundred and fourteen names. Four\n"
 	.string "hundred and six people.$"
 
-BalugaonWhole_Text_277:
+BalugaonWhole_Text_279:
 	.string "And you.$"
 
-BalugaonWhole_Movement_278:
+BalugaonWhole_Movement_280:
 	walk_down
 	walk_right
 	walk_in_place_faster_left
 	step_end
 
-BalugaonWhole_Movement_279:
+BalugaonWhole_Movement_281:
 	walk_down
 	walk_left
 	walk_in_place_faster_down
 	step_end
 
-BalugaonWhole_Text_280:
+BalugaonWhole_Text_282:
 	.string "She’s got her back against it. She’s got\n"
 	.string "her feet right.$"
 
-BalugaonWhole_Text_281:
+BalugaonWhole_Text_283:
 	.string "Nobody’s come yet. I’ve been counting.$"
 
-BalugaonWhole_Text_282:
+BalugaonWhole_Text_284:
 	.string "Magikarp’s helping. He’s doing the\n"
 	.string "bottom.$"

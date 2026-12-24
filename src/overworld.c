@@ -234,6 +234,8 @@ EWRAM_DATA struct LinkPlayerObjectEvent gLinkPlayerObjectEvents[4] = {0};
 EWRAM_DATA bool8 gExitStairsMovementDisabled = FALSE;
 EWRAM_DATA bool8 gDisableMapMusicChangeOnMapLoad = MUSIC_DISABLE_OFF;
 static bool32 KeepsHour(void);
+static u32 HourPlace(void);
+static EWRAM_DATA u8 sHourPlace = 0; // where the waiting was done: take the bus to somewhere else, and the clock goes on
 static EWRAM_DATA const struct CreditsOverworldCmd *sCreditsOverworld_Script = NULL;
 static EWRAM_DATA s16 sCreditsOverworld_CmdLength = 0;
 static EWRAM_DATA s16 sCreditsOverworld_CmdIndex = 0;
@@ -991,8 +993,9 @@ static void LoadMapFromWarp(bool32 a1)
     ClearTempFieldEventData();
     ResetDexNavSearch();
     // reset hours override on every warp, unless somebody in Simlipal lay down to wait for dawn or dark and hasn't left yet
-    if (!KeepsHour())
+    if (!KeepsHour() || HourPlace() != sHourPlace)
         sHoursOverride = 0;
+    sHourPlace = HourPlace();
     sCityLights = 0;
     ResetCyclingRoadChallengeData();
     RestartWildEncounterImmunitySteps();
@@ -1763,6 +1766,29 @@ void ChakraLights(void)
 }
 
 // Places where somebody will wake you at an hour you choose. The hour holds until you leave them.
+// The places that share one waited-for hour, because you walk from one into the next
+static u32 HourPlace(void)
+{
+    switch (gMapHeader.regionMapSectionId)
+    {
+    case MAPSEC_SIMLIPAL_HILLS:
+    case MAPSEC_DALAGAON:
+    case MAPSEC_BEHIND_THE_FALLS:
+        return MAPSEC_SIMLIPAL;
+    case MAPSEC_PALASH_PLATEAU:
+    case MAPSEC_PALASH_NO__1:
+    case MAPSEC_THE_LAST_HALT:
+        return MAPSEC_ROURKELA;
+    case MAPSEC_DELTA_ROAD:
+    case MAPSEC_ROUTE_126:
+        return MAPSEC_PARADIP;
+    case MAPSEC_SAMBALPUR:
+        return MAPSEC_IB_VALLEY;
+    default:
+        return gMapHeader.regionMapSectionId;
+    }
+}
+
 static bool32 KeepsHour(void)
 {
     u32 sec = gMapHeader.regionMapSectionId;

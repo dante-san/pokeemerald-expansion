@@ -1561,3 +1561,21 @@ Name_Joseph25::
 	.string "Joseph$"
 Name_Ananya25::
 	.string "Ms Mohanty$"
+Name_Kalpana98::
+	.string "Kalpana$"
+Name_Barsha98::
+	.string "Barsha$"
+Name_Dibakar98::
+	.string "Dibakar$"
+Name_Dipti98::
+	.string "Dipti$"
+Name_Budhan98::
+	.string "Budhan$"
+Name_Salome98::
+	.string "Salome$"
+Name_Purna98::
+	.string "Purna$"
+Name_Jamuna98::
+	.string "Jamuna$"
+Name_Mini98::
+	.string "Mini$"

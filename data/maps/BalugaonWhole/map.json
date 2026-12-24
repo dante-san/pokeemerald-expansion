@@ -310,6 +310,20 @@
       "flag": "FLAG_TEMP_12"
     },
     {
+      "local_id": "LOCALID_BALUGAON_WHOLE_KUKU3",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
+      "x": 34,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BalugaonWhole_EventScript_Kuku3",
+      "flag": "FLAG_TEMP_1A"
+    },
+    {
       "local_id": "LOCALID_BALUGAON_WHOLE_KUKU",
       "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
       "x": 33,
@@ -349,7 +363,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Sahoo",
-      "flag": "FLAG_TEMP_1A"
+      "flag": "FLAG_TEMP_1B"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_MILTANK",
@@ -391,7 +405,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Gull",
-      "flag": "FLAG_TEMP_1B"
+      "flag": "FLAG_TEMP_1C"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_FLOWER",
@@ -433,7 +447,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1C"
+      "flag": "FLAG_TEMP_1D"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_ROWER",
@@ -447,7 +461,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonGrown_EventScript_Rower",
-      "flag": "FLAG_TEMP_1C"
+      "flag": "FLAG_TEMP_1D"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_LIT0",
@@ -461,7 +475,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_LIT1",
@@ -475,7 +489,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_LIT2",
@@ -489,7 +503,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_LIT3",
@@ -503,7 +517,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_LIT4",
@@ -517,7 +531,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_BIKASH2",
@@ -531,7 +545,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Bikash2",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_MINI",
@@ -545,7 +559,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Mini",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_TIGER",
@@ -559,7 +573,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Tiger",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_ANANYA_N",
@@ -573,7 +587,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_AnanyaN",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_PRASANTA",
@@ -587,7 +601,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Prasanta",
-      "flag": "FLAG_TEMP_1D"
+      "flag": "FLAG_TEMP_1E"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_SAHOO_N",
@@ -601,7 +615,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1E"
+      "flag": "FLAG_TEMP_1F"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_KALIA_N",
@@ -615,7 +629,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_1E"
+      "flag": "FLAG_TEMP_1F"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_PRASANTA7",
@@ -629,7 +643,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Prasanta7",
-      "flag": "FLAG_TEMP_1F"
+      "flag": "FLAG_TEMP_1"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_TIKILI",
@@ -643,7 +657,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Tikili",
-      "flag": "FLAG_TEMP_1"
+      "flag": "FLAG_TEMP_2"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",

@@ -293,7 +293,7 @@
       "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Delhi_EventScript_Sign1"
+      "script": "Delhi_EventScript_Notice"
     },
     {
       "type": "sign",

@@ -699,6 +699,7 @@ static const u8 sSteps_BalugaonWhole_Tukuna[] = {14, 21, 10, 10, 22, 5, 21, 8, 8
 static const u8 sSteps_BalugaonWhole_Mausi[] = {16, 21, 10, 10, 22, 9, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_BalugaonWhole_Fisher[] = {16, 21, 12, 12, 22, 0, 21, 10, 10, 13, 21, 8, 8, 0};
 static const u8 sSteps_BalugaonWhole_Wooper[] = {14, 21, 12, 12, 18, 21, 2, 2, 22, 0, 21, 10, 10, 0};
+static const u8 sSteps_BalugaonWhole_Kuku3[] = {14, 21, 20, 20, 22, 9, 21, 12, 12, 15, 21, 6, 6, 0};
 static const u8 sSteps_BalugaonWhole_Kuku[] = {14, 21, 10, 10, 18, 21, 2, 2, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_BalugaonWhole_Phanpy[] = {13, 21, 20, 20, 22, 1, 21, 20, 20, 0};
 static const u8 sSteps_BalugaonWhole_Sahoo[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 14, 21, 10, 10, 0};
@@ -1514,6 +1515,7 @@ static const struct Life sLives[] =
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_MAUSI, 0, 0, 4, sSteps_BalugaonWhole_Mausi},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_FISHER, 0, 0, 4, sSteps_BalugaonWhole_Fisher},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_WOOPER, 0, 0, 2, sSteps_BalugaonWhole_Wooper},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_KUKU3, 0, 0, 2, sSteps_BalugaonWhole_Kuku3},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_KUKU, 0, 0, 2, sSteps_BalugaonWhole_Kuku},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_PHANPY, 0, 0, 1, sSteps_BalugaonWhole_Phanpy},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_SAHOO, 0, 0, 2, sSteps_BalugaonWhole_Sahoo},
