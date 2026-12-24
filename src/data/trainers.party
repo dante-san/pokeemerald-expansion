@@ -16287,9 +16287,9 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Icicle Crash
 
 Froslass
-Level: 56
+Level: 55
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Ice Beam
+- Icy Wind
 - Shadow Ball
 - Will-O-Wisp
 
@@ -16298,7 +16298,6 @@ Level: 57
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Icicle Crash
 - Dragon Claw
-- Ice Shard
 
 === TRAINER_CH_NARAN2 ===
 Name: Naran
