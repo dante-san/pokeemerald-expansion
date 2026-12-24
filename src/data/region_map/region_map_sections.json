@@ -1890,6 +1890,14 @@
     {
       "id": "MAPSEC_IB_VALLEY",
       "name": "Ib Valley"
+    },
+    {
+      "id": "MAPSEC_KORAPUT_ROAD",
+      "name": "Koraput Road"
+    },
+    {
+      "id": "MAPSEC_COAST_ROAD",
+      "name": "Coast Road"
     }
   ]
 }

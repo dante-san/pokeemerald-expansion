@@ -1,0 +1,215 @@
+{
+  "id": "MAP_KORAPUT_ROAD",
+  "name": "KoraputRoad",
+  "layout": "LAYOUT_KORAPUT_ROAD",
+  "music": "MUS_RG_ROUTE24",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_KORAPUT_ROAD",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_MEADOW",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_BHASKAR",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TREKKER",
+      "x": 14,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "KoraputRoad_EventScript_Bhaskar",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_KAJAL",
+      "graphics_id": "OBJ_EVENT_GFX_TEA_SELLER",
+      "x": 46,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "KoraputRoad_EventScript_Kajal",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_TULARAM",
+      "graphics_id": "OBJ_EVENT_GFX_CH_RANGER",
+      "x": 54,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "KoraputRoad_EventScript_Tularam",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_DHANURJAY",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_FARMER",
+      "x": 53,
+      "y": 33,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KoraputRoad_EventScript_Dhanurjay",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_SWABLU",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SWABLU)",
+      "x": 43,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KoraputRoad_EventScript_Swablu",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 12,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_REVIVE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_KORAPUT_ROAD_1"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_ITEM2",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 57,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_HYPER_POTION",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_KORAPUT_ROAD_2"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_ITEM3",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 25,
+      "y": 13,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_DUSK_BALL",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_KORAPUT_ROAD_3"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROAD_ITEM4",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 41,
+      "y": 34,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_SHARP_BEAK",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_KORAPUT_ROAD_4"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 47,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 10,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_SAMBALPUR",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 11,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_SAMBALPUR",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 58,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 58,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 12,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KoraputRoad_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 23,
+      "y": 19,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KoraputRoad_EventScript_Sign2"
+    },
+    {
+      "type": "sign",
+      "x": 48,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KoraputRoad_EventScript_Sign3"
+    }
+  ]
+}

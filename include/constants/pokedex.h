@@ -1549,6 +1549,46 @@ enum NationalDexOrder
     F(DRAMPA) \
     F(CARVANHA) \
     F(SHARPEDO) \
+    F(SKARMORY) \
+    F(SHIELDON) \
+    F(BASTIODON) \
+    F(APPLIN) \
+    F(FLAPPLE) \
+    F(APPLETUN) \
+    F(DIPPLIN) \
+    F(HYDRAPPLE) \
+    F(BAGON) \
+    F(SHELGON) \
+    F(SALAMENCE) \
+    F(DRUDDIGON) \
+    F(AXEW) \
+    F(FRAXURE) \
+    F(HAXORUS) \
+    F(TYRUNT) \
+    F(TYRANTRUM) \
+    F(DREEPY) \
+    F(DRAKLOAK) \
+    F(DRAGAPULT) \
+    F(DEINO) \
+    F(ZWEILOUS) \
+    F(HYDREIGON) \
+    F(GIBLE) \
+    F(GABITE) \
+    F(GARCHOMP) \
+    F(GLIGAR) \
+    F(GLISCOR) \
+    F(TRAPINCH) \
+    F(VIBRAVA) \
+    F(FLYGON) \
+    F(SILICOBRA) \
+    F(SANDACONDA) \
+    F(HIPPOPOTAS) \
+    F(HIPPOWDON) \
+    F(MAREANIE) \
+    F(TOXAPEX) \
+    F(ARROKUDA) \
+    F(BARRASKEWDA) \
+    F(CYCLIZAR) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

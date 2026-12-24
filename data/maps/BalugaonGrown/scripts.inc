@@ -614,6 +614,68 @@ BalugaonGrown_EventScript_Sit_alone::
 	releaseall
 	end
 
+BalugaonGrown_EventScript_Alt_whole::
+	setmetatile 36, 10, 717, 1
+	setmetatile 30, 11, 718, 1
+	setmetatile 31, 11, 719, 1
+	setmetatile 32, 11, 720, 1
+	setmetatile 36, 11, 721, 1
+	setmetatile 30, 12, 722, 1
+	setmetatile 31, 12, 723, 0
+	setmetatile 32, 12, 724, 1
+	setmetatile 36, 12, 725, 1
+	setmetatile 36, 13, 726, 1
+	setmetatile 7, 15, 727, 1
+	setmetatile 7, 16, 728, 0
+	setmetatile 7, 17, 729, 0
+	setmetatile 35, 17, 730, 0
+	setmetatile 21, 18, 731, 0
+	setmetatile 29, 18, 137, 0
+	setmetatile 30, 18, 116, 0
+	setmetatile 31, 18, 137, 0
+	setmetatile 32, 18, 732, 0
+	setmetatile 33, 18, 137, 0
+	setmetatile 34, 18, 116, 0
+	setmetatile 35, 18, 304, 1
+	setmetatile 36, 18, 733, 0
+	setmetatile 21, 19, 734, 1
+	setmetatile 22, 19, 377, 0
+	setmetatile 29, 19, 733, 0
+	setmetatile 30, 19, 735, 0
+	setmetatile 31, 19, 736, 0
+	setmetatile 32, 19, 737, 0
+	setmetatile 33, 19, 738, 0
+	setmetatile 34, 19, 739, 0
+	setmetatile 29, 20, 740, 0
+	setmetatile 30, 20, 741, 0
+	setmetatile 31, 20, 742, 0
+	setmetatile 32, 20, 743, 0
+	setmetatile 33, 20, 744, 0
+	setmetatile 34, 20, 745, 0
+	setmetatile 29, 21, 746, 1
+	setmetatile 30, 21, 747, 1
+	setmetatile 31, 21, 748, 1
+	setmetatile 32, 21, 749, 1
+	setmetatile 33, 21, 750, 1
+	setmetatile 34, 21, 751, 1
+	setmetatile 29, 22, 752, 1
+	setmetatile 30, 22, 753, 1
+	setmetatile 31, 22, 754, 1
+	setmetatile 32, 22, 755, 1
+	setmetatile 33, 22, 756, 1
+	setmetatile 34, 22, 757, 1
+	setmetatile 27, 23, 93, 0
+	setmetatile 28, 23, 186, 0
+	setmetatile 29, 23, 758, 1
+	setmetatile 30, 23, 759, 1
+	setmetatile 31, 23, 760, 1
+	setmetatile 32, 23, 761, 1
+	setmetatile 33, 23, 762, 1
+	setmetatile 34, 23, 225, 1
+	setmetatile 27, 24, 186, 0
+	setmetatile 28, 24, 186, 0
+	return
+
 BalugaonGrown_Text_1:
 	.string "Timburr has been ready since yesterday.$"
 

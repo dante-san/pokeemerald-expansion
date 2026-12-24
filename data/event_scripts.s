@@ -611,6 +611,16 @@ gStdScripts_End::
 	.include "data/maps/SambalpurLedger/scripts.inc"
 	.include "data/maps/SambalpurFarm/scripts.inc"
 	.include "data/maps/SambalpurGym/scripts.inc"
+	.include "data/maps/KoraputRoad/scripts.inc"
+	.include "data/maps/Koraput/scripts.inc"
+	.include "data/maps/KoraputCentre/scripts.inc"
+	.include "data/maps/KoraputGuide/scripts.inc"
+	.include "data/maps/KoraputSeeds/scripts.inc"
+	.include "data/maps/KoraputCoffee/scripts.inc"
+	.include "data/maps/KoraputGym/scripts.inc"
+	.include "data/maps/CoastRoad/scripts.inc"
+	.include "data/maps/BalugaonWhole/scripts.inc"
+	.include "data/maps/BalugaonHallWhole/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

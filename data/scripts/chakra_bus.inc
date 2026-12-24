@@ -16,6 +16,7 @@ Chakra_EventScript_Bus::
 	call_if_set FLAG_CH_SEEN_ROURKELA, Chakra_EventScript_BusPush6
 	call_if_set FLAG_CH_SEEN_CHANDI, Chakra_EventScript_BusPush7
 	call_if_set FLAG_CH_SEEN_SAMBALPUR, Chakra_EventScript_BusPush8
+	call_if_set FLAG_CH_SEEN_KORAPUT, Chakra_EventScript_BusPush9
 	dynmultistack 0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
 	goto_if_eq VAR_RESULT, 0, Chakra_EventScript_BusGo0
@@ -27,6 +28,7 @@ Chakra_EventScript_Bus::
 	goto_if_eq VAR_RESULT, 6, Chakra_EventScript_BusGo6
 	goto_if_eq VAR_RESULT, 7, Chakra_EventScript_BusGo7
 	goto_if_eq VAR_RESULT, 8, Chakra_EventScript_BusGo8
+	goto_if_eq VAR_RESULT, 9, Chakra_EventScript_BusGo9
 Chakra_EventScript_BusNo::
 	msgbox Chakra_Text_BusNo, MSGBOX_DEFAULT
 	closemessage
@@ -168,6 +170,21 @@ Chakra_EventScript_BusGo8::
 	release
 	end
 
+Chakra_EventScript_BusPush9::
+	dynmultipush Chakra_Text_BusStop9, 9
+	return
+
+Chakra_EventScript_BusGo9::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_KORAPUT, 16, 27
+	waitstate
+	release
+	end
+
 Chakra_Text_Bus:
 	.string "Balugaon Express! Same bus, same horn.\n"
 	.string "Everyone rides free, I never fixed the\l"
@@ -210,4 +227,7 @@ Chakra_Text_BusStop7:
 
 Chakra_Text_BusStop8:
 	.string "Sambalpur$"
+
+Chakra_Text_BusStop9:
+	.string "Koraput$"
 

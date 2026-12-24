@@ -14096,9 +14096,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Dhwani"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A brass drum, a crystal\n"
-            "core. Strike it, and\n"
-            "the dark answers."),
+            "A brass drum with a\n"
+            "crystal in it. Strike\n"
+            "it: the dark answers."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,

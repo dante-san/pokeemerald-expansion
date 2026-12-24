@@ -4430,32 +4430,6 @@ Magnemite
 Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_BENJAMIN_4 ===
-Name: BENJAMIN
-Class: Triathlete
-Pic: Cycling Triathlete M
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Magneton
-Level: 36
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-=== TRAINER_BENJAMIN_5 ===
-Name: BENJAMIN
-Class: Triathlete
-Pic: Cycling Triathlete M
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Magneton
-Level: 39
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
 === TRAINER_ABIGAIL_1 ===
 Name: ABIGAIL
 Class: Triathlete
@@ -4490,58 +4464,6 @@ Voltorb
 Level: 6
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_ABIGAIL_2 ===
-Name: ABIGAIL
-Class: Triathlete
-Pic: Cycling Triathlete F
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Magnemite
-Level: 28
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_ABIGAIL_3 ===
-Name: ABIGAIL
-Class: Triathlete
-Pic: Cycling Triathlete F
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Magnemite
-Level: 31
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-=== TRAINER_ABIGAIL_4 ===
-Name: ABIGAIL
-Class: Triathlete
-Pic: Cycling Triathlete F
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Magneton
-Level: 34
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-=== TRAINER_ABIGAIL_5 ===
-Name: ABIGAIL
-Class: Triathlete
-Pic: Cycling Triathlete F
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Magneton
-Level: 37
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
 === TRAINER_DYLAN_1 ===
 Name: DYLAN
 Class: Triathlete
@@ -4555,58 +4477,6 @@ Doduo
 Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_DYLAN_2 ===
-Name: DYLAN
-Class: Triathlete
-Pic: Running Triathlete M
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Doduo
-Level: 28
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_DYLAN_3 ===
-Name: DYLAN
-Class: Triathlete
-Pic: Running Triathlete M
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Doduo
-Level: 31
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-=== TRAINER_DYLAN_4 ===
-Name: DYLAN
-Class: Triathlete
-Pic: Running Triathlete M
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Dodrio
-Level: 34
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-=== TRAINER_DYLAN_5 ===
-Name: DYLAN
-Class: Triathlete
-Pic: Running Triathlete M
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Dodrio
-Level: 37
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
 === TRAINER_MARIA_1 ===
 Name: MARIA
 Class: Triathlete
@@ -4619,58 +4489,6 @@ AI: Check Bad Move
 Doduo
 Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_MARIA_2 ===
-Name: MARIA
-Class: Triathlete
-Pic: Running Triathlete F
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Doduo
-Level: 28
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_MARIA_3 ===
-Name: MARIA
-Class: Triathlete
-Pic: Running Triathlete F
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Doduo
-Level: 31
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-=== TRAINER_MARIA_4 ===
-Name: MARIA
-Class: Triathlete
-Pic: Running Triathlete F
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Dodrio
-Level: 34
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-=== TRAINER_MARIA_5 ===
-Name: MARIA
-Class: Triathlete
-Pic: Running Triathlete F
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Dodrio
-Level: 37
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_CAMDEN ===
 Name: CAMDEN
@@ -4753,58 +4571,6 @@ Staryu
 Level: 34
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
-=== TRAINER_ISAIAH_2 ===
-Name: ISAIAH
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
-Music: Swimmer
-Double Battle: No
-AI: Check Bad Move
-
-Staryu
-Level: 39
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_ISAIAH_3 ===
-Name: ISAIAH
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
-Music: Swimmer
-Double Battle: No
-AI: Check Bad Move
-
-Staryu
-Level: 42
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-=== TRAINER_ISAIAH_4 ===
-Name: ISAIAH
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
-Music: Swimmer
-Double Battle: No
-AI: Check Bad Move
-
-Starmie
-Level: 45
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-=== TRAINER_ISAIAH_5 ===
-Name: ISAIAH
-Class: Triathlete
-Pic: Swimming Triathlete M
-Gender: Male
-Music: Swimmer
-Double Battle: No
-AI: Check Bad Move
-
-Starmie
-Level: 48
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
 === TRAINER_ISOBEL ===
 Name: ISOBEL
 Class: Triathlete
@@ -4877,19 +4643,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Staryu
 Level: 33
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-
-=== TRAINER_KATELYN_2 ===
-Name: KATELYN
-Class: Triathlete
-Pic: Swimming Triathlete F
-Gender: Female
-Music: Swimmer
-Double Battle: No
-AI: Check Bad Move
-
-Staryu
-Level: 39
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_KATELYN_3 ===
 Name: KATELYN
@@ -17385,3 +17138,529 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Dragon Tail
 - Icy Wind
 - Aqua Ring
+
+=== TRAINER_CH_BHASKAR8 ===
+Name: Bhaskar
+Class: Trekker
+Pic: Chakra Trekker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Gliscor
+Level: 37
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Acrobatics
+- Bulldoze
+- U-turn
+
+Lycanroc_Dusk
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Rock Slide
+- Crunch
+- Fire Fang
+
+=== TRAINER_CH_KAJAL8 ===
+Name: Kajal
+Class: Villager
+Pic: Chakra Picker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Tsareena
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Trop Kick
+- Play Rough
+- Leech Seed
+
+Polteageist
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Shadow Ball
+- Giga Drain
+- Will-O-Wisp
+
+=== TRAINER_CH_TULARAM8 ===
+Name: Tularam
+Class: Forest Ranger
+Pic: Chakra Ranger
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Vibrava
+Level: 37
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Dragon Breath
+- Bulldoze
+- Bug Bite
+
+Mudsdale
+Level: 38
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- High Horsepower
+- Heavy Slam
+- Rock Slide
+
+Swanna
+Level: 38
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Air Slash
+- Water Pulse
+
+=== TRAINER_CH_DOMAI8 ===
+Name: Domai
+Class: Trekker
+Pic: Chakra Trekker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Druddigon
+Level: 39
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Dragon Claw
+- Rock Tomb
+- Slash
+
+Fraxure
+Level: 38
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Dragon Claw
+- Bulldoze
+- Dragon Dance
+
+=== TRAINER_CH_RUKUNA8 ===
+Name: Rukuna
+Class: Forest Ranger
+Pic: Chakra Ranger
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Dragonair
+Level: 38
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Dragon Tail
+- Thunder Wave
+- Aqua Tail
+
+Sliggoo
+Level: 39
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Dragon Pulse
+- Water Pulse
+- Protect
+
+=== TRAINER_CH_SANIA8 ===
+Name: Sania
+Class: Boatman
+Pic: Chakra Boatman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Shelgon
+Level: 39
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Dragon Claw
+- Rock Slide
+- Protect
+
+Tyrunt
+Level: 38
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Dragon Tail
+- Rock Slide
+- Crunch
+
+=== TRAINER_CH_DAMBURU8 ===
+Name: Damburu
+Class: Forecaster
+Pic: Chakra Forecaster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Drakloak
+Level: 39
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Shadow Ball
+- Dragon Pulse
+- Confuse Ray
+
+Zweilous
+Level: 39
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Dragon Pulse
+- Crunch
+- Headbutt
+
+=== TRAINER_CH_RAILA8 ===
+Name: Raila
+Class: Trekker
+Pic: Chakra Trekker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Noibat
+Level: 39
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Air Slash
+- Dragon Pulse
+- Super Fang
+
+Gabite
+Level: 39
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Dragon Claw
+- Bulldoze
+- Slash
+
+=== TRAINER_CH_JAMUNA8 ===
+Name: Jamuna
+Class: Leader
+Pic: Chakra Jamuna
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Druddigon
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Dragon Claw
+- Slash
+- Rock Tomb
+
+Drampa
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Dragon Breath
+- Extrasensory
+- Glare
+
+Tyrantrum
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Dragon Tail
+- Rock Slide
+- Bulldoze
+
+Altaria @ Sitrus Berry
+Level: 40
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Dragon Pulse
+- Disarming Voice
+- Cotton Guard
+- Air Slash
+
+=== TRAINER_CH_SUBAL8 ===
+Name: Subal
+Class: Trekker
+Pic: Chakra Trekker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Cyclizar
+Level: 40
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Dragon Claw
+- Double Kick
+- Quick Attack
+
+Togedemaru
+Level: 39
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Zing Zap
+- Iron Head
+- Spiky Shield
+
+=== TRAINER_CH_HALADHAR8 ===
+Name: Haladhar
+Class: Boatman
+Pic: Chakra Boatman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Cramorant
+Level: 39
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Dive
+- Drill Peck
+
+Barraskewda
+Level: 40
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Liquidation
+- Crunch
+- Aqua Jet
+
+Kingler
+Level: 39
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Crabhammer
+- Slam
+
+=== TRAINER_CH_JYOTSNA8 ===
+Name: Jyotsna
+Class: Student
+Pic: Chakra Student
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Floatzel
+Level: 40
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Aqua Tail
+- Ice Fang
+- Swift
+
+Raichu_Alola
+Level: 40
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Discharge
+- Psychic
+- Quick Attack
+
+=== TRAINER_CH_MANDAKINI8 ===
+Name: Mandakini
+Class: Birdwatcher
+Pic: Chakra Birdwatcher
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Pelipper
+Level: 40
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Water Pulse
+- Air Slash
+- Protect
+
+Flamigo
+Level: 41
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Brick Break
+- Wing Attack
+- Throat Chop
+
+=== TRAINER_CH_MINI8 ===
+Name: Mini
+Class: Villager
+Pic: Chakra Mini
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Furret
+Level: 40
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Quick Attack
+- Double-Edge
+- Helping Hand
+
+Azumarill
+Level: 41
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Aqua Tail
+- Play Rough
+- Rollout
+
+Ampharos
+Level: 41
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Discharge
+- Power Gem
+- Cotton Spore
+
+Flygon
+Level: 41
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Dragon Claw
+- Bulldoze
+- Bug Bite
+
+Tiger (Stoutland) @ Sitrus Berry
+Level: 43
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Take Down
+- Crunch
+- Play Rough
+
+=== TRAINER_CH_AKASH8 ===
+Name: Akash
+Class: Forecaster
+Pic: Chakra Forecaster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Noctowl
+Level: 41
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Air Slash
+- Hypnosis
+- Extrasensory
+
+Talonflame
+Level: 42
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Acrobatics
+- Flame Charge
+- Steel Wing
+
+Skarmory
+Level: 42
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Steel Wing
+- Air Cutter
+- Spikes
+
+=== TRAINER_CH_TRILOCHAN8 ===
+Name: Trilochan
+Class: Dam Engineer
+Pic: Chakra Engineer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Gigalith
+Level: 42
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Rock Slide
+- Bulldoze
+- Iron Defense
+
+Golem
+Level: 42
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Rock Blast
+- Heavy Slam
+- Bulldoze
+
+Coalossal
+Level: 42
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Rock Slide
+- Heat Crash
+- Tar Shot
+
+=== TRAINER_CH_LAMBODAR8 ===
+Name: Lambodar
+Class: Boatman
+Pic: Chakra Boatman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Seaking
+Level: 42
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Waterfall
+- Horn Attack
+- Aqua Ring
+
+Ludicolo
+Level: 42
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Bubble Beam
+- Giga Drain
+- Teeter Dance
+
+Floatzel
+Level: 43
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Aqua Tail
+- Ice Fang
+- Swift
+
+=== TRAINER_CH_ANAND8 ===
+Name: Anand
+Class: Goalkeeper
+Pic: Chakra Keeper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Steelix
+Level: 43
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Iron Tail
+- Rock Slide
+- Wide Guard
+
+Bastiodon
+Level: 43
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Iron Head
+- Rock Slide
+- Iron Defense
+
+Metagross
+Level: 44
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Meteor Mash
+- Zen Headbutt
+- Bulldoze
+
+=== TRAINER_CH_ANANYA8 ===
+Name: Ananya
+Class: Chief Examiner
+Pic: Chakra Mohanty
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Froslass
+Level: 43
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Ice Beam
+- Shadow Ball
+- Confuse Ray
+
+Lanturn
+Level: 43
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Discharge
+- Water Pulse
+- Confuse Ray
+
+Ninetales
+Level: 43
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Flamethrower
+- Extrasensory
+- Will-O-Wisp
+
+Chandelure @ Sitrus Berry
+Level: 44
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Shadow Ball
+- Flame Burst
+- Will-O-Wisp

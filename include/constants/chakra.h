@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0xFB9B      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x9CD7      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -586,6 +586,32 @@
 #define FLAG_CH_SONG_SAMBALPUR                   0x10F
 #define FLAG_CH_ITEM_SAMBALPUR_GYM_1             0x113
 #define FLAG_CH_TM_PURNA                         0x114
+#define FLAG_CH_SONG_KORAPUT                     0x115
+#define FLAG_CH_ITEM_KORAPUT_ROAD_1              0x116
+#define FLAG_CH_ITEM_KORAPUT_ROAD_2              0x117
+#define FLAG_CH_ITEM_KORAPUT_ROAD_3              0x118
+#define FLAG_CH_ITEM_KORAPUT_ROAD_4              0x11A
+#define FLAG_CH_SEEN_KORAPUT                     0x11B
+#define FLAG_CH_LAMPWALK                         0x11C
+#define FLAG_CH_SEEDS                            0x11D
+#define FLAG_CH_PRAS_NOTE                        0x11E
+#define FLAG_CH_FOGFORK                          0x11F
+#define FLAG_CH_PLANKS                           0x120
+#define FLAG_CH_ITEM_KORAPUT_GYM_1               0x121
+#define FLAG_CH_ITEM_KORAPUT_GYM_2               0x122
+#define FLAG_CH_TM_JAMUNA                        0x124
+#define FLAG_CH_ITEM_COAST_ROAD_1                0x125
+#define FLAG_CH_ITEM_COAST_ROAD_2                0x126
+#define FLAG_CH_ITEM_COAST_ROAD_3                0x127
+#define FLAG_CH_ITEM_COAST_ROAD_4                0x129
+#define FLAG_CH_DOORHOME                         0x12B
+#define FLAG_CH_COASTDOOR                        0x12C
+#define FLAG_CH_PAPERHOME                        0x12D
+#define FLAG_CH_SONG_ALL                         0x12E
+#define FLAG_CH_SAHOO_ON                         0x133
+#define FLAG_CH_STOODWITH                        0x134
+#define FLAG_CH_SAHOO_OUT                        0x135
+#define FLAG_CH_TOLDHIMNO                        0x136
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.
@@ -599,5 +625,6 @@
 #define FILM_SWING_NIGHT 7
 #define FILM_DOME   8
 #define FILM_BOITA  9
+#define FILM_SAILS  10
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

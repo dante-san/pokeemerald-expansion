@@ -75,7 +75,8 @@
     "gMapGroup_IndoorTwoIslandRoute_Frlg",
     "gMapGroup_IndoorSixIslandRoute_Frlg",
     "gMapGroup_IndoorSevenIslandRoute_Frlg",
-    "gMapGroup_Chakra"
+    "gMapGroup_Chakra",
+    "gMapGroup_Chakra2"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1284,6 +1285,18 @@
     "SambalpurLoom",
     "SambalpurLedger",
     "SambalpurFarm",
-    "SambalpurGym"
+    "SambalpurGym",
+    "KoraputRoad",
+    "Koraput",
+    "KoraputCentre",
+    "KoraputGuide",
+    "KoraputSeeds",
+    "KoraputCoffee"
+  ],
+  "gMapGroup_Chakra2": [
+    "KoraputGym",
+    "CoastRoad",
+    "BalugaonWhole",
+    "BalugaonHallWhole"
   ]
 }

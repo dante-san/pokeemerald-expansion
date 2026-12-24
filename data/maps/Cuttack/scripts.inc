@@ -887,6 +887,8 @@ Cuttack_EventScript_Song::
 	call_if_set FLAG_CH_SONG_PARADIP, Cuttack_EventScript_Song_one
 	call_if_set FLAG_CH_SONG_SIMLIPAL, Cuttack_EventScript_Song_one
 	call_if_set FLAG_CH_SONG_ROURKELA, Cuttack_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_SAMBALPUR, Cuttack_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_KORAPUT, Cuttack_EventScript_Song_one
 	buffernumberstring STR_VAR_1, VAR_0x8004
 	goto_if_eq VAR_0x8004, 1, Cuttack_EventScript_Song_first
 	setspeaker NULL

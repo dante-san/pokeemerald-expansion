@@ -393,6 +393,20 @@
       "elevation": 0,
       "dest_map": "MAP_SAMBALPUR_FARM",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 26,
+      "y": 62,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_ROAD",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 27,
+      "y": 62,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_ROAD",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],

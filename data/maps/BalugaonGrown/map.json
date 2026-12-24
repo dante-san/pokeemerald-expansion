@@ -615,6 +615,20 @@
       "elevation": 0,
       "dest_map": "MAP_KHORDHA_ROAD",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 7,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_COAST_ROAD",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 7,
+      "y": 17,
+      "elevation": 0,
+      "dest_map": "MAP_COAST_ROAD",
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [

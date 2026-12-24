@@ -913,3 +913,107 @@ Name_Gourahari7::
 	.string "Gourahari$"
 Name_Purna7::
 	.string "Purna$"
+Name_Jamuna::
+	.string "Jamuna$"
+Name_Sadhab::
+	.string "Sadhab$"
+Name_Kusuma::
+	.string "Kusuma$"
+Name_Hemant::
+	.string "Hemant$"
+Name_Lachhma::
+	.string "Lachhma$"
+Name_Budra::
+	.string "Budra$"
+Name_Damai::
+	.string "Damai$"
+Name_NurseSima::
+	.string "Nurse Sima$"
+Name_Sania::
+	.string "Sania$"
+Name_Domai::
+	.string "Domai$"
+Name_Rukuna::
+	.string "Rukuna$"
+Name_Tularam::
+	.string "Tularam$"
+Name_Bhaskar::
+	.string "Bhaskar$"
+Name_Damburu::
+	.string "Damburu$"
+Name_Kajal::
+	.string "Kajal$"
+Name_Sukra::
+	.string "Sukra$"
+Name_Sombari::
+	.string "Sombari$"
+Name_Raila::
+	.string "Raila$"
+Name_Dhanurjay::
+	.string "Dhanurjay$"
+Name_Kaveri::
+	.string "Kaveri$"
+Name_Milu::
+	.string "Milu$"
+Name_Bhaskar8::
+	.string "Bhaskar$"
+Name_Kajal8::
+	.string "Kajal$"
+Name_Tularam8::
+	.string "Tularam$"
+Name_Domai8::
+	.string "Domai$"
+Name_Rukuna8::
+	.string "Rukuna$"
+Name_Sania8::
+	.string "Sania$"
+Name_Damburu8::
+	.string "Damburu$"
+Name_Raila8::
+	.string "Raila$"
+Name_Jamuna8::
+	.string "Jamuna$"
+Name_Dolagobinda::
+	.string "Dolagobinda$"
+Name_Bulia::
+	.string "Bulia$"
+Name_Ruku::
+	.string "Ruku$"
+Name_Jyotsna::
+	.string "Jyotsna$"
+Name_Subal::
+	.string "Subal$"
+Name_Mandakini::
+	.string "Mandakini$"
+Name_Kelu::
+	.string "Kelu$"
+Name_Subal8::
+	.string "Subal$"
+Name_Haladhar8::
+	.string "Haladhar$"
+Name_Jyotsna8::
+	.string "Jyotsna$"
+Name_Mandakini8::
+	.string "Mandakini$"
+Name_Mini8::
+	.string "Mini$"
+Name_Kalia::
+	.string "Kalia$"
+Name_Ananya::
+	.string "Ms Mohanty$"
+Name_Kunti2::
+	.string "Kunti$"
+Name_Bikash2::
+	.string "Bikash$"
+Name_Voice::
+	.string "A voice$"
+Name_Akash8::
+	.string "Akash$"
+Name_Trilochan8::
+	.string "Trilochan$"
+Name_Lambodar8::
+	.string "Lambodar$"
+Name_Anand8::
+	.string "Anand$"
+Name_Ananya8::
+	.string "Ananya$"

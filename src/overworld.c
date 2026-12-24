@@ -726,6 +726,12 @@ static void ChakraStandIn(struct WarpData *warp)
         warp->mapGroup = MAP_GROUP(MAP_BALUGAON_GROWN);
         warp->mapNum = MAP_NUM(MAP_BALUGAON_GROWN);
     }
+    // And with eight seals, by the coast road: the last evening of the first act, and every day after it.
+    if (warp->mapGroup == MAP_GROUP(MAP_BALUGAON_GROWN) && warp->mapNum == MAP_NUM(MAP_BALUGAON_GROWN) && VarGet(VAR_ACT1_STATE) >= ACT1_MINI8)
+    {
+        warp->mapGroup = MAP_GROUP(MAP_BALUGAON_WHOLE);
+        warp->mapNum = MAP_NUM(MAP_BALUGAON_WHOLE);
+    }
 }
 
 void SetWarpDestination(s8 mapGroup, s8 mapNum, s8 warpId, s8 x, s8 y)
@@ -1747,7 +1753,8 @@ static bool32 KeepsHour(void)
     u32 sec = gMapHeader.regionMapSectionId;
     return sec == MAPSEC_SIMLIPAL || sec == MAPSEC_SIMLIPAL_HILLS || sec == MAPSEC_ROURKELA || sec == MAPSEC_PALASH_PLATEAU
      || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD || sec == MAPSEC_PHERIBA || sec == MAPSEC_DALAGAON || sec == MAPSEC_BEHIND_THE_FALLS
-     || sec == MAPSEC_PALASH_NO__1 || sec == MAPSEC_THE_LAST_HALT || sec == MAPSEC_CHANDIPUR || sec == MAPSEC_IB_VALLEY || sec == MAPSEC_SAMBALPUR;
+     || sec == MAPSEC_PALASH_NO__1 || sec == MAPSEC_THE_LAST_HALT || sec == MAPSEC_CHANDIPUR || sec == MAPSEC_IB_VALLEY || sec == MAPSEC_SAMBALPUR || sec == MAPSEC_KORAPUT || sec == MAPSEC_COAST_ROAD
+     || (sec == MAPSEC_BALUGAON && VarGet(VAR_ACT1_STATE) >= ACT1_TEST1 && VarGet(VAR_ACT1_STATE) <= ACT1_DONE);
 }
 
 #define DEFAULT_WEIGHT 256

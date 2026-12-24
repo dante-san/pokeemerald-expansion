@@ -1489,6 +1489,10 @@ static const u16 gTilesetAnims_BirdIsle_Wind[] = INCBIN_U16("data/tilesets/prima
 static const u16 gTilesetAnims_SambalpurGym_Wind[] = INCBIN_U16("data/tilesets/primary/sambalpur_gym/anim/wind.bin");
 static const u16 gTilesetAnims_IbValley_Wind[] = INCBIN_U16("data/tilesets/primary/ib_valley/anim/wind.bin");
 static const u16 gTilesetAnims_Sambalpur_Wind[] = INCBIN_U16("data/tilesets/primary/sambalpur/anim/wind.bin");
+static const u16 gTilesetAnims_KoraputGym_Wind[] = INCBIN_U16("data/tilesets/primary/koraput_gym/anim/wind.bin");
+static const u16 gTilesetAnims_KoraputRoad_Wind[] = INCBIN_U16("data/tilesets/primary/koraput_road/anim/wind.bin");
+static const u16 gTilesetAnims_Koraput_Wind[] = INCBIN_U16("data/tilesets/primary/koraput/anim/wind.bin");
+static const u16 gTilesetAnims_CoastRoad_Wind[] = INCBIN_U16("data/tilesets/primary/coast_road/anim/wind.bin");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 tileCount, u32 ticks, u32 timer)
@@ -1603,4 +1607,8 @@ WIND_ANIM_WALK(BirdIsle, WIND_BREEZE)
 WIND_ANIM_WALK(SambalpurGym, WIND_BREEZE)
 WIND_ANIM_WALK(IbValley, WIND_BREEZE)
 WIND_ANIM_WALK(Sambalpur, WIND_BREEZE)
+WIND_ANIM_WALK(KoraputGym, WIND_BREEZE)
+WIND_ANIM_WALK(KoraputRoad, WIND_BREEZE)
+WIND_ANIM_WALK(Koraput, WIND_BREEZE)
+WIND_ANIM_WALK(CoastRoad, WIND_BREEZE)
 // [/chakra windanims]

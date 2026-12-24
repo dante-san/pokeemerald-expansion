@@ -983,6 +983,12 @@ static void UNUSED ApplyGlobalTintToPaletteSlot(u8 slot, u8 count)
 
 }
 
+// What you see where nothing is drawn, such as round the circle of light in a cave. In Koraput's gym that's cloud, and not the dark.
+static u16 BehindTheMap(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_KORAPUT_GYM) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_KORAPUT_GYM) ? RGB_WHITE : RGB_BLACK;
+}
+
 static void LoadTilesetPalette(struct Tileset const *tileset, u16 destOffset, u16 size, bool8 skipFaded, u32 numPalsInPrimary)
 {
     if (tileset)
@@ -993,7 +999,7 @@ static void LoadTilesetPalette(struct Tileset const *tileset, u16 destOffset, u1
                 CpuFastCopy(tileset->palettes, &gPlttBufferUnfaded[destOffset], size); // always word-aligned
             else
                 LoadPaletteFast(tileset->palettes, destOffset, size);
-            gPlttBufferFaded[destOffset] = gPlttBufferUnfaded[destOffset] = RGB_BLACK;
+            gPlttBufferFaded[destOffset] = gPlttBufferUnfaded[destOffset] = BehindTheMap();
             ApplyGlobalTintToPaletteEntries(destOffset + 1, (size - 2) >> 1);
         }
         else if (tileset->isSecondary == TRUE)

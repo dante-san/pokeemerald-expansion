@@ -704,5 +704,25 @@ const u16 gMetatiles_Sambalpur[] = INCBIN_U16("data/tilesets/primary/sambalpur/m
 const u16 gMetatileAttributes_Sambalpur[] = INCBIN_U16("data/tilesets/primary/sambalpur/metatile_attributes.bin");
 const u16 gMetatiles_SambalpurB[] = INCBIN_U16("data/tilesets/secondary/sambalpur_b/metatiles.bin");
 const u16 gMetatileAttributes_SambalpurB[] = INCBIN_U16("data/tilesets/secondary/sambalpur_b/metatile_attributes.bin");
+const u16 gMetatiles_KoraputGym[] = INCBIN_U16("data/tilesets/primary/koraput_gym/metatiles.bin");
+const u16 gMetatileAttributes_KoraputGym[] = INCBIN_U16("data/tilesets/primary/koraput_gym/metatile_attributes.bin");
+const u16 gMetatiles_KoraputGymB[] = INCBIN_U16("data/tilesets/secondary/koraput_gym_b/metatiles.bin");
+const u16 gMetatileAttributes_KoraputGymB[] = INCBIN_U16("data/tilesets/secondary/koraput_gym_b/metatile_attributes.bin");
+const u16 gMetatiles_KoraputIn[] = INCBIN_U16("data/tilesets/primary/koraput_in/metatiles.bin");
+const u16 gMetatileAttributes_KoraputIn[] = INCBIN_U16("data/tilesets/primary/koraput_in/metatile_attributes.bin");
+const u16 gMetatiles_KoraputInB[] = INCBIN_U16("data/tilesets/secondary/koraput_in_b/metatiles.bin");
+const u16 gMetatileAttributes_KoraputInB[] = INCBIN_U16("data/tilesets/secondary/koraput_in_b/metatile_attributes.bin");
+const u16 gMetatiles_KoraputRoad[] = INCBIN_U16("data/tilesets/primary/koraput_road/metatiles.bin");
+const u16 gMetatileAttributes_KoraputRoad[] = INCBIN_U16("data/tilesets/primary/koraput_road/metatile_attributes.bin");
+const u16 gMetatiles_KoraputRoadB[] = INCBIN_U16("data/tilesets/secondary/koraput_road_b/metatiles.bin");
+const u16 gMetatileAttributes_KoraputRoadB[] = INCBIN_U16("data/tilesets/secondary/koraput_road_b/metatile_attributes.bin");
+const u16 gMetatiles_Koraput[] = INCBIN_U16("data/tilesets/primary/koraput/metatiles.bin");
+const u16 gMetatileAttributes_Koraput[] = INCBIN_U16("data/tilesets/primary/koraput/metatile_attributes.bin");
+const u16 gMetatiles_KoraputB[] = INCBIN_U16("data/tilesets/secondary/koraput_b/metatiles.bin");
+const u16 gMetatileAttributes_KoraputB[] = INCBIN_U16("data/tilesets/secondary/koraput_b/metatile_attributes.bin");
+const u16 gMetatiles_CoastRoad[] = INCBIN_U16("data/tilesets/primary/coast_road/metatiles.bin");
+const u16 gMetatileAttributes_CoastRoad[] = INCBIN_U16("data/tilesets/primary/coast_road/metatile_attributes.bin");
+const u16 gMetatiles_CoastRoadB[] = INCBIN_U16("data/tilesets/secondary/coast_road_b/metatiles.bin");
+const u16 gMetatileAttributes_CoastRoadB[] = INCBIN_U16("data/tilesets/secondary/coast_road_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

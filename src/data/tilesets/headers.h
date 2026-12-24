@@ -3343,5 +3343,125 @@ const struct Tileset gTileset_SambalpurB =
     .metatileAttributes = gMetatileAttributes_SambalpurB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_KoraputGym =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KoraputGym,
+    .palettes = gTilesetPalettes_KoraputGym,
+    .metatiles = gMetatiles_KoraputGym,
+    .metatileAttributes = gMetatileAttributes_KoraputGym,
+    .callback = InitTilesetAnim_KoraputGym,
+};
+
+const struct Tileset gTileset_KoraputGymB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KoraputGymB,
+    .palettes = gTilesetPalettes_KoraputGym,
+    .metatiles = gMetatiles_KoraputGymB,
+    .metatileAttributes = gMetatileAttributes_KoraputGymB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KoraputIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KoraputIn,
+    .palettes = gTilesetPalettes_KoraputIn,
+    .metatiles = gMetatiles_KoraputIn,
+    .metatileAttributes = gMetatileAttributes_KoraputIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KoraputInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KoraputInB,
+    .palettes = gTilesetPalettes_KoraputIn,
+    .metatiles = gMetatiles_KoraputInB,
+    .metatileAttributes = gMetatileAttributes_KoraputInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KoraputRoad =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KoraputRoad,
+    .palettes = gTilesetPalettes_KoraputRoad,
+    .metatiles = gMetatiles_KoraputRoad,
+    .metatileAttributes = gMetatileAttributes_KoraputRoad,
+    .callback = InitTilesetAnim_KoraputRoad,
+};
+
+const struct Tileset gTileset_KoraputRoadB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KoraputRoadB,
+    .palettes = gTilesetPalettes_KoraputRoad,
+    .metatiles = gMetatiles_KoraputRoadB,
+    .metatileAttributes = gMetatileAttributes_KoraputRoadB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Koraput =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Koraput,
+    .palettes = gTilesetPalettes_Koraput,
+    .metatiles = gMetatiles_Koraput,
+    .metatileAttributes = gMetatileAttributes_Koraput,
+    .callback = InitTilesetAnim_Koraput,
+};
+
+const struct Tileset gTileset_KoraputB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KoraputB,
+    .palettes = gTilesetPalettes_Koraput,
+    .metatiles = gMetatiles_KoraputB,
+    .metatileAttributes = gMetatileAttributes_KoraputB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CoastRoad =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CoastRoad,
+    .palettes = gTilesetPalettes_CoastRoad,
+    .metatiles = gMetatiles_CoastRoad,
+    .metatileAttributes = gMetatileAttributes_CoastRoad,
+    .callback = InitTilesetAnim_CoastRoad,
+};
+
+const struct Tileset gTileset_CoastRoadB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_CoastRoadB,
+    .palettes = gTilesetPalettes_CoastRoad,
+    .metatiles = gMetatiles_CoastRoadB,
+    .metatileAttributes = gMetatileAttributes_CoastRoadB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

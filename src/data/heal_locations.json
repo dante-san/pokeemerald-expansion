@@ -429,6 +429,16 @@
       "respawn_npc": "LOCALID_SAMBALPUR_CENTRE_NURSE_RINA",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_KORAPUT",
+      "map": "MAP_KORAPUT",
+      "x": 16,
+      "y": 27,
+      "respawn_map": "MAP_KORAPUT_CENTRE",
+      "respawn_npc": "LOCALID_KORAPUT_CENTRE_NURSE_SIMA",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

@@ -24,4 +24,9 @@ static const struct EchoSpot sEchoSpots[] =
     {MAP_CUTTACK_WALL, 9, 34, 1},
     {MAP_CUTTACK_HALL, 18, 16, 2},
     {MAP_SAMBALPUR, 53, 28, 3},
+    {MAP_KORAPUT, 60, 27, 2},
+    {MAP_KORAPUT, 56, 28, 2},
+    {MAP_KORAPUT_GYM, 21, 50, 4},
+    {MAP_KORAPUT_GYM, 21, 33, 4},
+    {MAP_BALUGAON_WHOLE, 23, 33, 3},
 };

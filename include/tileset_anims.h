@@ -83,6 +83,10 @@ void InitTilesetAnim_BirdIsle(void);
 void InitTilesetAnim_SambalpurGym(void);
 void InitTilesetAnim_IbValley(void);
 void InitTilesetAnim_Sambalpur(void);
+void InitTilesetAnim_KoraputGym(void);
+void InitTilesetAnim_KoraputRoad(void);
+void InitTilesetAnim_Koraput(void);
+void InitTilesetAnim_CoastRoad(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

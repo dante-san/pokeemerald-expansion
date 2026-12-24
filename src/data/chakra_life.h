@@ -682,6 +682,29 @@ static const u8 sSteps_Sambalpur_Suhasini[] = {14, 21, 24, 24, 22, 5, 21, 8, 8, 
 static const u8 sSteps_Sambalpur_Banamali[] = {13, 21, 16, 16, 15, 21, 6, 6, 22, 5, 21, 8, 8, 13, 21, 10, 10, 0};
 static const u8 sSteps_Sambalpur_Ghanashyam[] = {14, 21, 30, 30, 15, 21, 10, 10, 14, 21, 20, 20, 16, 21, 10, 10, 0};
 static const u8 sSteps_Sambalpur_Chhabi[] = {4, 3, 16, 21, 8, 8, 4, 4, 3, 3, 13, 21, 6, 6, 0};
+static const u8 sSteps_KoraputRoad_Dhanurjay[] = {16, 21, 14, 14, 22, 5, 21, 8, 8, 13, 21, 12, 12, 0};
+static const u8 sSteps_Koraput_Hemant[] = {15, 21, 20, 20, 22, 1, 21, 10, 10, 13, 21, 10, 10, 0};
+static const u8 sSteps_Koraput_Lachhma[] = {16, 21, 10, 10, 20, 21, 3, 3, 16, 21, 12, 12, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_Koraput_Budra[] = {13, 21, 20, 20, 22, 5, 21, 6, 6, 14, 21, 10, 10, 0};
+static const u8 sSteps_Koraput_Fly1[] = {31, 29, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 30, 21, 4, 9, 0};
+static const u8 sSteps_CoastRoad_Dolagobinda[] = {13, 21, 10, 10, 22, 5, 21, 6, 6, 3, 3, 21, 6, 6, 13, 21, 8, 8, 4, 4, 0};
+static const u8 sSteps_CoastRoad_Garga[] = {13, 21, 20, 20, 22, 1, 21, 20, 20, 0};
+static const u8 sSteps_CoastRoad_Bulia[] = {16, 21, 10, 10, 20, 21, 2, 2, 16, 21, 12, 12, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_CoastRoad_Tiki[] = {15, 21, 8, 8, 18, 21, 2, 2, 15, 21, 14, 14, 0};
+static const u8 sSteps_CoastRoad_Keeper[] = {16, 21, 8, 8, 20, 21, 1, 1, 16, 21, 10, 10, 0};
+static const u8 sSteps_CoastRoad_Gull[] = {31, 23, 29, 26, 26, 26, 27, 27, 27, 27, 27, 27, 25, 25, 25, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 26, 27, 27, 27, 30, 21, 4, 9, 0};
+static const u8 sSteps_CoastRoad_Sebati[] = {15, 21, 16, 16, 22, 1, 21, 10, 10, 13, 21, 8, 8, 0};
+static const u8 sSteps_BalugaonWhole_Ananya[] = {15, 21, 20, 20, 22, 1, 21, 14, 14, 13, 21, 8, 8, 0};
+static const u8 sSteps_BalugaonWhole_Tukuna[] = {14, 21, 10, 10, 22, 5, 21, 8, 8, 16, 21, 8, 8, 15, 21, 6, 6, 0};
+static const u8 sSteps_BalugaonWhole_Mausi[] = {16, 21, 10, 10, 22, 9, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_BalugaonWhole_Fisher[] = {16, 21, 12, 12, 22, 0, 21, 10, 10, 13, 21, 8, 8, 0};
+static const u8 sSteps_BalugaonWhole_Wooper[] = {14, 21, 12, 12, 18, 21, 2, 2, 22, 0, 21, 10, 10, 0};
+static const u8 sSteps_BalugaonWhole_Kuku[] = {14, 21, 10, 10, 18, 21, 2, 2, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_BalugaonWhole_Phanpy[] = {13, 21, 20, 20, 22, 1, 21, 20, 20, 0};
+static const u8 sSteps_BalugaonWhole_Sahoo[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 14, 21, 10, 10, 0};
+static const u8 sSteps_BalugaonWhole_Miltank[] = {15, 21, 10, 10, 13, 21, 2, 2, 15, 21, 2, 2, 22, 9, 21, 12, 12, 0};
+static const u8 sSteps_BalugaonWhole_Boatman[] = {15, 21, 10, 10, 19, 21, 3, 3, 19, 21, 12, 12, 0};
+static const u8 sSteps_BalugaonWhole_Gull[] = {31, 23, 29, 27, 27, 27, 27, 27, 27, 27, 27, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 4, 9, 0};
 
 static const struct Life sLives[] =
 {
@@ -1379,4 +1402,27 @@ static const struct Life sLives[] =
     {MAP_SAMBALPUR, LOCALID_SAMBALPUR_BANAMALI, 0, 0, 1, sSteps_Sambalpur_Banamali},
     {MAP_SAMBALPUR, LOCALID_SAMBALPUR_GHANASHYAM, 0, 0, 2, sSteps_Sambalpur_Ghanashyam},
     {MAP_SAMBALPUR, LOCALID_SAMBALPUR_CHHABI, 0, 0, 4, sSteps_Sambalpur_Chhabi},
+    {MAP_KORAPUT_ROAD, LOCALID_KORAPUT_ROAD_DHANURJAY, 0, 0, 4, sSteps_KoraputRoad_Dhanurjay},
+    {MAP_KORAPUT, LOCALID_KORAPUT_HEMANT, 0, 0, 3, sSteps_Koraput_Hemant},
+    {MAP_KORAPUT, LOCALID_KORAPUT_LACHHMA, 0, 0, 4, sSteps_Koraput_Lachhma},
+    {MAP_KORAPUT, LOCALID_KORAPUT_BUDRA, 0, 0, 2, sSteps_Koraput_Budra},
+    {MAP_KORAPUT, LOCALID_KORAPUT_FLY1, 0, 0, 3, sSteps_Koraput_Fly1},
+    {MAP_COAST_ROAD, LOCALID_COAST_ROAD_DOLAGOBINDA, 0, 0, 1, sSteps_CoastRoad_Dolagobinda},
+    {MAP_COAST_ROAD, LOCALID_COAST_ROAD_GARGA, 0, 0, 1, sSteps_CoastRoad_Garga},
+    {MAP_COAST_ROAD, LOCALID_COAST_ROAD_BULIA, 0, 0, 4, sSteps_CoastRoad_Bulia},
+    {MAP_COAST_ROAD, LOCALID_COAST_ROAD_TIKI, 0, 0, 3, sSteps_CoastRoad_Tiki},
+    {MAP_COAST_ROAD, LOCALID_COAST_ROAD_KEEPER, 0, 0, 4, sSteps_CoastRoad_Keeper},
+    {MAP_COAST_ROAD, LOCALID_COAST_ROAD_GULL, 0, 0, 3, sSteps_CoastRoad_Gull},
+    {MAP_COAST_ROAD, LOCALID_COAST_ROAD_SEBATI, 0, 0, 3, sSteps_CoastRoad_Sebati},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_ANANYA, 0, 0, 3, sSteps_BalugaonWhole_Ananya},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_TUKUNA, 0, 0, 2, sSteps_BalugaonWhole_Tukuna},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_MAUSI, 0, 0, 4, sSteps_BalugaonWhole_Mausi},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_FISHER, 0, 0, 4, sSteps_BalugaonWhole_Fisher},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_WOOPER, 0, 0, 2, sSteps_BalugaonWhole_Wooper},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_KUKU, 0, 0, 2, sSteps_BalugaonWhole_Kuku},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_PHANPY, 0, 0, 1, sSteps_BalugaonWhole_Phanpy},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_SAHOO, 0, 0, 2, sSteps_BalugaonWhole_Sahoo},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_MILTANK, 0, 0, 3, sSteps_BalugaonWhole_Miltank},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_BOATMAN, 0, 0, 3, sSteps_BalugaonWhole_Boatman},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_GULL, 0, 0, 3, sSteps_BalugaonWhole_Gull},
 };

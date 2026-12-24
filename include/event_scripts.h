@@ -660,6 +660,7 @@ extern const u8 ParadipCentre_EventScript_WhiteOut[];
 extern const u8 SimlipalCentre_EventScript_WhiteOut[];
 extern const u8 RourkelaCentre_EventScript_WhiteOut[];
 extern const u8 SambalpurCentre_EventScript_WhiteOut[];
+extern const u8 KoraputCentre_EventScript_WhiteOut[];
 // [/chakra whiteout]
 extern const u8 EventScript_AfterWhiteOutHeal_Frlg[];
 extern const u8 EventScript_AfterWhiteOutHealMsgPreFirstBoss[];

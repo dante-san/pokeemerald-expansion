@@ -1487,6 +1487,8 @@ Paradip_EventScript_Song::
 	call_if_set FLAG_CH_SONG_PARADIP, Paradip_EventScript_Song_one
 	call_if_set FLAG_CH_SONG_SIMLIPAL, Paradip_EventScript_Song_one
 	call_if_set FLAG_CH_SONG_ROURKELA, Paradip_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_SAMBALPUR, Paradip_EventScript_Song_one
+	call_if_set FLAG_CH_SONG_KORAPUT, Paradip_EventScript_Song_one
 	buffernumberstring STR_VAR_1, VAR_0x8004
 	goto_if_eq VAR_0x8004, 1, Paradip_EventScript_Song_first
 	setspeaker NULL

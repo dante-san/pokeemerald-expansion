@@ -1,0 +1,509 @@
+{
+  "id": "MAP_KORAPUT",
+  "name": "Koraput",
+  "layout": "LAYOUT_KORAPUT",
+  "music": "MUS_RG_SEVII_45",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_KORAPUT",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_CITY",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_MEADOW",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_KORAPUT_BIKASH",
+      "graphics_id": "OBJ_EVENT_GFX_DRIVER",
+      "x": 17,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Chakra_EventScript_Bus",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_SOMBARI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_WOMAN",
+      "x": 26,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Sombari",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_PHULA",
+      "graphics_id": "OBJ_EVENT_GFX_AAI",
+      "x": 35,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Phula",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_BUDRA2",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_FARMER",
+      "x": 38,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Budra2",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_HEMANT",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KEEPER",
+      "x": 44,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Hemant",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_LACHHMA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
+      "x": 55,
+      "y": 26,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Lachhma",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_BUDRA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 33,
+      "y": 48,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Budra",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_DAMAI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
+      "x": 20,
+      "y": 47,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Damai",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_SUKRA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
+      "x": 36,
+      "y": 32,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Sukra",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ALTARIA",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ALTARIA)",
+      "x": 50,
+      "y": 32,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Altaria",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_APPLIN",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(APPLIN)",
+      "x": 29,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Applin",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_FLY1",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SWABLU)",
+      "x": 57,
+      "y": 21,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Fly1",
+      "flag": "FLAG_TEMP_14"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_MILU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_FORECASTER",
+      "x": 60,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Milu",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_KELU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TREKKER",
+      "x": 28,
+      "y": 55,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Kelu",
+      "flag": "FLAG_TEMP_15"
+    },
+    {
+      "local_id": "LOCALID_KORAPUT_ROPEY",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(GOGOAT)",
+      "x": 29,
+      "y": 55,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Koraput_EventScript_Ropey",
+      "flag": "FLAG_TEMP_15"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 24,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 39,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 45,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 26,
+      "y": 47,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 52,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 7,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_ROAD",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 7,
+      "y": 28,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_ROAD",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 30,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_GYM",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 16,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_CENTRE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 14,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_GUIDE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 16,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_SEEDS",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 41,
+      "y": 46,
+      "elevation": 0,
+      "dest_map": "MAP_KORAPUT_COFFEE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 28,
+      "y": 57,
+      "elevation": 0,
+      "dest_map": "MAP_COAST_ROAD",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 29,
+      "y": 57,
+      "elevation": 0,
+      "dest_map": "MAP_COAST_ROAD",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 27,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_SEAL7",
+      "script": "Koraput_EventScript_Arrive"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 28,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_SEAL7",
+      "script": "Koraput_EventScript_Arrive"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 10,
+      "y": 26,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 34,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign2"
+    },
+    {
+      "type": "sign",
+      "x": 49,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign3"
+    },
+    {
+      "type": "sign",
+      "x": 26,
+      "y": 50,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign4"
+    },
+    {
+      "type": "sign",
+      "x": 55,
+      "y": 29,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
+      "script": "Koraput_EventScript_Rail"
+    },
+    {
+      "type": "sign",
+      "x": 56,
+      "y": 29,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
+      "script": "Koraput_EventScript_Rail"
+    },
+    {
+      "type": "sign",
+      "x": 57,
+      "y": 29,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
+      "script": "Koraput_EventScript_Rail"
+    },
+    {
+      "type": "sign",
+      "x": 58,
+      "y": 29,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
+      "script": "Koraput_EventScript_Rail"
+    },
+    {
+      "type": "sign",
+      "x": 59,
+      "y": 29,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
+      "script": "Koraput_EventScript_Rail"
+    },
+    {
+      "type": "sign",
+      "x": 60,
+      "y": 29,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
+      "script": "Koraput_EventScript_Rail"
+    },
+    {
+      "type": "sign",
+      "x": 44,
+      "y": 14,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign11"
+    },
+    {
+      "type": "sign",
+      "x": 43,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign12"
+    },
+    {
+      "type": "sign",
+      "x": 9,
+      "y": 36,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign13"
+    },
+    {
+      "type": "sign",
+      "x": 22,
+      "y": 36,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign14"
+    },
+    {
+      "type": "sign",
+      "x": 33,
+      "y": 46,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign15"
+    },
+    {
+      "type": "sign",
+      "x": 48,
+      "y": 46,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Koraput_EventScript_Sign16"
+    }
+  ]
+}

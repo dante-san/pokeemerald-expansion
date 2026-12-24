@@ -10665,6 +10665,94 @@
       "border_filepath": "data/layouts/Sambalpur/border.bin",
       "blockdata_filepath": "data/layouts/Sambalpur/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT_GYM",
+      "name": "KoraputGym_Layout",
+      "width": 44,
+      "height": 62,
+      "primary_tileset": "gTileset_KoraputGym",
+      "secondary_tileset": "gTileset_KoraputGymB",
+      "border_filepath": "data/layouts/KoraputGym/border.bin",
+      "blockdata_filepath": "data/layouts/KoraputGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT_CENTRE",
+      "name": "KoraputCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_KoraputIn",
+      "secondary_tileset": "gTileset_KoraputInB",
+      "border_filepath": "data/layouts/KoraputCentre/border.bin",
+      "blockdata_filepath": "data/layouts/KoraputCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT_GUIDE",
+      "name": "KoraputGuide_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_KoraputIn",
+      "secondary_tileset": "gTileset_KoraputInB",
+      "border_filepath": "data/layouts/KoraputGuide/border.bin",
+      "blockdata_filepath": "data/layouts/KoraputGuide/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT_SEEDS",
+      "name": "KoraputSeeds_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_KoraputIn",
+      "secondary_tileset": "gTileset_KoraputInB",
+      "border_filepath": "data/layouts/KoraputSeeds/border.bin",
+      "blockdata_filepath": "data/layouts/KoraputSeeds/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT_COFFEE",
+      "name": "KoraputCoffee_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_KoraputIn",
+      "secondary_tileset": "gTileset_KoraputInB",
+      "border_filepath": "data/layouts/KoraputCoffee/border.bin",
+      "blockdata_filepath": "data/layouts/KoraputCoffee/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT_ROAD",
+      "name": "KoraputRoad_Layout",
+      "width": 66,
+      "height": 52,
+      "primary_tileset": "gTileset_KoraputRoad",
+      "secondary_tileset": "gTileset_KoraputRoadB",
+      "border_filepath": "data/layouts/KoraputRoad/border.bin",
+      "blockdata_filepath": "data/layouts/KoraputRoad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT",
+      "name": "Koraput_Layout",
+      "width": 72,
+      "height": 62,
+      "primary_tileset": "gTileset_Koraput",
+      "secondary_tileset": "gTileset_KoraputB",
+      "border_filepath": "data/layouts/Koraput/border.bin",
+      "blockdata_filepath": "data/layouts/Koraput/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_COAST_ROAD",
+      "name": "CoastRoad_Layout",
+      "width": 90,
+      "height": 42,
+      "primary_tileset": "gTileset_CoastRoad",
+      "secondary_tileset": "gTileset_CoastRoadB",
+      "border_filepath": "data/layouts/CoastRoad/border.bin",
+      "blockdata_filepath": "data/layouts/CoastRoad/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

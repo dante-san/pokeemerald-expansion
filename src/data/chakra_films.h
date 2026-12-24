@@ -33,6 +33,9 @@ static const u16 sDomePal[] = INCGFX_U16("graphics/chakra/dome/look.pal", ".gbap
 static const u32 sBoitaTiles[] = INCGFX_U32("graphics/chakra/boita/tiles.png", ".8bpp.smol");
 static const u32 sBoitaMap[] = INCGFX_U32("graphics/chakra/boita/map.bin", ".smolTM");
 static const u16 sBoitaPal[] = INCGFX_U16("graphics/chakra/boita/look.pal", ".gbapal");
+static const u32 sSailsTiles[] = INCGFX_U32("graphics/chakra/sails/tiles.png", ".8bpp.smol");
+static const u32 sSailsMap[] = INCGFX_U32("graphics/chakra/sails/map.bin", ".smolTM");
+static const u16 sSailsPal[] = INCGFX_U16("graphics/chakra/sails/look.pal", ".gbapal");
 static const u32 sFlamigoGoSheet[] = INCGFX_U32("graphics/chakra/films/flamigo_go.png", ".4bpp.smol");
 static const u16 sFlamigoGoColors[] = INCGFX_U16("graphics/chakra/films/flamigo_go.png", ".gbapal");
 static const u32 sSwannaGoSheet[] = INCGFX_U32("graphics/chakra/films/swanna_go.png", ".4bpp.smol");
@@ -72,6 +75,7 @@ static const struct Picture sDawn = {sDawnTiles, sDawnMap, sDawnPal, {{0, 8, 9}}
 static const struct Picture sSwing = {sSwingTiles, sSwingMap, sSwingPal, {{0, 6, 11}}};
 static const struct Picture sSwingDark = {sSwingTiles, sSwingMap, sSwingNight};
 static const struct Picture sDome = {sDomeTiles, sDomeMap, sDomePal, {{0, 12, 5}, {12, 4, 16}}};
+static const struct Picture sSails = {sSailsTiles, sSailsMap, sSailsPal, {{0, 6, 8}}};
 static const struct Picture sBoita = {sBoitaTiles, sBoitaMap, sBoitaPal, {{0, 6, 8}}};
 
 static const struct Parade sDawnParade[] =
@@ -137,6 +141,7 @@ static const struct Band sYardBands[] = {{0, 2}, {68, 8}, {112, 20}, {124, 44}, 
 static const struct Band sTideBands[] = {{0, 0}, {50, -4}, {74, 0}, {}};
 
 static const struct Band sDawnBands[] = {{0, 1}, {58, 0}, {82, 0}, {92, 0}, {}};
+static const struct Band sSailsBands[] = {{0, 0}, {105, 2}, {118, 4}, {134, 7}, {}};
 static const struct Band sBoitaBands[] = {{0, 0}, {65, 2}, {74, 3}, {86, 5}, {100, 7}, {118, 10}, {140, 14}, {}};
 
 static const struct Shot sDawnShots[] =
@@ -170,6 +175,14 @@ static const struct Shot sDomeShots[] =
     {.picture = &sDome, .frames = 420, .music = MUS_DUMMY},
     {.picture = &sDome, .caption = COMPOUND_STRING("Every speck's a reading somebody took.\nThe row of lamps is the shore.$"), .frames = 160},
     {.picture = &sDome, .caption = COMPOUND_STRING("It's the night of the storm. It's going\nround quite slowly. It makes no noise.\pYou find your own lamp. It's the third\nfrom the bottom. You watch it till it goes\lout.$"), .frames = 200, .fadeOut = RGB_BLACK},
+};
+
+static const struct Shot sSailsShots[] =
+{
+    {.picture = &sSails, .frames = 420, .music = MUS_RG_SLOW_PALLET, .bands = sSailsBands},
+    {.picture = &sSails, .caption = COMPOUND_STRING("Forty boats. They've been sewn out of\neverybody's old sails.$"), .frames = 160, .bands = sSailsBands},
+    {.picture = &sSails, .caption = COMPOUND_STRING("And in front of them, something very\nold, that hasn't seen a white sail on\lthis water for a long, long time.\pIt thinks they've come back.$"), .frames = 200, .bands = sSailsBands},
+    {.picture = &sSails, .caption = COMPOUND_STRING("It knows the way.$"), .frames = 300, .bands = sSailsBands, .fadeOut = RGB_BLACK},
 };
 
 static const struct Shot sBoitaShots[] =
@@ -226,5 +239,6 @@ static const struct Film sFieldFilms[] =
     [FILM_SWING_NIGHT] = {sSwingNightShots, ARRAY_COUNT(sSwingNightShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_DOME] = {sDomeShots, ARRAY_COUNT(sDomeShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_BOITA] = {sBoitaShots, ARRAY_COUNT(sBoitaShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
+    [FILM_SAILS] = {sSailsShots, ARRAY_COUNT(sSailsShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
     [FILM_POUR]   = {sPourShots, ARRAY_COUNT(sPourShots), FALSE, CB2_ReturnToFieldContinueScriptPlayMapMusic},
 };
