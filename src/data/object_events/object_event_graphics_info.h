@@ -9723,7 +9723,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChIsmat = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRokeya = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_1,
+    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_3,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -10556,7 +10556,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChEngineerF = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRangerM = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_2,
+    .paletteTag = OBJ_EVENT_PAL_TAG_ODIA_3,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,

@@ -1,8 +1,18 @@
 @ Written by world/build.py. Edit world/, not this file.
 BalugaonTen_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BalugaonTen_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, BalugaonTen_OnLoad
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, BalugaonTen_OnFrame
 	.byte 0
+
+BalugaonTen_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_set FLAG_CH_IN_POTATO, BalugaonTen_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_set FLAG_CH_IN_BOAT, BalugaonTen_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_set FLAG_CH_IN_MA, BalugaonTen_EventScript_Show_TEMP_14
+	end
 
 BalugaonTen_OnLoad:
 	call_if_ge VAR_CH_BATCH, 3, BalugaonTen_EventScript_Alt_ten1
@@ -12,6 +22,18 @@ BalugaonTen_OnLoad:
 BalugaonTen_OnFrame:
 	map_script_2 VAR_TEMP_5, 0, BalugaonTen_EventScript_Come
 	.2byte 0
+
+BalugaonTen_EventScript_Show_TEMP_12::
+	clearflag FLAG_TEMP_12
+	return
+
+BalugaonTen_EventScript_Show_TEMP_13::
+	clearflag FLAG_TEMP_13
+	return
+
+BalugaonTen_EventScript_Show_TEMP_14::
+	clearflag FLAG_TEMP_14
+	return
 
 BalugaonTen_EventScript_Come::
 	lockall

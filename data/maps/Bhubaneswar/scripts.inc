@@ -642,24 +642,18 @@ Bhubaneswar_EventScript_Glimpse::
 	setspeaker Name_Habibul
 	msgbox Bhubaneswar_Text_101, MSGBOX_DEFAULT
 	closemessage
-	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_102
-	waitmovement 0
 	delay 40
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_103, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_102, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_104, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_103, MSGBOX_DEFAULT
 	setspeaker Name_Vamsi
-	msgbox Bhubaneswar_Text_105, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_104, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_BHUBANESWAR_IRAVATI_S, Bhubaneswar_Movement_106
+	applymovement LOCALID_BHUBANESWAR_IRAVATI_S, Bhubaneswar_Movement_105
 	waitmovement 0
-	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_107
-	waitmovement 0
-	special RemoveCameraObject
 	setspeaker Name_Ira
-	msgbox Bhubaneswar_Text_108, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_106, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_BHUBANESWAR_IRA_S
@@ -675,28 +669,28 @@ Bhubaneswar_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_109
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_107
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_110, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_108, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Bhubaneswar_EventScript_Sit_alone
 	addobject LOCALID_BHUBANESWAR_GUEST
-	applymovement LOCALID_BHUBANESWAR_GUEST, Bhubaneswar_Movement_111
+	applymovement LOCALID_BHUBANESWAR_GUEST, Bhubaneswar_Movement_109
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_EEVEE, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_112, MSGBOX_YESNO
+	msgbox Bhubaneswar_Text_110, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Bhubaneswar_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_BHUBANESWAR_GUEST
-	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_113
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_111
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -706,12 +700,12 @@ Bhubaneswar_EventScript_Sit::
 	end
 Bhubaneswar_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_114, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_112, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_BHUBANESWAR_GUEST
 Bhubaneswar_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_115
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_113
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -1243,76 +1237,60 @@ Bhubaneswar_Text_100:
 Bhubaneswar_Text_101:
 	.string "Put “puddles”. Everybody says puddles.$"
 
-Bhubaneswar_Movement_102:
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	step_end
-
-Bhubaneswar_Text_103:
+Bhubaneswar_Text_102:
 	.string "There’s a tall woman at the weather\n"
 	.string "board, in a long dark cape. The board\l"
 	.string "says 30. She looks at the old\l"
 	.string "thermometer round her neck.$"
 
-Bhubaneswar_Text_104:
+Bhubaneswar_Text_103:
 	.string "She takes out a pencil, and puts in the\n"
 	.string "half.$"
 
-Bhubaneswar_Text_105:
+Bhubaneswar_Text_104:
 	.string "Eleven fourteen, ma’am.$"
 
-Bhubaneswar_Movement_106:
+Bhubaneswar_Movement_105:
 	walk_down
 	walk_in_place_faster_down
 	step_end
 
-Bhubaneswar_Movement_107:
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	step_end
-
-Bhubaneswar_Text_108:
+Bhubaneswar_Text_106:
 	.string "That’s us, we’re off. We’re TEAM\n"
 	.string "MONSOON! It’s new. …Did you say\l"
 	.string "puddles?$"
 
-Bhubaneswar_Movement_109:
+Bhubaneswar_Movement_107:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
 	step_end
 
-Bhubaneswar_Text_110:
+Bhubaneswar_Text_108:
 	.string "If you sit low enough, you can’t see any\n"
 	.string "roads at all.$"
 
+Bhubaneswar_Movement_109:
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+Bhubaneswar_Text_110:
+	.string "Eevee. It hasn’t seen you. Move?$"
+
 Bhubaneswar_Movement_111:
-	walk_slow_left
-	walk_slow_left
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
 	step_end
 
 Bhubaneswar_Text_112:
-	.string "Eevee. It hasn’t seen you. Move?$"
-
-Bhubaneswar_Movement_113:
-	walk_slow_up
-	walk_slow_up
-	walk_slow_up
-	walk_slow_up
-	step_end
-
-Bhubaneswar_Text_114:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Bhubaneswar_Movement_115:
+Bhubaneswar_Movement_113:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
