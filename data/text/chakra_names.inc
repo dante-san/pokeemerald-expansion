@@ -321,6 +321,10 @@ Name_Mili::
 	.string "Mili$"
 Name_Sailor::
 	.string "Jaladhar$"
+Name_Iravati::
+	.string "Iravati$"
+Name_Vamsi::
+	.string "Vamsi$"
 Name_Jema::
 	.string "Jema$"
 Name_Narayan::
@@ -1471,10 +1475,16 @@ Name_Damo23::
 	.string "Gokul$"
 Name_Kabita23::
 	.string "Kabita$"
+Name_Iravati23::
+	.string "Iravati$"
 Name_Prasanta23::
 	.string "Prasanta$"
 Name_Prasanta3::
 	.string "Prasanta$"
+Name_Iravati3::
+	.string "Iravati$"
+Name_Vamsi3::
+	.string "Vamsi$"
 Name_Aja5::
 	.string "Aja$"
 Name_Prasanta5::
@@ -1505,6 +1515,20 @@ Name_Prasanta6::
 	.string "Prasanta$"
 Name_Prasanta7::
 	.string "Prasanta$"
+Name_Godbole::
+	.string "Mr. Godbole$"
+Name_Nilim2::
+	.string "Nilim$"
+Name_Vamsi15::
+	.string "Vamsi$"
+Name_Iravati16::
+	.string "Iravati$"
+Name_Nilim3::
+	.string "Nilim$"
+Name_Jivan3::
+	.string "Jivan$"
+Name_Pema3::
+	.string "Pema$"
 Name_Nilamani25::
 	.string "Nilamani$"
 Name_Dulari25::

@@ -132,11 +132,18 @@ Delhi_EventScript_Aipom::
 	release
 	end
 
+Delhi_EventScript_Jivan::
+	trainerbattle_single TRAINER_CH_JIVAN3, Delhi_Text_17, Delhi_Text_18
+	setspeaker Name_Jivan
+	msgbox Delhi_Text_19, MSGBOX_DEFAULT
+	release
+	end
+
 Delhi_EventScript_League::
 	lockall
 	goto_if_ge VAR_ACT1_STATE, ACT1_SAFE, Delhi_EventScript_League_open
 	setspeaker NULL
-	msgbox Delhi_Text_17, MSGBOX_DEFAULT
+	msgbox Delhi_Text_20, MSGBOX_DEFAULT
 	releaseall
 	end
 Delhi_EventScript_League_open::
@@ -258,5 +265,21 @@ Delhi_Text_16:
 	.string "handshake.$"
 
 Delhi_Text_17:
+	.string "{SPEAKER SP_NAME_JIVAN}Forty thousand people in this square,\n"
+	.string "and there’s one way out. I’m drawing\l"
+	.string "them another one. Hold the end of this\l"
+	.string "tape. No? Then we’ll do it the other way.$"
+
+Delhi_Text_18:
+	.string "Good. That’s a load-bearing one, that.$"
+
+Delhi_Text_19:
+	.string "I drew a whole town, once, for people\n"
+	.string "who’d gone. They bring students to look\l"
+	.string "at it.\p"
+	.string "This one’s got people IN. They keep on\n"
+	.string "standing on the drawing.$"
+
+Delhi_Text_20:
 	.string "It’s shut. You can hear somebody inside,\n"
 	.string "saying, “All those in favour.”$"

@@ -212,6 +212,20 @@
       "flag": "FLAG_CH_ITEM_MUNSIYARI_4"
     },
     {
+      "local_id": "LOCALID_MUNSIYARI_PEMA4",
+      "graphics_id": "OBJ_EVENT_GFX_CH_PEMA",
+      "x": 32,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Munsiyari_EventScript_Pema4",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 34,
       "y": 34,

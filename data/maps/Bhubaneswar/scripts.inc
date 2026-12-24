@@ -9,7 +9,9 @@ Bhubaneswar_OnTransition:
 	call_if_eq VAR_0x8000, TIME_MORNING, Bhubaneswar_EventScript_Show_TEMP_12
 	call_if_eq VAR_0x8000, TIME_DAY, Bhubaneswar_EventScript_Show_TEMP_12
 	setflag FLAG_TEMP_13
-	call_if_set FLAG_CH_GUEST, Bhubaneswar_EventScript_Show_TEMP_13
+	call Bhubaneswar_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_set FLAG_CH_GUEST, Bhubaneswar_EventScript_Show_TEMP_14
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	end
 
@@ -18,7 +20,15 @@ Bhubaneswar_EventScript_Show_TEMP_12::
 	return
 
 Bhubaneswar_EventScript_Show_TEMP_13::
+	goto_if_lt VAR_ACT1_STATE, ACT1_BBSR, Bhubaneswar_EventScript_Show_TEMP_13No
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, Bhubaneswar_EventScript_Show_TEMP_13No
+	goto_if_set FLAG_CH_SAWHER, Bhubaneswar_EventScript_Show_TEMP_13No
 	clearflag FLAG_TEMP_13
+Bhubaneswar_EventScript_Show_TEMP_13No:
+	return
+
+Bhubaneswar_EventScript_Show_TEMP_14::
+	clearflag FLAG_TEMP_14
 	return
 
 Bhubaneswar_EventScript_Dhira::
@@ -619,32 +629,74 @@ Bhubaneswar_EventScript_Lina_c0::
 	release
 	end
 
+Bhubaneswar_EventScript_Glimpse::
+	lockall
+	goto_if_set FLAG_CH_SAWHER, Bhubaneswar_EventScript_Glimpse_x
+	setflag FLAG_CH_SAWHER
+	applymovement LOCALID_BHUBANESWAR_IRA_S, Bhubaneswar_Movement_98
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Bhubaneswar_Movement_99
+	waitmovement 0
+	setspeaker Name_Ira
+	msgbox Bhubaneswar_Text_100, MSGBOX_DEFAULT
+	setspeaker Name_Habibul
+	msgbox Bhubaneswar_Text_101, MSGBOX_DEFAULT
+	closemessage
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_102
+	waitmovement 0
+	delay 40
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_103, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Bhubaneswar_Text_104, MSGBOX_DEFAULT
+	setspeaker Name_Vamsi
+	msgbox Bhubaneswar_Text_105, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_BHUBANESWAR_IRAVATI_S, Bhubaneswar_Movement_106
+	waitmovement 0
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_107
+	waitmovement 0
+	special RemoveCameraObject
+	setspeaker Name_Ira
+	msgbox Bhubaneswar_Text_108, MSGBOX_DEFAULT
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_BHUBANESWAR_IRA_S
+	removeobject LOCALID_BHUBANESWAR_HARA_S
+	removeobject LOCALID_BHUBANESWAR_IRAVATI_S
+	removeobject LOCALID_BHUBANESWAR_VAMSI_S
+	fadescreenswapbuffers FADE_FROM_BLACK
+Bhubaneswar_EventScript_Glimpse_x::
+	releaseall
+	end
+
 Bhubaneswar_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_98
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_109
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_99, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_110, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Bhubaneswar_EventScript_Sit_alone
 	addobject LOCALID_BHUBANESWAR_GUEST
-	applymovement LOCALID_BHUBANESWAR_GUEST, Bhubaneswar_Movement_100
+	applymovement LOCALID_BHUBANESWAR_GUEST, Bhubaneswar_Movement_111
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_EEVEE, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_101, MSGBOX_YESNO
+	msgbox Bhubaneswar_Text_112, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Bhubaneswar_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_BHUBANESWAR_GUEST
-	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_102
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_113
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -654,12 +706,12 @@ Bhubaneswar_EventScript_Sit::
 	end
 Bhubaneswar_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Bhubaneswar_Text_103, MSGBOX_DEFAULT
+	msgbox Bhubaneswar_Text_114, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_BHUBANESWAR_GUEST
 Bhubaneswar_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_104
+	applymovement LOCALID_CAMERA, Bhubaneswar_Movement_115
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -1176,36 +1228,91 @@ Bhubaneswar_Text_97:
 	.string "down. Under “wind” I’ve put “no”.$"
 
 Bhubaneswar_Movement_98:
-	walk_slow_down
-	walk_slow_down
-	walk_slow_down
-	walk_slow_down
+	walk_in_place_faster_left
 	step_end
 
-Bhubaneswar_Text_99:
-	.string "If you sit low enough, you can’t see any\n"
-	.string "roads at all.$"
-
-Bhubaneswar_Movement_100:
-	walk_slow_left
-	walk_slow_left
+Bhubaneswar_Movement_99:
+	walk_in_place_faster_right
 	step_end
+
+Bhubaneswar_Text_100:
+	.string "Excuse me! It’s for a survey. If it\n"
+	.string "didn’t rain, only for a year, what would\l"
+	.string "you miss?$"
 
 Bhubaneswar_Text_101:
-	.string "Eevee. It hasn’t seen you. Move?$"
+	.string "Put “puddles”. Everybody says puddles.$"
 
 Bhubaneswar_Movement_102:
-	walk_slow_up
-	walk_slow_up
-	walk_slow_up
-	walk_slow_up
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
 	step_end
 
 Bhubaneswar_Text_103:
+	.string "There’s a tall woman at the weather\n"
+	.string "board, in a long dark cape. The board\l"
+	.string "says 30. She looks at the old\l"
+	.string "thermometer round her neck.$"
+
+Bhubaneswar_Text_104:
+	.string "She takes out a pencil, and puts in the\n"
+	.string "half.$"
+
+Bhubaneswar_Text_105:
+	.string "Eleven fourteen, ma’am.$"
+
+Bhubaneswar_Movement_106:
+	walk_down
+	walk_in_place_faster_down
+	step_end
+
+Bhubaneswar_Movement_107:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+Bhubaneswar_Text_108:
+	.string "That’s us, we’re off. We’re TEAM\n"
+	.string "MONSOON! It’s new. …Did you say\l"
+	.string "puddles?$"
+
+Bhubaneswar_Movement_109:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	step_end
+
+Bhubaneswar_Text_110:
+	.string "If you sit low enough, you can’t see any\n"
+	.string "roads at all.$"
+
+Bhubaneswar_Movement_111:
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+Bhubaneswar_Text_112:
+	.string "Eevee. It hasn’t seen you. Move?$"
+
+Bhubaneswar_Movement_113:
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	walk_slow_up
+	step_end
+
+Bhubaneswar_Text_114:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Bhubaneswar_Movement_104:
+Bhubaneswar_Movement_115:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up

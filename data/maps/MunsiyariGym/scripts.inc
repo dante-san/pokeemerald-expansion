@@ -9,7 +9,7 @@ MunsiyariGym_OnTransition:
 	end
 
 MunsiyariGym_EventScript_Show_TEMP_12::
-	goto_if_ge VAR_ACT1_STATE, ACT1_NORAIN, MunsiyariGym_EventScript_Show_TEMP_12No
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL13, MunsiyariGym_EventScript_Show_TEMP_12No
 	clearflag FLAG_TEMP_12
 	return
 

@@ -77,6 +77,13 @@ Ladakh_EventScript_Yak::
 	release
 	end
 
+Ladakh_EventScript_Pema::
+	trainerbattle_single TRAINER_CH_PEMA3, Ladakh_Text_11, Ladakh_Text_12
+	setspeaker Name_Pema
+	msgbox Ladakh_Text_13, MSGBOX_DEFAULT
+	release
+	end
+
 Ladakh_Text_1:
 	.string "OBSERVATORY. 4,500 metres. Kindly\n"
 	.string "breathe.\p"
@@ -153,3 +160,21 @@ Ladakh_Text_10:
 	.string "It has frost on its eyelashes, in June.\n"
 	.string "It breathes on you. It’s like opening an\l"
 	.string "oven.$"
+
+Ladakh_Text_11:
+	.string "{SPEAKER SP_NAME_PEMA}Forty minutes, while they fill her up!\n"
+	.string "I’m on the water run. Five villages, and\l"
+	.string "it’s all in buckets. Come on, I’m\l"
+	.string "freezing, and I’m BORED.$"
+
+Ladakh_Text_12:
+	.string "Ha! That’s Nilim’s tea again.$"
+
+Ladakh_Text_13:
+	.string "I ring them up, and I say, “It’s coming\n"
+	.string "at four. Put your buckets out.” And I\l"
+	.string "come at four. And they’ve put their\l"
+	.string "buckets out.\p"
+	.string "I’m always the first one there. It’s\n"
+	.string "still the best bit. It’s only that now\l"
+	.string "it’s BEFORE.$"

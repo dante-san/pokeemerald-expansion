@@ -632,6 +632,20 @@
       "flag": "FLAG_TEMP_1F"
     },
     {
+      "local_id": "LOCALID_BALUGAON_WHOLE_IRAVATI_N",
+      "graphics_id": "OBJ_EVENT_GFX_CH_IRAVATI",
+      "x": 27,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_1"
+    },
+    {
       "local_id": "LOCALID_BALUGAON_WHOLE_PRASANTA7",
       "graphics_id": "OBJ_EVENT_GFX_PRASANTA",
       "x": 32,
@@ -643,7 +657,35 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Prasanta7",
-      "flag": "FLAG_TEMP_1"
+      "flag": "FLAG_TEMP_2"
+    },
+    {
+      "local_id": "LOCALID_BALUGAON_WHOLE_IRAVATI7",
+      "graphics_id": "OBJ_EVENT_GFX_CH_IRAVATI",
+      "x": 26,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BalugaonWhole_EventScript_Iravati7",
+      "flag": "FLAG_TEMP_3"
+    },
+    {
+      "local_id": "LOCALID_BALUGAON_WHOLE_VAMSI7",
+      "graphics_id": "OBJ_EVENT_GFX_CH_VAMSI",
+      "x": 27,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BalugaonWhole_EventScript_Vamsi7",
+      "flag": "FLAG_TEMP_2"
     },
     {
       "local_id": "LOCALID_BALUGAON_WHOLE_TIKILI",
@@ -657,7 +699,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonWhole_EventScript_Tikili",
-      "flag": "FLAG_TEMP_2"
+      "flag": "FLAG_TEMP_4"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",

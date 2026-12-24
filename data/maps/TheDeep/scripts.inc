@@ -307,6 +307,9 @@ TheDeep_EventScript_Prasanta3::
 	goto_if_unset FLAG_CH_CORD3, TheDeep_EventScript_Prasanta3_not
 	goto_if_unset FLAG_CH_CORD4, TheDeep_EventScript_Prasanta3_not
 	goto_if_defeated TRAINER_CH_PRASANTA23, TheDeep_EventScript_Prasanta3_song
+	goto_if_defeated TRAINER_CH_IRAVATI23, TheDeep_EventScript_Prasanta3_his
+	goto TheDeep_EventScript_Prasanta3_hers
+TheDeep_EventScript_Prasanta3_his::
 	delay 40
 	applymovement LOCALID_THE_DEEP_PRASANTA3, TheDeep_Movement_56
 	waitmovement 0
@@ -402,38 +405,79 @@ TheDeep_EventScript_Prasanta3_song::
 	setspeaker Name_Prasanta
 	msgbox TheDeep_Text_84, MSGBOX_DEFAULT
 	closemessage
-	delay 120
-	setspeaker Name_Prasanta
+	delay 80
+	goto_if_set FLAG_CH_LETTERS, TheDeep_EventScript_Prasanta3_mine
+	setspeaker NULL
 	msgbox TheDeep_Text_85, MSGBOX_DEFAULT
-	closemessage
-	delay 50
-	setspeaker Name_Prasanta
+TheDeep_EventScript_Prasanta3_mine::
+	setspeaker NULL
 	msgbox TheDeep_Text_86, MSGBOX_DEFAULT
-	closemessage
-	delay 50
+	delay 40
 	setspeaker Name_Prasanta
 	msgbox TheDeep_Text_87, MSGBOX_DEFAULT
+	setspeaker Name_Prasanta
+	msgbox TheDeep_Text_88, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	setspeaker Name_Prasanta
+	msgbox TheDeep_Text_89, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	applymovement LOCALID_THE_DEEP_PRASANTA3, TheDeep_Movement_90
+	waitmovement 0
+	applymovement LOCALID_THE_DEEP_IRAVATI3, TheDeep_Movement_91
+	waitmovement 0
+	setspeaker Name_Prasanta
+	msgbox TheDeep_Text_92, MSGBOX_DEFAULT
+	setspeaker Name_Iravati
+	msgbox TheDeep_Text_93, MSGBOX_DEFAULT
+	setspeaker Name_Prasanta
+	msgbox TheDeep_Text_94, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Iravati
+	msgbox TheDeep_Text_95, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Iravati
+	msgbox TheDeep_Text_96, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	applymovement LOCALID_THE_DEEP_PRASANTA3, TheDeep_Movement_97
+	waitmovement 0
+	setspeaker Name_Prasanta
+	msgbox TheDeep_Text_98, MSGBOX_DEFAULT
+	closemessage
+	delay 120
+	setspeaker Name_Prasanta
+	msgbox TheDeep_Text_99, MSGBOX_DEFAULT
+	closemessage
+	delay 50
+	setspeaker Name_Prasanta
+	msgbox TheDeep_Text_100, MSGBOX_DEFAULT
+	closemessage
+	delay 50
+	setspeaker Name_Prasanta
+	msgbox TheDeep_Text_101, MSGBOX_DEFAULT
 	closemessage
 	fadeoutbgm 4
 	delay 180
 	setspeaker NULL
-	msgbox TheDeep_Text_88, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_102, MSGBOX_DEFAULT
 	closemessage
 	delay 120
 	setspeaker Name_Prasanta
-	msgbox TheDeep_Text_89, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_103, MSGBOX_DEFAULT
 	closemessage
 	delay 150
 	setspeaker Name_Prasanta
-	msgbox TheDeep_Text_90, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_104, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker NULL
-	msgbox TheDeep_Text_91, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_105, MSGBOX_DEFAULT
 	closemessage
 	playse SE_M_CUT
 	delay 60
-	applymovement LOCALID_CAMERA, TheDeep_Movement_92
+	applymovement LOCALID_CAMERA, TheDeep_Movement_106
 	waitmovement 0
 	delay 60
 	call TheDeep_EventScript_Alt_free
@@ -444,17 +488,17 @@ TheDeep_EventScript_Prasanta3_song::
 	waitmoncry
 	delay 60
 	setspeaker NULL
-	msgbox TheDeep_Text_93, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_107, MSGBOX_DEFAULT
 	closemessage
 	delay 100
-	applymovement LOCALID_CAMERA, TheDeep_Movement_94
+	applymovement LOCALID_CAMERA, TheDeep_Movement_108
 	waitmovement 0
 	special RemoveCameraObject
 	delay 60
 	playse SE_PIN
 	delay 60
 	setspeaker NULL
-	msgbox TheDeep_Text_95, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_109, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playse SE_PIN
@@ -466,22 +510,24 @@ TheDeep_EventScript_Prasanta3_song::
 	doweather
 	delay 150
 	setspeaker NULL
-	msgbox TheDeep_Text_96, MSGBOX_DEFAULT
-	setspeaker Name_Rokeya
-	msgbox TheDeep_Text_97, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_110, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox TheDeep_Text_98, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_111, MSGBOX_DEFAULT
+	setspeaker Name_Rokeya
+	msgbox TheDeep_Text_112, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox TheDeep_Text_113, MSGBOX_DEFAULT
 	delay 60
 	setspeaker Name_Prasanta
-	msgbox TheDeep_Text_99, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_114, MSGBOX_DEFAULT
 	closemessage
 	delay 120
-	applymovement LOCALID_THE_DEEP_PRASANTA3, TheDeep_Movement_100
+	applymovement LOCALID_THE_DEEP_PRASANTA3, TheDeep_Movement_115
 	waitmovement 0
 	setspeaker Name_Prasanta
-	msgbox TheDeep_Text_101, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_116, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox TheDeep_Text_102, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_117, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	setvar VAR_ACT1_STATE, ACT1_RAIN
@@ -494,15 +540,65 @@ TheDeep_EventScript_Prasanta3_song::
 	waitstate
 	releaseall
 	end
+TheDeep_EventScript_Prasanta3_hers::
+	applymovement LOCALID_THE_DEEP_IRAVATI3, TheDeep_Movement_118
+	waitmovement 0
+	setspeaker Name_Iravati
+	msgbox TheDeep_Text_119, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Iravati
+	msgbox TheDeep_Text_120, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox TheDeep_Text_121, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	setspeaker Name_Iravati
+	msgbox TheDeep_Text_122, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Iravati
+	msgbox TheDeep_Text_123, MSGBOX_DEFAULT
+	closemessage
+	setspeaker NULL
+	setvar VAR_LAST_TALKED, LOCALID_THE_DEEP_IRAVATI3
+	trainerbattle_no_intro TRAINER_CH_IRAVATI23, TheDeep_Text_124
+	delay 30
+	applymovement LOCALID_THE_DEEP_ROKEYA3, TheDeep_Movement_125
+	waitmovement 0
+	setspeaker Name_Rokeya
+	msgbox TheDeep_Text_126, MSGBOX_DEFAULT
+	closemessage
+	special HealPlayerParty
+	playfanfare MUS_HEAL
+	waitfanfare
+	applymovement LOCALID_THE_DEEP_IRAVATI3, TheDeep_Movement_127
+	waitmovement 0
+	release
+	end
 TheDeep_EventScript_Prasanta3_not::
 	setspeaker NULL
-	msgbox TheDeep_Text_103, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_128, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox TheDeep_Text_104, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_129, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	setspeaker Name_Prasanta
-	msgbox TheDeep_Text_105, MSGBOX_DEFAULT
+	msgbox TheDeep_Text_130, MSGBOX_DEFAULT
+	release
+	end
+
+TheDeep_EventScript_Iravati3::
+	lock
+	faceplayer
+	setspeaker Name_Iravati3
+	msgbox TheDeep_Text_131, MSGBOX_DEFAULT
+	release
+	end
+
+TheDeep_EventScript_Vamsi3::
+	lock
+	faceplayer
+	setspeaker Name_Vamsi3
+	msgbox TheDeep_Text_132, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1379,31 +1475,83 @@ TheDeep_Text_84:
 	.string "time, I’ve been wanting it to know.$"
 
 TheDeep_Text_85:
-	.string "Nine minutes, fifty-seven.$"
+	.string "Somebody’s put an envelope in your\n"
+	.string "hand. It’s Vamsi. He isn’t looking at her.\l"
+	.string "“She keeps a copy,” he says.$"
 
 TheDeep_Text_86:
-	.string "Nine minutes, fifty-eight.$"
+	.string "You give him the letter. He reads it the\n"
+	.string "way he does everything, with his lips\l"
+	.string "moving.$"
 
 TheDeep_Text_87:
-	.string "Nine minutes, fifty-nine.$"
+	.string "“The whale only goes where the water’s\n"
+	.string "warm. Please don’t blame it.”$"
 
 TheDeep_Text_88:
+	.string "“The bar on the shelter door is old.\n"
+	.string "Please send them a new one.”$"
+
+TheDeep_Text_89:
+	.string "…It says April.$"
+
+TheDeep_Movement_90:
+	walk_in_place_faster_left
+	step_end
+
+TheDeep_Movement_91:
+	walk_in_place_faster_right
+	step_end
+
+TheDeep_Text_92:
+	.string "You said that it could be held.$"
+
+TheDeep_Text_93:
+	.string "It could.$"
+
+TheDeep_Text_94:
+	.string "You never said that it was HIM that did\n"
+	.string "it.$"
+
+TheDeep_Text_95:
+	.string "No.$"
+
+TheDeep_Text_96:
+	.string "I kept on thinking that you’d ask me.$"
+
+TheDeep_Movement_97:
+	walk_in_place_faster_up
+	step_end
+
+TheDeep_Text_98:
+	.string "He was only going where it was warm.$"
+
+TheDeep_Text_99:
+	.string "Nine minutes, fifty-seven.$"
+
+TheDeep_Text_100:
+	.string "Nine minutes, fifty-eight.$"
+
+TheDeep_Text_101:
+	.string "Nine minutes, fifty-nine.$"
+
+TheDeep_Text_102:
 	.string "You can hear the water, on the sides of\n"
 	.string "all the boats.$"
 
-TheDeep_Text_89:
+TheDeep_Text_103:
 	.string "Ten.$"
 
-TheDeep_Text_90:
+TheDeep_Text_104:
 	.string "…I’m late, Mitu. I’m at the door. You can\n"
 	.string "stop, now.$"
 
-TheDeep_Text_91:
+TheDeep_Text_105:
 	.string "He’s got his net knife. He puts it in\n"
 	.string "under the cord himself. He doesn’t look\l"
 	.string "at his hand.$"
 
-TheDeep_Movement_92:
+TheDeep_Movement_106:
 	walk_up
 	walk_up
 	walk_up
@@ -1414,12 +1562,12 @@ TheDeep_Movement_92:
 	walk_up
 	step_end
 
-TheDeep_Text_93:
+TheDeep_Text_107:
 	.string "It goes down the way the sun does. You\n"
 	.string "keep on thinking that you can still see\l"
 	.string "it.$"
 
-TheDeep_Movement_94:
+TheDeep_Movement_108:
 	walk_down
 	walk_down
 	walk_down
@@ -1430,12 +1578,12 @@ TheDeep_Movement_94:
 	walk_down
 	step_end
 
-TheDeep_Text_95:
+TheDeep_Text_109:
 	.string "Something’s hit the deck. It’s about as\n"
 	.string "big as a coin. It’s dark, and then it’s\l"
 	.string "gone.$"
 
-TheDeep_Text_96:
+TheDeep_Text_110:
 	.string "Hiren’s got his mouth open. Ramji’s\n"
 	.string "holding his hand out flat, as if\l"
 	.string "somebody was going to give him\l"
@@ -1443,38 +1591,92 @@ TheDeep_Text_96:
 	.string "Ammini’s turned right round, so that\l"
 	.string "nobody can see her face.$"
 
-TheDeep_Text_97:
+TheDeep_Text_111:
+	.string "Iravati’s holding her thermometer out\n"
+	.string "in the rain. She’s forgotten to look at\l"
+	.string "it.$"
+
+TheDeep_Text_112:
 	.string "Hold still. That wants cleaning. Hold\n"
 	.string "STILL. …Look at that. It’s washing\l"
 	.string "itself.$"
 
-TheDeep_Text_98:
+TheDeep_Text_113:
 	.string "Prasanta’s holding his hand out in\n"
 	.string "front of him. It’s filling up.$"
 
-TheDeep_Text_99:
+TheDeep_Text_114:
 	.string "It’s warm.$"
 
-TheDeep_Movement_100:
+TheDeep_Movement_115:
 	walk_in_place_faster_down
 	step_end
 
-TheDeep_Text_101:
+TheDeep_Text_116:
 	.string "Kalia’s got seed in. Hasn’t he? He’ll\n"
 	.string "have put it in dry.$"
 
-TheDeep_Text_102:
+TheDeep_Text_117:
 	.string "…Somebody ought to go and tell him.$"
 
-TheDeep_Text_103:
+TheDeep_Movement_118:
+	walk_in_place_faster_down
+	step_end
+
+TheDeep_Text_119:
+	.string "That’s four.$"
+
+TheDeep_Text_120:
+	.string "It’s come down two degrees. It took\n"
+	.string "thirty years to go up. I’m only asking\l"
+	.string "for eight more months.$"
+
+TheDeep_Text_121:
+	.string "You tell her about the well with a row of\n"
+	.string "cups in it.$"
+
+TheDeep_Text_122:
+	.string "I know. I’ve got it written down. I’ve\n"
+	.string "got all of them written down.$"
+
+TheDeep_Text_123:
+	.string "I can’t let you have that one. I’m sorry.\n"
+	.string "I’d got quite fond of Balugaon. On the\l"
+	.string "map.$"
+
+TheDeep_Text_124:
+	.string "…Thirty. It’s gone up again.$"
+
+TheDeep_Movement_125:
+	walk_in_place_faster_right
+	step_end
+
+TheDeep_Text_126:
+	.string "Give me those. All of them. …Hers as well.$"
+
+TheDeep_Movement_127:
+	walk_in_place_faster_up
+	step_end
+
+TheDeep_Text_128:
 	.string "He doesn’t look round. There’s a cord\n"
 	.string "wound round and round his hand. His lips\l"
 	.string "are moving.$"
 
-TheDeep_Text_104:
+TheDeep_Text_129:
 	.string "…Nine minutes, fifty-six. Nine minutes,\n"
 	.string "fifty-seven. Nine minutes, fifty-eight.\l"
 	.string "Nine minutes, fifty-nine.$"
 
-TheDeep_Text_105:
+TheDeep_Text_130:
 	.string "One. Two. Three.$"
+
+TheDeep_Text_131:
+	.string "Twenty-nine. It was thirty-one, in May.\n"
+	.string "Look at it. It’s WORKING.$"
+
+TheDeep_Text_132:
+	.string "He asked me what the time was, at five.\n"
+	.string "I told him, and he said thank you. He’s\l"
+	.string "the only one who ever does.\p"
+	.string "I’ve stopped winding it. It’s very quiet.$"

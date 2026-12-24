@@ -90,6 +90,13 @@ Thar_EventScript_Numel::
 	release
 	end
 
+Thar_EventScript_Nilim::
+	trainerbattle_single TRAINER_CH_NILIM3, Thar_Text_15, Thar_Text_16
+	setspeaker Name_Nilim
+	msgbox Thar_Text_17, MSGBOX_DEFAULT
+	release
+	end
+
 Thar_Text_1:
 	.string "THE WELL. Seven floors. It was dug by\n"
 	.string "one woman, who’d been told there wasn’t\l"
@@ -137,7 +144,7 @@ Thar_Text_8:
 	.string "LOOKING at them. I’m allowed.$"
 
 Thar_Text_9:
-	.string "I gave the band back. The white one. I\n"
+	.string "I gave the band back. The purple one. I\n"
 	.string "looked at a map for the place that’s the\l"
 	.string "furthest from any sea, and I came here.\p"
 	.string "It’s the same thing. It’s the same\n"
@@ -170,3 +177,20 @@ Thar_Text_14:
 	.string "It’s got bells round its knees. It looks\n"
 	.string "over your shoulder, at something about\l"
 	.string "nine years off.$"
+
+Thar_Text_15:
+	.string "{SPEAKER SP_NAME_NILIM}I’ve brought some RIVER! It’s in a bath,\n"
+	.string "on the back of that lorry. Don’t tell it\l"
+	.string "where it is. Shall we, while they’re\l"
+	.string "getting it down?$"
+
+Thar_Text_16:
+	.string "That’s only a window. I’ve still got the\n"
+	.string "door.$"
+
+Thar_Text_17:
+	.string "It had my house four times, that river.\n"
+	.string "And I’ve carried it right across India in\l"
+	.string "a bath, because somebody was thirsty.\p"
+	.string "You’d laugh, wouldn’t you? I did. I had\n"
+	.string "to stop the lorry.$"

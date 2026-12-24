@@ -9,6 +9,8 @@ Kuttanad_OnTransition:
 	call_if_ge VAR_ACT1_STATE, ACT1_HOME, Kuttanad_EventScript_Show_TEMP_12
 	setflag FLAG_TEMP_13
 	call_if_set FLAG_CH_SAJIHERE, Kuttanad_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call Kuttanad_EventScript_Show_TEMP_14
 	setflag FLAG_CH_SEEN_KUTTANAD
 	end
 
@@ -26,6 +28,13 @@ Kuttanad_EventScript_Show_TEMP_12No::
 
 Kuttanad_EventScript_Show_TEMP_13::
 	clearflag FLAG_TEMP_13
+	return
+
+Kuttanad_EventScript_Show_TEMP_14::
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL15, Kuttanad_EventScript_Show_TEMP_14No
+	goto_if_set FLAG_CH_VAMSI, Kuttanad_EventScript_Show_TEMP_14No
+	clearflag FLAG_TEMP_14
+Kuttanad_EventScript_Show_TEMP_14No:
 	return
 
 Kuttanad_EventScript_Sign1::
@@ -249,6 +258,43 @@ Kuttanad_EventScript_Ammini_after::
 	setspeaker Name_Ammini
 	msgbox Kuttanad_Text_55, MSGBOX_DEFAULT
 	release
+	end
+
+Kuttanad_EventScript_Clock::
+	lockall
+	goto_if_set FLAG_CH_VAMSI, Kuttanad_EventScript_Clock_x
+	applymovement LOCALID_PLAYER, Kuttanad_Movement_56
+	waitmovement 0
+	delay 20
+	setspeaker NULL
+	msgbox Kuttanad_Text_57, MSGBOX_DEFAULT
+	setspeaker Name_Vamsi
+	msgbox Kuttanad_Text_58, MSGBOX_DEFAULT
+	setspeaker Name_Vamsi
+	msgbox Kuttanad_Text_59, MSGBOX_DEFAULT
+	closemessage
+	setspeaker NULL
+	setvar VAR_LAST_TALKED, LOCALID_KUTTANAD_VAMSI
+	trainerbattle_no_intro TRAINER_CH_VAMSI15, Kuttanad_Text_60
+	delay 30
+	setspeaker NULL
+	msgbox Kuttanad_Text_61, MSGBOX_DEFAULT
+	setspeaker Name_Vamsi
+	msgbox Kuttanad_Text_62, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	setspeaker Name_Vamsi
+	msgbox Kuttanad_Text_63, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Vamsi
+	msgbox Kuttanad_Text_64, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_CH_VAMSI
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_KUTTANAD_VAMSI
+	fadescreenswapbuffers FADE_FROM_BLACK
+Kuttanad_EventScript_Clock_x::
+	releaseall
 	end
 
 Kuttanad_EventScript_Alt_open::
@@ -590,3 +636,42 @@ Kuttanad_Text_54:
 
 Kuttanad_Text_55:
 	.string "I had two helpings.$"
+
+Kuttanad_Movement_56:
+	walk_in_place_faster_right
+	step_end
+
+Kuttanad_Text_57:
+	.string "There’s a very neat young man by the\n"
+	.string "door, with a brass alarm clock. He’s\l"
+	.string "winding it.$"
+
+Kuttanad_Text_58:
+	.string "You’re four minutes late. It doesn’t\n"
+	.string "matter. People are.$"
+
+Kuttanad_Text_59:
+	.string "I’m Doctor Rao’s assistant. Would you\n"
+	.string "mind not going in till six? She didn’t\l"
+	.string "say how I was to do it.$"
+
+Kuttanad_Text_60:
+	.string "Ten to. I was nearly there.$"
+
+Kuttanad_Text_61:
+	.string "He winds the clock again. It’s already\n"
+	.string "wound.$"
+
+Kuttanad_Text_62:
+	.string "There was a boat, once. Five in the\n"
+	.string "morning. There were meant to be two of\l"
+	.string "us in it. I’d set the alarm.$"
+
+Kuttanad_Text_63:
+	.string "She’s never said a word about it, Doctor\n"
+	.string "Rao. It was her daughter’s boat. She\l"
+	.string "only said, “You’ll be wanting a job,\l"
+	.string "then.”$"
+
+Kuttanad_Text_64:
+	.string "Go in. I’ll put down that it was six.$"

@@ -218,7 +218,6 @@ static const u8 sSteps_Paradip_Painter[] = {16, 21, 12, 12, 14, 21, 10, 10, 22, 
 static const u8 sSteps_Paradip_CrowdA[] = {13, 21, 16, 16, 22, 1, 21, 12, 12, 0};
 static const u8 sSteps_Paradip_CrowdB[] = {13, 21, 14, 14, 16, 21, 10, 10, 0};
 static const u8 sSteps_Paradip_Juhi2[] = {15, 21, 10, 10, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
-static const u8 sSteps_Paradip_Left[] = {13, 21, 16, 16, 22, 5, 21, 12, 12, 0};
 static const u8 sSteps_Paradip_Biswa[] = {13, 21, 14, 14, 22, 1, 21, 10, 10, 0};
 static const u8 sSteps_Paradip_Postman[] = {13, 21, 6, 6, 18, 21, 3, 3, 22, 9, 21, 10, 10, 15, 21, 6, 6, 0};
 static const u8 sSteps_Paradip_Gopi[] = {13, 21, 10, 10, 16, 21, 8, 8, 22, 5, 21, 8, 8, 0};
@@ -707,6 +706,8 @@ static const u8 sSteps_BalugaonWhole_Miltank[] = {15, 21, 10, 10, 13, 21, 2, 2, 
 static const u8 sSteps_BalugaonWhole_Boatman[] = {15, 21, 10, 10, 19, 21, 3, 3, 19, 21, 12, 12, 0};
 static const u8 sSteps_BalugaonWhole_Gull[] = {31, 23, 29, 27, 27, 27, 27, 27, 27, 27, 27, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 4, 9, 0};
 static const u8 sSteps_BalugaonWhole_Prasanta7[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 15, 21, 10, 10, 0};
+static const u8 sSteps_BalugaonWhole_Iravati7[] = {13, 21, 30, 30, 22, 1, 21, 16, 16, 0};
+static const u8 sSteps_BalugaonWhole_Vamsi7[] = {13, 21, 16, 16, 22, 0, 21, 10, 10, 15, 21, 8, 8, 0};
 static const u8 sSteps_JonakiDeck_Nazir[] = {15, 21, 12, 12, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_JonakiDeck_Pel[] = {15, 21, 14, 14, 22, 5, 21, 10, 10, 0};
 static const u8 sSteps_JonakiBelow_Peter[] = {14, 21, 20, 20, 22, 0, 21, 8, 8, 14, 21, 12, 12, 0};
@@ -722,6 +723,7 @@ static const u8 sSteps_Majuli_Bhaskar[] = {13, 21, 8, 8, 22, 5, 21, 8, 8, 17, 21
 static const u8 sSteps_Majuli_Jonmoni[] = {15, 21, 16, 16, 22, 1, 21, 10, 10, 0};
 static const u8 sSteps_Majuli_Bogi[] = {15, 21, 18, 18, 13, 21, 10, 10, 0};
 static const u8 sSteps_Majuli_Zapdos[] = {13, 21, 6, 6, 15, 21, 6, 6, 16, 21, 6, 6, 0};
+static const u8 sSteps_Majuli_Nilim4[] = {16, 21, 14, 14, 13, 21, 8, 8, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_Meghalaya_Daphi[] = {13, 21, 8, 8, 22, 9, 21, 12, 12, 16, 21, 6, 6, 15, 21, 6, 6, 0};
 static const u8 sSteps_Meghalaya_Wanlam[] = {15, 21, 20, 20, 22, 1, 21, 12, 12, 0};
 static const u8 sSteps_Meghalaya_Shanlang[] = {14, 21, 16, 16, 22, 0, 21, 12, 12, 13, 21, 8, 8, 0};
@@ -732,11 +734,13 @@ static const u8 sSteps_Munsiyari_Tashi[] = {17, 21, 4, 4, 17, 21, 8, 8, 16, 21, 
 static const u8 sSteps_Munsiyari_Gomti[] = {15, 21, 16, 16, 14, 21, 10, 10, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_Munsiyari_Bhagat[] = {14, 21, 20, 20, 16, 21, 10, 10, 0};
 static const u8 sSteps_Munsiyari_Articuno[] = {16, 21, 12, 12, 13, 21, 10, 10, 16, 21, 8, 8, 0};
+static const u8 sSteps_Munsiyari_Pema4[] = {13, 21, 12, 12, 15, 21, 8, 8, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_MunsiyariHouse_Kamla[] = {16, 21, 20, 20, 22, 1, 21, 14, 14, 0};
 static const u8 sSteps_Kutch_Umar[] = {14, 21, 16, 16, 22, 1, 21, 10, 10, 15, 21, 8, 8, 0};
 static const u8 sSteps_Kutch_Lakhi[] = {15, 21, 12, 12, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_Kutch_Velji[] = {14, 21, 20, 20, 22, 1, 21, 14, 14, 0};
 static const u8 sSteps_Kutch_Camel[] = {15, 21, 20, 20, 0};
+static const u8 sSteps_Kutch_Jivan4[] = {15, 21, 16, 16, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_KutchHouse_Rabia[] = {14, 21, 16, 16, 13, 21, 6, 6, 14, 21, 12, 12, 0};
 static const u8 sSteps_KutchHouse_Sakina[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 13, 21, 6, 6, 0};
 static const u8 sSteps_Kuttanad_Thankam[] = {14, 21, 16, 16, 15, 21, 10, 10, 22, 1, 21, 8, 8, 0};
@@ -1033,7 +1037,6 @@ static const struct Life sLives[] =
     {MAP_PARADIP, LOCALID_PARADIP_CROWD_A, 0, 0, 1, sSteps_Paradip_CrowdA},
     {MAP_PARADIP, LOCALID_PARADIP_CROWD_B, 0, 0, 4, sSteps_Paradip_CrowdB},
     {MAP_PARADIP, LOCALID_PARADIP_JUHI2, 0, 0, 3, sSteps_Paradip_Juhi2},
-    {MAP_PARADIP, LOCALID_PARADIP_LEFT, 0, 0, 1, sSteps_Paradip_Left},
     {MAP_PARADIP, LOCALID_PARADIP_BISWA, 0, 0, 1, sSteps_Paradip_Biswa},
     {MAP_PARADIP, LOCALID_PARADIP_POSTMAN, 0, 0, 1, sSteps_Paradip_Postman},
     {MAP_PARADIP, LOCALID_PARADIP_GOPI, 0, 0, 1, sSteps_Paradip_Gopi},
@@ -1523,6 +1526,8 @@ static const struct Life sLives[] =
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_BOATMAN, 0, 0, 3, sSteps_BalugaonWhole_Boatman},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_GULL, 0, 0, 3, sSteps_BalugaonWhole_Gull},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_PRASANTA7, 0, 0, 1, sSteps_BalugaonWhole_Prasanta7},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_IRAVATI7, 0, 0, 1, sSteps_BalugaonWhole_Iravati7},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_VAMSI7, 0, 0, 3, sSteps_BalugaonWhole_Vamsi7},
     {MAP_JONAKI_DECK, LOCALID_JONAKI_DECK_NAZIR, 0, 0, 3, sSteps_JonakiDeck_Nazir},
     {MAP_JONAKI_DECK, LOCALID_JONAKI_DECK_PEL, 0, 0, 3, sSteps_JonakiDeck_Pel},
     {MAP_JONAKI_BELOW, LOCALID_JONAKI_BELOW_PETER, 0, 0, 2, sSteps_JonakiBelow_Peter},
@@ -1538,6 +1543,7 @@ static const struct Life sLives[] =
     {MAP_MAJULI, LOCALID_MAJULI_JONMONI, 0, 0, 3, sSteps_Majuli_Jonmoni},
     {MAP_MAJULI, LOCALID_MAJULI_BOGI, 0, 0, 2, sSteps_Majuli_Bogi},
     {MAP_MAJULI, LOCALID_MAJULI_ZAPDOS, 0, 0, 1, sSteps_Majuli_Zapdos},
+    {MAP_MAJULI, LOCALID_MAJULI_NILIM4, 0, 0, 4, sSteps_Majuli_Nilim4},
     {MAP_MEGHALAYA, LOCALID_MEGHALAYA_DAPHI, 0, 0, 1, sSteps_Meghalaya_Daphi},
     {MAP_MEGHALAYA, LOCALID_MEGHALAYA_WANLAM, 0, 0, 3, sSteps_Meghalaya_Wanlam},
     {MAP_MEGHALAYA, LOCALID_MEGHALAYA_SHANLANG, 0, 0, 2, sSteps_Meghalaya_Shanlang},
@@ -1548,11 +1554,13 @@ static const struct Life sLives[] =
     {MAP_MUNSIYARI, LOCALID_MUNSIYARI_GOMTI, 0, 0, 3, sSteps_Munsiyari_Gomti},
     {MAP_MUNSIYARI, LOCALID_MUNSIYARI_BHAGAT, 0, 0, 2, sSteps_Munsiyari_Bhagat},
     {MAP_MUNSIYARI, LOCALID_MUNSIYARI_ARTICUNO, 0, 0, 4, sSteps_Munsiyari_Articuno},
+    {MAP_MUNSIYARI, LOCALID_MUNSIYARI_PEMA4, 0, 0, 1, sSteps_Munsiyari_Pema4},
     {MAP_MUNSIYARI_HOUSE, LOCALID_MUNSIYARI_HOUSE_KAMLA, 0, 0, 4, sSteps_MunsiyariHouse_Kamla},
     {MAP_KUTCH, LOCALID_KUTCH_UMAR, 0, 0, 2, sSteps_Kutch_Umar},
     {MAP_KUTCH, LOCALID_KUTCH_LAKHI, 0, 0, 3, sSteps_Kutch_Lakhi},
     {MAP_KUTCH, LOCALID_KUTCH_VELJI, 0, 0, 2, sSteps_Kutch_Velji},
     {MAP_KUTCH, LOCALID_KUTCH_CAMEL, 0, 0, 3, sSteps_Kutch_Camel},
+    {MAP_KUTCH, LOCALID_KUTCH_JIVAN4, 0, 0, 3, sSteps_Kutch_Jivan4},
     {MAP_KUTCH_HOUSE, LOCALID_KUTCH_HOUSE_RABIA, 0, 0, 2, sSteps_KutchHouse_Rabia},
     {MAP_KUTCH_HOUSE, LOCALID_KUTCH_HOUSE_SAKINA, 0, 0, 4, sSteps_KutchHouse_Sakina},
     {MAP_KUTTANAD, LOCALID_KUTTANAD_THANKAM, 0, 0, 2, sSteps_Kuttanad_Thankam},

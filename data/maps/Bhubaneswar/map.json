@@ -492,6 +492,62 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_BHUBANESWAR_IRA_S",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_F",
+      "x": 30,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_HARA_S",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_M",
+      "x": 31,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_IRAVATI_S",
+      "graphics_id": "OBJ_EVENT_GFX_CH_IRAVATI",
+      "x": 36,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_VAMSI_S",
+      "graphics_id": "OBJ_EVENT_GFX_CH_VAMSI",
+      "x": 37,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
       "local_id": "LOCALID_BHUBANESWAR_GUEST",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(EEVEE)",
       "x": 50,
@@ -503,7 +559,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_13"
+      "flag": "FLAG_TEMP_14"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
@@ -664,7 +720,17 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 29,
+      "y": 15,
+      "elevation": 3,
+      "var": "VAR_ACT1_STATE",
+      "var_value": "ACT1_BBSR",
+      "script": "Bhubaneswar_EventScript_Glimpse"
+    }
+  ],
   "bg_events": [
     {
       "type": "sign",

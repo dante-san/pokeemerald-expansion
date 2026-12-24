@@ -684,6 +684,7 @@ gStdScripts_End::
 	.include "data/maps/TheDeep/scripts.inc"
 	.include "data/maps/BalugaonTen/scripts.inc"
 	.include "data/maps/BalugaonTenHall/scripts.inc"
+	.include "data/maps/MumbaiPort/scripts.inc"
 	.include "data/maps/ChakraHall/scripts.inc"
 	.include "data/maps/FourBoat/scripts.inc"
 	.include "data/maps/FourCot/scripts.inc"

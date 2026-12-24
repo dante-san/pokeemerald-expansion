@@ -213,24 +213,26 @@ BhubaneswarGym_EventScript_Barsha_tm::
 	msgbox BhubaneswarGym_Text_41, MSGBOX_DEFAULT
 	setspeaker Name_Barsha
 	msgbox BhubaneswarGym_Text_42, MSGBOX_DEFAULT
+	setspeaker Name_Barsha
+	msgbox BhubaneswarGym_Text_43, MSGBOX_DEFAULT
 BhubaneswarGym_EventScript_Barsha_end::
 	release
 	end
 BhubaneswarGym_EventScript_Barsha_bagfull::
 	setspeaker Name_Barsha
-	msgbox BhubaneswarGym_Text_43, MSGBOX_DEFAULT
+	msgbox BhubaneswarGym_Text_44, MSGBOX_DEFAULT
 	release
 	end
 BhubaneswarGym_EventScript_Barsha_after::
 	goto_if_unset FLAG_CH_TM_BARSHA, BhubaneswarGym_EventScript_Barsha_tm
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL4, BhubaneswarGym_EventScript_Barsha_later
 	setspeaker Name_Barsha
-	msgbox BhubaneswarGym_Text_44, MSGBOX_DEFAULT
+	msgbox BhubaneswarGym_Text_45, MSGBOX_DEFAULT
 	release
 	end
 BhubaneswarGym_EventScript_Barsha_later::
 	setspeaker Name_Barsha
-	msgbox BhubaneswarGym_Text_45, MSGBOX_DEFAULT
+	msgbox BhubaneswarGym_Text_46, MSGBOX_DEFAULT
 	release
 	end
 
@@ -238,11 +240,11 @@ BhubaneswarGym_EventScript_Usher::
 	lock
 	faceplayer
 	setspeaker Name_Usher
-	msgbox BhubaneswarGym_Text_46, MSGBOX_DEFAULT
-	setspeaker NULL
 	msgbox BhubaneswarGym_Text_47, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BhubaneswarGym_Text_48, MSGBOX_YESNO
+	msgbox BhubaneswarGym_Text_48, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BhubaneswarGym_Text_49, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, BhubaneswarGym_EventScript_Usher_no
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -252,7 +254,7 @@ BhubaneswarGym_EventScript_Usher::
 	end
 BhubaneswarGym_EventScript_Usher_no::
 	setspeaker Name_Usher
-	msgbox BhubaneswarGym_Text_49, MSGBOX_DEFAULT
+	msgbox BhubaneswarGym_Text_50, MSGBOX_DEFAULT
 	release
 	end
 
@@ -447,43 +449,48 @@ BhubaneswarGym_Text_40:
 	.string "twelve days.$"
 
 BhubaneswarGym_Text_41:
+	.string "…Somebody’s been at my board. That’s\n"
+	.string "Doctor Rao’s writing. She taught me all\l"
+	.string "of this. I haven’t seen her for years.$"
+
+BhubaneswarGym_Text_42:
 	.string "We’ve tracked it for years. It’s how we\n"
 	.string "know the monsoon is on time.\p"
 	.string "Your friend from the film wrote to me\n"
 	.string "and asked where it was. He was so\l"
 	.string "polite. I haven’t answered him yet.$"
 
-BhubaneswarGym_Text_42:
+BhubaneswarGym_Text_43:
 	.string "Go and see Dibakar in Cuttack. He holds\n"
 	.string "the rivers back. And {PLAYER}, phone\l"
 	.string "your mother.$"
 
-BhubaneswarGym_Text_43:
+BhubaneswarGym_Text_44:
 	.string "Your bag’s full! Make some room, I’ve got\n"
 	.string "something for you.$"
 
-BhubaneswarGym_Text_44:
+BhubaneswarGym_Text_45:
 	.string "Mist on the river till nine, then clear.\n"
 	.string "You see? Early.$"
 
-BhubaneswarGym_Text_45:
+BhubaneswarGym_Text_46:
 	.string "I answered him in the end. I told him the\n"
 	.string "truth, that I didn’t know what to say.\l"
 	.string "He wrote back and thanked me for that.$"
 
-BhubaneswarGym_Text_46:
+BhubaneswarGym_Text_47:
 	.string "The next show’s in two minutes. It’s\n"
 	.string "always in two minutes. Have you got a\l"
 	.string "ticket?$"
 
-BhubaneswarGym_Text_47:
+BhubaneswarGym_Text_48:
 	.string "She’s got a torch and a hat. She gives\n"
 	.string "you a ticket. Then she tears it in half,\l"
 	.string "and gives you half of it back.$"
 
-BhubaneswarGym_Text_48:
+BhubaneswarGym_Text_49:
 	.string "Go up into the dome?$"
 
-BhubaneswarGym_Text_49:
+BhubaneswarGym_Text_50:
 	.string "You can keep the half. Grandpa says it\n"
 	.string "doesn’t run out.$"

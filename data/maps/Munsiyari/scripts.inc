@@ -8,6 +8,8 @@ Munsiyari_OnTransition:
 	call Munsiyari_EventScript_Early
 	setflag FLAG_TEMP_12
 	call_if_ge VAR_ACT1_STATE, ACT1_HOME, Munsiyari_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL13, Munsiyari_EventScript_Show_TEMP_13
 	setflag FLAG_CH_SEEN_MUNSIYARI
 	end
 
@@ -21,6 +23,14 @@ Munsiyari_EventScript_Show_TEMP_12::
 	return
 
 Munsiyari_EventScript_Show_TEMP_12No::
+	return
+
+Munsiyari_EventScript_Show_TEMP_13::
+	goto_if_ge VAR_ACT1_STATE, ACT1_NORAIN, Munsiyari_EventScript_Show_TEMP_13No
+	clearflag FLAG_TEMP_13
+	return
+
+Munsiyari_EventScript_Show_TEMP_13No::
 	return
 
 Munsiyari_EventScript_Sign1::
@@ -260,6 +270,14 @@ Munsiyari_EventScript_Dolma_after::
 	msgbox Munsiyari_Text_50, MSGBOX_DEFAULT
 	setspeaker Name_Dolma
 	msgbox Munsiyari_Text_51, MSGBOX_DEFAULT
+	release
+	end
+
+Munsiyari_EventScript_Pema4::
+	lock
+	faceplayer
+	setspeaker Name_Pema
+	msgbox Munsiyari_Text_52, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1108,3 +1126,15 @@ Munsiyari_Text_50:
 Munsiyari_Text_51:
 	.string "Listen to that. It’s just running past.\n"
 	.string "It doesn’t want anything.$"
+
+Munsiyari_Text_52:
+	.string "I rang the tunnel. The new one. I said,\n"
+	.string "“Move to higher ground.” They said,\l"
+	.string "“Why, what’s happened?” I said,\l"
+	.string "“NOTHING.”\p"
+	.string "Nothing’s happened! I rang, and nothing\n"
+	.string "had happened yet! I’ve never got to say\l"
+	.string "that before.\p"
+	.string "I rang Doctor Rao, too. I said that I\n"
+	.string "wasn’t coming back. She said, “What time\l"
+	.string "is it there?” I think she wrote it down.$"

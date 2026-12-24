@@ -11,6 +11,10 @@ Majuli_OnTransition:
 	call_if_ge VAR_ACT1_STATE, ACT1_HOME, Majuli_EventScript_Show_TEMP_13
 	setflag FLAG_TEMP_14
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL13, Majuli_EventScript_Show_TEMP_14
+	setflag FLAG_TEMP_15
+	call Majuli_EventScript_Show_TEMP_15
+	setflag FLAG_TEMP_16
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL11, Majuli_EventScript_Show_TEMP_16
 	setflag FLAG_CH_SEEN_MAJULI
 	end
 
@@ -36,6 +40,21 @@ Majuli_EventScript_Show_TEMP_13No::
 
 Majuli_EventScript_Show_TEMP_14::
 	clearflag FLAG_TEMP_14
+	return
+
+Majuli_EventScript_Show_TEMP_15::
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL11, Majuli_EventScript_Show_TEMP_15No
+	goto_if_set FLAG_CH_NILIM2, Majuli_EventScript_Show_TEMP_15No
+	clearflag FLAG_TEMP_15
+Majuli_EventScript_Show_TEMP_15No:
+	return
+
+Majuli_EventScript_Show_TEMP_16::
+	goto_if_ge VAR_ACT1_STATE, ACT1_NORAIN, Majuli_EventScript_Show_TEMP_16No
+	clearflag FLAG_TEMP_16
+	return
+
+Majuli_EventScript_Show_TEMP_16No::
 	return
 
 Majuli_EventScript_Now::
@@ -321,6 +340,44 @@ Majuli_EventScript_Hiren_after::
 	msgbox Majuli_Text_57, MSGBOX_DEFAULT
 	setspeaker Name_Hiren
 	msgbox Majuli_Text_58, MSGBOX_DEFAULT
+	release
+	end
+
+Majuli_EventScript_Hinges::
+	lockall
+	goto_if_set FLAG_CH_NILIM2, Majuli_EventScript_Hinges_x
+	applymovement LOCALID_PLAYER, Majuli_Movement_59
+	waitmovement 0
+	setspeaker Name_Nilim
+	msgbox Majuli_Text_60, MSGBOX_DEFAULT
+	setspeaker Name_Nilim
+	msgbox Majuli_Text_61, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Nilim
+	msgbox Majuli_Text_62, MSGBOX_DEFAULT
+	closemessage
+	setspeaker NULL
+	setvar VAR_LAST_TALKED, LOCALID_MAJULI_NILIM2
+	trainerbattle_no_intro TRAINER_CH_NILIM2, Majuli_Text_63
+	delay 20
+	setspeaker Name_Nilim
+	msgbox Majuli_Text_64, MSGBOX_DEFAULT
+	setspeaker Name_Nilim
+	msgbox Majuli_Text_65, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_CH_NILIM2
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_MAJULI_NILIM2
+	fadescreenswapbuffers FADE_FROM_BLACK
+Majuli_EventScript_Hinges_x::
+	releaseall
+	end
+
+Majuli_EventScript_Nilim4::
+	lock
+	faceplayer
+	setspeaker Name_Nilim
+	msgbox Majuli_Text_66, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1572,3 +1629,45 @@ Majuli_Text_58:
 	.string "Dhan’s boy asked me what I’d do, when\n"
 	.string "it’s all gone. I said, we’ve got boats. I\l"
 	.string "said, we know the song.$"
+
+Majuli_Movement_59:
+	walk_in_place_faster_right
+	step_end
+
+Majuli_Text_60:
+	.string "Ah! It’s you. Mind the puddle. …It’s all\n"
+	.string "puddle, here. That’s my village, out\l"
+	.string "there. It’s about where that duck is.$"
+
+Majuli_Text_61:
+	.string "I told him that it was us. At Cuttack. He\n"
+	.string "wasn’t cross. He asked me if the tea was\l"
+	.string "still hot.$"
+
+Majuli_Text_62:
+	.string "Doctor Rao says it’s nearly done. Five\n"
+	.string "cords, and I’ll never have to hang\l"
+	.string "another door. So I can’t let you go in.\l"
+	.string "I’m so sorry.$"
+
+Majuli_Text_63:
+	.string "…There goes another one.$"
+
+Majuli_Text_64:
+	.string "Go on, then. It’s only silk.$"
+
+Majuli_Text_65:
+	.string "I’ve been watching him carry that house\n"
+	.string "about since Sunday. I keep on thinking\l"
+	.string "about it. I don’t know what I’m thinking.$"
+
+Majuli_Text_66:
+	.string "You take it WITH you. The door! It’s\n"
+	.string "forty people and a song, and you take\l"
+	.string "the door with you.\p"
+	.string "I’ve left four doors in that river. It\n"
+	.string "never once crossed my mind to pick one\l"
+	.string "up.\p"
+	.string "I’ve written to Doctor Rao. I’ve said\n"
+	.string "thank you, and I’m stopping here. I’m\l"
+	.string "quite good at hinges.$"

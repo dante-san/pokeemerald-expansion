@@ -157,6 +157,7 @@ enum SpeakerNames {
     SP_NAME_KELUMANI,
     SP_NAME_SASMI,
     SP_NAME_DAMO,
+    SP_NAME_NILIM,
 // [/chakra names]
     SP_NAME_COUNT
 };

@@ -73,7 +73,7 @@
     },
     {
       "local_id": "LOCALID_THE_DEEP_KABITA",
-      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER2_F",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OFFICER",
       "x": 46,
       "y": 23,
       "elevation": 3,
@@ -167,6 +167,34 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "TheDeep_EventScript_GyaraD",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_THE_DEEP_IRAVATI3",
+      "graphics_id": "OBJ_EVENT_GFX_CH_IRAVATI",
+      "x": 29,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "TheDeep_EventScript_Iravati3",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_THE_DEEP_VAMSI3",
+      "graphics_id": "OBJ_EVENT_GFX_CH_VAMSI",
+      "x": 27,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "TheDeep_EventScript_Vamsi3",
       "flag": "0"
     }
   ],

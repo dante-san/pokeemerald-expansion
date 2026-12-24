@@ -8359,81 +8359,6 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rest
 - Belly Drum
 
-=== TRAINER_JOHN_AND_JAY_3 ===
-Name: JOHN & JAY
-Class: Old Couple
-Pic: Old Couple
-Gender: Male
-Music: Intense
-Double Battle: Yes
-AI: Basic Trainer
-
-Medicham
-Level: 46
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Psychic
-- Fire Punch
-- Psych Up
-- Protect
-
-Hariyama
-Level: 46
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Focus Punch
-- Rock Tomb
-- Rest
-- Belly Drum
-
-=== TRAINER_JOHN_AND_JAY_4 ===
-Name: JOHN & JAY
-Class: Old Couple
-Pic: Old Couple
-Gender: Male
-Music: Intense
-Double Battle: Yes
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
-
-Medicham
-Level: 49
-IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
-- Psychic
-- Fire Punch
-- Psych Up
-- Protect
-
-Hariyama
-Level: 49
-IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
-- Focus Punch
-- Rock Tomb
-- Rest
-- Belly Drum
-
-=== TRAINER_JOHN_AND_JAY_5 ===
-Name: JOHN & JAY
-Class: Old Couple
-Pic: Old Couple
-Gender: Male
-Music: Intense
-Double Battle: Yes
-AI: Basic Trainer
-
-Medicham
-Level: 52
-IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Psychic
-- Fire Punch
-- Psych Up
-- Protect
-
-Hariyama
-Level: 52
-IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Focus Punch
-- Rock Tomb
-- Rest
-- Belly Drum
-
 === TRAINER_RELI_AND_IAN ===
 Name: RELI & IAN
 Class: Sis And Bro
@@ -8466,74 +8391,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Carvanha
 Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_LILA_AND_ROY_2 ===
-Name: LILA & ROY
-Class: Sis And Bro
-Pic: Sis And Bro
-Gender: Male
-Music: Swimmer
-Double Battle: Yes
-AI: Check Bad Move
-
-Chinchou
-Level: 42
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Carvanha
-Level: 40
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_LILA_AND_ROY_3 ===
-Name: LILA & ROY
-Class: Sis And Bro
-Pic: Sis And Bro
-Gender: Male
-Music: Swimmer
-Double Battle: Yes
-AI: Check Bad Move
-
-Lanturn
-Level: 45
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Carvanha
-Level: 43
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_LILA_AND_ROY_4 ===
-Name: LILA & ROY
-Class: Sis And Bro
-Pic: Sis And Bro
-Gender: Male
-Music: Swimmer
-Double Battle: Yes
-AI: Check Bad Move
-
-Lanturn
-Level: 48
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Sharpedo
-Level: 46
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_LILA_AND_ROY_5 ===
-Name: LILA & ROY
-Class: Sis And Bro
-Pic: Sis And Bro
-Gender: Male
-Music: Swimmer
-Double Battle: Yes
-AI: Check Bad Move
-
-Lanturn
-Level: 51
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Sharpedo
-Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LISA_AND_RAY ===
@@ -14958,12 +14815,16 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_DAWA ===
 Name: Dawa
-Class: Answerer
-Pic: Chakra Answerer F
+Class: Officer
+Pic: Chakra Officer
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Basic Trainer
+
+Piloswine
+Level: 33
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Glalie
 Level: 33
@@ -15931,12 +15792,18 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 === TRAINER_CH_LIPIKA9 ===
 Name: Lipika
-Class: Answerer
-Pic: Chakra Answerer2 F
+Class: Officer
+Pic: Chakra Officer
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Basic Trainer
+
+Lanturn
+Level: 45
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Surf
+- Discharge
 
 Floatzel
 Level: 45
@@ -16092,12 +15959,18 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CH_ANJALI2 ===
 Name: Anjali
-Class: Answerer
-Pic: Chakra Answerer2 F
+Class: Officer
+Pic: Chakra Officer
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Basic Trainer
+
+Wigglytuff
+Level: 48
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Hyper Voice
+- Play Rough
 
 Toxapex
 Level: 48
@@ -17750,8 +17623,8 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_CH_KABITA23 ===
 Name: Kabita
-Class: Answerer
-Pic: Chakra Answerer2 F
+Class: Officer
+Pic: Chakra Officer
 Gender: Female
 Music: Female
 Double Battle: No
@@ -17776,6 +17649,58 @@ Level: 77
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Sludge Bomb
 - Surf
+
+=== TRAINER_CH_IRAVATI23 ===
+Name: Iravati
+Class: Monsoon Boss
+Pic: Chakra Iravati
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Pelipper
+Level: 78
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Hurricane
+- Surf
+- Roost
+
+Toxapex
+Level: 78
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Poison Jab
+- Liquidation
+- Recover
+
+Jellicent
+Level: 79
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Scald
+- Shadow Ball
+- Will-O-Wisp
+
+Dhelmise
+Level: 79
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Anchor Shot
+- Power Whip
+- Shadow Claw
+
+Basculegion
+Level: 80
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Liquidation
+- Shadow Ball
+- Aqua Jet
+
+Cursola @ Leftovers
+Level: 81
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Shadow Ball
+- Power Gem
+- Surf
+- Strength Sap
 
 === TRAINER_CH_PRASANTA23 ===
 Name: Prasanta
@@ -17821,6 +17746,241 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Ice Fang
 - Earthquake
 - Dragon Dance
+
+=== TRAINER_CH_NILIM2 ===
+Name: Nilim
+Class: Caller
+Pic: Chakra Nilim
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Swanna
+Level: 50
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Hurricane
+- Surf
+- Roost
+
+Bibarel
+Level: 51
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Aqua Tail
+- Crunch
+- Yawn
+
+Seismitoad
+Level: 51
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Muddy Water
+- Drain Punch
+- Supersonic
+
+Rhyperior @ Sitrus Berry
+Level: 53
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Rock Slide
+- Earthquake
+- Hammer Arm
+
+=== TRAINER_CH_VAMSI15 ===
+Name: Vamsi
+Class: Assistant
+Pic: Chakra Vamsi
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Persian
+Level: 60
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Slash
+- Play Rough
+- Fake Out
+
+Noctowl
+Level: 60
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Air Slash
+- Extrasensory
+- Hypnosis
+
+Klinklang
+Level: 61
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Gear Grind
+- Discharge
+
+Bronzong
+Level: 61
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Gyro Ball
+- Extrasensory
+- Reflect
+
+Exploud @ Sitrus Berry
+Level: 63
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Hyper Voice
+- Crunch
+- Ice Fang
+
+=== TRAINER_CH_IRAVATI16 ===
+Name: Iravati
+Class: Monsoon Boss
+Pic: Chakra Iravati
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Pelipper
+Level: 64
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Hurricane
+- Surf
+- Roost
+
+Toxapex
+Level: 64
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Poison Jab
+- Liquidation
+- Recover
+
+Jellicent
+Level: 65
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Scald
+- Shadow Ball
+- Recover
+
+Dhelmise
+Level: 65
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Anchor Shot
+- Power Whip
+- Shadow Claw
+
+Cursola @ Sitrus Berry
+Level: 67
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Shadow Ball
+- Power Gem
+- Surf
+- Strength Sap
+
+=== TRAINER_CH_NILIM3 ===
+Name: Nilim
+Class: Local
+Pic: Chakra Nilim
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Swanna
+Level: 64
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Hurricane
+- Surf
+- Roost
+
+Bibarel
+Level: 64
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Aqua Tail
+- Crunch
+- Yawn
+
+Seismitoad
+Level: 65
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Muddy Water
+- Drain Punch
+- Supersonic
+
+Rhyperior @ Sitrus Berry
+Level: 66
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Rock Slide
+- Earthquake
+- Hammer Arm
+
+=== TRAINER_CH_JIVAN3 ===
+Name: Jivan
+Class: Local
+Pic: Chakra Jivan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Conkeldurr
+Level: 68
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Hammer Arm
+- Rock Slide
+- Bulk Up
+
+Mudsdale
+Level: 68
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- High Horsepower
+- Heavy Slam
+
+Garganacl
+Level: 69
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Rock Slide
+- Earthquake
+- Recover
+
+Copperajah @ Sitrus Berry
+Level: 70
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Iron Head
+- High Horsepower
+- Play Rough
+
+=== TRAINER_CH_PEMA3 ===
+Name: Pema
+Class: Local
+Pic: Chakra Pema
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Corviknight
+Level: 70
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Drill Peck
+- Iron Head
+- Roost
+
+Cryogonal
+Level: 71
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Ice Beam
+- Recover
+- Reflect
+
+Cetitan
+Level: 71
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Ice Spinner
+- Body Slam
+- Earthquake
+
+Froslass @ Sitrus Berry
+Level: 73
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+- Ice Beam
+- Shadow Ball
+- Confuse Ray
 
 === TRAINER_CH_NILAMANI25 ===
 Name: Nilamani

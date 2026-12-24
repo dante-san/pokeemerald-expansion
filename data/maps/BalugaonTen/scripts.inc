@@ -386,6 +386,69 @@ BalugaonTen_EventScript_HisDoor::
 	releaseall
 	end
 
+BalugaonTen_EventScript_NilimT::
+	lock
+	faceplayer
+	setspeaker Name_Nilim
+	msgbox BalugaonTen_Text_70, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonTen_EventScript_PemaT::
+	lock
+	faceplayer
+	setspeaker Name_Pema
+	msgbox BalugaonTen_Text_71, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonTen_EventScript_JivanT::
+	lock
+	faceplayer
+	setspeaker Name_Jivan
+	msgbox BalugaonTen_Text_72, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonTen_EventScript_MousumiT::
+	lock
+	faceplayer
+	setspeaker Name_Mousumi
+	msgbox BalugaonTen_Text_73, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonTen_EventScript_SajiT::
+	lock
+	faceplayer
+	setspeaker Name_Saji
+	msgbox BalugaonTen_Text_74, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonTen_EventScript_IravatiT::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox BalugaonTen_Text_75, MSGBOX_DEFAULT
+	setspeaker Name_Iravati
+	msgbox BalugaonTen_Text_76, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Iravati
+	msgbox BalugaonTen_Text_77, MSGBOX_DEFAULT
+	release
+	end
+
+BalugaonTen_EventScript_VamsiT::
+	lock
+	faceplayer
+	setspeaker Name_Vamsi
+	msgbox BalugaonTen_Text_78, MSGBOX_DEFAULT
+	setspeaker Name_Vamsi
+	msgbox BalugaonTen_Text_79, MSGBOX_DEFAULT
+	release
+	end
+
 BalugaonTen_EventScript_Alt_ten1::
 	setmetatile 7, 25, 618, 1
 	setmetatile 41, 25, 619, 1
@@ -1213,3 +1276,56 @@ BalugaonTen_Text_69:
 	.string "Prasanta’s door. It’s wide open, and\n"
 	.string "there’s nobody in. He’s put a stone\l"
 	.string "against it, so that it’ll stay open.$"
+
+BalugaonTen_Text_70:
+	.string "Hinges. I’ve oiled them twice. I’ve hung\n"
+	.string "five doors, in my life. This is the first\l"
+	.string "one where I’ve wanted it to OPEN.$"
+
+BalugaonTen_Text_71:
+	.string "It’s ringing. …Auntie! No, nothing’s\n"
+	.string "happened. NOTHING’S HAPPENED, that’s\l"
+	.string "why I’m ringing! Get your shoes on!\p"
+	.string "That’s the whole coast. Every number\n"
+	.string "I’ve got. It’s BEFORE. I’m ringing them\l"
+	.string "BEFORE.$"
+
+BalugaonTen_Text_72:
+	.string "Come round this side. It’s wider, there’s\n"
+	.string "somewhere to run. I measured it.\p"
+	.string "I’ve told the little ones that it’s a\n"
+	.string "parade. They’ve all brought a flag.$"
+
+BalugaonTen_Text_73:
+	.string "Ssh. …It’s turning over. It’s an hour\n"
+	.string "off. No. Fifty minutes.\p"
+	.string "My mother’s up there in your hall. She’s\n"
+	.string "just stepped over somebody’s Krabby,\l"
+	.string "with the rice.$"
+
+BalugaonTen_Text_74:
+	.string "That’s the boat up. She’s for six. I went\n"
+	.string "round the point, and there were six of\l"
+	.string "them.\p"
+	.string "I counted them on, and I counted them\n"
+	.string "off. It was SIX.$"
+
+BalugaonTen_Text_75:
+	.string "Nobody’s said a word to her. Somebody’s\n"
+	.string "given her an umbrella.$"
+
+BalugaonTen_Text_76:
+	.string "Thirty-one and a half. …Your\n"
+	.string "grandfather’s sent down for it every\l"
+	.string "ten minutes. He writes it DOWN.$"
+
+BalugaonTen_Text_77:
+	.string "Nobody’s ever asked me for the next\n"
+	.string "one.$"
+
+BalugaonTen_Text_78:
+	.string "Three clocks. I’ve wound them all. I’ve\n"
+	.string "given one to your mother.$"
+
+BalugaonTen_Text_79:
+	.string "I’m not going to sit down.$"

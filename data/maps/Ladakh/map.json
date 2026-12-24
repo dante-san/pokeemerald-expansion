@@ -142,6 +142,20 @@
       "flag": "FLAG_CH_ITEM_LADAKH_3"
     },
     {
+      "local_id": "LOCALID_LADAKH_PEMA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_PEMA",
+      "x": 30,
+      "y": 40,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "Ladakh_EventScript_Pema",
+      "flag": "0"
+    },
+    {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 31,
       "y": 28,

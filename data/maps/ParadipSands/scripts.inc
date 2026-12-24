@@ -2671,11 +2671,12 @@ ParadipSands_Text_92:
 	.string "never once had to ask who WENT.$"
 
 ParadipSands_Text_93:
-	.string "There are five who did. The one who sat\n"
-	.string "up all night, teaching me to read that\l"
-	.string "screen, he’s lost more than a kitchen.\l"
-	.string "They’re so KIND, you know. They’re all so\l"
-	.string "kind.$"
+	.string "There are five who did. TEAM MONSOON.\n"
+	.string "The doctor thought of that. The one\l"
+	.string "who sat up all night, teaching me to\l"
+	.string "read that screen, he’s lost more than a\l"
+	.string "kitchen. They’re so KIND, you know.\l"
+	.string "They’re all so kind.$"
 
 ParadipSands_Movement_94:
 	walk_in_place_faster_right

@@ -7,12 +7,12 @@ Kutch_OnTransition:
 	setflag FLAG_TEMP_12
 	call_if_ge VAR_ACT1_STATE, ACT1_HOME, Kutch_EventScript_Show_TEMP_12
 	setflag FLAG_TEMP_13
-	call_if_ge VAR_ACT1_STATE, ACT1_HOME, Kutch_EventScript_Show_TEMP_13
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL14, Kutch_EventScript_Show_TEMP_13
 	setflag FLAG_CH_SEEN_KUTCH
 	end
 
 Kutch_EventScript_Show_TEMP_12::
-	goto_if_ge VAR_ACT1_STATE, ACT1_NORAIN, Kutch_EventScript_Show_TEMP_12No
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL14, Kutch_EventScript_Show_TEMP_12No
 	clearflag FLAG_TEMP_12
 	return
 
@@ -20,7 +20,7 @@ Kutch_EventScript_Show_TEMP_12No::
 	return
 
 Kutch_EventScript_Show_TEMP_13::
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL14, Kutch_EventScript_Show_TEMP_13No
+	goto_if_ge VAR_ACT1_STATE, ACT1_NORAIN, Kutch_EventScript_Show_TEMP_13No
 	clearflag FLAG_TEMP_13
 	return
 
@@ -512,6 +512,14 @@ Kutch_EventScript_Ramji_after::
 	release
 	end
 
+Kutch_EventScript_Jivan4::
+	lock
+	faceplayer
+	setspeaker Name_Jivan
+	msgbox Kutch_Text_87, MSGBOX_DEFAULT
+	release
+	end
+
 Kutch_Text_1:
 	.string "THE OPEN SCHOOL. Lessons from eight at\n"
 	.string "night, when the ground’s cool enough to\l"
@@ -961,3 +969,11 @@ Kutch_Text_85:
 
 Kutch_Text_86:
 	.string "I finished it out there.$"
+
+Kutch_Text_87:
+	.string "They got up, and they WALKED. Nobody\n"
+	.string "had to hold anything still.\p"
+	.string "I’ve been asking the wrong one, haven’t\n"
+	.string "I? I went and asked the GROUND.\p"
+	.string "I gave my band to one of the little\n"
+	.string "ones. It’s round a camel.$"

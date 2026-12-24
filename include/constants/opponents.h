@@ -1102,6 +1102,13 @@
 #define TRAINER_CH_PURNA98                   TRAINER_WALLY_VR_4
 #define TRAINER_CH_JAMUNA98                  TRAINER_WALLY_VR_5
 #define TRAINER_CH_MINI98                    TRAINER_JOHN_AND_JAY_2
+#define TRAINER_CH_IRAVATI23                 TRAINER_JOHN_AND_JAY_3
+#define TRAINER_CH_NILIM2                    TRAINER_JOHN_AND_JAY_4
+#define TRAINER_CH_VAMSI15                   TRAINER_JOHN_AND_JAY_5
+#define TRAINER_CH_IRAVATI16                 TRAINER_LILA_AND_ROY_2
+#define TRAINER_CH_NILIM3                    TRAINER_LILA_AND_ROY_3
+#define TRAINER_CH_JIVAN3                    TRAINER_LILA_AND_ROY_4
+#define TRAINER_CH_PEMA3                     TRAINER_LILA_AND_ROY_5
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

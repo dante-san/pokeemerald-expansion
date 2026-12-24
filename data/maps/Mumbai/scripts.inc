@@ -1,11 +1,16 @@
 @ Written by world/build.py. Edit world/, not this file.
 Mumbai_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Mumbai_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, Mumbai_OnFrame
 	.byte 0
 
 Mumbai_OnTransition:
 	setflag FLAG_CH_SEEN_MUMBAI
 	end
+
+Mumbai_OnFrame:
+	map_script_2 VAR_TEMP_5, 0, Mumbai_EventScript_Runs
+	.2byte 0
 
 Mumbai_EventScript_Sign1::
 	msgbox Mumbai_Text_1, MSGBOX_SIGN
@@ -96,6 +101,30 @@ Mumbai_EventScript_Crow::
 	msgbox Mumbai_Text_15, MSGBOX_DEFAULT
 	waitmoncry
 	release
+	end
+
+Mumbai_EventScript_Runs::
+	lockall
+	setvar VAR_TEMP_5, 1
+	goto_if_ne VAR_ACT1_STATE, ACT1_SEAL16, Mumbai_EventScript_Runs_x
+	goto_if_set FLAG_CH_LETTERS, Mumbai_EventScript_Runs_x
+	delay 30
+	goto_if_set FLAG_CH_READIT, Mumbai_EventScript_Runs_again
+	setspeaker NULL
+	msgbox Mumbai_Text_16, MSGBOX_DEFAULT
+	setspeaker Name_Godbole
+	msgbox Mumbai_Text_17, MSGBOX_DEFAULT
+	goto Mumbai_EventScript_Runs_in
+Mumbai_EventScript_Runs_again::
+	setspeaker Name_Godbole
+	msgbox Mumbai_Text_18, MSGBOX_DEFAULT
+Mumbai_EventScript_Runs_in::
+	closemessage
+	fadescreen FADE_TO_BLACK
+	warp MAP_MUMBAI_PORT, 8, 4
+	waitstate
+Mumbai_EventScript_Runs_x::
+	releaseall
 	end
 
 Mumbai_Text_1:
@@ -197,3 +226,16 @@ Mumbai_Text_15:
 	.string "It’s got half of somebody’s sandwich.\n"
 	.string "It looks at you, as if you were the one\l"
 	.string "who ought to explain.$"
+
+Mumbai_Text_16:
+	.string "Somebody’s running after you. He’s got\n"
+	.string "a tie on, and one shoe.$"
+
+Mumbai_Text_17:
+	.string "You’re the BALUGAON one! It was in the\n"
+	.string "paper! Wait. Please. I’ve got something\l"
+	.string "of yours. I ought to have sent it on.$"
+
+Mumbai_Text_18:
+	.string "She’s still there. She’s reading the\n"
+	.string "other ones. Quick.$"

@@ -11490,6 +11490,17 @@
       "border_filepath": "data/layouts/ChakraTop/border.bin",
       "blockdata_filepath": "data/layouts/ChakraTop/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUMBAI_PORT",
+      "name": "MumbaiPort_Layout",
+      "width": 15,
+      "height": 10,
+      "primary_tileset": "gTileset_MumbaiIn",
+      "secondary_tileset": "gTileset_MumbaiInB",
+      "border_filepath": "data/layouts/MumbaiPort/border.bin",
+      "blockdata_filepath": "data/layouts/MumbaiPort/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
