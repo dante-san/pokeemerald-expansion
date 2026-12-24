@@ -185,7 +185,7 @@
     },
     {
       "local_id": "LOCALID_BIRD_ISLE_MARIT",
-      "graphics_id": "OBJ_EVENT_GFX_CH_TREKKER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_MARIT",
       "x": 19,
       "y": 11,
       "elevation": 3,

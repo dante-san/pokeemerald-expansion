@@ -461,7 +461,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonGrown_EventScript_Gull",
-      "flag": "FLAG_TEMP_12"
+      "flag": "FLAG_TEMP_15"
     },
     {
       "local_id": "LOCALID_BALUGAON_GROWN_SAHOO",
@@ -489,7 +489,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_15"
+      "flag": "FLAG_TEMP_16"
     },
     {
       "local_id": "LOCALID_BALUGAON_GROWN_ROWER",
@@ -503,7 +503,35 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BalugaonGrown_EventScript_Rower",
-      "flag": "FLAG_TEMP_15"
+      "flag": "FLAG_TEMP_16"
+    },
+    {
+      "local_id": "LOCALID_BALUGAON_GROWN_FLOWER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_M_FLOWER",
+      "x": 7,
+      "y": 26,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BalugaonGrown_EventScript_Flower",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BALUGAON_GROWN_SAILMAKER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
+      "x": 9,
+      "y": 28,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BalugaonGrown_EventScript_Sailmaker",
+      "flag": "FLAG_TEMP_17"
     },
     {
       "local_id": "LOCALID_BALUGAON_GROWN_GUEST",
@@ -517,7 +545,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_16"
+      "flag": "FLAG_TEMP_18"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",

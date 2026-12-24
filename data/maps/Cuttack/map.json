@@ -250,7 +250,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Cuttack_EventScript_Mamuni",
+      "script": "Cuttack_EventScript_PaperBoat",
       "flag": "0"
     },
     {
@@ -601,6 +601,48 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Cuttack_EventScript_Yard",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_LOOM",
+      "graphics_id": "OBJ_EVENT_GFX_CH_M_LOOM",
+      "x": 42,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Cuttack_EventScript_Loom",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_WIRESMITH",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SILVERSMITH",
+      "x": 42,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Cuttack_EventScript_Wiresmith",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CUTTACK_SCALE",
+      "graphics_id": "OBJ_EVENT_GFX_CH_M_SCALE",
+      "x": 30,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Cuttack_EventScript_Scale",
       "flag": "0"
     },
     {

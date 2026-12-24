@@ -2623,6 +2623,62 @@ static const struct SpriteFrameImage sPicTable_Marigold[] = {
 static const struct SpriteFrameImage sPicTable_College[] = {
     overworld_ascending_frames(gObjectEventPic_College, 2, 4),
 };
+// [chakra machines] written by world/build.py
+static const struct SpriteFrameImage sPicTable_ChMFlower[] = {
+    overworld_frame(gObjectEventPic_ChMFlower, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMFlower, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMFlower, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMFlower, 8, 8, 3),
+};
+static const struct SpriteFrameImage sPicTable_ChMDisc[] = {
+    overworld_frame(gObjectEventPic_ChMDisc, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMDisc, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMDisc, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMDisc, 8, 8, 3),
+};
+static const struct SpriteFrameImage sPicTable_ChMLoom[] = {
+    overworld_frame(gObjectEventPic_ChMLoom, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMLoom, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMLoom, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMLoom, 8, 8, 3),
+};
+static const struct SpriteFrameImage sPicTable_ChMConch[] = {
+    overworld_frame(gObjectEventPic_ChMConch, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMConch, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMConch, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMConch, 8, 8, 3),
+};
+static const struct SpriteFrameImage sPicTable_ChMWheel[] = {
+    overworld_frame(gObjectEventPic_ChMWheel, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMWheel, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMWheel, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMWheel, 8, 8, 3),
+};
+static const struct SpriteFrameImage sPicTable_ChMLeaf[] = {
+    overworld_frame(gObjectEventPic_ChMLeaf, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMLeaf, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMLeaf, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMLeaf, 8, 8, 3),
+};
+static const struct SpriteFrameImage sPicTable_ChMPhone[] = {
+    overworld_frame(gObjectEventPic_ChMPhone, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMPhone, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMPhone, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMPhone, 8, 8, 3),
+};
+static const struct SpriteFrameImage sPicTable_ChMScale[] = {
+    overworld_frame(gObjectEventPic_ChMScale, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMScale, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMScale, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMScale, 8, 8, 3),
+};
+static const struct SpriteFrameImage sPicTable_ChMCam[] = {
+    overworld_frame(gObjectEventPic_ChMCam, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChMCam, 8, 8, 1),
+    overworld_frame(gObjectEventPic_ChMCam, 8, 8, 2),
+    overworld_frame(gObjectEventPic_ChMCam, 8, 8, 3),
+};
+// [/chakra machines]
 // [chakra rides] written by world/build.py
 static const struct SpriteFrameImage sPicTable_ChCycBoy[] = {
     overworld_ascending_frames(gObjectEventPic_ChCycBoy, 4, 4),
@@ -2943,5 +2999,14 @@ static const struct SpriteFrameImage sPicTable_ChBina[] = {
 };
 static const struct SpriteFrameImage sPicTable_ChSaji[] = {
     overworld_ascending_frames(gObjectEventPic_ChSaji, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMarit[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMarit, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChNeel[] = {
+    overworld_ascending_frames(gObjectEventPic_ChNeel, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChHugh[] = {
+    overworld_ascending_frames(gObjectEventPic_ChHugh, 2, 4),
 };
 // [/chakra cast]

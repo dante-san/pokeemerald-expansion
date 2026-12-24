@@ -515,6 +515,9 @@ enum
     OBJ_EVENT_GFX_CH_ETWARI,
     OBJ_EVENT_GFX_CH_BINA,
     OBJ_EVENT_GFX_CH_SAJI,
+    OBJ_EVENT_GFX_CH_MARIT,
+    OBJ_EVENT_GFX_CH_NEEL,
+    OBJ_EVENT_GFX_CH_HUGH,
 // [/chakra cast]
 // [chakra sleepers] written by world/build.py
     OBJ_EVENT_GFX_CH_SLEEP_SNORLAX,
@@ -555,6 +558,17 @@ enum
     OBJ_EVENT_GFX_CH_MOTO_WOMAN,
     OBJ_EVENT_GFX_CH_MOTO_UNCLE,
 // [/chakra rides]
+// [chakra machines] written by world/build.py
+    OBJ_EVENT_GFX_CH_M_FLOWER,
+    OBJ_EVENT_GFX_CH_M_DISC,
+    OBJ_EVENT_GFX_CH_M_LOOM,
+    OBJ_EVENT_GFX_CH_M_CONCH,
+    OBJ_EVENT_GFX_CH_M_WHEEL,
+    OBJ_EVENT_GFX_CH_M_LEAF,
+    OBJ_EVENT_GFX_CH_M_PHONE,
+    OBJ_EVENT_GFX_CH_M_SCALE,
+    OBJ_EVENT_GFX_CH_M_CAM,
+// [/chakra machines]
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -713,6 +727,9 @@ enum
 #define OBJ_EVENT_PAL_TAG_ODIA_1                  0x1134
 #define OBJ_EVENT_PAL_TAG_ODIA_2                  0x1135
 #define OBJ_EVENT_PAL_TAG_ODIA_3                  0x1136
+// [chakra machines-tag] written by world/build.py
+#define OBJ_EVENT_PAL_TAG_CH_MACH 0x91D3
+// [/chakra machines-tag]
 // [chakra things-tag] written by world/build.py
 #define OBJ_EVENT_PAL_TAG_CH_BOAT 0x91D2
 // [/chakra things-tag]

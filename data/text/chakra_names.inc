@@ -721,6 +721,22 @@ Name_Lokanath::
 	.string "Lokanath$"
 Name_Dulu::
 	.string "Dulu$"
+Name_Sailmaker::
+	.string "Padmini$"
+Name_Shieldgirl::
+	.string "Bishnu$"
+Name_Wiresmith::
+	.string "Adikanda$"
+Name_Crier::
+	.string "Ashamani$"
+Name_Wheelman::
+	.string "Dhaneswar$"
+Name_Leafman::
+	.string "Somra$"
+Name_Neel::
+	.string "Neel$"
+Name_Hugh::
+	.string "Hugh$"
 Name_Chandu::
 	.string "Chandu$"
 Name_Arakhita::

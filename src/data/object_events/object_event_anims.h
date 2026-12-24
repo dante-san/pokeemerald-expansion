@@ -1221,6 +1221,20 @@ static const union AnimCmd *const sAnimTable_Afloat[] = {
     sAnim_Afloat, sAnim_Afloat, sAnim_AfloatLeft, sAnim_Afloat, sAnim_Afloat, sAnim_Afloat, sAnim_AfloatLeft, sAnim_Afloat, sAnim_Afloat, sAnim_Afloat, sAnim_AfloatLeft, sAnim_Afloat, sAnim_Afloat, sAnim_Afloat, sAnim_AfloatLeft, sAnim_Afloat, sAnim_Afloat, sAnim_Afloat, sAnim_AfloatLeft, sAnim_Afloat, sAnim_Afloat, sAnim_Afloat, sAnim_AfloatLeft, sAnim_Afloat,
 };
 // [/chakra things]
+// [chakra machines] written by world/build.py
+static const union AnimCmd sAnim_Turning[] =
+{
+    ANIMCMD_FRAME(0, 9),
+    ANIMCMD_FRAME(1, 9),
+    ANIMCMD_FRAME(2, 9),
+    ANIMCMD_FRAME(3, 9),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnimTable_Turning[] = {
+    sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning, sAnim_Turning,
+};
+// [/chakra machines]
 static const union AnimCmd *const sAnimTable_Rolling[] = {
     sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling, sAnim_Rolling,
 };

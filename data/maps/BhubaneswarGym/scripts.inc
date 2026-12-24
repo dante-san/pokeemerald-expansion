@@ -404,20 +404,19 @@ BhubaneswarGym_Text_31:
 	.string "since. I can’t find the mistake.$"
 
 BhubaneswarGym_Text_32:
-	.string "So this is what I teach. You warn them\n"
-	.string "early. You warn them again. You say it so\l"
-	.string "a tired man with a boat understands it.\l"
-	.string "And then it’s out of your hands, and you\l"
-	.string "have to stand there.\p"
-	.string "Show me how you stand.$"
+	.string "When I’m sure, I ring that bell. Then\n"
+	.string "everybody else has got something to do,\l"
+	.string "and I’ve got to stand here.\p"
+	.string "It’s a very long room, when you’re\n"
+	.string "standing in it. …Show me how you stand.$"
 
 BhubaneswarGym_Text_33:
 	.string "Good. Oh, that was a clear sky.$"
 
 BhubaneswarGym_Text_34:
-	.string "You didn’t wait to be sure. You moved\n"
-	.string "while there was still time. That’s all a\l"
-	.string "siren is.$"
+	.string "You moved before I’d finished saying it!\n"
+	.string "…I’m going to think about that tonight,\l"
+	.string "instead of the other thing.$"
 
 BhubaneswarGym_Text_35:
 	.string "{PLAYER} received the Siren Seal from\n"

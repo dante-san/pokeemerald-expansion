@@ -81,6 +81,17 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TeaSeller;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Uncle;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Marigold;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_College;
+// [chakra machines-extern] written by world/build.py
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMFlower;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMDisc;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMLoom;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMConch;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMWheel;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMLeaf;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMPhone;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMScale;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMCam;
+// [/chakra machines-extern]
 // [chakra rides-extern] written by world/build.py
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCycBoy;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCycGirl;
@@ -190,6 +201,9 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNaba;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChEtwari;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBina;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSaji;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMarit;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNeel;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHugh;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -576,6 +590,17 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_UNCLE] = &gObjectEventGraphicsInfo_Uncle,
     [OBJ_EVENT_GFX_MARIGOLD] = &gObjectEventGraphicsInfo_Marigold,
     [OBJ_EVENT_GFX_COLLEGE] = &gObjectEventGraphicsInfo_College,
+// [chakra machines] written by world/build.py
+    [OBJ_EVENT_GFX_CH_M_FLOWER] = &gObjectEventGraphicsInfo_ChMFlower,
+    [OBJ_EVENT_GFX_CH_M_DISC] = &gObjectEventGraphicsInfo_ChMDisc,
+    [OBJ_EVENT_GFX_CH_M_LOOM] = &gObjectEventGraphicsInfo_ChMLoom,
+    [OBJ_EVENT_GFX_CH_M_CONCH] = &gObjectEventGraphicsInfo_ChMConch,
+    [OBJ_EVENT_GFX_CH_M_WHEEL] = &gObjectEventGraphicsInfo_ChMWheel,
+    [OBJ_EVENT_GFX_CH_M_LEAF] = &gObjectEventGraphicsInfo_ChMLeaf,
+    [OBJ_EVENT_GFX_CH_M_PHONE] = &gObjectEventGraphicsInfo_ChMPhone,
+    [OBJ_EVENT_GFX_CH_M_SCALE] = &gObjectEventGraphicsInfo_ChMScale,
+    [OBJ_EVENT_GFX_CH_M_CAM] = &gObjectEventGraphicsInfo_ChMCam,
+// [/chakra machines]
 // [chakra rides] written by world/build.py
     [OBJ_EVENT_GFX_CH_CYC_BOY] = &gObjectEventGraphicsInfo_ChCycBoy,
     [OBJ_EVENT_GFX_CH_CYC_GIRL] = &gObjectEventGraphicsInfo_ChCycGirl,
@@ -685,6 +710,9 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_ETWARI] = &gObjectEventGraphicsInfo_ChEtwari,
     [OBJ_EVENT_GFX_CH_BINA] = &gObjectEventGraphicsInfo_ChBina,
     [OBJ_EVENT_GFX_CH_SAJI] = &gObjectEventGraphicsInfo_ChSaji,
+    [OBJ_EVENT_GFX_CH_MARIT] = &gObjectEventGraphicsInfo_ChMarit,
+    [OBJ_EVENT_GFX_CH_NEEL] = &gObjectEventGraphicsInfo_ChNeel,
+    [OBJ_EVENT_GFX_CH_HUGH] = &gObjectEventGraphicsInfo_ChHugh,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

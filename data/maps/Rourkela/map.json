@@ -1038,7 +1038,7 @@
       "y": 31,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Rourkela_EventScript_Sign7"
+      "script": "Rourkela_EventScript_Clock"
     },
     {
       "type": "sign",

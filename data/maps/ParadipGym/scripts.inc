@@ -627,11 +627,11 @@ ParadipGym_Text_33:
 	.string "the hard one.$"
 
 ParadipGym_Text_34:
-	.string "Everyone thinks this job’s about saving\n"
-	.string "people. I’ve never saved anybody. I’ve\l"
-	.string "never even left the building. I just\l"
-	.string "make sure that when somebody looks up,\l"
-	.string "I’m where I was yesterday.$"
+	.string "People send me cards. “Thank you for\n"
+	.string "saving us.” I’ve got a drawer full. I’ve\l"
+	.string "never saved anybody! I’ve never even\l"
+	.string "left the building. I turn a wheel, and I\l"
+	.string "drink a lot of tea.$"
 
 ParadipGym_Text_35:
 	.string "On your night I had Balugaon on the\n"
@@ -643,8 +643,9 @@ ParadipGym_Text_35:
 	.string "what if somebody looks?$"
 
 ParadipGym_Text_36:
-	.string "So, {PLAYER}. When people look for you,\n"
-	.string "will you be THERE? Show me.$"
+	.string "So that’s my longest one. I’ve had my\n"
+	.string "tea. I’m wide awake. Come on, {PLAYER}.\l"
+	.string "Keep me company.$"
 
 ParadipGym_Text_37:
 	.string "Ha! …Oh, that’s bright.$"

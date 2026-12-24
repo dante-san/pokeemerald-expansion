@@ -23,6 +23,7 @@ static const u8 sSteps_BalugaonGrown_Miltank[] = {15, 21, 10, 10, 13, 21, 2, 2, 
 static const u8 sSteps_BalugaonGrown_Gull[] = {31, 23, 29, 27, 27, 27, 27, 27, 27, 27, 27, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 4, 9, 0};
 static const u8 sSteps_BalugaonGrown_Sahoo[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 14, 21, 10, 10, 0};
 static const u8 sSteps_BalugaonGrown_Rower[] = {15, 21, 12, 12, 16, 21, 10, 10, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_BalugaonGrown_Sailmaker[] = {15, 21, 12, 12, 22, 1, 21, 8, 8, 14, 21, 6, 6, 0};
 static const u8 sSteps_Khordha_Phanpy[] = {21, 10, 16, 22, 0, 15, 21, 6, 6, 23, 21, 8, 8, 13, 0};
 static const u8 sSteps_Khordha_Ducklett[] = {21, 10, 16, 15, 21, 8, 8, 22, 0, 21, 8, 8, 16, 21, 10, 10, 23, 21, 6, 6, 13, 0};
 static const u8 sSteps_Khordha_Dhruba[] = {13, 21, 12, 18, 22, 5, 21, 8, 8, 0};
@@ -45,6 +46,8 @@ static const u8 sSteps_Khordha_Puff[] = {13, 21, 8, 12, 17, 21, 6, 6, 22, 0, 21,
 static const u8 sSteps_Khordha_Reader[] = {13, 21, 16, 24, 22, 5, 21, 12, 12, 0};
 static const u8 sSteps_Khordha_Ghugni[] = {13, 21, 10, 10, 22, 9, 21, 10, 10, 16, 21, 6, 6, 0};
 static const u8 sSteps_Khordha_Glow[] = {21, 6, 6, 22, 0, 21, 10, 10, 16, 21, 8, 8, 14, 21, 6, 6, 0};
+static const u8 sSteps_Khordha_Shieldgirl[] = {15, 21, 10, 10, 22, 0, 21, 6, 6, 19, 21, 8, 8, 0};
+static const u8 sSteps_Khordha_Hugh[] = {13, 21, 14, 14, 22, 5, 21, 8, 8, 15, 21, 6, 6, 0};
 static const u8 sSteps_Khordha_Dasa[] = {15, 21, 14, 20, 22, 5, 21, 10, 10, 13, 21, 8, 8, 0};
 static const u8 sSteps_KhordhaRoad_Natabar[] = {14, 21, 10, 16, 22, 1, 21, 8, 8, 16, 21, 8, 8, 14, 21, 6, 6, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_KhordhaRoad_Gouri[] = {14, 21, 12, 12, 15, 21, 6, 6, 22, 5, 21, 8, 8, 14, 21, 10, 10, 0};
@@ -88,6 +91,7 @@ static const u8 sSteps_Bhubaneswar_Machop[] = {15, 21, 5, 9, 19, 21, 4, 4, 22, 0
 static const u8 sSteps_Bhubaneswar_Pupil[] = {14, 21, 10, 18, 22, 5, 21, 10, 10, 17, 21, 8, 8, 0};
 static const u8 sSteps_Bhubaneswar_Duck1[] = {21, 8, 8, 9, 9, 9, 21, 6, 12, 22, 8, 21, 6, 6, 10, 10, 10, 21, 8, 8, 0};
 static const u8 sSteps_Bhubaneswar_Duck2[] = {21, 6, 6, 12, 12, 12, 21, 8, 8, 22, 0, 21, 6, 12, 11, 11, 11, 20, 21, 8, 8, 0};
+static const u8 sSteps_Bhubaneswar_Neel[] = {14, 21, 16, 16, 22, 5, 21, 10, 10, 15, 21, 6, 6, 0};
 static const u8 sSteps_Bhubaneswar_Guddu[] = {13, 21, 10, 10, 14, 21, 6, 6, 13, 21, 8, 8, 22, 8, 21, 12, 12, 0};
 static const u8 sSteps_Bhubaneswar_Lina[] = {15, 21, 12, 18, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_BhubaneswarNew_Shoe[] = {21, 6, 6, 22, 0, 21, 6, 6, 15, 21, 4, 4, 16, 21, 6, 6, 0};
@@ -164,6 +168,7 @@ static const u8 sSteps_Cuttack_Bandmaster[] = {16, 21, 6, 6, 22, 9, 21, 8, 8, 15
 static const u8 sSteps_Cuttack_Ladder[] = {15, 21, 12, 12, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_Cuttack_Aunt[] = {14, 21, 10, 10, 15, 21, 8, 8, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_Cuttack_Cart[] = {21, 8, 8, 12, 12, 12, 21, 12, 18, 22, 1, 21, 8, 8, 11, 11, 11, 21, 8, 8, 0};
+static const u8 sSteps_Cuttack_Wiresmith[] = {15, 21, 14, 14, 22, 1, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_Cuttack_Bubu[] = {15, 21, 12, 12, 22, 5, 21, 10, 10, 14, 21, 8, 8, 0};
 static const u8 sSteps_Cuttack_Madhia[] = {13, 21, 14, 20, 22, 5, 21, 8, 8, 16, 21, 8, 8, 0};
 static const u8 sSteps_CuttackRoofs_Rafiq[] = {15, 21, 10, 10, 22, 5, 21, 12, 12, 13, 21, 8, 8, 0};
@@ -222,6 +227,7 @@ static const u8 sSteps_Paradip_Jema[] = {15, 21, 10, 10, 22, 0, 21, 8, 8, 13, 21
 static const u8 sSteps_Paradip_Gull[] = {31, 23, 29, 26, 26, 26, 27, 27, 27, 27, 27, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 27, 27, 27, 27, 27, 27, 25, 25, 25, 30, 21, 4, 8, 0};
 static const u8 sSteps_Paradip_Rukmini[] = {13, 21, 14, 14, 16, 21, 12, 12, 22, 5, 21, 10, 10, 0};
 static const u8 sSteps_Paradip_Captain[] = {16, 21, 10, 10, 13, 21, 8, 8, 22, 4, 21, 5, 5, 0};
+static const u8 sSteps_Paradip_Crier[] = {16, 21, 14, 14, 22, 9, 21, 8, 8, 16, 21, 12, 12, 0};
 static const u8 sSteps_Paradip_Raghab[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
 static const u8 sSteps_Paradip_Saroj[] = {15, 21, 16, 16, 22, 1, 21, 10, 10, 13, 21, 8, 8, 0};
 static const u8 sSteps_ParadipHouse_Jhuna[] = {13, 21, 16, 16, 16, 21, 8, 8, 22, 1, 21, 10, 10, 0};
@@ -253,6 +259,7 @@ static const u8 sSteps_NuaDipajala_Debu[] = {13, 21, 12, 12, 15, 21, 6, 6, 22, 5
 static const u8 sSteps_NuaDipajala_Lean[] = {16, 21, 16, 16, 22, 6, 21, 10, 10, 0};
 static const u8 sSteps_NuaDipajala_Punam[] = {16, 21, 12, 12, 13, 21, 8, 8, 0};
 static const u8 sSteps_NuaDipajala_Wing[] = {16, 21, 14, 14, 22, 9, 21, 10, 10, 16, 21, 8, 8, 0};
+static const u8 sSteps_NuaDipajala_Wheelman[] = {15, 21, 16, 16, 22, 1, 21, 10, 10, 13, 21, 6, 6, 0};
 static const u8 sSteps_NuaDipajalaHouse_Sit[] = {13, 21, 10, 10, 22, 6, 21, 8, 8, 13, 21, 12, 12, 0};
 static const u8 sSteps_SimlipalRoad_Haladhar[] = {16, 21, 20, 20, 22, 1, 21, 16, 16, 13, 21, 6, 6, 0};
 static const u8 sSteps_SimlipalRoad_Splash[] = {16, 21, 10, 10, 20, 19, 21, 6, 6, 22, 0, 21, 8, 8, 0};
@@ -294,6 +301,7 @@ static const u8 sSteps_Simlipal_Fly3[] = {29, 26, 26, 28, 28, 21, 3, 3, 25, 25, 
 static const u8 sSteps_Simlipal_Turi2[] = {13, 21, 8, 8, 18, 21, 2, 2, 14, 21, 8, 8, 17, 22, 6, 21, 6, 6, 0};
 static const u8 sSteps_Simlipal_Bear[] = {15, 21, 10, 10, 22, 6, 21, 8, 8, 13, 21, 6, 6, 22, 0, 21, 8, 8, 0};
 static const u8 sSteps_Simlipal_Picker2[] = {16, 21, 12, 12, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_Simlipal_Leafman[] = {15, 21, 14, 14, 22, 9, 21, 10, 10, 13, 21, 6, 6, 0};
 static const u8 sSteps_Simlipal_Jema[] = {15, 21, 14, 14, 22, 1, 21, 10, 10, 14, 21, 8, 8, 0};
 static const u8 sSteps_SimlipalCentre_Walker[] = {15, 21, 14, 14, 22, 1, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_SimlipalSal_Raimat[] = {16, 21, 12, 12, 22, 0, 21, 8, 8, 13, 21, 8, 8, 0};
@@ -694,6 +702,7 @@ static const struct Life sLives[] =
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_GULL, 0, 0, 3, sSteps_BalugaonGrown_Gull},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_SAHOO, 0, 0, 2, sSteps_BalugaonGrown_Sahoo},
     {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_ROWER, 0, 0, 3, sSteps_BalugaonGrown_Rower},
+    {MAP_BALUGAON_GROWN, LOCALID_BALUGAON_GROWN_SAILMAKER, 0, 0, 3, sSteps_BalugaonGrown_Sailmaker},
     {MAP_KHORDHA, LOCALID_KHORDHA_PHANPY, 0, 1, 1, sSteps_Khordha_Phanpy},
     {MAP_KHORDHA, LOCALID_KHORDHA_DUCKLETT, 0, 0, 1, sSteps_Khordha_Ducklett},
     {MAP_KHORDHA, LOCALID_KHORDHA_DHRUBA, 0, 0, 1, sSteps_Khordha_Dhruba},
@@ -717,6 +726,8 @@ static const struct Life sLives[] =
     {MAP_KHORDHA, LOCALID_KHORDHA_READER, 0, 0, 1, sSteps_Khordha_Reader},
     {MAP_KHORDHA, LOCALID_KHORDHA_GHUGNI, 0, 0, 1, sSteps_Khordha_Ghugni},
     {MAP_KHORDHA, LOCALID_KHORDHA_GLOW, 0, 0, 2, sSteps_Khordha_Glow},
+    {MAP_KHORDHA, LOCALID_KHORDHA_SHIELDGIRL, 0, 0, 3, sSteps_Khordha_Shieldgirl},
+    {MAP_KHORDHA, LOCALID_KHORDHA_HUGH, 0, 0, 1, sSteps_Khordha_Hugh},
     {MAP_KHORDHA, LOCALID_KHORDHA_DASA, 0, 0, 3, sSteps_Khordha_Dasa},
     {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_NATABAR, 0, 0, 2, sSteps_KhordhaRoad_Natabar},
     {MAP_KHORDHA_ROAD, LOCALID_KHORDHA_ROAD_GOURI, 0, 0, 2, sSteps_KhordhaRoad_Gouri},
@@ -762,6 +773,7 @@ static const struct Life sLives[] =
     {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_PUPIL, 0, 1, 2, sSteps_Bhubaneswar_Pupil},
     {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_DUCK1, 0, 0, 3, sSteps_Bhubaneswar_Duck1},
     {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_DUCK2, 0, 0, 4, sSteps_Bhubaneswar_Duck2},
+    {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_NEEL, 0, 0, 2, sSteps_Bhubaneswar_Neel},
     {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_GUDDU, 0, 0, 1, sSteps_Bhubaneswar_Guddu},
     {MAP_BHUBANESWAR, LOCALID_BHUBANESWAR_LINA, 0, 0, 3, sSteps_Bhubaneswar_Lina},
     {MAP_BHUBANESWAR_NEW, LOCALID_BHUBANESWAR_NEW_SHOE, 0, 8, 3, sSteps_BhubaneswarNew_Shoe},
@@ -845,6 +857,7 @@ static const struct Life sLives[] =
     {MAP_CUTTACK, LOCALID_CUTTACK_LADDER, 0, 0, 3, sSteps_Cuttack_Ladder},
     {MAP_CUTTACK, LOCALID_CUTTACK_AUNT, 0, 0, 2, sSteps_Cuttack_Aunt},
     {MAP_CUTTACK, LOCALID_CUTTACK_CART, 0, 0, 4, sSteps_Cuttack_Cart},
+    {MAP_CUTTACK, LOCALID_CUTTACK_WIRESMITH, 0, 0, 3, sSteps_Cuttack_Wiresmith},
     {MAP_CUTTACK, LOCALID_CUTTACK_BUBU, 0, 0, 3, sSteps_Cuttack_Bubu},
     {MAP_CUTTACK, LOCALID_CUTTACK_MADHIA, 0, 0, 1, sSteps_Cuttack_Madhia},
     {MAP_CUTTACK_ROOFS, LOCALID_CUTTACK_ROOFS_RAFIQ, 0, 0, 3, sSteps_CuttackRoofs_Rafiq},
@@ -903,6 +916,7 @@ static const struct Life sLives[] =
     {MAP_PARADIP, LOCALID_PARADIP_GULL, 0, 0, 3, sSteps_Paradip_Gull},
     {MAP_PARADIP, LOCALID_PARADIP_RUKMINI, 0, 0, 1, sSteps_Paradip_Rukmini},
     {MAP_PARADIP, LOCALID_PARADIP_CAPTAIN, 0, 0, 4, sSteps_Paradip_Captain},
+    {MAP_PARADIP, LOCALID_PARADIP_CRIER, 0, 0, 4, sSteps_Paradip_Crier},
     {MAP_PARADIP, LOCALID_PARADIP_RAGHAB, 0, 0, 1, sSteps_Paradip_Raghab},
     {MAP_PARADIP, LOCALID_PARADIP_SAROJ, 0, 0, 3, sSteps_Paradip_Saroj},
     {MAP_PARADIP_HOUSE, LOCALID_PARADIP_HOUSE_JHUNA, 0, 0, 1, sSteps_ParadipHouse_Jhuna},
@@ -934,6 +948,7 @@ static const struct Life sLives[] =
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_LEAN, 0, 0, 4, sSteps_NuaDipajala_Lean},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_PUNAM, 0, 0, 4, sSteps_NuaDipajala_Punam},
     {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_WING, 0, 0, 4, sSteps_NuaDipajala_Wing},
+    {MAP_NUA_DIPAJALA, LOCALID_NUA_DIPAJALA_WHEELMAN, 0, 0, 3, sSteps_NuaDipajala_Wheelman},
     {MAP_NUA_DIPAJALA_HOUSE, LOCALID_NUA_DIPAJALA_HOUSE_SIT, 0, 0, 1, sSteps_NuaDipajalaHouse_Sit},
     {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_HALADHAR, 0, 0, 4, sSteps_SimlipalRoad_Haladhar},
     {MAP_SIMLIPAL_ROAD, LOCALID_SIMLIPAL_ROAD_SPLASH, 0, 0, 4, sSteps_SimlipalRoad_Splash},
@@ -976,6 +991,7 @@ static const struct Life sLives[] =
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_TURI2, 0, 0, 1, sSteps_Simlipal_Turi2},
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_BEAR, 0, 0, 3, sSteps_Simlipal_Bear},
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_PICKER2, 0, 0, 4, sSteps_Simlipal_Picker2},
+    {MAP_SIMLIPAL, LOCALID_SIMLIPAL_LEAFMAN, 0, 0, 3, sSteps_Simlipal_Leafman},
     {MAP_SIMLIPAL, LOCALID_SIMLIPAL_JEMA, 0, 0, 3, sSteps_Simlipal_Jema},
     {MAP_SIMLIPAL_CENTRE, LOCALID_SIMLIPAL_CENTRE_WALKER, 0, 0, 3, sSteps_SimlipalCentre_Walker},
     {MAP_SIMLIPAL_SAL, LOCALID_SIMLIPAL_SAL_RAIMAT, 0, 0, 4, sSteps_SimlipalSal_Raimat},

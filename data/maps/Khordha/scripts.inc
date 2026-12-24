@@ -806,17 +806,129 @@ Khordha_EventScript_Hum::
 	msgbox Khordha_Text_109, MSGBOX_DEFAULT
 	return
 
+Khordha_EventScript_Disc::
+	lockall
+	goto_if_set FLAG_CH_DISC, Khordha_EventScript_Disc_done
+	setspeaker NULL
+	msgbox Khordha_Text_110, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Khordha_Text_111, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Khordha_EventScript_Disc_no
+	setvar VAR_TEMP_7, 0
+Khordha_EventScript_Disc_throw::
+	closemessage
+	playse SE_M_RAZOR_WIND
+	delay 50
+	playse SE_M_RAZOR_WIND2
+	delay 40
+	random 2
+	copyvar VAR_TEMP_8, VAR_RESULT
+	message Khordha_EventScript_Disc_sound
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Khordha_EventScript_Disc_t0, Khordha_EventScript_Disc_t1
+	closemessage
+	goto_if_ne VAR_RESULT, VAR_TEMP_8, Khordha_EventScript_Disc_miss
+	addvar VAR_TEMP_7, 1
+	playse SE_M_COMET_PUNCH
+	goto_if_ge VAR_TEMP_7, 3, Khordha_EventScript_Disc_won
+	setspeaker NULL
+	msgbox Khordha_Text_112, MSGBOX_DEFAULT
+	goto Khordha_EventScript_Disc_throw
+Khordha_EventScript_Disc_miss::
+	playse SE_M_TAIL_WHIP
+	setspeaker NULL
+	msgbox Khordha_Text_113, MSGBOX_DEFAULT
+Khordha_EventScript_Disc_no::
+	releaseall
+	end
+Khordha_EventScript_Disc_won::
+	setspeaker NULL
+	msgbox Khordha_Text_114, MSGBOX_DEFAULT
+	setspeaker NULL
+	giveitem ITEM_FLOAT_STONE
+	goto_if_eq VAR_RESULT, FALSE, Khordha_EventScript_Disc_bagfull
+	setflag FLAG_CH_DISC
+	releaseall
+	end
+Khordha_EventScript_Disc_bagfull::
+	setspeaker NULL
+	msgbox Khordha_Text_115, MSGBOX_DEFAULT
+	releaseall
+	end
+Khordha_EventScript_Disc_done::
+	setspeaker NULL
+	msgbox Khordha_Text_116, MSGBOX_DEFAULT
+	releaseall
+	end
+Khordha_EventScript_Disc_sound::
+	.string "It's gone behind you.\nWhich side can you hear it on?$"
+Khordha_EventScript_Disc_t0::
+	.string "Left$"
+Khordha_EventScript_Disc_t1::
+	.string "Right$"
+
+Khordha_EventScript_Shieldgirl::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, Khordha_EventScript_Shieldgirl_c0
+	setspeaker Name_Shieldgirl
+	msgbox Khordha_Text_117, MSGBOX_DEFAULT
+	release
+	end
+Khordha_EventScript_Shieldgirl_c0::
+	setspeaker Name_Shieldgirl
+	msgbox Khordha_Text_118, MSGBOX_DEFAULT
+	release
+	end
+
+Khordha_EventScript_Hugh::
+	lock
+	faceplayer
+	goto_if_set FLAG_CH_HUGH, Khordha_EventScript_Hugh_after
+	setspeaker Name_Hugh
+	msgbox Khordha_Text_119, MSGBOX_DEFAULT
+	setspeaker Name_Hugh
+	msgbox Khordha_Text_120, MSGBOX_DEFAULT
+	setspeaker Name_Hugh
+	msgbox Khordha_Text_121, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Khordha_Text_122, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Khordha_Text_123, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Khordha_EventScript_Hugh_no
+	setspeaker NULL
+	msgbox Khordha_Text_124, MSGBOX_DEFAULT
+	delay 60
+	applymovement LOCALID_KHORDHA_HUGH, Khordha_Movement_125
+	waitmovement 0
+	delay 60
+	applymovement LOCALID_KHORDHA_HUGH, Khordha_Movement_126
+	waitmovement 0
+	setspeaker Name_Hugh
+	msgbox Khordha_Text_127, MSGBOX_DEFAULT
+	setspeaker Name_Hugh
+	msgbox Khordha_Text_128, MSGBOX_DEFAULT
+	setflag FLAG_CH_HUGH
+Khordha_EventScript_Hugh_no::
+	release
+	end
+Khordha_EventScript_Hugh_after::
+	setspeaker Name_Hugh
+	msgbox Khordha_Text_129, MSGBOX_DEFAULT
+	release
+	end
+
 Khordha_EventScript_Dasa::
 	lock
 	faceplayer
 	goto_if_set FLAG_CH_AWARE0, Khordha_EventScript_Dasa_again
 	setflag FLAG_CH_AWARE0
 	setspeaker Name_Dasa
-	msgbox Khordha_Text_110, MSGBOX_DEFAULT
+	msgbox Khordha_Text_130, MSGBOX_DEFAULT
 	setspeaker Name_Dasa
-	msgbox Khordha_Text_111, MSGBOX_DEFAULT
+	msgbox Khordha_Text_131, MSGBOX_DEFAULT
 	setspeaker Name_Dasa
-	msgbox Khordha_Text_112, MSGBOX_DEFAULT
+	msgbox Khordha_Text_132, MSGBOX_DEFAULT
 	release
 	end
 Khordha_EventScript_Dasa_again::
@@ -826,26 +938,26 @@ Khordha_EventScript_Dasa_again::
 	goto_if_unset FLAG_CH_AWARE3, Khordha_EventScript_Dasa_still
 	goto_if_set FLAG_CH_AWARE_GIFT, Khordha_EventScript_Dasa_bye
 	setspeaker Name_Dasa
-	msgbox Khordha_Text_113, MSGBOX_DEFAULT
+	msgbox Khordha_Text_133, MSGBOX_DEFAULT
 	setspeaker Name_Dasa
-	msgbox Khordha_Text_114, MSGBOX_DEFAULT
+	msgbox Khordha_Text_134, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_RARE_CANDY
 	goto_if_eq VAR_RESULT, FALSE, Khordha_EventScript_Dasa_bagfull
 	setflag FLAG_CH_AWARE_GIFT
 Khordha_EventScript_Dasa_bye::
 	setspeaker Name_Dasa
-	msgbox Khordha_Text_115, MSGBOX_DEFAULT
+	msgbox Khordha_Text_135, MSGBOX_DEFAULT
 	release
 	end
 Khordha_EventScript_Dasa_bagfull::
 	setspeaker Name_Dasa
-	msgbox Khordha_Text_116, MSGBOX_DEFAULT
+	msgbox Khordha_Text_136, MSGBOX_DEFAULT
 	release
 	end
 Khordha_EventScript_Dasa_still::
 	setspeaker Name_Dasa
-	msgbox Khordha_Text_117, MSGBOX_DEFAULT
+	msgbox Khordha_Text_137, MSGBOX_DEFAULT
 	release
 	end
 
@@ -853,28 +965,28 @@ Khordha_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Khordha_Movement_118
+	applymovement LOCALID_CAMERA, Khordha_Movement_138
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Khordha_Text_119, MSGBOX_DEFAULT
+	msgbox Khordha_Text_139, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Khordha_EventScript_Sit_alone
 	addobject LOCALID_KHORDHA_GUEST
-	applymovement LOCALID_KHORDHA_GUEST, Khordha_Movement_120
+	applymovement LOCALID_KHORDHA_GUEST, Khordha_Movement_140
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_MEDITITE, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Khordha_Text_121, MSGBOX_YESNO
+	msgbox Khordha_Text_141, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Khordha_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_KHORDHA_GUEST
-	applymovement LOCALID_CAMERA, Khordha_Movement_122
+	applymovement LOCALID_CAMERA, Khordha_Movement_142
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -884,12 +996,12 @@ Khordha_EventScript_Sit::
 	end
 Khordha_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Khordha_Text_123, MSGBOX_DEFAULT
+	msgbox Khordha_Text_143, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_KHORDHA_GUEST
 Khordha_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Khordha_Movement_124
+	applymovement LOCALID_CAMERA, Khordha_Movement_144
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -898,183 +1010,183 @@ Khordha_EventScript_Sit_alone::
 	end
 
 Khordha_EventScript_Alt_flood::
-	setmetatile 12, 25, 429, 0
-	setmetatile 7, 26, 675, 1
-	setmetatile 8, 26, 676, 1
-	setmetatile 9, 26, 677, 1
-	setmetatile 10, 26, 676, 1
-	setmetatile 11, 26, 677, 1
-	setmetatile 12, 26, 676, 1
-	setmetatile 13, 26, 677, 1
-	setmetatile 14, 26, 676, 1
-	setmetatile 15, 26, 677, 1
-	setmetatile 16, 26, 676, 1
-	setmetatile 17, 26, 677, 1
-	setmetatile 18, 26, 678, 1
-	setmetatile 7, 27, 679, 1
-	setmetatile 8, 27, 680, 1
-	setmetatile 9, 27, 681, 1
-	setmetatile 10, 27, 680, 1
-	setmetatile 11, 27, 681, 1
-	setmetatile 12, 27, 680, 1
-	setmetatile 13, 27, 681, 1
-	setmetatile 14, 27, 680, 1
-	setmetatile 15, 27, 681, 1
-	setmetatile 16, 27, 680, 1
-	setmetatile 17, 27, 681, 1
-	setmetatile 18, 27, 682, 1
-	setmetatile 7, 28, 679, 1
-	setmetatile 8, 28, 680, 1
-	setmetatile 9, 28, 683, 1
-	setmetatile 10, 28, 549, 1
-	setmetatile 11, 28, 683, 1
-	setmetatile 12, 28, 549, 1
-	setmetatile 13, 28, 683, 1
-	setmetatile 14, 28, 549, 1
-	setmetatile 15, 28, 683, 1
-	setmetatile 16, 28, 549, 1
-	setmetatile 17, 28, 681, 1
-	setmetatile 18, 28, 682, 1
-	setmetatile 7, 29, 679, 1
-	setmetatile 8, 29, 680, 1
-	setmetatile 9, 29, 683, 1
-	setmetatile 11, 29, 683, 1
-	setmetatile 13, 29, 683, 1
-	setmetatile 15, 29, 683, 1
-	setmetatile 17, 29, 681, 1
-	setmetatile 18, 29, 682, 1
-	setmetatile 7, 30, 679, 1
-	setmetatile 8, 30, 680, 1
-	setmetatile 9, 30, 683, 1
-	setmetatile 11, 30, 683, 1
-	setmetatile 13, 30, 683, 1
-	setmetatile 15, 30, 683, 1
-	setmetatile 17, 30, 681, 1
-	setmetatile 18, 30, 682, 1
-	setmetatile 7, 31, 679, 1
-	setmetatile 8, 31, 680, 1
-	setmetatile 9, 31, 683, 1
-	setmetatile 11, 31, 683, 1
-	setmetatile 13, 31, 683, 1
-	setmetatile 15, 31, 683, 1
-	setmetatile 17, 31, 681, 1
-	setmetatile 18, 31, 682, 1
-	setmetatile 7, 32, 679, 1
-	setmetatile 8, 32, 680, 1
-	setmetatile 9, 32, 681, 1
-	setmetatile 10, 32, 680, 1
-	setmetatile 11, 32, 681, 1
-	setmetatile 12, 32, 680, 1
-	setmetatile 13, 32, 681, 1
-	setmetatile 14, 32, 680, 1
-	setmetatile 15, 32, 681, 1
-	setmetatile 16, 32, 680, 1
-	setmetatile 17, 32, 681, 1
-	setmetatile 18, 32, 682, 1
-	setmetatile 7, 33, 684, 1
-	setmetatile 8, 33, 685, 1
-	setmetatile 9, 33, 686, 1
-	setmetatile 10, 33, 685, 1
-	setmetatile 11, 33, 686, 1
-	setmetatile 12, 33, 685, 1
-	setmetatile 13, 33, 686, 1
-	setmetatile 14, 33, 685, 1
-	setmetatile 15, 33, 686, 1
-	setmetatile 16, 33, 685, 1
-	setmetatile 17, 33, 686, 1
-	setmetatile 18, 33, 687, 1
+	setmetatile 12, 25, 434, 0
+	setmetatile 7, 26, 715, 1
+	setmetatile 8, 26, 716, 1
+	setmetatile 9, 26, 717, 1
+	setmetatile 10, 26, 716, 1
+	setmetatile 11, 26, 717, 1
+	setmetatile 12, 26, 716, 1
+	setmetatile 13, 26, 717, 1
+	setmetatile 14, 26, 716, 1
+	setmetatile 15, 26, 717, 1
+	setmetatile 16, 26, 716, 1
+	setmetatile 17, 26, 717, 1
+	setmetatile 18, 26, 718, 1
+	setmetatile 7, 27, 719, 1
+	setmetatile 8, 27, 720, 1
+	setmetatile 9, 27, 721, 1
+	setmetatile 10, 27, 720, 1
+	setmetatile 11, 27, 721, 1
+	setmetatile 12, 27, 720, 1
+	setmetatile 13, 27, 721, 1
+	setmetatile 14, 27, 720, 1
+	setmetatile 15, 27, 721, 1
+	setmetatile 16, 27, 720, 1
+	setmetatile 17, 27, 721, 1
+	setmetatile 18, 27, 722, 1
+	setmetatile 7, 28, 719, 1
+	setmetatile 8, 28, 720, 1
+	setmetatile 9, 28, 723, 1
+	setmetatile 10, 28, 556, 1
+	setmetatile 11, 28, 723, 1
+	setmetatile 12, 28, 556, 1
+	setmetatile 13, 28, 723, 1
+	setmetatile 14, 28, 556, 1
+	setmetatile 15, 28, 723, 1
+	setmetatile 16, 28, 556, 1
+	setmetatile 17, 28, 721, 1
+	setmetatile 18, 28, 722, 1
+	setmetatile 7, 29, 719, 1
+	setmetatile 8, 29, 720, 1
+	setmetatile 9, 29, 723, 1
+	setmetatile 11, 29, 723, 1
+	setmetatile 13, 29, 723, 1
+	setmetatile 15, 29, 723, 1
+	setmetatile 17, 29, 721, 1
+	setmetatile 18, 29, 722, 1
+	setmetatile 7, 30, 719, 1
+	setmetatile 8, 30, 720, 1
+	setmetatile 9, 30, 723, 1
+	setmetatile 11, 30, 723, 1
+	setmetatile 13, 30, 723, 1
+	setmetatile 15, 30, 723, 1
+	setmetatile 17, 30, 721, 1
+	setmetatile 18, 30, 722, 1
+	setmetatile 7, 31, 719, 1
+	setmetatile 8, 31, 720, 1
+	setmetatile 9, 31, 723, 1
+	setmetatile 11, 31, 723, 1
+	setmetatile 13, 31, 723, 1
+	setmetatile 15, 31, 723, 1
+	setmetatile 17, 31, 721, 1
+	setmetatile 18, 31, 722, 1
+	setmetatile 7, 32, 719, 1
+	setmetatile 8, 32, 720, 1
+	setmetatile 9, 32, 721, 1
+	setmetatile 10, 32, 720, 1
+	setmetatile 11, 32, 721, 1
+	setmetatile 12, 32, 720, 1
+	setmetatile 13, 32, 721, 1
+	setmetatile 14, 32, 720, 1
+	setmetatile 15, 32, 721, 1
+	setmetatile 16, 32, 720, 1
+	setmetatile 17, 32, 721, 1
+	setmetatile 18, 32, 722, 1
+	setmetatile 7, 33, 724, 1
+	setmetatile 8, 33, 725, 1
+	setmetatile 9, 33, 726, 1
+	setmetatile 10, 33, 725, 1
+	setmetatile 11, 33, 726, 1
+	setmetatile 12, 33, 725, 1
+	setmetatile 13, 33, 726, 1
+	setmetatile 14, 33, 725, 1
+	setmetatile 15, 33, 726, 1
+	setmetatile 16, 33, 725, 1
+	setmetatile 17, 33, 726, 1
+	setmetatile 18, 33, 727, 1
 	return
 
 Khordha_EventScript_Undo_flood::
-	setmetatile 12, 25, 429, 1
-	setmetatile 7, 26, 491, 0
-	setmetatile 8, 26, 492, 0
-	setmetatile 9, 26, 492, 0
-	setmetatile 10, 26, 492, 0
-	setmetatile 11, 26, 492, 0
-	setmetatile 12, 26, 493, 1
-	setmetatile 13, 26, 492, 0
-	setmetatile 14, 26, 492, 0
-	setmetatile 15, 26, 492, 0
-	setmetatile 16, 26, 492, 0
-	setmetatile 17, 26, 492, 0
-	setmetatile 18, 26, 494, 0
-	setmetatile 7, 27, 508, 0
-	setmetatile 8, 27, 509, 0
-	setmetatile 9, 27, 510, 0
-	setmetatile 10, 27, 510, 0
-	setmetatile 11, 27, 510, 0
-	setmetatile 12, 27, 510, 0
-	setmetatile 13, 27, 510, 0
-	setmetatile 14, 27, 510, 0
-	setmetatile 15, 27, 510, 0
-	setmetatile 16, 27, 510, 0
-	setmetatile 17, 27, 511, 0
-	setmetatile 18, 27, 512, 0
-	setmetatile 7, 28, 508, 0
-	setmetatile 8, 28, 526, 0
-	setmetatile 9, 28, 527, 0
-	setmetatile 10, 28, 528, 0
-	setmetatile 11, 28, 529, 0
-	setmetatile 12, 28, 528, 0
-	setmetatile 13, 28, 529, 0
-	setmetatile 14, 28, 528, 0
-	setmetatile 15, 28, 529, 0
-	setmetatile 16, 28, 528, 0
-	setmetatile 17, 28, 530, 0
-	setmetatile 18, 28, 512, 0
-	setmetatile 7, 29, 508, 0
-	setmetatile 8, 29, 526, 0
-	setmetatile 9, 29, 548, 0
-	setmetatile 11, 29, 550, 0
-	setmetatile 13, 29, 550, 0
-	setmetatile 15, 29, 550, 0
-	setmetatile 17, 29, 530, 0
-	setmetatile 18, 29, 512, 0
-	setmetatile 7, 30, 508, 0
-	setmetatile 8, 30, 526, 0
-	setmetatile 9, 30, 548, 0
-	setmetatile 11, 30, 550, 0
-	setmetatile 13, 30, 550, 0
-	setmetatile 15, 30, 550, 0
-	setmetatile 17, 30, 530, 0
-	setmetatile 18, 30, 512, 0
-	setmetatile 7, 31, 508, 0
-	setmetatile 8, 31, 526, 0
-	setmetatile 9, 31, 548, 0
-	setmetatile 11, 31, 550, 0
-	setmetatile 13, 31, 550, 0
-	setmetatile 15, 31, 550, 0
-	setmetatile 17, 31, 530, 0
-	setmetatile 18, 31, 512, 0
-	setmetatile 7, 32, 508, 0
-	setmetatile 8, 32, 588, 0
-	setmetatile 9, 32, 589, 0
-	setmetatile 10, 32, 589, 0
-	setmetatile 11, 32, 589, 0
-	setmetatile 12, 32, 589, 0
-	setmetatile 13, 32, 589, 0
-	setmetatile 14, 32, 589, 0
-	setmetatile 15, 32, 589, 0
-	setmetatile 16, 32, 589, 0
-	setmetatile 17, 32, 590, 0
-	setmetatile 18, 32, 512, 0
-	setmetatile 7, 33, 598, 0
-	setmetatile 8, 33, 599, 0
-	setmetatile 9, 33, 599, 0
-	setmetatile 10, 33, 599, 0
-	setmetatile 11, 33, 599, 0
-	setmetatile 12, 33, 599, 0
-	setmetatile 13, 33, 599, 0
-	setmetatile 14, 33, 599, 0
-	setmetatile 15, 33, 599, 0
-	setmetatile 16, 33, 599, 0
-	setmetatile 17, 33, 599, 0
-	setmetatile 18, 33, 600, 0
+	setmetatile 12, 25, 434, 1
+	setmetatile 7, 26, 498, 0
+	setmetatile 8, 26, 499, 0
+	setmetatile 9, 26, 499, 0
+	setmetatile 10, 26, 499, 0
+	setmetatile 11, 26, 499, 0
+	setmetatile 12, 26, 500, 1
+	setmetatile 13, 26, 499, 0
+	setmetatile 14, 26, 499, 0
+	setmetatile 15, 26, 499, 0
+	setmetatile 16, 26, 499, 0
+	setmetatile 17, 26, 499, 0
+	setmetatile 18, 26, 501, 0
+	setmetatile 7, 27, 515, 0
+	setmetatile 8, 27, 516, 0
+	setmetatile 9, 27, 517, 0
+	setmetatile 10, 27, 517, 0
+	setmetatile 11, 27, 517, 0
+	setmetatile 12, 27, 517, 0
+	setmetatile 13, 27, 517, 0
+	setmetatile 14, 27, 517, 0
+	setmetatile 15, 27, 517, 0
+	setmetatile 16, 27, 517, 0
+	setmetatile 17, 27, 518, 0
+	setmetatile 18, 27, 519, 0
+	setmetatile 7, 28, 515, 0
+	setmetatile 8, 28, 533, 0
+	setmetatile 9, 28, 534, 0
+	setmetatile 10, 28, 535, 0
+	setmetatile 11, 28, 536, 0
+	setmetatile 12, 28, 535, 0
+	setmetatile 13, 28, 536, 0
+	setmetatile 14, 28, 535, 0
+	setmetatile 15, 28, 536, 0
+	setmetatile 16, 28, 535, 0
+	setmetatile 17, 28, 537, 0
+	setmetatile 18, 28, 519, 0
+	setmetatile 7, 29, 515, 0
+	setmetatile 8, 29, 533, 0
+	setmetatile 9, 29, 555, 0
+	setmetatile 11, 29, 557, 0
+	setmetatile 13, 29, 557, 0
+	setmetatile 15, 29, 557, 0
+	setmetatile 17, 29, 537, 0
+	setmetatile 18, 29, 519, 0
+	setmetatile 7, 30, 515, 0
+	setmetatile 8, 30, 533, 0
+	setmetatile 9, 30, 555, 0
+	setmetatile 11, 30, 557, 0
+	setmetatile 13, 30, 557, 0
+	setmetatile 15, 30, 557, 0
+	setmetatile 17, 30, 537, 0
+	setmetatile 18, 30, 519, 0
+	setmetatile 7, 31, 515, 0
+	setmetatile 8, 31, 533, 0
+	setmetatile 9, 31, 555, 0
+	setmetatile 11, 31, 557, 0
+	setmetatile 13, 31, 557, 0
+	setmetatile 15, 31, 557, 0
+	setmetatile 17, 31, 537, 0
+	setmetatile 18, 31, 519, 0
+	setmetatile 7, 32, 515, 0
+	setmetatile 8, 32, 595, 0
+	setmetatile 9, 32, 596, 0
+	setmetatile 10, 32, 596, 0
+	setmetatile 11, 32, 596, 0
+	setmetatile 12, 32, 596, 0
+	setmetatile 13, 32, 596, 0
+	setmetatile 14, 32, 596, 0
+	setmetatile 15, 32, 596, 0
+	setmetatile 16, 32, 596, 0
+	setmetatile 17, 32, 597, 0
+	setmetatile 18, 32, 519, 0
+	setmetatile 7, 33, 605, 0
+	setmetatile 8, 33, 606, 0
+	setmetatile 9, 33, 606, 0
+	setmetatile 10, 33, 606, 0
+	setmetatile 11, 33, 606, 0
+	setmetatile 12, 33, 606, 0
+	setmetatile 13, 33, 606, 0
+	setmetatile 14, 33, 606, 0
+	setmetatile 15, 33, 606, 0
+	setmetatile 16, 33, 606, 0
+	setmetatile 17, 33, 606, 0
+	setmetatile 18, 33, 607, 0
 	return
 
 Khordha_EventScript_Alt_open::
-	setmetatile 12, 26, 688, 0
+	setmetatile 12, 26, 728, 0
 	return
 
 Khordha_Text_1:
@@ -1279,8 +1391,9 @@ Khordha_Text_38:
 	.string "wants to let go.$"
 
 Khordha_Text_39:
-	.string "It won’t always hold. Neither do we.\n"
-	.string "That’s why there’s a whole yard of us.$"
+	.string "It slips, that one. It always has. When\n"
+	.string "it does, just shout. There’s a whole\l"
+	.string "yard of us.$"
 
 Khordha_Text_40:
 	.string "Beat it at night, and the whole town\n"
@@ -1614,41 +1727,133 @@ Khordha_Text_109:
 	.string "very interested in his shoes.$"
 
 Khordha_Text_110:
+	.string "A paika’s shield, turning over by itself,\n"
+	.string "a foot off the wood. Underneath, it\l"
+	.string "hums.$"
+
+Khordha_Text_111:
+	.string "Give it a throw?$"
+
+Khordha_Text_112:
+	.string "SMACK, into your hands. Your fingers\n"
+	.string "buzz. Again!$"
+
+Khordha_Text_113:
+	.string "It goes past your other ear, has a look\n"
+	.string "at the akhada, and comes home without\l"
+	.string "you.$"
+
+Khordha_Text_114:
+	.string "Three! Up at the akhada, somebody’s\n"
+	.string "stopped drumming to watch.$"
+
+Khordha_Text_115:
+	.string "There’s a stone under the stand that\n"
+	.string "weighs less than nothing. It’s yours,\l"
+	.string "when you’ve got room for it.$"
+
+Khordha_Text_116:
+	.string "You hold your hand out flat. It comes\n"
+	.string "over, and turns on your palm like a cat.$"
+
+Khordha_Text_117:
+	.string "It was my great-great-grandfather’s.\n"
+	.string "He threw it once, in 1817, and then he\l"
+	.string "hadn’t got a shield. He told that story\l"
+	.string "against himself till he was ninety.\p"
+	.string "So I’ve fixed that.$"
+
+Khordha_Text_118:
+	.string "I sent one to the wall at Cuttack, for\n"
+	.string "your Dibakar. He’s hung a lamp on it. He’s\l"
+	.string "got a shield that’s FOUR HUNDRED YEARS\l"
+	.string "old, and he’s hung a lamp on it.\p"
+	.string "…It does look nice.$"
+
+Khordha_Text_119:
+	.string "I say, do you speak… of course you do. I\n"
+	.string "was born here. 1945, in the railway\l"
+	.string "bungalow. It’s a bank now. I left when I\l"
+	.string "was two.$"
+
+Khordha_Text_120:
+	.string "There was a girl who looked after me. I\n"
+	.string "don’t know what she was called. I’ve got\l"
+	.string "one word. I’ve had it seventy-nine\l"
+	.string "years, and I’ve no idea what it means.$"
+
+Khordha_Text_121:
+	.string "I think it’s what she said to me at the\n"
+	.string "station. I’ve always thought it must be\l"
+	.string "goodbye.$"
+
+Khordha_Text_122:
+	.string "He says it very carefully. “Aau tike.”$"
+
+Khordha_Text_123:
+	.string "Tell him what it means?$"
+
+Khordha_Text_124:
+	.string "You tell him. It’s what you say with the\n"
+	.string "spoon in your hand. “A little bit more.”$"
+
+Khordha_Movement_125:
+	walk_in_place_faster_up
+	step_end
+
+Khordha_Movement_126:
+	walk_in_place_faster_down
+	step_end
+
+Khordha_Text_127:
+	.string "…It was RICE.$"
+
+Khordha_Text_128:
+	.string "Oh, that’s much better. That’s much,\n"
+	.string "MUCH better.$"
+
+Khordha_Text_129:
+	.string "I had lunch at that lady’s by the gate.\n"
+	.string "She put some on my plate. I said, “Aau\l"
+	.string "tike.” Well! You should have seen her\l"
+	.string "face.$"
+
+Khordha_Text_130:
 	.string "You walk up, you stop right in front of\n"
 	.string "me, and I say my sentence. Every time.\l"
 	.string "Have you ever thought of asking me\l"
 	.string "something ELSE?$"
 
-Khordha_Text_111:
+Khordha_Text_131:
 	.string "Go on. I’ll wait.$"
 
-Khordha_Text_112:
+Khordha_Text_132:
 	.string "…See? You just press on.$"
 
-Khordha_Text_113:
+Khordha_Text_133:
 	.string "So you’ve talked to all four of us.\n"
 	.string "Nobody ever does that. They’ve got\l"
 	.string "somewhere to be.$"
 
-Khordha_Text_114:
+Khordha_Text_134:
 	.string "This was in my pocket when I started. I\n"
 	.string "never bought it. I think it’s always\l"
 	.string "been for you.$"
 
-Khordha_Text_115:
+Khordha_Text_135:
 	.string "Save before you go, won’t you? …I don’t\n"
 	.string "know why I say that. I just always feel\l"
 	.string "better when you have.$"
 
-Khordha_Text_116:
+Khordha_Text_136:
 	.string "Your bag’s full. Of course it is. I’ll hold\n"
 	.string "it. I’m not going anywhere, am I?$"
 
-Khordha_Text_117:
+Khordha_Text_137:
 	.string "I said something different this time.\n"
 	.string "Did you notice? It took me all morning.$"
 
-Khordha_Movement_118:
+Khordha_Movement_138:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
@@ -1656,19 +1861,19 @@ Khordha_Movement_118:
 	walk_slow_down
 	step_end
 
-Khordha_Text_119:
+Khordha_Text_139:
 	.string "The tank’s got the whole sky in it, and\n"
 	.string "one Ducklett, spoiling it.$"
 
-Khordha_Movement_120:
+Khordha_Movement_140:
 	walk_slow_left
 	walk_slow_left
 	step_end
 
-Khordha_Text_121:
+Khordha_Text_141:
 	.string "Meditite. It hasn’t seen you. Move?$"
 
-Khordha_Movement_122:
+Khordha_Movement_142:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
@@ -1676,11 +1881,11 @@ Khordha_Movement_122:
 	walk_slow_up
 	step_end
 
-Khordha_Text_123:
+Khordha_Text_143:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Khordha_Movement_124:
+Khordha_Movement_144:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up

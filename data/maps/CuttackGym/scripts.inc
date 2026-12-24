@@ -224,9 +224,10 @@ CuttackGym_Text_8:
 	.string "Hm. You don’t go anywhere either.$"
 
 CuttackGym_Text_9:
-	.string "People think you hold a river back with\n"
-	.string "strength. You hold it back with\l"
-	.string "patience, and a lot of small stones.$"
+	.string "I put a stone in this wall the day my son\n"
+	.string "was born. He’s an accountant. He comes\l"
+	.string "and looks at it at Christmas. He says\l"
+	.string "it’s holding its value.$"
 
 CuttackGym_Text_10:
 	.string "{SPEAKER SP_NAME_PURNA2}Do you feel that, through your shoes?\n"
@@ -250,8 +251,9 @@ CuttackGym_Text_14:
 	.string "you know what’s wrong with it?\l"
 	.string "Everything. It leaks, it sinks, goats\l"
 	.string "eat it. We mend it every single day.\p"
-	.string "People think that’s the wall failing.\n"
-	.string "That IS the wall.$"
+	.string "I asked my father when it’d be finished.\n"
+	.string "He laughed so hard he dropped his end\l"
+	.string "of the stone.$"
 
 CuttackGym_Text_15:
 	.string "Professor Ketaki rang me on the first\n"
@@ -261,12 +263,11 @@ CuttackGym_Text_15:
 	.string "This June it won’t ring.$"
 
 CuttackGym_Text_16:
-	.string "So. Holding the ground isn’t about being\n"
-	.string "strong. Any fool’s strong for one night.\l"
-	.string "It’s about still being there on the\l"
-	.string "ordinary days.\p"
-	.string "Let’s see if you’re still there when I’ve\n"
-	.string "finished.$"
+	.string "So at five o’clock I go and look anyway.\n"
+	.string "I’ve got it down to forty minutes, with\l"
+	.string "my knees.\p"
+	.string "It’s gone four now. We’d better get on\n"
+	.string "with it.$"
 
 CuttackGym_Text_17:
 	.string "Ha! It held.$"
@@ -287,8 +288,9 @@ CuttackGym_Text_20:
 	.string "elbow.$"
 
 CuttackGym_Text_21:
-	.string "Rock Tomb. It slows them down. Most\n"
-	.string "trouble only needs slowing down.$"
+	.string "Rock Tomb. It slows them down. I’ve\n"
+	.string "never needed anything stopped. Only\l"
+	.string "slowed down till breakfast.$"
 
 CuttackGym_Text_22:
 	.string "Paradip next. Dipti keeps the light\n"

@@ -1801,47 +1801,91 @@
     },
     {
       "id": "MAPSEC_JHARANA_CAVE",
-      "name": "Jharana Cave"
+      "name": "Jharana Cave",
+      "x": 10,
+      "y": 9,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_RUPA_SAHI",
-      "name": "Rupa Sahi"
+      "name": "Rupa Sahi",
+      "x": 16,
+      "y": 6,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_THE_LISTENERS__WALK",
-      "name": "The Listeners’ Walk"
+      "name": "The Listeners’ Walk",
+      "x": 17,
+      "y": 6,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_THE_DROWNED_HALL",
-      "name": "The Drowned Hall"
+      "name": "The Drowned Hall",
+      "x": 17,
+      "y": 6,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_BOTTOM_STREET",
-      "name": "Bottom Street"
+      "name": "Bottom Street",
+      "x": 22,
+      "y": 5,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_PHERIBA",
-      "name": "Pheriba"
+      "name": "Pheriba",
+      "x": 20,
+      "y": 5,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_DALAGAON",
-      "name": "Dalagaon"
+      "name": "Dalagaon",
+      "x": 19,
+      "y": 1,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_BEHIND_THE_FALLS",
-      "name": "Behind the Falls"
+      "name": "Behind the Falls",
+      "x": 18,
+      "y": 2,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_PALASH_NO__1",
-      "name": "Palash No. 1"
+      "name": "Palash No. 1",
+      "x": 15,
+      "y": 4,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_THE_LAST_HALT",
-      "name": "The Last Halt"
+      "name": "The Last Halt",
+      "x": 12,
+      "y": 2,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_CHANDIPUR",
-      "name": "Chandipur"
+      "name": "Chandipur",
+      "x": 22,
+      "y": 3,
+      "width": 1,
+      "height": 1
     }
   ]
 }

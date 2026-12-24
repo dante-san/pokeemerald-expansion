@@ -1377,7 +1377,7 @@ RourkelaGym_Text_120:
 
 RourkelaGym_Text_121:
 	.string "Don’t you look at your shoes. You got\n"
-	.string "her there. That’s what winning IS.$"
+	.string "her there. …Did you see her FACE?$"
 
 RourkelaGym_Text_122:
 	.string "I rang Sunita. After thirty years. I\n"

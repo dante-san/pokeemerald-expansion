@@ -1144,6 +1144,55 @@ NuaDipajala_EventScript_Sign19::
 	msgbox NuaDipajala_Text_180, MSGBOX_SIGN
 	end
 
+NuaDipajala_EventScript_Wheel::
+	lockall
+	setspeaker NULL
+	msgbox NuaDipajala_Text_181, MSGBOX_DEFAULT
+	goto_if_set FLAG_CH_WHEEL, NuaDipajala_EventScript_Wheel_done
+	setspeaker NULL
+	msgbox NuaDipajala_Text_182, MSGBOX_DEFAULT
+	setspeaker NULL
+	giveitem ITEM_LUMINOUS_MOSS
+	goto_if_eq VAR_RESULT, FALSE, NuaDipajala_EventScript_Wheel_bagfull
+	setflag FLAG_CH_WHEEL
+	releaseall
+	end
+NuaDipajala_EventScript_Wheel_bagfull::
+	setspeaker NULL
+	msgbox NuaDipajala_Text_183, MSGBOX_DEFAULT
+	releaseall
+	end
+NuaDipajala_EventScript_Wheel_done::
+	setspeaker NULL
+	msgbox NuaDipajala_Text_184, MSGBOX_DEFAULT
+	releaseall
+	end
+
+NuaDipajala_EventScript_Wheelman::
+	lock
+	faceplayer
+	setspeaker Name_Wheelman
+	msgbox NuaDipajala_Text_185, MSGBOX_DEFAULT
+	release
+	end
+
+NuaDipajala_EventScript_Lights::
+	lockall
+	gettimeofday
+	goto_if_eq VAR_0x8000, TIME_NIGHT, NuaDipajala_EventScript_Lights_night
+	goto_if_eq VAR_0x8000, TIME_EVENING, NuaDipajala_EventScript_Lights_night
+	setspeaker NULL
+	msgbox NuaDipajala_Text_186, MSGBOX_DEFAULT
+	releaseall
+	end
+NuaDipajala_EventScript_Lights_night::
+	setspeaker NULL
+	msgbox NuaDipajala_Text_187, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox NuaDipajala_Text_188, MSGBOX_DEFAULT
+	releaseall
+	end
+
 NuaDipajala_EventScript_Alt_lamp1::
 	setmetatile 30, 77, 735, 0
 	return
@@ -2138,3 +2187,42 @@ NuaDipajala_Text_180:
 	.string "A finger post, painted by hand: PHERIBA.\n"
 	.string "Under that, smaller: “It means ‘coming\l"
 	.string "back’. Please walk. Please don’t clap.”$"
+
+NuaDipajala_Text_181:
+	.string "Eight buckets, and a lamp in each. They\n"
+	.string "go down into the pond dark. They come\l"
+	.string "up lit.$"
+
+NuaDipajala_Text_182:
+	.string "There’s something in the bottom of one\n"
+	.string "of them, glowing on its own account.$"
+
+NuaDipajala_Text_183:
+	.string "It’ll be round again.$"
+
+NuaDipajala_Text_184:
+	.string "You count to eight, and there’s the\n"
+	.string "first one again. You could do this for\l"
+	.string "quite a while.$"
+
+NuaDipajala_Text_185:
+	.string "That’s my boat. No, look at it sideways.\n"
+	.string "That’s her ribs, and that’s her keel.\l"
+	.string "That bit’s got my name on it, where I\l"
+	.string "leant.\p"
+	.string "They gave us a pond. What’s a boat going\n"
+	.string "to do in a pond? She’d only go round and\l"
+	.string "round.\p"
+	.string "…So I said, “All right, then.”$"
+
+NuaDipajala_Text_186:
+	.string "Eight lamp posts round the pond, and\n"
+	.string "eight lamp posts upside down in it.$"
+
+NuaDipajala_Text_187:
+	.string "Eight lamps round the pond. You count\n"
+	.string "the ones in the water. Nine.$"
+
+NuaDipajala_Text_188:
+	.string "You count them again. One of them goes\n"
+	.string "out. Then it comes on, a bit nearer.$"

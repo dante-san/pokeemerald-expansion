@@ -15,7 +15,13 @@ BalugaonGrown_OnTransition:
 	setflag FLAG_TEMP_15
 	call BalugaonGrown_EventScript_Show_TEMP_15
 	setflag FLAG_TEMP_16
-	call_if_set FLAG_CH_GUEST, BalugaonGrown_EventScript_Show_TEMP_16
+	call BalugaonGrown_EventScript_Show_TEMP_16
+	setflag FLAG_TEMP_17
+	call_if_eq VAR_0x8000, TIME_MORNING, BalugaonGrown_EventScript_Show_TEMP_17
+	call_if_eq VAR_0x8000, TIME_DAY, BalugaonGrown_EventScript_Show_TEMP_17
+	call_if_eq VAR_0x8000, TIME_NIGHT, BalugaonGrown_EventScript_Show_TEMP_17
+	setflag FLAG_TEMP_18
+	call_if_set FLAG_CH_GUEST, BalugaonGrown_EventScript_Show_TEMP_18
 	end
 
 BalugaonGrown_OnFrame:
@@ -45,7 +51,9 @@ BalugaonGrown_EventScript_Show_TEMP_14No::
 
 BalugaonGrown_EventScript_Show_TEMP_15::
 	goto_if_lt VAR_ACT1_STATE, ACT1_VISITED, BalugaonGrown_EventScript_Show_TEMP_15No
-	goto_if_eq VAR_0x8000, TIME_MORNING, BalugaonGrown_EventScript_Show_TEMP_151
+	goto_if_eq VAR_0x8000, TIME_DAY, BalugaonGrown_EventScript_Show_TEMP_151
+	goto_if_eq VAR_0x8000, TIME_EVENING, BalugaonGrown_EventScript_Show_TEMP_151
+	goto_if_eq VAR_0x8000, TIME_NIGHT, BalugaonGrown_EventScript_Show_TEMP_151
 	goto BalugaonGrown_EventScript_Show_TEMP_15No
 BalugaonGrown_EventScript_Show_TEMP_151:
 	clearflag FLAG_TEMP_15
@@ -53,7 +61,20 @@ BalugaonGrown_EventScript_Show_TEMP_15No:
 	return
 
 BalugaonGrown_EventScript_Show_TEMP_16::
+	goto_if_lt VAR_ACT1_STATE, ACT1_VISITED, BalugaonGrown_EventScript_Show_TEMP_16No
+	goto_if_eq VAR_0x8000, TIME_MORNING, BalugaonGrown_EventScript_Show_TEMP_161
+	goto BalugaonGrown_EventScript_Show_TEMP_16No
+BalugaonGrown_EventScript_Show_TEMP_161:
 	clearflag FLAG_TEMP_16
+BalugaonGrown_EventScript_Show_TEMP_16No:
+	return
+
+BalugaonGrown_EventScript_Show_TEMP_17::
+	clearflag FLAG_TEMP_17
+	return
+
+BalugaonGrown_EventScript_Show_TEMP_18::
+	clearflag FLAG_TEMP_18
 	return
 
 BalugaonGrown_EventScript_Gather::
@@ -444,6 +465,46 @@ BalugaonGrown_EventScript_Rower_no::
 	release
 	end
 
+BalugaonGrown_EventScript_Flower::
+	lockall
+	gettimeofday
+	goto_if_eq VAR_0x8000, TIME_NIGHT, BalugaonGrown_EventScript_Flower_night
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_74, MSGBOX_DEFAULT
+	goto BalugaonGrown_EventScript_Flower_ask
+BalugaonGrown_EventScript_Flower_night::
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_75, MSGBOX_DEFAULT
+BalugaonGrown_EventScript_Flower_ask::
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_76, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BalugaonGrown_EventScript_Flower_no
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	special HealPlayerParty
+	playfanfare MUS_HEAL
+	waitfanfare
+	fadescreenswapbuffers FADE_FROM_BLACK
+	setspeaker NULL
+	msgbox BalugaonGrown_Text_77, MSGBOX_DEFAULT
+BalugaonGrown_EventScript_Flower_no::
+	releaseall
+	end
+
+BalugaonGrown_EventScript_Sailmaker::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL3, BalugaonGrown_EventScript_Sailmaker_c0
+	setspeaker Name_Sailmaker
+	msgbox BalugaonGrown_Text_78, MSGBOX_DEFAULT
+	release
+	end
+BalugaonGrown_EventScript_Sailmaker_c0::
+	setspeaker Name_Sailmaker
+	msgbox BalugaonGrown_Text_79, MSGBOX_DEFAULT
+	release
+	end
+
 BalugaonGrown_EventScript_Whale::
 	gettimeofday
 	goto_if_ne VAR_0x8000, TIME_NIGHT, BalugaonGrown_EventScript_Whale_day
@@ -462,11 +523,11 @@ BalugaonGrown_EventScript_Whale::
 	goto_if_set FLAG_CH_WHALE, BalugaonGrown_EventScript_Whale_more
 	setflag FLAG_CH_WHALE
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_74, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_80, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_75, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_81, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_76, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_82, MSGBOX_DEFAULT
 	goto BalugaonGrown_EventScript_Whale_down
 BalugaonGrown_EventScript_Whale_more::
 	goto_if_unset FLAG_CH_SONG_KHORDHA, BalugaonGrown_EventScript_Whale_few
@@ -478,21 +539,21 @@ BalugaonGrown_EventScript_Whale_more::
 	goto_if_set FLAG_CH_SONG_SIX, BalugaonGrown_EventScript_Whale_few
 	setflag FLAG_CH_SONG_SIX
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_77, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_83, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_78, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_84, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playmoncry SPECIES_WAILORD, CRY_MODE_NORMAL
 	waitmoncry
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_79, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_85, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_80, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_86, MSGBOX_DEFAULT
 	goto BalugaonGrown_EventScript_Whale_down
 BalugaonGrown_EventScript_Whale_few::
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_81, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_87, MSGBOX_DEFAULT
 BalugaonGrown_EventScript_Whale_down::
 	closemessage
 	delay 40
@@ -502,35 +563,35 @@ BalugaonGrown_EventScript_Whale_down::
 	return
 BalugaonGrown_EventScript_Whale_day::
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_82, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_88, MSGBOX_DEFAULT
 	return
 
 BalugaonGrown_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, BalugaonGrown_Movement_83
+	applymovement LOCALID_CAMERA, BalugaonGrown_Movement_89
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_84, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_90, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, BalugaonGrown_EventScript_Sit_alone
 	addobject LOCALID_BALUGAON_GROWN_GUEST
-	applymovement LOCALID_BALUGAON_GROWN_GUEST, BalugaonGrown_Movement_85
+	applymovement LOCALID_BALUGAON_GROWN_GUEST, BalugaonGrown_Movement_91
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_MANTYKE, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_86, MSGBOX_YESNO
+	msgbox BalugaonGrown_Text_92, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, BalugaonGrown_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_BALUGAON_GROWN_GUEST
-	applymovement LOCALID_CAMERA, BalugaonGrown_Movement_87
+	applymovement LOCALID_CAMERA, BalugaonGrown_Movement_93
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -540,12 +601,12 @@ BalugaonGrown_EventScript_Sit::
 	end
 BalugaonGrown_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox BalugaonGrown_Text_88, MSGBOX_DEFAULT
+	msgbox BalugaonGrown_Text_94, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_BALUGAON_GROWN_GUEST
 BalugaonGrown_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, BalugaonGrown_Movement_89
+	applymovement LOCALID_CAMERA, BalugaonGrown_Movement_95
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -904,47 +965,80 @@ BalugaonGrown_Text_73:
 	.string "Tomorrow, then. There’s one every day.$"
 
 BalugaonGrown_Text_74:
+	.string "Eight petals, and every one’s a bit of\n"
+	.string "somebody’s sail. It’s turned to face the\l"
+	.string "sea. It always knows a minute before\l"
+	.string "you do.$"
+
+BalugaonGrown_Text_75:
+	.string "It’s stopped turning. All day it’s been\n"
+	.string "putting a bit by. Now it’s giving it back,\l"
+	.string "and the sand’s warm for yards.$"
+
+BalugaonGrown_Text_76:
+	.string "Let your Pokémon sit under it?$"
+
+BalugaonGrown_Text_77:
+	.string "They’ve come up with their eyes shut\n"
+	.string "and their faces out. So did you.$"
+
+BalugaonGrown_Text_78:
+	.string "There were eleven sails on this beach\n"
+	.string "before the storm. I stitched all of\l"
+	.string "them, so I knew all of them.\p"
+	.string "That white one’s Jagu’s. He got home.\n"
+	.string "The sail didn’t. I found it up a tree in\l"
+	.string "Rambha, with a family of Taillow in it.$"
+
+BalugaonGrown_Text_79:
+	.string "They came from Paradip to buy it!\n"
+	.string "They’ve got a drawing. They want forty.\p"
+	.string "I said, “Whose sails?” They said, “New\n"
+	.string "ones.” I said I didn’t know how to make\l"
+	.string "it out of new ones.$"
+
+BalugaonGrown_Text_80:
 	.string "Something turns over in the lake, the\n"
 	.string "way you turn over in bed. All along the\l"
 	.string "shore, the boats knock together.$"
 
-BalugaonGrown_Text_75:
+BalugaonGrown_Text_81:
 	.string "It’s white with age. It’s got one eye\n"
 	.string "out of the water, and you’re in it.$"
 
-BalugaonGrown_Text_76:
+BalugaonGrown_Text_82:
 	.string "It sings a line. Then it stops, for as\n"
 	.string "long as another line would take.$"
 
-BalugaonGrown_Text_77:
+BalugaonGrown_Text_83:
 	.string "It came. It sings its line, and leaves\n"
 	.string "the gap.$"
 
-BalugaonGrown_Text_78:
+BalugaonGrown_Text_84:
 	.string "You put the drum to the water, and give\n"
 	.string "it what you’ve got. A street of\l"
 	.string "pinwheels. A wall. An anchor. A tree, a\l"
 	.string "hooter, a hill.$"
 
-BalugaonGrown_Text_79:
+BalugaonGrown_Text_85:
 	.string "It holds completely still. Nobody’s ever\n"
 	.string "sung it that before.$"
 
-BalugaonGrown_Text_80:
+BalugaonGrown_Text_86:
 	.string "It isn’t all of it. You both know it isn’t.\n"
 	.string "But when it goes down it goes slowly,\l"
 	.string "and it looks back.$"
 
-BalugaonGrown_Text_81:
+BalugaonGrown_Text_87:
 	.string "It came. It sings its line, and leaves\n"
 	.string "the gap, and waits.$"
 
-BalugaonGrown_Text_82:
+BalugaonGrown_Text_88:
 	.string "The note goes out along the top of the\n"
 	.string "water, a long way. A Wingull looks round.\l"
 	.string "Nothing else does. Not in this light.$"
 
-BalugaonGrown_Movement_83:
+BalugaonGrown_Movement_89:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
@@ -952,19 +1046,19 @@ BalugaonGrown_Movement_83:
 	walk_slow_down
 	step_end
 
-BalugaonGrown_Text_84:
+BalugaonGrown_Text_90:
 	.string "The water goes all the way out, and then\n"
 	.string "the sky does.$"
 
-BalugaonGrown_Movement_85:
+BalugaonGrown_Movement_91:
 	walk_slow_up
 	walk_slow_up
 	step_end
 
-BalugaonGrown_Text_86:
+BalugaonGrown_Text_92:
 	.string "Mantyke. It hasn’t seen you. Move?$"
 
-BalugaonGrown_Movement_87:
+BalugaonGrown_Movement_93:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
@@ -972,11 +1066,11 @@ BalugaonGrown_Movement_87:
 	walk_slow_up
 	step_end
 
-BalugaonGrown_Text_88:
+BalugaonGrown_Text_94:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-BalugaonGrown_Movement_89:
+BalugaonGrown_Movement_95:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up

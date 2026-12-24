@@ -436,6 +436,34 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_BHUBANESWAR_PHONE",
+      "graphics_id": "OBJ_EVENT_GFX_CH_M_PHONE",
+      "x": 35,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Phone",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_NEEL",
+      "graphics_id": "OBJ_EVENT_GFX_CH_NEEL",
+      "x": 13,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Bhubaneswar_EventScript_Neel",
+      "flag": "0"
+    },
+    {
       "local_id": "LOCALID_BHUBANESWAR_GUDDU",
       "graphics_id": "OBJ_EVENT_GFX_CH_STUDENT",
       "x": 50,
