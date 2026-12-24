@@ -6635,24 +6635,6 @@ Cacturne
 Level: 39
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-=== TRAINER_JACKSON_5 ===
-Name: JACKSON
-Class: Pkmn Ranger
-Pic: Pokemon Ranger M
-Gender: Male
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Basic Trainer
-
-Kecleon
-Level: 39
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-
-Breloom
-Level: 39
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-
 === TRAINER_CATHERINE_1 ===
 Name: CATHERINE
 Class: Pkmn Ranger
@@ -6710,78 +6692,6 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Roselia
 Level: 38
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-
-=== TRAINER_CATHERINE_2 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
-Gender: Female
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
-
-Gloom
-Level: 30
-IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-
-Roselia
-Level: 30
-IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
-
-=== TRAINER_CATHERINE_3 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
-Gender: Female
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Basic Trainer
-
-Gloom
-Level: 33
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-
-Roselia
-Level: 33
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-
-=== TRAINER_CATHERINE_4 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
-Gender: Female
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
-
-Gloom
-Level: 36
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-
-Roselia
-Level: 36
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-
-=== TRAINER_CATHERINE_5 ===
-Name: CATHERINE
-Class: Pkmn Ranger
-Pic: Pokemon Ranger F
-Gender: Female
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Basic Trainer
-
-Bellossom
-Level: 39
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-
-Roselia
-Level: 39
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 === TRAINER_JULIO ===
 Name: JULIO
@@ -7425,78 +7335,6 @@ Numel
 Level: 15
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-=== TRAINER_HALEY_2 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Lombre
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Shroomish
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_HALEY_3 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Lombre
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Breloom
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-=== TRAINER_HALEY_4 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Lombre
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Breloom
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-=== TRAINER_HALEY_5 ===
-Name: HALEY
-Class: Lass
-Pic: Lass
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Check Bad Move
-
-Swellow
-Level: 34
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Lombre
-Level: 34
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Breloom
-Level: 34
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
 === TRAINER_SALLY ===
 Name: SALLY
 Class: Lass
@@ -7684,82 +7522,6 @@ Nincada
 Level: 6
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_JAMES_2 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Ninjask
-Level: 27
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_JAMES_3 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Dustox
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Ninjask
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-=== TRAINER_JAMES_4 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Surskit
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Dustox
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Ninjask
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-=== TRAINER_JAMES_5 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Surskit
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Ninjask
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Dustox
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Ninjask
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
 === TRAINER_BRICE ===
 Name: BRICE
 Class: Hiker
@@ -7883,21 +7645,6 @@ Baltoy
 Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_LUCAS_2 ===
-Name: LUCAS
-Class: Hiker
-Pic: Hiker
-Gender: Male
-Music: Hiker
-Double Battle: No
-AI: Check Bad Move
-
-Wailmer
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Splash
-- Water Gun
-
 === TRAINER_MIKE_1 ===
 Name: MIKE
 Class: Hiker
@@ -7918,127 +7665,6 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Bite
 - Scary Face
-
-=== TRAINER_MIKE_2 ===
-Name: MIKE
-Class: Hiker
-Pic: Hiker
-Gender: Male
-Music: Hiker
-Double Battle: No
-AI: Check Bad Move
-
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Machop
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_TRENT_2 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
-Gender: Male
-Music: Hiker
-Double Battle: No
-AI: Check Bad Move
-
-Geodude
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Geodude
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Geodude
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Graveler
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_TRENT_3 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
-Gender: Male
-Music: Hiker
-Double Battle: No
-AI: Check Bad Move
-
-Geodude
-Level: 27
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Geodude
-Level: 27
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Graveler
-Level: 27
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Graveler
-Level: 27
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-=== TRAINER_TRENT_4 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
-Gender: Male
-Music: Hiker
-Double Battle: No
-AI: Check Bad Move
-
-Geodude
-Level: 30
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Graveler
-Level: 30
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Graveler
-Level: 30
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Graveler
-Level: 30
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-=== TRAINER_TRENT_5 ===
-Name: TRENT
-Class: Hiker
-Pic: Hiker
-Gender: Male
-Music: Hiker
-Double Battle: No
-AI: Check Bad Move
-
-Graveler
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Graveler
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Graveler
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Golem
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_DEZ_AND_LUKE ===
 Name: DEZ & LUKE
@@ -18073,3 +17699,657 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Brave Bird
 - Earthquake
 - Cotton Guard
+
+=== TRAINER_CH_NAW2 ===
+Name: Naw Paw
+Class: Student
+Pic: Chakra Student
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Magcargo
+Level: 71
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Lava Plume
+- Earth Power
+- Recover
+
+Torkoal
+Level: 72
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Lava Plume
+- Body Press
+- Yawn
+
+=== TRAINER_CH_PRAKASH2 ===
+Name: Prakash
+Class: Local
+Pic: Chakra Ranger
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Camerupt
+Level: 72
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Earth Power
+- Lava Plume
+- Rock Slide
+
+Turtonator
+Level: 72
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Dragon Pulse
+- Flamethrower
+- Shell Trap
+
+=== TRAINER_CH_SUNITA2 ===
+Name: Sunita
+Class: Local
+Pic: Chakra Picker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Coalossal
+Level: 72
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Heat Crash
+- Stone Edge
+- Tar Shot
+
+Salazzle
+Level: 73
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Flamethrower
+- Sludge Bomb
+- Fake Out
+
+=== TRAINER_CH_JOSEPH72 ===
+Name: Joseph
+Class: Leader
+Pic: Chakra Joseph
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Torkoal
+Level: 74
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Lava Plume
+- Body Press
+- Yawn
+
+Heatran
+Level: 74
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Earth Power
+- Flash Cannon
+- Protect
+
+Arcanine
+Level: 75
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+
+Volcarona
+Level: 75
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Bug Buzz
+- Heat Wave
+- Quiver Dance
+
+Marowak_Alola @ Sitrus Berry
+Level: 77
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Flare Blitz
+- Shadow Bone
+- Rock Slide
+- Swords Dance
+
+=== TRAINER_CH_RINKU2 ===
+Name: Rinku
+Class: Student
+Pic: Chakra Student
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Lucario
+Level: 73
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Aura Sphere
+- Flash Cannon
+- Extreme Speed
+
+Gallade
+Level: 73
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Psycho Cut
+- Sacred Sword
+- Leaf Blade
+
+Kommo_O
+Level: 74
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Clanging Scales
+- Close Combat
+- Poison Jab
+
+=== TRAINER_CH_GADADHAR2 ===
+Name: Gadadhar
+Class: Local
+Pic: Chakra Trekker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Torterra
+Level: 74
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Wood Hammer
+- Earthquake
+- Synthesis
+
+Swampert
+Level: 74
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Waterfall
+- Earthquake
+- Ice Punch
+
+Infernape
+Level: 74
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Flare Blitz
+- Close Combat
+- U-turn
+
+=== TRAINER_CH_JHILI2 ===
+Name: Jhili
+Class: Local
+Pic: Chakra Picker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Umbreon
+Level: 74
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Dark Pulse
+- Moonlight
+- Confuse Ray
+
+Espeon
+Level: 74
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Psychic
+- Shadow Ball
+- Morning Sun
+
+Sylveon
+Level: 75
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Moonblast
+- Hyper Voice
+- Wish
+
+=== TRAINER_CH_ANANYA2 ===
+Name: Ananya
+Class: Leader
+Pic: Chakra Mohanty
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Lanturn
+Level: 76
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Thunderbolt
+- Surf
+- Confuse Ray
+
+Bastiodon
+Level: 77
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Heavy Slam
+- Stone Edge
+- Iron Defense
+
+Tsareena
+Level: 77
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Trop Kick
+- High Jump Kick
+- Play Rough
+
+Froslass
+Level: 77
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Ice Beam
+- Shadow Ball
+- Confuse Ray
+
+Dragonite
+Level: 78
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Dragon Claw
+- Fly
+- Extreme Speed
+
+Chandelure @ Sitrus Berry
+Level: 79
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Flamethrower
+- Shadow Ball
+- Energy Ball
+- Will-O-Wisp
+
+=== TRAINER_CH_KELUMANI23 ===
+Name: Keluni
+Class: Answerer
+Pic: Chakra Answerer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Wailord
+Level: 76
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Surf
+- Body Slam
+- Ice Beam
+
+Sharpedo
+Level: 77
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Crunch
+- Liquidation
+- Protect
+
+Cloyster
+Level: 77
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Icicle Spear
+- Hydro Pump
+
+=== TRAINER_CH_SASMI23 ===
+Name: Sasmi
+Class: Answerer
+Pic: Chakra Answerer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Slowking
+Level: 77
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Psychic
+- Surf
+- Slack Off
+
+Ludicolo
+Level: 77
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Giga Drain
+- Surf
+- Rain Dance
+
+Politoed
+Level: 77
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Hyper Voice
+- Scald
+
+=== TRAINER_CH_DAMO23 ===
+Name: Gokul
+Class: Answerer
+Pic: Chakra Answerer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Kingler
+Level: 77
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Crabhammer
+- Superpower
+- X-Scissor
+
+Whiscash
+Level: 77
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Earthquake
+- Aqua Tail
+
+Barraskewda
+Level: 78
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Liquidation
+- Close Combat
+
+=== TRAINER_CH_KABITA23 ===
+Name: Kabita
+Class: Answerer
+Pic: Chakra Answerer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Starmie
+Level: 78
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Surf
+- Psychic
+- Thunderbolt
+
+Vaporeon
+Level: 78
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Surf
+- Aqua Ring
+- Ice Beam
+
+Tentacruel
+Level: 77
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Sludge Bomb
+- Surf
+
+=== TRAINER_CH_PRASANTA23 ===
+Name: Prasanta
+Class: Fisherman
+Pic: Chakra Boatman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Quagsire
+Level: 78
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Earthquake
+- Waterfall
+- Yawn
+
+Azumarill
+Level: 78
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Play Rough
+- Aqua Tail
+- Bounce
+
+Lanturn
+Level: 79
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Thunderbolt
+- Surf
+- Confuse Ray
+
+Pelipper
+Level: 79
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Hurricane
+- Surf
+- Roost
+
+Gyarados @ Sitrus Berry
+Level: 82
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Waterfall
+- Ice Fang
+- Earthquake
+- Dragon Dance
+
+=== TRAINER_CH_NILAMANI25 ===
+Name: Nilamani
+Class: Elite Four
+Pic: Chakra Nilamani
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Flamigo
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Close Combat
+- Brave Bird
+- Throat Chop
+
+Kilowattrel
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Thunderbolt
+- Hurricane
+- Roost
+
+Bombirdier
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Rock Slide
+- Sucker Punch
+- Brave Bird
+
+Swanna
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Surf
+- Hurricane
+- Ice Beam
+- Roost
+
+Pelipper @ Sitrus Berry
+Level: 80
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Hurricane
+- Surf
+- U-turn
+- Protect
+
+=== TRAINER_CH_DULARI25 ===
+Name: Dulari
+Class: Elite Four
+Pic: Chakra Dulari
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Breloom
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Spore
+- Close Combat
+- Seed Bomb
+- Mach Punch
+
+Komala
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Double-Edge
+- Sucker Punch
+- U-turn
+- Yawn
+
+Shiinotic
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Moonblast
+- Giga Drain
+- Sleep Powder
+
+Leavanny
+Level: 80
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Leaf Blade
+- X-Scissor
+- Sticky Web
+
+Snorlax @ Leftovers
+Level: 81
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Body Slam
+- Crunch
+- Rest
+- Sleep Talk
+
+=== TRAINER_CH_BAIDHAR25 ===
+Name: Baidhar
+Class: Elite Four
+Pic: Chakra Baidhar
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Chimecho
+Level: 80
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Psychic
+- Dazzling Gleam
+- Recover
+
+Kingler
+Level: 80
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Crabhammer
+- Superpower
+- Rock Slide
+
+Dhelmise
+Level: 80
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Power Whip
+- Shadow Claw
+- Anchor Shot
+
+Crawdaunt
+Level: 81
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Crabhammer
+- Knock Off
+- Aqua Jet
+
+Bronzong @ Leftovers
+Level: 82
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Gyro Ball
+- Earthquake
+- Hypnosis
+- Light Screen
+
+=== TRAINER_CH_BIKASH25 ===
+Name: Bikash
+Class: Elite Four
+Pic: Chakra Bikash
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Revavroom
+Level: 81
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Gunk Shot
+- Iron Head
+- Shift Gear
+
+Mudsdale
+Level: 81
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Earthquake
+- Heavy Slam
+- Close Combat
+
+Cyclizar
+Level: 81
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Dragon Claw
+- U-turn
+- Knock Off
+
+Coalossal
+Level: 81
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Heat Crash
+- Stone Edge
+- Rapid Spin
+
+Gogoat @ Sitrus Berry
+Level: 82
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Horn Leech
+- Earthquake
+- Milk Drink
+- Bulk Up
+
+=== TRAINER_CH_BINA25 ===
+Name: Bina
+Class: Champion
+Pic: Chakra Bina
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Gliscor @ Leftovers
+Level: 83
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+- Earthquake
+- Acrobatics
+- Knock Off
+- Roost
+
+Magnezone
+Level: 83
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+- Thunderbolt
+- Flash Cannon
+- Tri Attack
+
+Sinistcha
+Level: 83
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+- Matcha Gotcha
+- Shadow Ball
+- Calm Mind
+
+Incineroar
+Level: 83
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+- Flare Blitz
+- Knock Off
+- Fake Out
+- Drain Punch
+
+Lanturn
+Level: 83
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+- Surf
+- Thunderbolt
+- Ice Beam
+- Thunder Wave
+
+Vikavolt @ Sitrus Berry
+Level: 84
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+- Thunderbolt
+- Bug Buzz
+- Energy Ball
+- Agility

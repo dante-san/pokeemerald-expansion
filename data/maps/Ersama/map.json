@@ -1,0 +1,216 @@
+{
+  "id": "MAP_ERSAMA",
+  "name": "Ersama",
+  "layout": "LAYOUT_ERSAMA",
+  "music": "MUS_RG_CELADON",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_ROUTE_131",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_CITY",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_MEADOW",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_ERSAMA_BIKASH",
+      "graphics_id": "OBJ_EVENT_GFX_DRIVER",
+      "x": 29,
+      "y": 46,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Chakra_EventScript_Bus",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_KARTIKA",
+      "graphics_id": "OBJ_EVENT_GFX_FARMER",
+      "x": 42,
+      "y": 28,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Ersama_EventScript_Kartika",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_SHANTILATA",
+      "graphics_id": "OBJ_EVENT_GFX_AAI",
+      "x": 21,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Ersama_EventScript_Shantilata",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_SUDARSHAN",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 18,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Ersama_EventScript_Sudarshan",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_BIDYUT",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
+      "x": 27,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Ersama_EventScript_Bidyut",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_TUKU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
+      "x": 34,
+      "y": 19,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Ersama_EventScript_Tuku",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_COW",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MILTANK)",
+      "x": 30,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Ersama_EventScript_Cow",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 47,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_ABILITY_CAPSULE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_ERSAMA_1"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_ITEM2",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 10,
+      "y": 44,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_RARE_CANDY",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_ERSAMA_2"
+    },
+    {
+      "local_id": "LOCALID_ERSAMA_ITEM3",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 47,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_MAX_REVIVE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_ERSAMA_3"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 37,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_ERSAMA_GYM",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 28,
+      "y": 37,
+      "elevation": 0,
+      "dest_map": "MAP_ERSAMA_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 34,
+      "y": 37,
+      "elevation": 0,
+      "dest_map": "MAP_ERSAMA_CENTRE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 28,
+      "y": 37,
+      "elevation": 0,
+      "dest_map": "MAP_ERSAMA_HOUSE",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 35,
+      "y": 16,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Ersama_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 31,
+      "y": 43,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Ersama_EventScript_Sign2"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 19,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Ersama_EventScript_Sign3"
+    }
+  ]
+}

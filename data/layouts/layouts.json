@@ -11314,6 +11314,182 @@
       "border_filepath": "data/layouts/Dhanushkodi/border.bin",
       "blockdata_filepath": "data/layouts/Dhanushkodi/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ANDAMANS_CENTRE",
+      "name": "AndamansCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_AndamansIn",
+      "secondary_tileset": "gTileset_AndamansInB",
+      "border_filepath": "data/layouts/AndamansCentre/border.bin",
+      "blockdata_filepath": "data/layouts/AndamansCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ANDAMANS_HOUSE",
+      "name": "AndamansHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_AndamansIn",
+      "secondary_tileset": "gTileset_AndamansInB",
+      "border_filepath": "data/layouts/AndamansHouse/border.bin",
+      "blockdata_filepath": "data/layouts/AndamansHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ANDAMANS_GYM",
+      "name": "AndamansGym_Layout",
+      "width": 31,
+      "height": 36,
+      "primary_tileset": "gTileset_AndamansIn",
+      "secondary_tileset": "gTileset_AndamansInB",
+      "border_filepath": "data/layouts/AndamansGym/border.bin",
+      "blockdata_filepath": "data/layouts/AndamansGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ANDAMANS",
+      "name": "Andamans_Layout",
+      "width": 56,
+      "height": 58,
+      "primary_tileset": "gTileset_Andamans",
+      "secondary_tileset": "gTileset_AndamansB",
+      "border_filepath": "data/layouts/Andamans/border.bin",
+      "blockdata_filepath": "data/layouts/Andamans/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ERSAMA_CENTRE",
+      "name": "ErsamaCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_ErsamaIn",
+      "secondary_tileset": "gTileset_ErsamaInB",
+      "border_filepath": "data/layouts/ErsamaCentre/border.bin",
+      "blockdata_filepath": "data/layouts/ErsamaCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ERSAMA_HOUSE",
+      "name": "ErsamaHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_ErsamaIn",
+      "secondary_tileset": "gTileset_ErsamaInB",
+      "border_filepath": "data/layouts/ErsamaHouse/border.bin",
+      "blockdata_filepath": "data/layouts/ErsamaHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ERSAMA_GYM",
+      "name": "ErsamaGym_Layout",
+      "width": 27,
+      "height": 43,
+      "primary_tileset": "gTileset_ErsamaIn",
+      "secondary_tileset": "gTileset_ErsamaInB",
+      "border_filepath": "data/layouts/ErsamaGym/border.bin",
+      "blockdata_filepath": "data/layouts/ErsamaGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ERSAMA",
+      "name": "Ersama_Layout",
+      "width": 58,
+      "height": 56,
+      "primary_tileset": "gTileset_Ersama",
+      "secondary_tileset": "gTileset_ErsamaB",
+      "border_filepath": "data/layouts/Ersama/border.bin",
+      "blockdata_filepath": "data/layouts/Ersama/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_THE_DEEP",
+      "name": "TheDeep_Layout",
+      "width": 58,
+      "height": 40,
+      "primary_tileset": "gTileset_TheDeep",
+      "secondary_tileset": "gTileset_TheDeepB",
+      "border_filepath": "data/layouts/TheDeep/border.bin",
+      "blockdata_filepath": "data/layouts/TheDeep/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BALUGAON_TEN",
+      "name": "BalugaonTen_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_BalugaonTen",
+      "secondary_tileset": "gTileset_BalugaonTenB",
+      "border_filepath": "data/layouts/BalugaonTen/border.bin",
+      "blockdata_filepath": "data/layouts/BalugaonTen/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHAKRA_HALL",
+      "name": "ChakraHall_Layout",
+      "width": 48,
+      "height": 42,
+      "primary_tileset": "gTileset_Chakra",
+      "secondary_tileset": "gTileset_ChakraB",
+      "border_filepath": "data/layouts/ChakraHall/border.bin",
+      "blockdata_filepath": "data/layouts/ChakraHall/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_BOAT",
+      "name": "FourBoat_Layout",
+      "width": 17,
+      "height": 16,
+      "primary_tileset": "gTileset_ChakraUp",
+      "secondary_tileset": "gTileset_ChakraUpB",
+      "border_filepath": "data/layouts/FourBoat/border.bin",
+      "blockdata_filepath": "data/layouts/FourBoat/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_COT",
+      "name": "FourCot_Layout",
+      "width": 17,
+      "height": 16,
+      "primary_tileset": "gTileset_ChakraUp",
+      "secondary_tileset": "gTileset_ChakraUpB",
+      "border_filepath": "data/layouts/FourCot/border.bin",
+      "blockdata_filepath": "data/layouts/FourCot/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_BELL",
+      "name": "FourBell_Layout",
+      "width": 17,
+      "height": 16,
+      "primary_tileset": "gTileset_ChakraUp",
+      "secondary_tileset": "gTileset_ChakraUpB",
+      "border_filepath": "data/layouts/FourBell/border.bin",
+      "blockdata_filepath": "data/layouts/FourBell/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FOUR_BUS",
+      "name": "FourBus_Layout",
+      "width": 17,
+      "height": 22,
+      "primary_tileset": "gTileset_ChakraUp",
+      "secondary_tileset": "gTileset_ChakraUpB",
+      "border_filepath": "data/layouts/FourBus/border.bin",
+      "blockdata_filepath": "data/layouts/FourBus/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHAKRA_TOP",
+      "name": "ChakraTop_Layout",
+      "width": 25,
+      "height": 22,
+      "primary_tileset": "gTileset_ChakraUp",
+      "secondary_tileset": "gTileset_ChakraUpB",
+      "border_filepath": "data/layouts/ChakraTop/border.bin",
+      "blockdata_filepath": "data/layouts/ChakraTop/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

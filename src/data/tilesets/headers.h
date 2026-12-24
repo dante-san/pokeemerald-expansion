@@ -4087,5 +4087,197 @@ const struct Tileset gTileset_DhanushkodiB =
     .metatileAttributes = gMetatileAttributes_DhanushkodiB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_AndamansIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_AndamansIn,
+    .palettes = gTilesetPalettes_AndamansIn,
+    .metatiles = gMetatiles_AndamansIn,
+    .metatileAttributes = gMetatileAttributes_AndamansIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_AndamansInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_AndamansInB,
+    .palettes = gTilesetPalettes_AndamansIn,
+    .metatiles = gMetatiles_AndamansInB,
+    .metatileAttributes = gMetatileAttributes_AndamansInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Andamans =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Andamans,
+    .palettes = gTilesetPalettes_Andamans,
+    .metatiles = gMetatiles_Andamans,
+    .metatileAttributes = gMetatileAttributes_Andamans,
+    .callback = InitTilesetAnim_Andamans,
+};
+
+const struct Tileset gTileset_AndamansB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_AndamansB,
+    .palettes = gTilesetPalettes_Andamans,
+    .metatiles = gMetatiles_AndamansB,
+    .metatileAttributes = gMetatileAttributes_AndamansB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ErsamaIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ErsamaIn,
+    .palettes = gTilesetPalettes_ErsamaIn,
+    .metatiles = gMetatiles_ErsamaIn,
+    .metatileAttributes = gMetatileAttributes_ErsamaIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ErsamaInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ErsamaInB,
+    .palettes = gTilesetPalettes_ErsamaIn,
+    .metatiles = gMetatiles_ErsamaInB,
+    .metatileAttributes = gMetatileAttributes_ErsamaInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Ersama =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Ersama,
+    .palettes = gTilesetPalettes_Ersama,
+    .metatiles = gMetatiles_Ersama,
+    .metatileAttributes = gMetatileAttributes_Ersama,
+    .callback = InitTilesetAnim_Ersama,
+};
+
+const struct Tileset gTileset_ErsamaB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ErsamaB,
+    .palettes = gTilesetPalettes_Ersama,
+    .metatiles = gMetatiles_ErsamaB,
+    .metatileAttributes = gMetatileAttributes_ErsamaB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_TheDeep =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_TheDeep,
+    .palettes = gTilesetPalettes_TheDeep,
+    .metatiles = gMetatiles_TheDeep,
+    .metatileAttributes = gMetatileAttributes_TheDeep,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_TheDeepB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_TheDeepB,
+    .palettes = gTilesetPalettes_TheDeep,
+    .metatiles = gMetatiles_TheDeepB,
+    .metatileAttributes = gMetatileAttributes_TheDeepB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonTen =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_BalugaonTen,
+    .palettes = gTilesetPalettes_BalugaonTen,
+    .metatiles = gMetatiles_BalugaonTen,
+    .metatileAttributes = gMetatileAttributes_BalugaonTen,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BalugaonTenB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_BalugaonTenB,
+    .palettes = gTilesetPalettes_BalugaonTen,
+    .metatiles = gMetatiles_BalugaonTenB,
+    .metatileAttributes = gMetatileAttributes_BalugaonTenB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Chakra =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Chakra,
+    .palettes = gTilesetPalettes_Chakra,
+    .metatiles = gMetatiles_Chakra,
+    .metatileAttributes = gMetatileAttributes_Chakra,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChakraB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChakraB,
+    .palettes = gTilesetPalettes_Chakra,
+    .metatiles = gMetatiles_ChakraB,
+    .metatileAttributes = gMetatileAttributes_ChakraB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChakraUp =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChakraUp,
+    .palettes = gTilesetPalettes_ChakraUp,
+    .metatiles = gMetatiles_ChakraUp,
+    .metatileAttributes = gMetatileAttributes_ChakraUp,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_ChakraUpB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_ChakraUpB,
+    .palettes = gTilesetPalettes_ChakraUp,
+    .metatiles = gMetatiles_ChakraUpB,
+    .metatileAttributes = gMetatileAttributes_ChakraUpB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

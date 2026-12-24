@@ -1074,6 +1074,25 @@
 #define TRAINER_CH_KANNAN2                   TRAINER_JACKSON_2
 #define TRAINER_CH_THENMOZHI2                TRAINER_JACKSON_3
 #define TRAINER_CH_SELVI2                    TRAINER_JACKSON_4
+#define TRAINER_CH_NAW2                      TRAINER_JACKSON_5
+#define TRAINER_CH_PRAKASH2                  TRAINER_CATHERINE_2
+#define TRAINER_CH_SUNITA2                   TRAINER_CATHERINE_3
+#define TRAINER_CH_JOSEPH72                  TRAINER_CATHERINE_4
+#define TRAINER_CH_RINKU2                    TRAINER_CATHERINE_5
+#define TRAINER_CH_GADADHAR2                 TRAINER_HALEY_2
+#define TRAINER_CH_JHILI2                    TRAINER_HALEY_3
+#define TRAINER_CH_ANANYA2                   TRAINER_HALEY_4
+#define TRAINER_CH_KELU23                    TRAINER_HALEY_5
+#define TRAINER_CH_SASMI23                   TRAINER_JAMES_2
+#define TRAINER_CH_DAMO23                    TRAINER_JAMES_3
+#define TRAINER_CH_KABITA23                  TRAINER_JAMES_4
+#define TRAINER_CH_PRASANTA23                TRAINER_JAMES_5
+#define TRAINER_CH_KELUMANI23                TRAINER_LUCAS_2
+#define TRAINER_CH_NILAMANI25                TRAINER_MIKE_2
+#define TRAINER_CH_DULARI25                  TRAINER_TRENT_2
+#define TRAINER_CH_BAIDHAR25                 TRAINER_TRENT_3
+#define TRAINER_CH_BIKASH25                  TRAINER_TRENT_4
+#define TRAINER_CH_BINA25                    TRAINER_TRENT_5
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

@@ -1,16 +1,31 @@
 @ Written by world/build.py. Edit world/, not this file.
 JonakiBridge_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, JonakiBridge_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, JonakiBridge_OnFrame
 	.byte 0
 
 JonakiBridge_OnTransition:
 	call JonakiBridge_EventScript_Early
 	setflag FLAG_TEMP_12
 	call_if_set FLAG_CH_JWATCH, JonakiBridge_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL23, JonakiBridge_EventScript_Show_TEMP_13
 	end
+
+JonakiBridge_OnFrame:
+	map_script_2 VAR_0x8009, 161, JonakiBridge_EventScript_Road
+	.2byte 0
 
 JonakiBridge_EventScript_Show_TEMP_12::
 	clearflag FLAG_TEMP_12
+	return
+
+JonakiBridge_EventScript_Show_TEMP_13::
+	goto_if_ge VAR_ACT1_STATE, ACT1_DEEP, JonakiBridge_EventScript_Show_TEMP_13No
+	clearflag FLAG_TEMP_13
+	return
+
+JonakiBridge_EventScript_Show_TEMP_13No::
 	return
 
 JonakiBridge_EventScript_Sign1::
@@ -126,6 +141,297 @@ JonakiBridge_EventScript_Ismat_after::
 	msgbox JonakiBridge_Text_30, MSGBOX_DEFAULT
 	release
 	end
+
+JonakiBridge_EventScript_Sing0::
+	message JonakiBridge_EventScript_Sing0_q
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, JonakiBridge_EventScript_Sing0_o0, JonakiBridge_EventScript_Sing0_o1, JonakiBridge_EventScript_Sing0_o2
+	goto_if_eq VAR_RESULT, 0, JonakiBridge_EventScript_Sing0_t0
+	goto_if_eq VAR_RESULT, 1, JonakiBridge_EventScript_Sing0_t1
+	goto_if_eq VAR_RESULT, 2, JonakiBridge_EventScript_Sing0_t2
+	goto JonakiBridge_EventScript_Sing0_tx
+JonakiBridge_EventScript_Sing0_t0::
+	setvar VAR_0x8004, 1
+	return
+JonakiBridge_EventScript_Sing0_t1::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing0_t2::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing0_tx::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing0_q::
+	.string "What do you play back to it?$"
+JonakiBridge_EventScript_Sing0_o0::
+	.string "The pinwheels$"
+JonakiBridge_EventScript_Sing0_o1::
+	.string "The anchor$"
+JonakiBridge_EventScript_Sing0_o2::
+	.string "The looms$"
+
+JonakiBridge_EventScript_Sing1::
+	message JonakiBridge_EventScript_Sing1_q
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, JonakiBridge_EventScript_Sing1_o0, JonakiBridge_EventScript_Sing1_o1, JonakiBridge_EventScript_Sing1_o2
+	goto_if_eq VAR_RESULT, 0, JonakiBridge_EventScript_Sing1_t0
+	goto_if_eq VAR_RESULT, 1, JonakiBridge_EventScript_Sing1_t1
+	goto_if_eq VAR_RESULT, 2, JonakiBridge_EventScript_Sing1_t2
+	goto JonakiBridge_EventScript_Sing1_tx
+JonakiBridge_EventScript_Sing1_t0::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing1_t1::
+	setvar VAR_0x8004, 1
+	return
+JonakiBridge_EventScript_Sing1_t2::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing1_tx::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing1_q::
+	.string "What do you play back to it?$"
+JonakiBridge_EventScript_Sing1_o0::
+	.string "The old tree$"
+JonakiBridge_EventScript_Sing1_o1::
+	.string "The wall$"
+JonakiBridge_EventScript_Sing1_o2::
+	.string "The hooter$"
+
+JonakiBridge_EventScript_Sing2::
+	message JonakiBridge_EventScript_Sing2_q
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, JonakiBridge_EventScript_Sing2_o0, JonakiBridge_EventScript_Sing2_o1, JonakiBridge_EventScript_Sing2_o2
+	goto_if_eq VAR_RESULT, 0, JonakiBridge_EventScript_Sing2_t0
+	goto_if_eq VAR_RESULT, 1, JonakiBridge_EventScript_Sing2_t1
+	goto_if_eq VAR_RESULT, 2, JonakiBridge_EventScript_Sing2_t2
+	goto JonakiBridge_EventScript_Sing2_tx
+JonakiBridge_EventScript_Sing2_t0::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing2_t1::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing2_t2::
+	setvar VAR_0x8004, 1
+	return
+JonakiBridge_EventScript_Sing2_tx::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing2_q::
+	.string "What do you play back to it?$"
+JonakiBridge_EventScript_Sing2_o0::
+	.string "The anchor$"
+JonakiBridge_EventScript_Sing2_o1::
+	.string "The pinwheels$"
+JonakiBridge_EventScript_Sing2_o2::
+	.string "The elephants$"
+
+JonakiBridge_EventScript_Sing3::
+	message JonakiBridge_EventScript_Sing3_q
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, JonakiBridge_EventScript_Sing3_o0, JonakiBridge_EventScript_Sing3_o1, JonakiBridge_EventScript_Sing3_o2
+	goto_if_eq VAR_RESULT, 0, JonakiBridge_EventScript_Sing3_t0
+	goto_if_eq VAR_RESULT, 1, JonakiBridge_EventScript_Sing3_t1
+	goto_if_eq VAR_RESULT, 2, JonakiBridge_EventScript_Sing3_t2
+	goto JonakiBridge_EventScript_Sing3_tx
+JonakiBridge_EventScript_Sing3_t0::
+	setvar VAR_0x8004, 1
+	return
+JonakiBridge_EventScript_Sing3_t1::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing3_t2::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing3_tx::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing3_q::
+	.string "What do you play back to it?$"
+JonakiBridge_EventScript_Sing3_o0::
+	.string "The hooter$"
+JonakiBridge_EventScript_Sing3_o1::
+	.string "The white floor$"
+JonakiBridge_EventScript_Sing3_o2::
+	.string "The wall$"
+
+JonakiBridge_EventScript_Sing4::
+	message JonakiBridge_EventScript_Sing4_q
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, JonakiBridge_EventScript_Sing4_o0, JonakiBridge_EventScript_Sing4_o1, JonakiBridge_EventScript_Sing4_o2
+	goto_if_eq VAR_RESULT, 0, JonakiBridge_EventScript_Sing4_t0
+	goto_if_eq VAR_RESULT, 1, JonakiBridge_EventScript_Sing4_t1
+	goto_if_eq VAR_RESULT, 2, JonakiBridge_EventScript_Sing4_t2
+	goto JonakiBridge_EventScript_Sing4_tx
+JonakiBridge_EventScript_Sing4_t0::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing4_t1::
+	setvar VAR_0x8004, 1
+	return
+JonakiBridge_EventScript_Sing4_t2::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing4_tx::
+	setvar VAR_0x8004, 0
+	return
+JonakiBridge_EventScript_Sing4_q::
+	.string "What do you play back to it?$"
+JonakiBridge_EventScript_Sing4_o0::
+	.string "The elephants$"
+JonakiBridge_EventScript_Sing4_o1::
+	.string "The looms$"
+JonakiBridge_EventScript_Sing4_o2::
+	.string "The anchor$"
+
+JonakiBridge_EventScript_Road::
+	lockall
+	setvar VAR_0x8009, 0
+	delay 40
+	applymovement LOCALID_JONAKI_BRIDGE_ISMAT, JonakiBridge_Movement_31
+	waitmovement 0
+	setspeaker Name_Ismat
+	msgbox JonakiBridge_Text_32, MSGBOX_DEFAULT
+	setspeaker Name_Rokeya
+	msgbox JonakiBridge_Text_33, MSGBOX_DEFAULT
+	setspeaker Name_Dolma
+	msgbox JonakiBridge_Text_34, MSGBOX_DEFAULT
+	applymovement LOCALID_JONAKI_BRIDGE_HIREN3, JonakiBridge_Movement_35
+	waitmovement 0
+	setspeaker Name_Hiren
+	msgbox JonakiBridge_Text_36, MSGBOX_DEFAULT
+	applymovement LOCALID_JONAKI_BRIDGE_RAMJI3, JonakiBridge_Movement_37
+	waitmovement 0
+	setspeaker Name_Ramji
+	msgbox JonakiBridge_Text_38, MSGBOX_DEFAULT
+	setspeaker Name_Hiren
+	msgbox JonakiBridge_Text_39, MSGBOX_DEFAULT
+	setspeaker Name_Ammini
+	msgbox JonakiBridge_Text_40, MSGBOX_DEFAULT
+	closemessage
+	delay 40
+	applymovement LOCALID_JONAKI_BRIDGE_HIREN3, JonakiBridge_Movement_41
+	waitmovement 0
+	applymovement LOCALID_JONAKI_BRIDGE_RAMJI3, JonakiBridge_Movement_42
+	waitmovement 0
+	setspeaker Name_Ismat
+	msgbox JonakiBridge_Text_43, MSGBOX_DEFAULT
+	applymovement LOCALID_JONAKI_BRIDGE_ISMAT, JonakiBridge_Movement_44
+	waitmovement 0
+	setspeaker Name_Ismat
+	msgbox JonakiBridge_Text_45, MSGBOX_DEFAULT
+	setspeaker Name_Ismat
+	msgbox JonakiBridge_Text_46, MSGBOX_DEFAULT
+JonakiBridge_EventScript_Road_s0::
+	closemessage
+	delay 30
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	setspeaker NULL
+	msgbox JonakiBridge_Text_47, MSGBOX_DEFAULT
+	call JonakiBridge_EventScript_Sing0
+	closemessage
+	goto_if_ne VAR_0x8004, 1, JonakiBridge_EventScript_Road_w0
+	playse SE_M_BELLY_DRUM
+	delay 40
+	setspeaker NULL
+	msgbox JonakiBridge_Text_48, MSGBOX_DEFAULT
+JonakiBridge_EventScript_Road_s1::
+	closemessage
+	delay 30
+	playmoncry SPECIES_WAILORD, CRY_MODE_NORMAL
+	waitmoncry
+	setspeaker NULL
+	msgbox JonakiBridge_Text_49, MSGBOX_DEFAULT
+	call JonakiBridge_EventScript_Sing1
+	closemessage
+	goto_if_ne VAR_0x8004, 1, JonakiBridge_EventScript_Road_w1
+	playse SE_M_BELLY_DRUM
+	delay 40
+	setspeaker NULL
+	msgbox JonakiBridge_Text_50, MSGBOX_DEFAULT
+JonakiBridge_EventScript_Road_s2::
+	closemessage
+	delay 30
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	setspeaker NULL
+	msgbox JonakiBridge_Text_51, MSGBOX_DEFAULT
+	call JonakiBridge_EventScript_Sing2
+	closemessage
+	goto_if_ne VAR_0x8004, 1, JonakiBridge_EventScript_Road_w2
+	playse SE_M_BELLY_DRUM
+	delay 40
+	setspeaker NULL
+	msgbox JonakiBridge_Text_52, MSGBOX_DEFAULT
+JonakiBridge_EventScript_Road_s3::
+	closemessage
+	delay 30
+	playmoncry SPECIES_WAILORD, CRY_MODE_NORMAL
+	waitmoncry
+	setspeaker NULL
+	msgbox JonakiBridge_Text_53, MSGBOX_DEFAULT
+	call JonakiBridge_EventScript_Sing3
+	closemessage
+	goto_if_ne VAR_0x8004, 1, JonakiBridge_EventScript_Road_w3
+	playse SE_M_BELLY_DRUM
+	delay 40
+	setspeaker NULL
+	msgbox JonakiBridge_Text_54, MSGBOX_DEFAULT
+JonakiBridge_EventScript_Road_s4::
+	closemessage
+	delay 30
+	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
+	waitmoncry
+	setspeaker NULL
+	msgbox JonakiBridge_Text_55, MSGBOX_DEFAULT
+	call JonakiBridge_EventScript_Sing4
+	closemessage
+	goto_if_ne VAR_0x8004, 1, JonakiBridge_EventScript_Road_w4
+	playse SE_M_BELLY_DRUM
+	delay 40
+	setspeaker NULL
+	msgbox JonakiBridge_Text_56, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	setspeaker Name_Ismat
+	msgbox JonakiBridge_Text_57, MSGBOX_DEFAULT
+	setspeaker Name_Ismat
+	msgbox JonakiBridge_Text_58, MSGBOX_DEFAULT
+	setspeaker Name_Ismat
+	msgbox JonakiBridge_Text_59, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setvar VAR_ACT1_STATE, ACT1_DEEP
+	playse SE_M_SURF
+	delay 60
+	warp MAP_THE_DEEP, 28, 30
+	waitstate
+	releaseall
+	end
+JonakiBridge_EventScript_Road_w0::
+	setspeaker NULL
+	msgbox JonakiBridge_Text_60, MSGBOX_DEFAULT
+	goto JonakiBridge_EventScript_Road_s0
+JonakiBridge_EventScript_Road_w1::
+	setspeaker NULL
+	msgbox JonakiBridge_Text_61, MSGBOX_DEFAULT
+	goto JonakiBridge_EventScript_Road_s1
+JonakiBridge_EventScript_Road_w2::
+	setspeaker NULL
+	msgbox JonakiBridge_Text_62, MSGBOX_DEFAULT
+	goto JonakiBridge_EventScript_Road_s2
+JonakiBridge_EventScript_Road_w3::
+	setspeaker NULL
+	msgbox JonakiBridge_Text_63, MSGBOX_DEFAULT
+	goto JonakiBridge_EventScript_Road_s3
+JonakiBridge_EventScript_Road_w4::
+	setspeaker NULL
+	msgbox JonakiBridge_Text_64, MSGBOX_DEFAULT
+	goto JonakiBridge_EventScript_Road_s4
 
 JonakiBridge_EventScript_Early::
 	clearflag FLAG_CH_JWATCH
@@ -284,3 +590,151 @@ JonakiBridge_Text_30:
 	.string "The last one off’s me. That’s the rule.\n"
 	.string "So I’m in no hurry, you see. Every one I\l"
 	.string "land, it’s one nearer bed.$"
+
+JonakiBridge_Movement_31:
+	walk_in_place_faster_left
+	step_end
+
+JonakiBridge_Text_32:
+	.string "On time. Good. Leave the door, it shuts\n"
+	.string "itself.$"
+
+JonakiBridge_Text_33:
+	.string "I wrote to him. Eleven letters. They all\n"
+	.string "came back. “NOT KNOWN AT THIS SEA.”\l"
+	.string "Somebody at that post office has got a\l"
+	.string "sense of humour.$"
+
+JonakiBridge_Text_34:
+	.string "I’ve brought socks.$"
+
+JonakiBridge_Movement_35:
+	walk_in_place_faster_left
+	step_end
+
+JonakiBridge_Text_36:
+	.string "I’ve never seen it before. It’s the\n"
+	.string "river. It’s only that it’s won.$"
+
+JonakiBridge_Movement_37:
+	walk_in_place_faster_left
+	step_end
+
+JonakiBridge_Text_38:
+	.string "There are six life jackets. I’ve counted\n"
+	.string "them, and I’ve counted us. We’ve had a\l"
+	.string "meeting. It was unanimous. We’d each\l"
+	.string "like to undo our own knot.$"
+
+JonakiBridge_Text_39:
+	.string "It’s only manners. You don’t tie a thing\n"
+	.string "up, and go home.$"
+
+JonakiBridge_Text_40:
+	.string "I’ve brought him a fish curry. It isn’t\n"
+	.string "good. …It’s Saji’s.$"
+
+JonakiBridge_Movement_41:
+	walk_in_place_faster_up
+	step_end
+
+JonakiBridge_Movement_42:
+	walk_in_place_faster_up
+	step_end
+
+JonakiBridge_Text_43:
+	.string "The engine’s off. It’s been off since\n"
+	.string "six. It doesn’t like it. It’s swimming in\l"
+	.string "front, look. You can see the white.$"
+
+JonakiBridge_Movement_44:
+	walk_in_place_faster_up
+	step_end
+
+JonakiBridge_Text_45:
+	.string "It sings a bit, and then it stops, and it\n"
+	.string "waits. I’ve followed it for fifty-six\l"
+	.string "years, and I always thought it was\l"
+	.string "getting its breath. It’s waiting for\l"
+	.string "somebody to say, “We’re here.”$"
+
+JonakiBridge_Text_46:
+	.string "So say it.$"
+
+JonakiBridge_Text_47:
+	.string "It sings. It’s a lot of small things,\n"
+	.string "turning, all together. There isn’t any\l"
+	.string "wind.$"
+
+JonakiBridge_Text_48:
+	.string "She goes to starboard. Nobody’s\n"
+	.string "touched the wheel.$"
+
+JonakiBridge_Text_49:
+	.string "It sings. It’s solid. It’s solid. It’s\n"
+	.string "solid. …It isn’t.$"
+
+JonakiBridge_Text_50:
+	.string "The cups all slide across the table, and\n"
+	.string "stop at the edge, and slide back.$"
+
+JonakiBridge_Text_51:
+	.string "It sings something slow, and heavy. You\n"
+	.string "feel it in your feet. They’ve all\l"
+	.string "stopped, with one foot off the ground.$"
+
+JonakiBridge_Text_52:
+	.string "She goes to port. A long way down,\n"
+	.string "something very big gets out of her way.$"
+
+JonakiBridge_Text_53:
+	.string "It sings one note, very soft. It’s for\n"
+	.string "somebody who’s working alone.$"
+
+JonakiBridge_Text_54:
+	.string "She slows down. She’s never slowed down.\n"
+	.string "Peter’s put his cup down.$"
+
+JonakiBridge_Text_55:
+	.string "It sings, and it stops, in the middle of\n"
+	.string "a row. Nobody’s sitting there. It goes\l"
+	.string "on anyway.$"
+
+JonakiBridge_Text_56:
+	.string "There’s no wind. There’s no moon. The\n"
+	.string "sea’s so flat that there are stars in it.$"
+
+JonakiBridge_Text_57:
+	.string "That’s it. That’s where it stops. It\n"
+	.string "won’t go any nearer.$"
+
+JonakiBridge_Text_58:
+	.string "On the chart there’s no bottom, here.\n"
+	.string "It’s got a name. “The Swatch of No\l"
+	.string "Ground.” I’ve been round it four\l"
+	.string "hundred times, and I never once\l"
+	.string "thought to look IN it.$"
+
+JonakiBridge_Text_59:
+	.string "Take my launch. I’d come. But I’m not…\n"
+	.string "I’m better at a distance.$"
+
+JonakiBridge_Text_60:
+	.string "It waits. It doesn’t seem to mind. It\n"
+	.string "sings it again.$"
+
+JonakiBridge_Text_61:
+	.string "It waits. It doesn’t seem to mind. It\n"
+	.string "sings it again.$"
+
+JonakiBridge_Text_62:
+	.string "It waits. It doesn’t seem to mind. It\n"
+	.string "sings it again.$"
+
+JonakiBridge_Text_63:
+	.string "It waits. It doesn’t seem to mind. It\n"
+	.string "sings it again.$"
+
+JonakiBridge_Text_64:
+	.string "It waits. It doesn’t seem to mind. It\n"
+	.string "sings it again.$"

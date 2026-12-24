@@ -99,6 +99,8 @@ void InitTilesetAnim_Punjab(void);
 void InitTilesetAnim_Delhi(void);
 void InitTilesetAnim_Ladakh(void);
 void InitTilesetAnim_Dhanushkodi(void);
+void InitTilesetAnim_Andamans(void);
+void InitTilesetAnim_Ersama(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

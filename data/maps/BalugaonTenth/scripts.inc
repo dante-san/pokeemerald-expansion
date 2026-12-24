@@ -16,6 +16,7 @@ BalugaonTenth_OnLoad:
 
 BalugaonTenth_OnFrame:
 	map_script_2 VAR_ACT1_STATE, ACT1_SEAL16, BalugaonTenth_EventScript_Tenth
+	map_script_2 VAR_0x8009, 163, BalugaonTenth_EventScript_Rains
 	.2byte 0
 
 BalugaonTenth_EventScript_Show_TEMP_12::
@@ -187,6 +188,121 @@ BalugaonTenth_EventScript_Tenth_late::
 	special HealPlayerParty
 	setrespawn HEAL_LOCATION_BALUGAON
 	warp MAP_BALUGAON_WHOLE, 24, 19
+	waitstate
+	releaseall
+	end
+
+BalugaonTenth_EventScript_Rains::
+	lockall
+	setvar VAR_0x8009, 0
+	applymovement LOCALID_PLAYER, BalugaonTenth_Movement_53
+	waitmovement 0
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_54, MSGBOX_DEFAULT
+	setspeaker Name_Ma
+	msgbox BalugaonTenth_Text_55, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	playse SE_PIN
+	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_56
+	waitmovement 0
+	setspeaker Name_Runu
+	msgbox BalugaonTenth_Text_57, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_TENTH_KALIA_T, BalugaonTenth_Movement_58
+	waitmovement 0
+	setspeaker Name_Kalia
+	msgbox BalugaonTenth_Text_59, MSGBOX_DEFAULT
+	closemessage
+	delay 70
+	playse SE_PIN
+	delay 50
+	applymovement LOCALID_BALUGAON_TENTH_AJA_T, BalugaonTenth_Movement_60
+	waitmovement 0
+	setspeaker Name_Aja
+	msgbox BalugaonTenth_Text_61, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	playse SE_PIN
+	delay 20
+	playse SE_PIN
+	delay 10
+	playse SE_PIN
+	setweather WEATHER_RAIN
+	doweather
+	delay 160
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_62, MSGBOX_DEFAULT
+	playse SE_CLICK
+	delay 40
+	playse SE_CLICK
+	delay 24
+	playse SE_CLICK
+	delay 16
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_63, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_64
+	waitmovement 0
+	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_65
+	waitmovement 0
+	setspeaker Name_Runu
+	msgbox BalugaonTenth_Text_66, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_TENTH_MAUSI_T, BalugaonTenth_Movement_67
+	waitmovement 0
+	setspeaker Name_Mausi
+	msgbox BalugaonTenth_Text_68, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_BALUGAON_TENTH_KALIA_T, BalugaonTenth_Movement_69
+	waitmovement 0
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_70, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_71, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_72
+	waitmovement 0
+	delay 60
+	setspeaker Name_Ma
+	msgbox BalugaonTenth_Text_73, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_74
+	waitmovement 0
+	delay 20
+	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_75
+	waitmovement 0
+	delay 90
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_76, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_77, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_78, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_79, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_80, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Barsha
+	msgbox BalugaonTenth_Text_81, MSGBOX_DEFAULT
+	setspeaker Name_Barsha
+	msgbox BalugaonTenth_Text_82, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	setspeaker Name_Barsha
+	msgbox BalugaonTenth_Text_83, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_ACT1_STATE, ACT1_COUNT
+	setvar VAR_CH_HEADS, 361
+	setvar VAR_CH_BATCH, 0
+	setvar VAR_0x8004, 16
+	callnative ChakraLife_WaitFor
+	warp MAP_BALUGAON_TEN, 31, 15
 	waitstate
 	releaseall
 	end
@@ -785,3 +901,143 @@ BalugaonTenth_Text_51:
 
 BalugaonTenth_Text_52:
 	.string "Take the big bottle.$"
+
+BalugaonTenth_Movement_53:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonTenth_Text_54:
+	.string "Somebody rang from Puri. Then somebody\n"
+	.string "rang from Konark. They’ve all been out\l"
+	.string "in the road since then, with their\l"
+	.string "umbrellas up.$"
+
+BalugaonTenth_Text_55:
+	.string "Don’t look at it. You’re all LOOKING at\n"
+	.string "it.$"
+
+BalugaonTenth_Movement_56:
+	walk_in_place_faster_up
+	step_end
+
+BalugaonTenth_Text_57:
+	.string "That was one!$"
+
+BalugaonTenth_Movement_58:
+	walk_in_place_faster_right
+	step_end
+
+BalugaonTenth_Text_59:
+	.string "That was a bird.$"
+
+BalugaonTenth_Movement_60:
+	walk_in_place_faster_left
+	step_end
+
+BalugaonTenth_Text_61:
+	.string "Nobody move.$"
+
+BalugaonTenth_Text_62:
+	.string "Aja puts his umbrella down.$"
+
+BalugaonTenth_Text_63:
+	.string "It goes all the way along the road, and\n"
+	.string "round the corner. It sounds like\l"
+	.string "somebody clapping, very slowly, who’s\l"
+	.string "got nothing else to do all day.$"
+
+BalugaonTenth_Movement_64:
+	jump_down
+	step_end
+
+BalugaonTenth_Movement_65:
+	jump_down
+	step_end
+
+BalugaonTenth_Text_66:
+	.string "IT’S IN MY MOUTH! IT’S IN MY MOUTH!$"
+
+BalugaonTenth_Movement_67:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonTenth_Text_68:
+	.string "My HAIR! …Oh, who CARES!$"
+
+BalugaonTenth_Movement_69:
+	walk_left
+	walk_left
+	step_end
+
+BalugaonTenth_Text_70:
+	.string "Kalia’s gone. He’s lying down in his\n"
+	.string "field, on his back, with his arms out. You\l"
+	.string "can only see his toes.$"
+
+BalugaonTenth_Text_71:
+	.string "There’s somebody at the end of the\n"
+	.string "pier. He’s got off the boat. He hasn’t\l"
+	.string "come any nearer.$"
+
+BalugaonTenth_Movement_72:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonTenth_Text_73:
+	.string "Hold that. No, hold it. Hold my bag.$"
+
+BalugaonTenth_Movement_74:
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+BalugaonTenth_Movement_75:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+BalugaonTenth_Text_76:
+	.string "She goes right down to the end. She’s\n"
+	.string "the only one in Odisha who’s still got\l"
+	.string "her umbrella up. She puts it over him.$"
+
+BalugaonTenth_Text_77:
+	.string "You can’t hear what she says. It looks\n"
+	.string "as if it’s about lunch.$"
+
+BalugaonTenth_Text_78:
+	.string "It rains for nine days. The well says\n"
+	.string "“plosh”. The bus goes by with its wipers\l"
+	.string "on, on purpose, backwards and forwards.\l"
+	.string "Prasanta’s back in his house. He goes\l"
+	.string "round the fields in the mornings, and he\l"
+	.string "doesn’t talk, and nobody minds.$"
+
+BalugaonTenth_Text_79:
+	.string "Kalia went up to his door on the third\n"
+	.string "day. He stood there in his boots. He\l"
+	.string "said, “It’ll be late. It’s only late.” And\l"
+	.string "he gave him a bag of seed to hold.$"
+
+BalugaonTenth_Text_80:
+	.string "On the tenth, the telephone rings in\n"
+	.string "the hall. It’s Barsha.$"
+
+BalugaonTenth_Text_81:
+	.string "It’s all that warm water. A whole summer\n"
+	.string "of it, lying there, with nothing to stir\l"
+	.string "it up. It’s all coming at once. It’s…\l"
+	.string "{PLAYER}, I’ve got last year’s track on\l"
+	.string "the wall, and I’ve laid this one on the\l"
+	.string "top of it.$"
+
+BalugaonTenth_Text_82:
+	.string "I can only see one line.$"
+
+BalugaonTenth_Text_83:
+	.string "It’s signal ten. It’s tonight. You’ve got\n"
+	.string "until dark. I’m telling you EARLY. Do you\l"
+	.string "hear me? This time, I’m telling you early.$"

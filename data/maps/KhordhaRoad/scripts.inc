@@ -219,34 +219,34 @@ KhordhaRoad_EventScript_Drip::
 	release
 	end
 
-KhordhaRoad_EventScript_OurSign506::
+KhordhaRoad_EventScript_OurSign24::
 	msgbox KhordhaRoad_Text_26, MSGBOX_SIGN
 	end
 
-KhordhaRoad_EventScript_OurSign507::
+KhordhaRoad_EventScript_OurSign25::
 	msgbox KhordhaRoad_Text_27, MSGBOX_SIGN
 	end
 
-KhordhaRoad_EventScript_Swing::
+KhordhaRoad_EventScript_OurSwing::
 	lockall
 	setspeaker NULL
 	msgbox KhordhaRoad_Text_28, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, KhordhaRoad_EventScript_Swing_no
+	goto_if_eq VAR_RESULT, NO, KhordhaRoad_EventScript_OurSwing_no
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	setvar VAR_0x8004, FILM_SWING
 	gettimeofday
-	goto_if_ne VAR_0x8000, TIME_NIGHT, KhordhaRoad_EventScript_Swing_go
+	goto_if_ne VAR_0x8000, TIME_NIGHT, KhordhaRoad_EventScript_OurSwing_go
 	setvar VAR_0x8004, FILM_SWING_NIGHT
-KhordhaRoad_EventScript_Swing_go::
+KhordhaRoad_EventScript_OurSwing_go::
 	callnative ChakraPicture_Show
 	waitstate
 	fadescreenswapbuffers FADE_FROM_BLACK
-	goto_if_set FLAG_CH_SWUNG, KhordhaRoad_EventScript_Swing_no
+	goto_if_set FLAG_CH_SWUNG, KhordhaRoad_EventScript_OurSwing_no
 	setflag FLAG_CH_SWUNG
 	setspeaker NULL
 	msgbox KhordhaRoad_Text_29, MSGBOX_DEFAULT
-KhordhaRoad_EventScript_Swing_no::
+KhordhaRoad_EventScript_OurSwing_no::
 	releaseall
 	end
 

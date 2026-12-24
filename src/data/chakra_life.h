@@ -705,6 +705,7 @@ static const u8 sSteps_BalugaonWhole_Sahoo[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 1
 static const u8 sSteps_BalugaonWhole_Miltank[] = {15, 21, 10, 10, 13, 21, 2, 2, 15, 21, 2, 2, 22, 9, 21, 12, 12, 0};
 static const u8 sSteps_BalugaonWhole_Boatman[] = {15, 21, 10, 10, 19, 21, 3, 3, 19, 21, 12, 12, 0};
 static const u8 sSteps_BalugaonWhole_Gull[] = {31, 23, 29, 27, 27, 27, 27, 27, 27, 27, 27, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 4, 9, 0};
+static const u8 sSteps_BalugaonWhole_Prasanta7[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 15, 21, 10, 10, 0};
 static const u8 sSteps_JonakiDeck_Nazir[] = {15, 21, 12, 12, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_JonakiDeck_Pel[] = {15, 21, 14, 14, 22, 5, 21, 10, 10, 0};
 static const u8 sSteps_JonakiBelow_Peter[] = {14, 21, 20, 20, 22, 0, 21, 8, 8, 14, 21, 12, 12, 0};
@@ -762,6 +763,7 @@ static const u8 sSteps_Punjab_Veeran[] = {15, 21, 12, 12, 13, 21, 12, 12, 0};
 static const u8 sSteps_Punjab_Stout[] = {21, 8, 8, 22, 1, 21, 30, 30, 0};
 static const u8 sSteps_PunjabHouse_Surinder[] = {15, 21, 12, 12, 13, 21, 14, 14, 0};
 static const u8 sSteps_Delhi_Dubey[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_Delhi_Dubey2[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
 static const u8 sSteps_Delhi_Chunni[] = {16, 21, 12, 12, 22, 0, 21, 14, 14, 0};
 static const u8 sSteps_Delhi_Ayaan[] = {14, 21, 20, 20, 18, 21, 6, 6, 15, 21, 4, 4, 14, 21, 20, 20, 0};
 static const u8 sSteps_Delhi_Harbans[] = {15, 21, 16, 16, 13, 21, 10, 10, 0};
@@ -780,6 +782,24 @@ static const u8 sSteps_Dhanushkodi_Muthu[] = {18, 21, 8, 8, 4, 4, 21, 6, 6, 3, 3
 static const u8 sSteps_Dhanushkodi_Arul[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
 static const u8 sSteps_Dhanushkodi_Hen[] = {15, 21, 6, 6, 16, 21, 6, 6, 18, 21, 8, 8, 13, 21, 12, 12, 0};
 static const u8 sSteps_DhanushkodiHouse_Pandian[] = {15, 21, 20, 20, 22, 1, 21, 16, 16, 0};
+static const u8 sSteps_Andamans_Mercy[] = {14, 21, 14, 14, 18, 21, 10, 10, 0};
+static const u8 sSteps_Andamans_Anil[] = {14, 21, 20, 20, 15, 21, 8, 8, 0};
+static const u8 sSteps_Andamans_Zubeida[] = {13, 21, 20, 20, 22, 9, 21, 14, 14, 0};
+static const u8 sSteps_Andamans_SawPawl[] = {16, 21, 16, 16, 13, 21, 12, 12, 0};
+static const u8 sSteps_Andamans_Rani[] = {21, 14, 14, 22, 1, 21, 20, 20, 13, 21, 8, 8, 15, 21, 10, 10, 0};
+static const u8 sSteps_Andamans_Cat147[] = {21, 20, 20, 22, 1, 21, 30, 30, 0};
+static const u8 sSteps_AndamansHouse_Martha[] = {15, 21, 18, 18, 22, 1, 21, 16, 16, 0};
+static const u8 sSteps_Ersama_Kartika[] = {13, 21, 18, 18, 15, 21, 10, 10, 0};
+static const u8 sSteps_Ersama_Shantilata[] = {13, 21, 20, 20, 22, 9, 21, 14, 14, 0};
+static const u8 sSteps_Ersama_Sudarshan[] = {16, 21, 16, 16, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_Ersama_Bidyut[] = {14, 21, 20, 20, 13, 21, 10, 10, 0};
+static const u8 sSteps_Ersama_Tuku[] = {14, 21, 10, 10, 18, 21, 4, 4, 18, 21, 10, 10, 16, 21, 4, 4, 14, 21, 8, 8, 0};
+static const u8 sSteps_Ersama_Cow[] = {21, 16, 16, 22, 1, 21, 20, 20, 16, 21, 8, 8, 15, 21, 8, 8, 0};
+static const u8 sSteps_ErsamaHouse_Sabita2[] = {15, 21, 20, 20, 22, 1, 21, 16, 16, 0};
+static const u8 sSteps_TheDeep_GyaraD[] = {14, 21, 20, 20, 16, 21, 20, 20, 0};
+static const u8 sSteps_FourBoat_Duck[] = {16, 21, 14, 14, 13, 21, 12, 12, 0};
+static const u8 sSteps_FourBell_Crab[] = {4, 4, 21, 6, 6, 3, 3, 21, 10, 10, 0};
+static const u8 sSteps_FourBus_Bikash25[] = {14, 21, 20, 20, 13, 21, 8, 8, 0};
 
 static const struct Life sLives[] =
 {
@@ -1500,6 +1520,7 @@ static const struct Life sLives[] =
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_MILTANK, 0, 0, 3, sSteps_BalugaonWhole_Miltank},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_BOATMAN, 0, 0, 3, sSteps_BalugaonWhole_Boatman},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_GULL, 0, 0, 3, sSteps_BalugaonWhole_Gull},
+    {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_PRASANTA7, 0, 0, 1, sSteps_BalugaonWhole_Prasanta7},
     {MAP_JONAKI_DECK, LOCALID_JONAKI_DECK_NAZIR, 0, 0, 3, sSteps_JonakiDeck_Nazir},
     {MAP_JONAKI_DECK, LOCALID_JONAKI_DECK_PEL, 0, 0, 3, sSteps_JonakiDeck_Pel},
     {MAP_JONAKI_BELOW, LOCALID_JONAKI_BELOW_PETER, 0, 0, 2, sSteps_JonakiBelow_Peter},
@@ -1557,6 +1578,7 @@ static const struct Life sLives[] =
     {MAP_PUNJAB, LOCALID_PUNJAB_STOUT, 0, 0, 1, sSteps_Punjab_Stout},
     {MAP_PUNJAB_HOUSE, LOCALID_PUNJAB_HOUSE_SURINDER, 0, 0, 3, sSteps_PunjabHouse_Surinder},
     {MAP_DELHI, LOCALID_DELHI_DUBEY, 0, 0, 1, sSteps_Delhi_Dubey},
+    {MAP_DELHI, LOCALID_DELHI_DUBEY2, 0, 0, 1, sSteps_Delhi_Dubey2},
     {MAP_DELHI, LOCALID_DELHI_CHUNNI, 0, 0, 4, sSteps_Delhi_Chunni},
     {MAP_DELHI, LOCALID_DELHI_AYAAN, 0, 0, 2, sSteps_Delhi_Ayaan},
     {MAP_DELHI, LOCALID_DELHI_HARBANS, 0, 0, 3, sSteps_Delhi_Harbans},
@@ -1575,4 +1597,22 @@ static const struct Life sLives[] =
     {MAP_DHANUSHKODI, LOCALID_DHANUSHKODI_ARUL, 0, 0, 1, sSteps_Dhanushkodi_Arul},
     {MAP_DHANUSHKODI, LOCALID_DHANUSHKODI_HEN, 0, 0, 3, sSteps_Dhanushkodi_Hen},
     {MAP_DHANUSHKODI_HOUSE, LOCALID_DHANUSHKODI_HOUSE_PANDIAN, 0, 0, 3, sSteps_DhanushkodiHouse_Pandian},
+    {MAP_ANDAMANS, LOCALID_ANDAMANS_MERCY, 0, 0, 2, sSteps_Andamans_Mercy},
+    {MAP_ANDAMANS, LOCALID_ANDAMANS_ANIL, 0, 0, 2, sSteps_Andamans_Anil},
+    {MAP_ANDAMANS, LOCALID_ANDAMANS_ZUBEIDA, 0, 0, 1, sSteps_Andamans_Zubeida},
+    {MAP_ANDAMANS, LOCALID_ANDAMANS_SAW_PAWL, 0, 0, 4, sSteps_Andamans_SawPawl},
+    {MAP_ANDAMANS, LOCALID_ANDAMANS_RANI, 0, 0, 3, sSteps_Andamans_Rani},
+    {MAP_ANDAMANS, LOCALID_ANDAMANS_CAT147, 0, 0, 2, sSteps_Andamans_Cat147},
+    {MAP_ANDAMANS_HOUSE, LOCALID_ANDAMANS_HOUSE_MARTHA, 0, 0, 3, sSteps_AndamansHouse_Martha},
+    {MAP_ERSAMA, LOCALID_ERSAMA_KARTIKA, 0, 0, 1, sSteps_Ersama_Kartika},
+    {MAP_ERSAMA, LOCALID_ERSAMA_SHANTILATA, 0, 0, 1, sSteps_Ersama_Shantilata},
+    {MAP_ERSAMA, LOCALID_ERSAMA_SUDARSHAN, 0, 0, 4, sSteps_Ersama_Sudarshan},
+    {MAP_ERSAMA, LOCALID_ERSAMA_BIDYUT, 0, 0, 2, sSteps_Ersama_Bidyut},
+    {MAP_ERSAMA, LOCALID_ERSAMA_TUKU, 0, 0, 2, sSteps_Ersama_Tuku},
+    {MAP_ERSAMA, LOCALID_ERSAMA_COW, 0, 0, 3, sSteps_Ersama_Cow},
+    {MAP_ERSAMA_HOUSE, LOCALID_ERSAMA_HOUSE_SABITA2, 0, 0, 3, sSteps_ErsamaHouse_Sabita2},
+    {MAP_THE_DEEP, LOCALID_THE_DEEP_GYARA_D, 0, 0, 2, sSteps_TheDeep_GyaraD},
+    {MAP_FOUR_BOAT, LOCALID_FOUR_BOAT_DUCK, 0, 0, 4, sSteps_FourBoat_Duck},
+    {MAP_FOUR_BELL, LOCALID_FOUR_BELL_CRAB, 0, 0, 4, sSteps_FourBell_Crab},
+    {MAP_FOUR_BUS, LOCALID_FOUR_BUS_BIKASH25, 0, 0, 2, sSteps_FourBus_Bikash25},
 };

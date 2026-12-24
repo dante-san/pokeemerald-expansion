@@ -844,7 +844,7 @@ void SetWarpDestinationToFixedHoleWarp(s16 x, s16 y)
         SetWarpDestination(sFixedHoleWarp.mapGroup, sFixedHoleWarp.mapNum, WARP_ID_NONE, x, y);
 }
 
-static void SetWarpDestinationToContinueGameWarp(void)
+void SetWarpDestinationToContinueGameWarp(void)
 {
     sWarpDestination = gSaveBlock1Ptr->continueGameWarp;
 }
@@ -854,6 +854,12 @@ void SetContinueGameWarpToHealLocation(u8 healLocationId)
     const struct HealLocation *healLocation = GetHealLocation(healLocationId);
     if (healLocation)
         SetWarpData(&gSaveBlock1Ptr->continueGameWarp, healLocation->mapGroup, healLocation->mapNum, WARP_ID_NONE, healLocation->x, healLocation->y);
+}
+
+// The road in front of the hall, where the last scene of the game begins
+void SetContinueGameWarpToBalugaon(void)
+{
+    SetWarpData(&gSaveBlock1Ptr->continueGameWarp, MAP_GROUP(MAP_BALUGAON_WHOLE), MAP_NUM(MAP_BALUGAON_WHOLE), WARP_ID_NONE, 31, 16);
 }
 
 void SetContinueGameWarpToDynamicWarp(int unused)

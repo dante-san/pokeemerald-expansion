@@ -28,6 +28,7 @@
 #include "random.h"
 #include "event_data.h"
 #include "overworld.h"
+#include "load_save.h"
 #include "menu.h"
 #include "fldeff_misc.h"
 #include "trainer_pokemon_sprites.h"
@@ -775,7 +776,11 @@ static void Task_Hof_HandleExit(u8 taskId)
 
 static void StartCredits(void)
 {
-    SetMainCallback2(CB2_StartCreditsSequence);
+    // Chakra: no credits over somebody else's country. You go home, and the last scene is there
+    ClearContinueGameWarpStatus();
+    SetWarpDestinationToContinueGameWarp();
+    WarpIntoMap();
+    SetMainCallback2(CB2_LoadMap);
 }
 
 #undef tDontSaveData

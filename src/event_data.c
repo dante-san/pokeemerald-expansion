@@ -204,10 +204,20 @@ u16 VarGetObjectEventGraphicsId(u8 id)
     return VarGet(VAR_OBJ_GFX_ID_0 + id);
 }
 
+// Every story flag that the engine had to spare is taken. The rest are kept in the bits of saved
+// variables that nothing uses, sixteen to each, so they are 0 in every old save too. See world/flags.py.
+static const u16 sChakraBitVars[] =
+{
+    VAR_CH_BITS0, VAR_CH_BITS1, VAR_CH_BITS2, VAR_CH_BITS3, VAR_CH_BITS4, VAR_CH_BITS5,
+    VAR_CH_BITS6, VAR_CH_BITS7, VAR_CH_BITS8, VAR_CH_BITS9, VAR_CH_BITS10, VAR_CH_BITS11,
+};
+
 u8 *GetFlagPointer(u16 id)
 {
     if (id == 0)
         return NULL;
+    else if (id >= CHAKRA_BIT_FLAGS_START && id < CHAKRA_BIT_FLAGS_START + 16 * ARRAY_COUNT(sChakraBitVars))
+        return (u8 *)GetVarPointer(sChakraBitVars[(id - CHAKRA_BIT_FLAGS_START) / 16]) + (id / 8) % 2;
     else if (id < SPECIAL_FLAGS_START)
         return &gSaveBlock1Ptr->flags[id / 8];
 #if TESTING

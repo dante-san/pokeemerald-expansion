@@ -18,6 +18,14 @@ Chakra_EventScript_Bus::
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL19, Chakra_EventScript_NewsSEAL19
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL20, Chakra_EventScript_NewsSEAL20
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL21, Chakra_EventScript_NewsSEAL21
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL22, Chakra_EventScript_NewsSEAL22
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL23, Chakra_EventScript_NewsSEAL23
+	call_if_eq VAR_ACT1_STATE, ACT1_DEEP, Chakra_EventScript_NewsDEEP
+	call_if_eq VAR_ACT1_STATE, ACT1_RAIN, Chakra_EventScript_NewsRAIN
+	call_if_eq VAR_ACT1_STATE, ACT1_COUNT, Chakra_EventScript_NewsCOUNT
+	call_if_eq VAR_ACT1_STATE, ACT1_SAFE, Chakra_EventScript_NewsSAFE
+	call_if_eq VAR_ACT1_STATE, ACT1_CHAKRA, Chakra_EventScript_NewsCHAKRA
+	call_if_eq VAR_ACT1_STATE, ACT1_CHAMPION, Chakra_EventScript_NewsCHAMPION
 	msgbox Chakra_Text_Bus, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Chakra_EventScript_BusNo
 	message Chakra_Text_BusWhere
@@ -44,6 +52,8 @@ Chakra_EventScript_Bus::
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL18, Chakra_EventScript_BusPush19
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL19, Chakra_EventScript_BusPush20
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL20, Chakra_EventScript_BusPush21
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL21, Chakra_EventScript_BusPush22
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL22, Chakra_EventScript_BusPush23
 	dynmultistack 0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
 	goto_if_eq VAR_RESULT, 0, Chakra_EventScript_BusGo0
@@ -68,6 +78,8 @@ Chakra_EventScript_Bus::
 	goto_if_eq VAR_RESULT, 19, Chakra_EventScript_BusGo19
 	goto_if_eq VAR_RESULT, 20, Chakra_EventScript_BusGo20
 	goto_if_eq VAR_RESULT, 21, Chakra_EventScript_BusGo21
+	goto_if_eq VAR_RESULT, 22, Chakra_EventScript_BusGo22
+	goto_if_eq VAR_RESULT, 23, Chakra_EventScript_BusGo23
 Chakra_EventScript_BusNo::
 	msgbox Chakra_Text_BusNo, MSGBOX_DEFAULT
 	closemessage
@@ -404,6 +416,36 @@ Chakra_EventScript_BusGo21::
 	release
 	end
 
+Chakra_EventScript_BusPush22::
+	dynmultipush Chakra_Text_BusStop22, 22
+	return
+
+Chakra_EventScript_BusGo22::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_ANDAMANS, 44, 28
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush23::
+	dynmultipush Chakra_Text_BusStop23, 23
+	return
+
+Chakra_EventScript_BusGo23::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_ERSAMA, 28, 46
+	waitstate
+	release
+	end
+
 Chakra_EventScript_NewsDONE::
 	msgbox Chakra_Text_NewsDONE, MSGBOX_DEFAULT
 	return
@@ -593,6 +635,89 @@ Chakra_Text_NewsSEAL21:
 	.string "you. It’s three days, and I’d need a\l"
 	.string "longer bus. I’ve packed you a tiffin.$"
 
+Chakra_EventScript_NewsSEAL22::
+	msgbox Chakra_Text_NewsSEAL22, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL22:
+	.string "I was sick on the boat. I was sick NEXT\n"
+	.string "to the boat. Never tell my wife. Tell her\l"
+	.string "about the elephant.\p"
+	.string "Ersama. …That’s home, nearly. That’s\n"
+	.string "forty minutes from my front door. I’ve\l"
+	.string "driven past it every day. I’ve never\l"
+	.string "once stopped there. Nobody does. You’ll\l"
+	.string "see.$"
+
+Chakra_EventScript_NewsSEAL23::
+	msgbox Chakra_Text_NewsSEAL23, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL23:
+	.string "Twenty-three. …TWENTY-THREE? I’ve\n"
+	.string "only got the one, and it’s for swimming.\p"
+	.string "It’s Paradip, isn’t it. Everybody’s\n"
+	.string "going. I’ve had five people get on this\l"
+	.string "bus, since the morning, that I’ve taken\l"
+	.string "YOU to. They won’t let me charge them,\l"
+	.string "either. Oh, I don’t charge. Well. They\l"
+	.string "won’t let me not.$"
+
+Chakra_EventScript_NewsDEEP::
+	msgbox Chakra_Text_NewsDEEP, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsDEEP:
+	.string "You’re back? Is it… it isn’t, is it. No. I’d\n"
+	.string "have heard it on the roof.\p"
+	.string "Rukmini’s still up that crane. I’ll take\n"
+	.string "you to her.$"
+
+Chakra_EventScript_NewsRAIN::
+	msgbox Chakra_Text_NewsRAIN, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsRAIN:
+	.string "Forty-one people have waved at me, and\n"
+	.string "I had the window open, and I’m wet right\l"
+	.string "through to my VEST! Listen to them!\l"
+	.string "Listen to the WIPERS!$"
+
+Chakra_EventScript_NewsCOUNT::
+	msgbox Chakra_Text_NewsCOUNT, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsCOUNT:
+	.string "IN! Get IN! I don’t want your money! I\n"
+	.string "don’t EVER want your money!$"
+
+Chakra_EventScript_NewsSAFE::
+	msgbox Chakra_Text_NewsSAFE, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSAFE:
+	.string "Four hundred and six! And I had\n"
+	.string "TWENTY-SEVEN of them! …And a goat. The\l"
+	.string "goat’s still on the bus. I think it lives\l"
+	.string "here, now.$"
+
+Chakra_EventScript_NewsCHAKRA::
+	msgbox Chakra_Text_NewsCHAKRA, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsCHAKRA:
+	.string "I can’t stop. I’ve got to be somewhere.\n"
+	.string "I’ve got to be there before YOU are! …I\l"
+	.string "didn’t say that.$"
+
+Chakra_EventScript_NewsCHAMPION::
+	msgbox Chakra_Text_NewsCHAMPION, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsCHAMPION:
+	.string "Where to? Go on. You tell ME, for once.\n"
+	.string "I’ve got a full tank, and a goat.$"
+
 Chakra_Text_Bus:
 	.string "Balugaon Express! Same bus, same horn.\n"
 	.string "Everyone rides free, I never fixed the\l"
@@ -674,4 +799,10 @@ Chakra_Text_BusStop20:
 
 Chakra_Text_BusStop21:
 	.string "Dhanushkodi$"
+
+Chakra_Text_BusStop22:
+	.string "The Andamans$"
+
+Chakra_Text_BusStop23:
+	.string "Ersama$"
 

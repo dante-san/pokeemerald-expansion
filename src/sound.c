@@ -299,6 +299,9 @@ void FadeOutBGM(u8 speed)
 
 bool8 IsBGMStopped(void)
 {
+    // A script's fadeoutbgm leaves the song paused, and a paused song never ends: a warp after it would wait for ever
+    if ((gMPlayInfo_BGM.status & MUSICPLAYER_STATUS_PAUSE) && IsFanfareTaskInactive())
+        return TRUE;
     if (!(gMPlayInfo_BGM.status & MUSICPLAYER_STATUS_TRACK))
         return TRUE;
     return FALSE;

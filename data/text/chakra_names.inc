@@ -1391,3 +1391,173 @@ Name_NurseKayal::
 	.string "Kayal$"
 Name_Selvam::
 	.string "Selvam$"
+Name_Joseph7::
+	.string "Joseph$"
+Name_Mercy::
+	.string "Mercy$"
+Name_Zubeida::
+	.string "Zubeida$"
+Name_SawPawl::
+	.string "Saw Pawl$"
+Name_Martha::
+	.string "Martha$"
+Name_Naw::
+	.string "Naw Paw$"
+Name_Prakash::
+	.string "Prakash$"
+Name_Sunita7::
+	.string "Sunita$"
+Name_Philip::
+	.string "Philip$"
+Name_Naw2::
+	.string "Naw Paw$"
+Name_Prakash2::
+	.string "Prakash$"
+Name_Sunita2::
+	.string "Sunita$"
+Name_Joseph72::
+	.string "Joseph$"
+Name_NurseFlora::
+	.string "Flora$"
+Name_Kutty::
+	.string "Kutty$"
+Name_Kuni7::
+	.string "Jhili$"
+Name_Kartika::
+	.string "Kartika$"
+Name_Shantilata::
+	.string "Shantilata$"
+Name_Sudarshan::
+	.string "Sudarshan$"
+Name_Sabita2::
+	.string "Sabita$"
+Name_Bidyut::
+	.string "Bidyut$"
+Name_Rinku2::
+	.string "Rinku$"
+Name_Gadadhar2::
+	.string "Gadadhar$"
+Name_Jhili2::
+	.string "Jhili$"
+Name_Ananya2::
+	.string "Ananya$"
+Name_Pagla::
+	.string "Pagli$"
+Name_NurseSnehalata::
+	.string "Snehalata$"
+Name_Khirod::
+	.string "Khirod$"
+Name_Rokeya3::
+	.string "Rokeya$"
+Name_Hiren3::
+	.string "Hiren$"
+Name_Dolma3::
+	.string "Dolma$"
+Name_Ramji3::
+	.string "Ramji$"
+Name_Ammini3::
+	.string "Ammini$"
+Name_Kelumani::
+	.string "Keluni$"
+Name_Sasmi::
+	.string "Sasmi$"
+Name_Damo::
+	.string "Gokul$"
+Name_Kelumani23::
+	.string "Keluni$"
+Name_Sasmi23::
+	.string "Sasmi$"
+Name_Damo23::
+	.string "Gokul$"
+Name_Kabita23::
+	.string "Kabita$"
+Name_Prasanta23::
+	.string "Prasanta$"
+Name_Prasanta3::
+	.string "Prasanta$"
+Name_Aja5::
+	.string "Aja$"
+Name_Prasanta5::
+	.string "Prasanta$"
+Name_Gopal::
+	.string "Gopal$"
+Name_Bikash5::
+	.string "Bikash$"
+Name_Aja6::
+	.string "Aja$"
+Name_Ma6::
+	.string "Ma$"
+Name_Ramji6::
+	.string "Ramji$"
+Name_Dolma6::
+	.string "Dolma$"
+Name_Hiren6::
+	.string "Hiren$"
+Name_Rokeya6::
+	.string "Rokeya$"
+Name_Ammini6::
+	.string "Ammini$"
+Name_Kalia6::
+	.string "Kalia$"
+Name_Mausi6::
+	.string "Mausi$"
+Name_Prasanta6::
+	.string "Prasanta$"
+Name_Prasanta7::
+	.string "Prasanta$"
+Name_Nilamani25::
+	.string "Nilamani$"
+Name_Dulari25::
+	.string "Dulari$"
+Name_Baidhar25::
+	.string "Baidhar$"
+Name_Bikash25::
+	.string "Bikash$"
+Name_Bina25::
+	.string "Bina$"
+Name_Kalpana25::
+	.string "Kalpana$"
+Name_Barsha25::
+	.string "Barsha$"
+Name_Dibakar25::
+	.string "Dibakar$"
+Name_Dipti25::
+	.string "Dipti$"
+Name_Budhan25::
+	.string "Budhan$"
+Name_Salome25::
+	.string "Salome$"
+Name_Purna25::
+	.string "Purna$"
+Name_Jamuna25::
+	.string "Jamuna$"
+Name_Ismat25::
+	.string "Captain Ismat$"
+Name_Rokeya25::
+	.string "Rokeya$"
+Name_Hiren25::
+	.string "Hiren$"
+Name_Banri25::
+	.string "Banri$"
+Name_Dolma25::
+	.string "Dolma$"
+Name_Ramji25::
+	.string "Ramji$"
+Name_Ammini25::
+	.string "Ammini$"
+Name_Farrokh25::
+	.string "Farrokh$"
+Name_Moomal25::
+	.string "Moomal$"
+Name_Harpreet25::
+	.string "Harpreet$"
+Name_Nafisa25::
+	.string "Nafisa$"
+Name_Tsering25::
+	.string "Tsering$"
+Name_Selvi25::
+	.string "Selvi$"
+Name_Joseph25::
+	.string "Joseph$"
+Name_Ananya25::
+	.string "Ms Mohanty$"

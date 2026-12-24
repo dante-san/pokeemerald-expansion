@@ -673,6 +673,8 @@ extern const u8 PunjabCentre_EventScript_WhiteOut[];
 extern const u8 DelhiCentre_EventScript_WhiteOut[];
 extern const u8 LadakhCentre_EventScript_WhiteOut[];
 extern const u8 DhanushkodiCentre_EventScript_WhiteOut[];
+extern const u8 AndamansCentre_EventScript_WhiteOut[];
+extern const u8 ErsamaCentre_EventScript_WhiteOut[];
 // [/chakra whiteout]
 extern const u8 EventScript_AfterWhiteOutHeal_Frlg[];
 extern const u8 EventScript_AfterWhiteOutHealMsgPreFirstBoss[];

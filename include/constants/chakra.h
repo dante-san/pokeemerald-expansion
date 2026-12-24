@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x866F      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xA013      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -769,6 +769,42 @@
 #define FLAG_CH_DPOINT3                          0x3C6
 #define FLAG_CH_SEAL21                           0x3C9
 #define FLAG_CH_TM_SELVI                         0x3CA
+#define FLAG_CH_SEEN_ANDAMANS                    0x3CC
+#define FLAG_CH_ITEM_ANDAMANS_1                  0x3CE
+#define FLAG_CH_ITEM_ANDAMANS_2                  0x3CF
+#define FLAG_CH_ITEM_ANDAMANS_3                  0x3D0
+#define FLAG_CH_ITEM_ANDAMANS_4                  0x3D1
+#define FLAG_CH_SEAL22                           0x3D2
+#define FLAG_CH_TM_JOSEPH                        0x3D4
+#define FLAG_CH_MOLTRES                          0x3D5
+#define FLAG_CH_SEEN_ERSAMA                      0x3D6
+#define FLAG_CH_ITEM_ERSAMA_1                    0x3D9
+#define FLAG_CH_ITEM_ERSAMA_2                    0x3DA
+#define FLAG_CH_ITEM_ERSAMA_3                    0x3DB
+#define FLAG_CH_SEAL23                           0x3DC
+#define FLAG_CH_TM_ANANYA                        0x3DD
+#define FLAG_CH_QUAY                             0x3DE
+#define FLAG_CH_DEEPCOME                         0x3E1
+#define FLAG_CH_CORD1                            0x3E7
+#define FLAG_CH_CORD2                            0x4F2
+#define FLAG_CH_CORD3                            0x4F5
+#define FLAG_CH_CORD4                            0x3000
+#define FLAG_CH_TENSTART                         0x3001
+#define FLAG_CH_PRASGONE                         0x3002
+#define FLAG_CH_IN_MA                            0x3003
+#define FLAG_CH_IN_TREE                          0x3004
+#define FLAG_CH_IN_FIELD                         0x3005
+#define FLAG_CH_IN_POTATO                        0x3006
+#define FLAG_CH_IN_TRUNK                         0x3007
+#define FLAG_CH_IN_BED                           0x3008
+#define FLAG_CH_IN_BOAT                          0x3009
+#define FLAG_CH_IN_LADDER                        0x300A
+#define FLAG_CH_IN_BUS                           0x300B
+#define FLAG_CH_HE_CAME                          0x300C
+#define FLAG_CH_PUTDOWN                          0x300D
+#define FLAG_CH_SAFENIGHT                        0x300E
+#define FLAG_CH_PRASTALK                         0x300F
+#define FLAG_CH_BINATEA                          0x3010
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.

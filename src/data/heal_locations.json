@@ -559,6 +559,26 @@
       "respawn_npc": "LOCALID_DHANUSHKODI_CENTRE_NURSE_KAYAL",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_ANDAMANS",
+      "map": "MAP_ANDAMANS",
+      "x": 35,
+      "y": 38,
+      "respawn_map": "MAP_ANDAMANS_CENTRE",
+      "respawn_npc": "LOCALID_ANDAMANS_CENTRE_NURSE_FLORA",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_ERSAMA",
+      "map": "MAP_ERSAMA",
+      "x": 34,
+      "y": 38,
+      "respawn_map": "MAP_ERSAMA_CENTRE",
+      "respawn_npc": "LOCALID_ERSAMA_CENTRE_NURSE_SNEHALATA",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

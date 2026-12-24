@@ -347,5 +347,21 @@
 #define VAR_CH_GATES                             0x405C
 #define VAR_CH_GYMTYPE                           0x405F
 #define VAR_CH_JONAKI                            0x4061
+#define VAR_CH_BITS0                             0x4062
+#define VAR_CH_BITS1                             0x4064
+#define VAR_CH_BITS2                             0x4065
+#define VAR_CH_BITS3                             0x4066
+#define VAR_CH_BITS4                             0x4067
+#define VAR_CH_BITS5                             0x4068
+#define VAR_CH_BITS6                             0x406A
+#define VAR_CH_BITS7                             0x406B
+#define VAR_CH_BITS8                             0x406C
+#define VAR_CH_BITS9                             0x406D
+#define VAR_CH_BITS10                            0x406E
+#define VAR_CH_BITS11                            0x4070
+#define VAR_CH_HEADS                             0x4073
+#define VAR_CH_BATCH                             0x4075
+#define VAR_CH_CLIMB                             0x4076
+#define VAR_CH_ENDING                            0x4077
 // [/chakra saved numbers]
 #endif // GUARD_CONSTANTS_VARS_H
