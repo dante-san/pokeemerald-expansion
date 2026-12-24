@@ -744,7 +744,7 @@ Bhubaneswar_Text_12:
 	.string "says.$"
 
 Bhubaneswar_Text_13:
-	.string "Farida’s film has passed forty million.\n"
+	.string "Minakshi’s film has passed forty million.\n"
 	.string "My editor wants the angry version.\l"
 	.string "There isn’t one. He isn’t angry. That’s\l"
 	.string "why nobody can stop watching.$"

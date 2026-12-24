@@ -247,7 +247,7 @@ KhordhaOffice_Text_Aai:
 
 KhordhaOffice_Text_Farida:
 	.string "Everyone in the room is standing.\n"
-	.string "Farida has her camera up. Her hands are\l"
+	.string "Minakshi has her camera up. Her hands are\l"
 	.string "shaking, and she doesn’t stop.$"
 
 KhordhaOffice_Text_Prasanta4:

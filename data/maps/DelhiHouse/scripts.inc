@@ -38,7 +38,7 @@ DelhiHouse_Text_2:
 	.string "It’s back on. I got the box down, and I\n"
 	.string "found one. The fourth of March, 1986. I\l"
 	.string "put it in.\p"
-	.string "“…read by Salma Zubair.” There. And\n"
+	.string "“…read by Suchitra Jagdish.” There. And\n"
 	.string "then it’s just the news. There’s a\l"
 	.string "strike at a jute mill. I listened to all\l"
 	.string "of it.$"

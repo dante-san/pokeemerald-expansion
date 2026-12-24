@@ -124,10 +124,11 @@ JonakiDeck_Text_5:
 	.string "can do that. They’re mostly tired.$"
 
 JonakiDeck_Text_6:
-	.string "Bosun. Nazir. I came aboard in ’71, off\n"
-	.string "Kutubdia. There was nobody to scrub\l"
-	.string "with, so I started at that end. When I\l"
-	.string "got to this end, that end wanted doing.\p"
+	.string "Bosun. Nityananda. I came aboard in ’71,\n"
+	.string "off Kutubdia. There was nobody to\l"
+	.string "scrub with, so I started at that end.\l"
+	.string "When I got to this end, that end wanted\l"
+	.string "doing.\p"
 	.string "You can see through me a bit. I’m told\n"
 	.string "it’s not catching.$"
 

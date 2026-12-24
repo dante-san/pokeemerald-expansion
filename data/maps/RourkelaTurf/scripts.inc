@@ -605,7 +605,7 @@ RourkelaTurf_EventScript_RoadMon::
 
 RourkelaTurf_Text_1:
 	.string "THE STADIUM. POKéMON GYM.\p"
-	.string "Leader: Salome Minz. Nobody goes in\n"
+	.string "Leader: Maitreyi Minz. Nobody goes in\n"
 	.string "alone. If you’ve come alone, wait there.\l"
 	.string "Somebody’ll have you.$"
 

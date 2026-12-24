@@ -12566,7 +12566,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thunder Shock
 
 === TRAINER_FARIDA ===
-Name: Farida
+Name: Minakshi
 Class: Birdwatcher
 Pic: Chakra Birdwatcher
 Gender: Female
@@ -12792,7 +12792,7 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_SALIM ===
-Name: Salim
+Name: Sarbeswar
 Class: Dam Engineer
 Pic: Chakra Engineer
 Gender: Male
@@ -13798,7 +13798,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_RESHMA ===
-Name: Reshma
+Name: Rasmita
 Class: Forest Ranger
 Pic: Chakra Ranger
 Gender: Female
@@ -13836,7 +13836,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_ELINA ===
-Name: Elina
+Name: Sukanya
 Class: Birdwatcher
 Pic: Chakra Birdwatcher
 Gender: Female
@@ -14016,7 +14016,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leech Seed
 
 === TRAINER_CH_SALOME ===
-Name: Salome
+Name: Maitreyi
 Class: Leader
 Pic: Chakra Salome
 Gender: Female
@@ -14255,7 +14255,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Leech Seed
 
 === TRAINER_CH_SALOME7 ===
-Name: Salome
+Name: Maitreyi
 Class: Leader
 Pic: Chakra Salome
 Gender: Female
@@ -14359,7 +14359,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_JOSEF ===
-Name: Patras
+Name: Paras
 Class: Night Shift
 Pic: Chakra Shade
 Gender: Male
@@ -14382,7 +14382,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Headbutt
 
 === TRAINER_CH_RAHIM ===
-Name: Rahim
+Name: Ramdhan
 Class: Night Shift
 Pic: Chakra Shade
 Gender: Male
@@ -14499,7 +14499,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_FIROZ ===
-Name: Firoz
+Name: Subhransu
 Class: Reporter
 Pic: Chakra News
 Gender: Male
@@ -14544,7 +14544,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_MARIT ===
-Name: Marit
+Name: Manjari
 Class: Birdwatcher
 Pic: Chakra Trekker
 Gender: Female
@@ -14658,7 +14658,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_HABIBUL ===
-Name: Habibul
+Name: Haradhan
 Class: Answerer
 Pic: Chakra Answerer
 Gender: Male
@@ -14757,7 +14757,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CH_MEHRUN ===
-Name: Mehrun
+Name: Manorama
 Class: Loom Weaver
 Pic: Chakra Weaver
 Gender: Female
@@ -15815,7 +15815,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Will-O-Wisp
 
 === TRAINER_CH_NAZIR9 ===
-Name: Nazir
+Name: Nityananda
 Class: Crew
 Pic: Chakra Shade
 Gender: Male
@@ -15838,7 +15838,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Minimize
 
 === TRAINER_CH_GAFUR9 ===
-Name: Gafur
+Name: Gobardhan
 Class: Crew
 Pic: Chakra Shade
 Gender: Male
@@ -15884,7 +15884,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Trick
 
 === TRAINER_CH_PETER9 ===
-Name: Peter
+Name: Pravir
 Class: Crew
 Pic: Chakra Shade
 Gender: Male
@@ -16007,7 +16007,7 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Heavy Slam
 
 === TRAINER_CH_ISMAT9 ===
-Name: Ismat
+Name: Tarangini
 Class: Leader
 Pic: Chakra Ismat
 Gender: Female
@@ -16137,7 +16137,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Sucker Punch
 
 === TRAINER_CH_ROKEYA2 ===
-Name: Rokeya
+Name: Rupsa
 Class: Leader
 Pic: Chakra Rokeya
 Gender: Female
@@ -16348,7 +16348,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Energy Ball
 
 === TRAINER_CH_NEIL2 ===
-Name: Neil
+Name: Nalin
 Class: Answerer
 Pic: Chakra Answerer
 Gender: Male
@@ -16655,7 +16655,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Discharge
 
 === TRAINER_CH_ANNAMMA2 ===
-Name: Annamma
+Name: Devayani
 Class: Dam Engineer
 Pic: Chakra Engineer
 Gender: Female
@@ -16771,7 +16771,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Surf
 
 === TRAINER_CH_SALIM2 ===
-Name: Salim
+Name: Sachin
 Class: Local
 Pic: Chakra Trekker
 Gender: Male
@@ -16794,7 +16794,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Flamethrower
 
 === TRAINER_CH_LORNA2 ===
-Name: Lorna
+Name: Mugdha
 Class: Student
 Pic: Chakra Student
 Gender: Female
@@ -16816,7 +16816,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Drill Peck
 
 === TRAINER_CH_FARROKH2 ===
-Name: Farrokh
+Name: Ratnakar
 Class: Leader
 Pic: Chakra Farrokh
 Gender: Male
@@ -17158,7 +17158,7 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Psychic
 
 === TRAINER_CH_NAFISA2 ===
-Name: Nafisa
+Name: Nandini
 Class: Leader
 Pic: Chakra Nafisa
 Gender: Female
@@ -17476,7 +17476,7 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Fake Out
 
 === TRAINER_CH_JOSEPH72 ===
-Name: Joseph
+Name: Agnimitra
 Class: Leader
 Pic: Chakra Joseph
 Gender: Male
@@ -18290,7 +18290,7 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Sucker Punch
 
 === TRAINER_CH_SALOME98 ===
-Name: Salome
+Name: Maitreyi
 Class: Leader
 Pic: Chakra Salome
 Gender: Female

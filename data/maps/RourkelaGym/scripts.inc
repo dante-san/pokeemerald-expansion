@@ -827,7 +827,7 @@ RourkelaGym_Text_5:
 	.string "It’s on the board, if you forget.$"
 
 RourkelaGym_Text_6:
-	.string "Salome likes to hit one of you with\n"
+	.string "Maitreyi likes to hit one of you with\n"
 	.string "everything. So don’t both stand there\l"
 	.string "going “ow”. She’ll go for whoever looks\l"
 	.string "lonely.$"
@@ -1144,7 +1144,7 @@ RourkelaGym_Text_71:
 	.string "“THAT’S what I’m for.”$"
 
 RourkelaGym_Text_72:
-	.string "What? …Go on up. Go on! Salome’s\n"
+	.string "What? …Go on up. Go on! Maitreyi’s\n"
 	.string "waiting!$"
 
 RourkelaGym_Text_73:
@@ -1318,7 +1318,7 @@ RourkelaGym_Text_108:
 
 RourkelaGym_Text_109:
 	.string "{PLAYER} received the Team Seal from\n"
-	.string "Salome!$"
+	.string "Maitreyi!$"
 
 RourkelaGym_Text_110:
 	.string "Reflect. It isn’t for YOU. It covers\n"

@@ -2021,8 +2021,8 @@ MumbaiGym_Text_18:
 	.string "commuter. You look at people.$"
 
 MumbaiGym_Text_19:
-	.string "Daruwala, night superintendent. I’m not\n"
-	.string "in any movement. I’ve got eight million\l"
+	.string "Dalvi, night superintendent. I’m not in\n"
+	.string "any movement. I’ve got eight million\l"
 	.string "passengers, and every one of them is a\l"
 	.string "movement.$"
 
@@ -2107,7 +2107,7 @@ MumbaiGym_Text_37:
 	.string "…You all KNOW?$"
 
 MumbaiGym_Text_38:
-	.string "“Since the first week, Daruwala saheb.”$"
+	.string "“Since the first week, Dalvi saheb.”$"
 
 MumbaiGym_Text_39:
 	.string "There’s a noise. It’s feet.$"
@@ -2141,7 +2141,7 @@ MumbaiGym_Text_45:
 
 MumbaiGym_Text_46:
 	.string "{PLAYER} received the Tide Seal from\n"
-	.string "Farrokh!$"
+	.string "Ratnakar!$"
 
 MumbaiGym_Text_47:
 	.string "What’s the date? The eighth. It’s due at\n"

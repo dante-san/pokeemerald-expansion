@@ -716,7 +716,7 @@ AndamansGym_Text_17:
 AndamansGym_Text_18:
 	.string "I wasn’t always up here. I’d a boat. I\n"
 	.string "was out past the reef, one morning. It\l"
-	.string "was the day after Christmas. Flat as a\l"
+	.string "was the end of December. Flat as a\l"
 	.string "plate. I was having my coffee.$"
 
 AndamansGym_Text_19:
@@ -789,7 +789,7 @@ AndamansGym_Text_33:
 
 AndamansGym_Text_34:
 	.string "{PLAYER} received the Ember Seal from\n"
-	.string "Joseph!$"
+	.string "Agnimitra!$"
 
 AndamansGym_Text_35:
 	.string "I’ll tell you what’s underneath. I’ve had\n"

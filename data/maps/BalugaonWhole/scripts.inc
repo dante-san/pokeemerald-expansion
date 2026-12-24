@@ -2216,7 +2216,7 @@ BalugaonWhole_Text_55:
 	.string "it, with the wind on it.$"
 
 BalugaonWhole_Text_56:
-	.string "I’m the door. Salome said, “Send the\n"
+	.string "I’m the door. Maitreyi said, “Send the\n"
 	.string "goalie.” I’ve had ninety-one put past\l"
 	.string "me. I can tell you all of them. I can’t\l"
 	.string "tell you one that I stopped.$"

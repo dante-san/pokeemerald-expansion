@@ -328,10 +328,10 @@ CuttackRoofs_Text_1:
 	.string "go.\p"
 	.string "Go across the bridge. Everyone’s up\n"
 	.string "here today. Mind the bridge. Mind the\l"
-	.string "kites. Mind Salma.$"
+	.string "kites. Mind Suchitra.$"
 
 CuttackRoofs_Text_2:
-	.string "You cut SALMA’s line? With one of my\n"
+	.string "You cut SUCHITRA’s line? With one of my\n"
 	.string "kites? I’m putting that in the window.\l"
 	.string "“As flown by.”$"
 
@@ -344,7 +344,7 @@ CuttackRoofs_Text_4:
 	.string "You can go. Slowly. Lift the left one.$"
 
 CuttackRoofs_Text_5:
-	.string "Salma’s on the big roof. Nobody’s cut\n"
+	.string "Suchitra’s on the big roof. Nobody’s cut\n"
 	.string "her line since the summer. She keeps the\l"
 	.string "ones she’s cut on a nail. There’s no room\l"
 	.string "on the nail.$"
@@ -362,14 +362,14 @@ CuttackRoofs_Text_8:
 	.string "here. If she shouts “lunch”, I am.$"
 
 CuttackRoofs_Text_9:
-	.string "New shoes on my roof. Do you fly? Rafiq\n"
-	.string "Chacha’s got a spare. There’s only one\l"
-	.string "rule. When somebody’s line gets cut,\l"
-	.string "everybody shouts, and then everybody\l"
-	.string "runs to find the kite.$"
+	.string "New shoes on my roof. Do you fly?\n"
+	.string "Raghunath Mausa’s got a spare. There’s\l"
+	.string "only one rule. When somebody’s line gets\l"
+	.string "cut, everybody shouts, and then\l"
+	.string "everybody runs to find the kite.$"
 
 CuttackRoofs_Text_10:
-	.string "Fly against Salma?$"
+	.string "Fly against Suchitra?$"
 
 CuttackRoofs_Text_11:
 	.string "Up, then! Higher. HIGHER. The wind’s\n"
@@ -396,7 +396,7 @@ CuttackRoofs_Text_15:
 CuttackRoofs_Text_16:
 	.string "You let it go where it wants. It swings\n"
 	.string "right round, wide, and comes up behind\l"
-	.string "hers. Salma stops smiling. Then she\l"
+	.string "hers. Suchitra stops smiling. Then she\l"
 	.string "smiles more.$"
 
 CuttackRoofs_Text_17:
@@ -527,8 +527,9 @@ CuttackRoofs_Text_42:
 	.string "Shh. Downstairs they think I’m too old\n"
 	.string "for this. My grandson thinks HE’s\l"
 	.string "teaching ME.\p"
-	.string "I cut Rafiq’s father’s line in 1961. I’ve\n"
-	.string "never told Rafiq. Don’t you, either.$"
+	.string "I cut Raghunath’s father’s line in 1961.\n"
+	.string "I’ve never told Raghunath. Don’t you,\l"
+	.string "either.$"
 
 CuttackRoofs_Text_43:
 	.string "Fletchling is flying circles round the\n"
@@ -551,9 +552,9 @@ CuttackRoofs_Text_46:
 	.string "nine times. It’s called Pigeon.$"
 
 CuttackRoofs_Text_47:
-	.string "Pigeon went up next to Salma’s big one!\n"
-	.string "They didn’t cut each other. They just\l"
-	.string "flew.$"
+	.string "Pigeon went up next to Suchitra’s big\n"
+	.string "one! They didn’t cut each other. They\l"
+	.string "just flew.$"
 
 CuttackRoofs_Text_48:
 	.string "This one’s called Kite.$"

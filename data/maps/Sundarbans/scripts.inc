@@ -574,7 +574,7 @@ Sundarbans_Text_50:
 
 Sundarbans_Text_51:
 	.string "{PLAYER} received the Remedy Seal from\n"
-	.string "Rokeya!$"
+	.string "Rupsa!$"
 
 Sundarbans_Text_52:
 	.string "Sludge Bomb. Read the label. Then read\n"

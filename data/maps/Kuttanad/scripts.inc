@@ -430,7 +430,7 @@ Kuttanad_Movement_21:
 
 Kuttanad_Text_22:
 	.string "She used to send me up a fish curry. On\n"
-	.string "Fridays. With a cloth on. Mariamma.$"
+	.string "Fridays. With a cloth on. Kalyani.$"
 
 Kuttanad_Text_23:
 	.string "I did the sum again last night. I do it\n"
@@ -567,7 +567,7 @@ Kuttanad_Text_49:
 Kuttanad_Text_50:
 	.string "They’ve gone up to Bombay. They’re\n"
 	.string "after boats. Every boat that anybody’ll\l"
-	.string "lend them. Go to Farrokh. He’s never\l"
+	.string "lend them. Go to Ratnakar. He’s never\l"
 	.string "joined anything in his life, but he\l"
 	.string "knows where everything IS.$"
 

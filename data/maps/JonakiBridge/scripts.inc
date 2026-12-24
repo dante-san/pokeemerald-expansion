@@ -552,7 +552,7 @@ JonakiBridge_Text_21:
 
 JonakiBridge_Text_22:
 	.string "{PLAYER} received the Watch Seal from\n"
-	.string "Captain Ismat!$"
+	.string "Captain Tarangini!$"
 
 JonakiBridge_Text_23:
 	.string "Shadow Ball. It’s only the dark. It’s\n"
@@ -693,7 +693,7 @@ JonakiBridge_Text_53:
 
 JonakiBridge_Text_54:
 	.string "She slows down. She’s never slowed down.\n"
-	.string "Peter’s put his cup down.$"
+	.string "Pravir’s put his cup down.$"
 
 JonakiBridge_Text_55:
 	.string "It sings, and it stops, in the middle of\n"

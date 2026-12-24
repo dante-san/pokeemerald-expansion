@@ -1152,7 +1152,8 @@ Cuttack_Text_35:
 
 Cuttack_Text_36:
 	.string "You went over the roofs! Did you see\n"
-	.string "Salma’s kite? Did you see it from ABOVE?$"
+	.string "Suchitra’s kite? Did you see it from\l"
+	.string "ABOVE?$"
 
 Cuttack_Text_37:
 	.string "That one’s a cat’s eye. It’s worth ten.\n"
@@ -1505,7 +1506,7 @@ Cuttack_Text_105:
 
 Cuttack_Text_106:
 	.string "“If it’s about the ladder, we gave it to\n"
-	.string "Salma!”$"
+	.string "Suchitra!”$"
 
 Cuttack_Text_107:
 	.string "A baby’s laughing at something. Now\n"

@@ -663,7 +663,7 @@ DelhiGym_Text_37:
 
 DelhiGym_Text_38:
 	.string "There. That’s thirty-seven. Hello. I’m\n"
-	.string "Nafisa. There are nine hundred and\l"
+	.string "Nandini. There are nine hundred and\l"
 	.string "twelve people in my tunnel. I’m only\l"
 	.string "telling you because I’d want to be told.$"
 
@@ -713,7 +713,7 @@ DelhiGym_Text_48:
 
 DelhiGym_Text_49:
 	.string "{PLAYER} received the Crossing Seal\n"
-	.string "from Nafisa!$"
+	.string "from Nandini!$"
 
 DelhiGym_Text_50:
 	.string "The League’s shut, I’m afraid. They\n"

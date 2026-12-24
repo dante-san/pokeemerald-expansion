@@ -336,7 +336,7 @@ PunjabGym_Text_32:
 
 PunjabGym_Text_33:
 	.string "The League’s shut its doors. They say\n"
-	.string "it’s the lights. Go and see Nafisa, at\l"
+	.string "it’s the lights. Go and see Nandini, at\l"
 	.string "the metro. She was in here last week,\l"
 	.string "washing up. She never SAID who she was.\l"
 	.string "I only found out because everybody\l"

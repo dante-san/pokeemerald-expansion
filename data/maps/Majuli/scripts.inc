@@ -1535,7 +1535,7 @@ Majuli_Text_51:
 	.string "the same worms.$"
 
 Majuli_Text_52:
-	.string "Rokeya said to ask me what? …“How are\n"
+	.string "Rupsa said to ask me what? …“How are\n"
 	.string "you SLEEPING.” Ha. Tell her, in a\l"
 	.string "different place every year.$"
 

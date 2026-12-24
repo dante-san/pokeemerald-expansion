@@ -1114,7 +1114,8 @@ ErsamaGym_Text_91:
 	.string "You give her the chalk.$"
 
 ErsamaGym_Text_92:
-	.string "Joseph’s. Is he…? Is she…? Good. Good.$"
+	.string "Agnimitra’s. Is he…? Is she…? Good.\n"
+	.string "Good.$"
 
 ErsamaGym_Text_93:
 	.string "There’s about enough for one more. She\n"
@@ -1155,8 +1156,8 @@ ErsamaGym_Text_102:
 	.string "round the end of the wall.$"
 
 ErsamaGym_Text_103:
-	.string "{PLAYER} received the Door Seal from\n"
-	.string "Ananya!$"
+	.string "{PLAYER} received the Door Seal from Ms\n"
+	.string "Mohanty!$"
 
 ErsamaGym_Text_104:
 	.string "Twenty-three. I’ve got to write that\n"
@@ -1164,7 +1165,7 @@ ErsamaGym_Text_104:
 	.string "form stops at sixteen.$"
 
 ErsamaGym_Text_105:
-	.string "Captain Ismat’s sent word. She’s off\n"
+	.string "Captain Tarangini’s sent word. She’s off\n"
 	.string "Paradip. She’s found where it’s lying,\l"
 	.string "and she can’t go down to it. She says\l"
 	.string "that it won’t listen to an engine. She\l"

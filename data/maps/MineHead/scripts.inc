@@ -613,12 +613,12 @@ MineHead_Text_4:
 	.string "PHAGUA TOPPO, 24. The paint’s still wet.$"
 
 MineHead_Text_5:
-	.string "PATRAS TIRKEY, 31. Somebody’s left a\n"
+	.string "PARAS TIRKEY, 31. Somebody’s left a\n"
 	.string "mouth organ. It’s in a plastic bag, for\l"
 	.string "the rain.$"
 
 MineHead_Text_6:
-	.string "RAHIM ANSARI, 28. “HE COULD WHISTLE\n"
+	.string "RAMDHAN SOREN, 28. “HE COULD WHISTLE\n"
 	.string "BOTH PARTS.”$"
 
 MineHead_Text_7:
@@ -866,9 +866,9 @@ MineHead_Text_58:
 	.string "They’d got picks, though.$"
 
 MineHead_Text_59:
-	.string "Phagua Toppo. Patras Tirkey. Rahim\n"
-	.string "Ansari. You’ve got to say it as if\l"
-	.string "they’re only in the next room.$"
+	.string "Phagua Toppo. Paras Tirkey. Ramdhan\n"
+	.string "Soren. You’ve got to say it as if they’re\l"
+	.string "only in the next room.$"
 
 MineHead_Text_60:
 	.string "I did it last night, same as always. I\n"

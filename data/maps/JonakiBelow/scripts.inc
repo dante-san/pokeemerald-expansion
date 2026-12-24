@@ -475,7 +475,7 @@ JonakiBelow_Text_12:
 	.string "And out!$"
 
 JonakiBelow_Text_13:
-	.string "Peter D’Souza. I sat up with a boat off\n"
+	.string "Pravir Naik. I sat up with a boat off\n"
 	.string "Goa, once, talking to her, till she came\l"
 	.string "in. She came in. Then I leant out to\l"
 	.string "wave.$"
@@ -487,8 +487,8 @@ JonakiBelow_Text_14:
 
 JonakiBelow_Text_15:
 	.string "Budge up, there’s room. That one’s\n"
-	.string "Peter’s, that one’s Nazir’s. Mine’s the\l"
-	.string "top. I like to see out.$"
+	.string "Pravir’s, that one’s Nityananda’s. Mine’s\l"
+	.string "the top. I like to see out.$"
 
 JonakiBelow_Text_16:
 	.string "Are you from the shore? From PARADIP?\n"
@@ -788,7 +788,7 @@ JonakiBelow_Text_77:
 	.string "Let me have till it’s light.$"
 
 JonakiBelow_Text_78:
-	.string "Listen. Rokeya-di, at home, in the\n"
+	.string "Listen. Rupsa-di, at home, in the\n"
 	.string "Sundarbans. She’s got Raikou. In a ring\l"
 	.string "of iron. I helped her to put it up. It\l"
 	.string "doesn’t sleep. It just looks at you.$"

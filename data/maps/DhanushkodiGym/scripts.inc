@@ -1261,10 +1261,10 @@ DhanushkodiGym_Text_79:
 
 DhanushkodiGym_Text_80:
 	.string "You’ll have to go all the way round. Do\n"
-	.string "you know Joseph? He’s in the Andamans.\l"
-	.string "He lives next to a volcano. I asked him,\l"
-	.string "isn’t it dangerous? He said, “It’s in the\l"
-	.string "mornings she’s bad.”$"
+	.string "you know Agnimitra? He’s in the\l"
+	.string "Andamans. He lives next to a volcano. I\l"
+	.string "asked him, isn’t it dangerous? He said,\l"
+	.string "“It’s in the mornings she’s bad.”$"
 
 DhanushkodiGym_Text_81:
 	.string "She gives you a feather. It’s quite\n"

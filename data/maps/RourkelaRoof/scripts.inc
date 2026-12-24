@@ -454,10 +454,10 @@ RourkelaRoof_Text_30:
 	.string "What was her name?$"
 
 RourkelaRoof_Text_31:
-	.string "…Nobody’s asked me that. Mariamma.$"
+	.string "…Nobody’s asked me that. Kalyani.$"
 
 RourkelaRoof_Text_32:
-	.string "Mariamma.$"
+	.string "Kalyani.$"
 
 RourkelaRoof_Text_33:
 	.string "He’s going to make it STOP. He’s going to\n"
@@ -544,8 +544,8 @@ RourkelaRoof_Text_52:
 
 RourkelaRoof_Text_53:
 	.string "It’s steel, with a dent in it. There’s a\n"
-	.string "name scratched on the bottom.\l"
-	.string "MARIAMMA. HANDS OFF.$"
+	.string "name scratched on the bottom. KALYANI.\l"
+	.string "HANDS OFF.$"
 
 RourkelaRoof_Text_54:
 	.string "She puts it with the others.$"

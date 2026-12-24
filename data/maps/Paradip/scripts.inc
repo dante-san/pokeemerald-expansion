@@ -1686,9 +1686,9 @@ Paradip_Text_3:
 	.string "on the coast.$"
 
 Paradip_Text_4:
-	.string "That’s Rosy. Forty tonnes, and she can\n"
-	.string "put a box down on an egg. I’ve done it.\l"
-	.string "We don’t talk about the first egg.$"
+	.string "That’s Gajalaxmi. Forty tonnes, and she\n"
+	.string "can put a box down on an egg. I’ve done\l"
+	.string "it. We don’t talk about the first egg.$"
 
 Paradip_Text_5:
 	.string "I drove her all through that night on\n"

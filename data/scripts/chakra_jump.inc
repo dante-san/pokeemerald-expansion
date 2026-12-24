@@ -1521,7 +1521,8 @@ Chakra_Text_JumpNow5:
 	.string "Budhan’s gym is at the top, two maps up.$"
 
 Chakra_Text_JumpNow6:
-	.string "Salome’s gym is by the turf, to the east.$"
+	.string "Maitreyi’s gym is by the turf, to the\n"
+	.string "east.$"
 
 Chakra_Text_JumpNow7:
 	.string "Go east, down to the landing.$"
@@ -1540,7 +1541,7 @@ Chakra_Text_JumpNow11:
 	.string "Talk to Rukmini, by the crane.$"
 
 Chakra_Text_JumpNow12:
-	.string "Rokeya’s clinic is on the water.$"
+	.string "Rupsa’s clinic is on the water.$"
 
 Chakra_Text_JumpNow13:
 	.string "Hiren’s gym is the silk house.$"
@@ -1562,8 +1563,9 @@ Chakra_Text_JumpNow17:
 	.string "the gate house.$"
 
 Chakra_Text_JumpNow18:
-	.string "Farrokh is on the last train, in the last\n"
-	.string "carriage. The station’s under the clock.$"
+	.string "Ratnakar is on the last train, in the\n"
+	.string "last carriage. The station’s under the\l"
+	.string "clock.$"
 
 Chakra_Text_JumpNow19:
 	.string "Go home to Balugaon. Everybody’s\n"
@@ -1578,7 +1580,7 @@ Chakra_Text_JumpNow21:
 	.string "chimneys. You’ve got one breath.$"
 
 Chakra_Text_JumpNow22:
-	.string "Nafisa’s under the ground, in the dark.\n"
+	.string "Nandini’s under the ground, in the dark.\n"
 	.string "Ask everybody who they are.$"
 
 Chakra_Text_JumpNow23:
@@ -1590,7 +1592,7 @@ Chakra_Text_JumpNow24:
 	.string "rails, not the sheet.$"
 
 Chakra_Text_JumpNow25:
-	.string "Joseph’s inside the volcano. Stand on\n"
+	.string "Agnimitra’s inside the volcano. Stand on\n"
 	.string "the big flat stones when it goes red.$"
 
 Chakra_Text_JumpNow26:

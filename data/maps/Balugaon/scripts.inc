@@ -459,7 +459,7 @@ Name_Raghu::
 Name_Deepak::
 	.string "Deepak$"
 Name_Farida::
-	.string "Farida$"
+	.string "Minakshi$"
 Name_Sumati::
 	.string "Sumati$"
 Name_Chandan::

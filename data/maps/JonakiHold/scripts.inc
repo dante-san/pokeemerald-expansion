@@ -412,8 +412,8 @@ JonakiHold_Text_4:
 	.string "it.$"
 
 JonakiHold_Text_5:
-	.string "GAFUR. Lost off the Hatia ferry with\n"
-	.string "both boots on.$"
+	.string "GOBARDHAN. Lost off the Hatia ferry\n"
+	.string "with both boots on.$"
 
 JonakiHold_Text_6:
 	.string "There are matches. Light it?$"
@@ -424,16 +424,16 @@ JonakiHold_Text_7:
 	.string "another one.$"
 
 JonakiHold_Text_8:
-	.string "GAFUR. Lost off the Hatia ferry with\n"
-	.string "both boots on.$"
+	.string "GOBARDHAN. Lost off the Hatia ferry\n"
+	.string "with both boots on.$"
 
 JonakiHold_Text_9:
 	.string "A lantern on a hook, and a card tied to\n"
 	.string "it.$"
 
 JonakiHold_Text_10:
-	.string "NAZIR. Kutubdia, 1971. Nobody’s left\n"
-	.string "there who’d know to ask.$"
+	.string "NITYANANDA. Kutubdia, 1971. Nobody’s\n"
+	.string "left there who’d know to ask.$"
 
 JonakiHold_Text_11:
 	.string "There are matches. Light it?$"
@@ -444,8 +444,8 @@ JonakiHold_Text_12:
 	.string "another one.$"
 
 JonakiHold_Text_13:
-	.string "NAZIR. Kutubdia, 1971. Nobody’s left\n"
-	.string "there who’d know to ask.$"
+	.string "NITYANANDA. Kutubdia, 1971. Nobody’s\n"
+	.string "left there who’d know to ask.$"
 
 JonakiHold_Text_14:
 	.string "A lantern on a hook, and a card tied to\n"

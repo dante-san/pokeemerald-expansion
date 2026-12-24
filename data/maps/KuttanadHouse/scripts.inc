@@ -25,7 +25,7 @@ KuttanadHouse_EventScript_Mark::
 	end
 
 KuttanadHouse_Text_1:
-	.string "I’m next door to Mariamma’s. I made the\n"
+	.string "I’m next door to Kalyani’s. I made the\n"
 	.string "boy’s life jacket. He was nine. It’s\l"
 	.string "orange, so that she could see him from\l"
 	.string "the kitchen.\p"

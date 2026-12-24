@@ -60,7 +60,7 @@ AndamansCentre_EventScript_Kutty_Shelf::
 
 AndamansCentre_Text_1:
 	.string "Is it sunburn, or did you go and see\n"
-	.string "Joseph? Oh. Both. Sit down.$"
+	.string "Agnimitra? Oh. Both. Sit down.$"
 
 AndamansCentre_Text_2:
 	.string "There! I’ve put something on their\n"

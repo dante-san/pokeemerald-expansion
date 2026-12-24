@@ -2362,7 +2362,7 @@ ParadipSands_Text_39:
 	.string "mostly just saying their names.$"
 
 ParadipSands_Text_40:
-	.string "{SPEAKER SP_NAME_HABIBUL}Name? …Mine’s Habibul Sheikh. Well, no.\n"
+	.string "{SPEAKER SP_NAME_HABIBUL}Name? …Mine’s Haradhan Haldar. Well, no.\n"
 	.string "It’s HIS. I only answer to it. Nobody\l"
 	.string "goes by till they’ve been counted.$"
 

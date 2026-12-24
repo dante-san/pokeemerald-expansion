@@ -165,7 +165,7 @@ Andamans_EventScript_Alt_pink::
 
 Andamans_Text_1:
 	.string "THE FIRE MOUNTAIN. Population: none.\p"
-	.string "ASK JOSEPH. Under it, in another pen:\n"
+	.string "ASK AGNIMITRA. Under it, in another pen:\n"
 	.string "“not before ten”.$"
 
 Andamans_Text_2:

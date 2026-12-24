@@ -226,7 +226,7 @@ CuttackGym_Text_8:
 CuttackGym_Text_9:
 	.string "I put a stone in this wall the day my son\n"
 	.string "was born. He’s an accountant. He comes\l"
-	.string "and looks at it at Christmas. He says\l"
+	.string "and looks at it every Kali Puja. He says\l"
 	.string "it’s holding its value.$"
 
 CuttackGym_Text_10:
