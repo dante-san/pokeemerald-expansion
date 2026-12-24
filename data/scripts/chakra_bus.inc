@@ -724,6 +724,8 @@ Chakra_EventScript_Meet0::
 	goto_if_unset FLAG_CH_BULLETIN, Chakra_EventScript_Meet1
 	goto_if_unset FLAG_CH_LAMP, Chakra_EventScript_Meet1
 	goto_if_set FLAG_CH_MET_NEWS, Chakra_EventScript_Meet1
+	goto_if_eq VAR_CH_BUSTOLD, 1, Chakra_EventScript_Meet7
+	setvar VAR_CH_BUSTOLD, 1
 	msgbox Chakra_Text_Meet0, MSGBOX_DEFAULT
 	return
 
@@ -739,6 +741,8 @@ Chakra_EventScript_Meet1::
 	goto_if_unset FLAG_CH_DOOR14, Chakra_EventScript_Meet2
 	goto_if_unset FLAG_CH_LUNCH, Chakra_EventScript_Meet2
 	goto_if_set FLAG_CH_MET_BOAT, Chakra_EventScript_Meet2
+	goto_if_eq VAR_CH_BUSTOLD, 2, Chakra_EventScript_Meet7
+	setvar VAR_CH_BUSTOLD, 2
 	msgbox Chakra_Text_Meet1, MSGBOX_DEFAULT
 	return
 
@@ -754,6 +758,8 @@ Chakra_EventScript_Meet2::
 	goto_if_unset FLAG_CH_BIJU_TOLD, Chakra_EventScript_Meet3
 	goto_if_unset FLAG_CH_SHARED, Chakra_EventScript_Meet3
 	goto_if_set FLAG_CH_MET_SONG, Chakra_EventScript_Meet3
+	goto_if_eq VAR_CH_BUSTOLD, 3, Chakra_EventScript_Meet7
+	setvar VAR_CH_BUSTOLD, 3
 	msgbox Chakra_Text_Meet2, MSGBOX_DEFAULT
 	return
 
@@ -771,6 +777,8 @@ Chakra_EventScript_Meet3::
 	goto_if_unset FLAG_CH_EARTHED, Chakra_EventScript_Meet4
 	goto_if_unset FLAG_CH_LIFT, Chakra_EventScript_Meet4
 	goto_if_set FLAG_CH_MET_LAMPS, Chakra_EventScript_Meet4
+	goto_if_eq VAR_CH_BUSTOLD, 4, Chakra_EventScript_Meet7
+	setvar VAR_CH_BUSTOLD, 4
 	msgbox Chakra_Text_Meet3, MSGBOX_DEFAULT
 	return
 
@@ -785,6 +793,8 @@ Chakra_EventScript_Meet4::
 	goto_if_unset FLAG_CH_COOKED, Chakra_EventScript_Meet5
 	goto_if_unset FLAG_CH_MINE_HOME, Chakra_EventScript_Meet5
 	goto_if_set FLAG_CH_MET_PLATES, Chakra_EventScript_Meet5
+	goto_if_eq VAR_CH_BUSTOLD, 5, Chakra_EventScript_Meet7
+	setvar VAR_CH_BUSTOLD, 5
 	msgbox Chakra_Text_Meet4, MSGBOX_DEFAULT
 	return
 
@@ -799,6 +809,8 @@ Chakra_EventScript_Meet5::
 	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL8, Chakra_EventScript_Meet6
 	goto_if_unset FLAG_CH_SEEDS, Chakra_EventScript_Meet6
 	goto_if_set FLAG_CH_BLUENAME, Chakra_EventScript_Meet6
+	goto_if_eq VAR_CH_BUSTOLD, 6, Chakra_EventScript_Meet7
+	setvar VAR_CH_BUSTOLD, 6
 	msgbox Chakra_Text_Meet5, MSGBOX_DEFAULT
 	return
 
@@ -813,6 +825,8 @@ Chakra_EventScript_Meet6::
 	goto_if_lt VAR_ACT1_STATE, ACT1_SAFE, Chakra_EventScript_Meet7
 	goto_if_unset FLAG_CH_TM_HARPREET, Chakra_EventScript_Meet7
 	goto_if_set FLAG_CH_MET_JEET, Chakra_EventScript_Meet7
+	goto_if_eq VAR_CH_BUSTOLD, 7, Chakra_EventScript_Meet7
+	setvar VAR_CH_BUSTOLD, 7
 	msgbox Chakra_Text_Meet6, MSGBOX_DEFAULT
 	return
 
