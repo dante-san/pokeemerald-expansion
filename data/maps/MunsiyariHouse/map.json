@@ -1,0 +1,44 @@
+{
+  "id": "MAP_MUNSIYARI_HOUSE",
+  "name": "MunsiyariHouse",
+  "layout": "LAYOUT_MUNSIYARI_HOUSE",
+  "music": "MUS_RG_SEVII_67",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_ROUTE_133",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_MUNSIYARI_HOUSE_KAMLA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_PAHARI_F",
+      "x": 4,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MunsiyariHouse_EventScript_Kamla",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 6,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_MUNSIYARI",
+      "dest_warp_id": "8"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

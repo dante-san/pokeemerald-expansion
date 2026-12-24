@@ -3559,5 +3559,149 @@ const struct Tileset gTileset_SundarbansB =
     .metatileAttributes = gMetatileAttributes_SundarbansB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_MajuliIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MajuliIn,
+    .palettes = gTilesetPalettes_MajuliIn,
+    .metatiles = gMetatiles_MajuliIn,
+    .metatileAttributes = gMetatileAttributes_MajuliIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MajuliInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MajuliInB,
+    .palettes = gTilesetPalettes_MajuliIn,
+    .metatiles = gMetatiles_MajuliInB,
+    .metatileAttributes = gMetatileAttributes_MajuliInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Majuli =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Majuli,
+    .palettes = gTilesetPalettes_Majuli,
+    .metatiles = gMetatiles_Majuli,
+    .metatileAttributes = gMetatileAttributes_Majuli,
+    .callback = InitTilesetAnim_Majuli,
+};
+
+const struct Tileset gTileset_MajuliB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MajuliB,
+    .palettes = gTilesetPalettes_Majuli,
+    .metatiles = gMetatiles_MajuliB,
+    .metatileAttributes = gMetatileAttributes_MajuliB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MeghalayaIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MeghalayaIn,
+    .palettes = gTilesetPalettes_MeghalayaIn,
+    .metatiles = gMetatiles_MeghalayaIn,
+    .metatileAttributes = gMetatileAttributes_MeghalayaIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MeghalayaInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MeghalayaInB,
+    .palettes = gTilesetPalettes_MeghalayaIn,
+    .metatiles = gMetatiles_MeghalayaInB,
+    .metatileAttributes = gMetatileAttributes_MeghalayaInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Meghalaya =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Meghalaya,
+    .palettes = gTilesetPalettes_Meghalaya,
+    .metatiles = gMetatiles_Meghalaya,
+    .metatileAttributes = gMetatileAttributes_Meghalaya,
+    .callback = InitTilesetAnim_Meghalaya,
+};
+
+const struct Tileset gTileset_MeghalayaB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MeghalayaB,
+    .palettes = gTilesetPalettes_Meghalaya,
+    .metatiles = gMetatiles_MeghalayaB,
+    .metatileAttributes = gMetatileAttributes_MeghalayaB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MunsiyariIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MunsiyariIn,
+    .palettes = gTilesetPalettes_MunsiyariIn,
+    .metatiles = gMetatiles_MunsiyariIn,
+    .metatileAttributes = gMetatileAttributes_MunsiyariIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MunsiyariInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MunsiyariInB,
+    .palettes = gTilesetPalettes_MunsiyariIn,
+    .metatiles = gMetatiles_MunsiyariInB,
+    .metatileAttributes = gMetatileAttributes_MunsiyariInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Munsiyari =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Munsiyari,
+    .palettes = gTilesetPalettes_Munsiyari,
+    .metatiles = gMetatiles_Munsiyari,
+    .metatileAttributes = gMetatileAttributes_Munsiyari,
+    .callback = InitTilesetAnim_Munsiyari,
+};
+
+const struct Tileset gTileset_MunsiyariB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MunsiyariB,
+    .palettes = gTilesetPalettes_Munsiyari,
+    .metatiles = gMetatiles_MunsiyariB,
+    .metatileAttributes = gMetatileAttributes_MunsiyariB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

@@ -1533,6 +1533,18 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             {
                 ScriptContext_SetupScript(SundarbansCentre_EventScript_WhiteOut);
             }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_ROUTE_129)
+            {
+                ScriptContext_SetupScript(MajuliCentre_EventScript_WhiteOut);
+            }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_ROUTE_130)
+            {
+                ScriptContext_SetupScript(MeghalayaCentre_EventScript_WhiteOut);
+            }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_ROUTE_133)
+            {
+                ScriptContext_SetupScript(MunsiyariCentre_EventScript_WhiteOut);
+            }
 // [/chakra whiteout]
             else if (gTasks[taskId].tIsPlayerHouse)
             {

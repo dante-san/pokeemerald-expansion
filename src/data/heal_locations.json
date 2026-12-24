@@ -449,6 +449,36 @@
       "respawn_npc": "LOCALID_SUNDARBANS_CENTRE_NURSE_MITA",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_MAJULI",
+      "map": "MAP_MAJULI",
+      "x": 40,
+      "y": 17,
+      "respawn_map": "MAP_MAJULI_CENTRE",
+      "respawn_npc": "LOCALID_MAJULI_CENTRE_NURSE_ANU",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_MEGHALAYA",
+      "map": "MAP_MEGHALAYA",
+      "x": 33,
+      "y": 17,
+      "respawn_map": "MAP_MEGHALAYA_CENTRE",
+      "respawn_npc": "LOCALID_MEGHALAYA_CENTRE_NURSE_RIDA",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_MUNSIYARI",
+      "map": "MAP_MUNSIYARI",
+      "x": 39,
+      "y": 36,
+      "respawn_map": "MAP_MUNSIYARI_CENTRE",
+      "respawn_npc": "LOCALID_MUNSIYARI_CENTRE_NURSE_HEMA",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

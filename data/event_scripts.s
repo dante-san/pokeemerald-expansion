@@ -630,6 +630,17 @@ gStdScripts_End::
 	.include "data/maps/SundarbansCentre/scripts.inc"
 	.include "data/maps/SundarbansHoney/scripts.inc"
 	.include "data/maps/SundarbansSchool/scripts.inc"
+	.include "data/maps/Majuli/scripts.inc"
+	.include "data/maps/MajuliGym/scripts.inc"
+	.include "data/maps/MajuliCentre/scripts.inc"
+	.include "data/maps/MajuliLoom/scripts.inc"
+	.include "data/maps/Meghalaya/scripts.inc"
+	.include "data/maps/MeghalayaCentre/scripts.inc"
+	.include "data/maps/MeghalayaHouse/scripts.inc"
+	.include "data/maps/Munsiyari/scripts.inc"
+	.include "data/maps/MunsiyariGym/scripts.inc"
+	.include "data/maps/MunsiyariCentre/scripts.inc"
+	.include "data/maps/MunsiyariHouse/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

@@ -184,6 +184,20 @@
       "elevation": 0,
       "dest_map": "MAP_SIMLIPAL_DEEP",
       "dest_warp_id": "2"
+    },
+    {
+      "x": 47,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_MUNSIYARI",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 48,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_MUNSIYARI",
+      "dest_warp_id": "5"
     }
   ],
   "coord_events": [],

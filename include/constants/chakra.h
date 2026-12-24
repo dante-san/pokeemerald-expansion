@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x7AF5      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xE5B5      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -670,6 +670,36 @@
 #define FLAG_CH_ITEM_SUNDARBANS_3                0x1D1
 #define FLAG_CH_ITEM_SUNDARBANS_4                0x1D2
 #define FLAG_CH_JANCHOR                          0x2C7
+#define FLAG_CH_SEEN_MAJULI                      0x2C8
+#define FLAG_CH_SEAL11                           0x2C9
+#define FLAG_CH_TM_HIREN                         0x2CA
+#define FLAG_CH_ITEM_MAJULI_1                    0x2CB
+#define FLAG_CH_ITEM_MAJULI_2                    0x2CC
+#define FLAG_CH_ITEM_MAJULI_3                    0x2D3
+#define FLAG_CH_ITEM_MAJULI_4                    0x2D4
+#define FLAG_CH_KNOT0                            0x2D5
+#define FLAG_CH_KNOT1                            0x2D8
+#define FLAG_CH_KNOT2                            0x2DD
+#define FLAG_CH_KNOT3                            0x2DF
+#define FLAG_CH_KNOT4                            0x2E0
+#define FLAG_CH_SILKTOP                          0x2E1
+#define FLAG_CH_SEEN_MEGHALAYA                   0x2EE
+#define FLAG_CH_BRA                              0x2F1
+#define FLAG_CH_BRB                              0x2F6
+#define FLAG_CH_SEAL12                           0x2F7
+#define FLAG_CH_TM_BANRI                         0x2F9
+#define FLAG_CH_MYTUNE                           0x2FA
+#define FLAG_CH_ITEM_MEGHALAYA_1                 0x2FC
+#define FLAG_CH_ITEM_MEGHALAYA_2                 0x300
+#define FLAG_CH_ITEM_MEGHALAYA_3                 0x304
+#define FLAG_CH_ITEM_MEGHALAYA_4                 0x305
+#define FLAG_CH_SEEN_MUNSIYARI                   0x307
+#define FLAG_CH_SEAL13                           0x30E
+#define FLAG_CH_TM_DOLMA                         0x30F
+#define FLAG_CH_ITEM_MUNSIYARI_1                 0x310
+#define FLAG_CH_ITEM_MUNSIYARI_2                 0x311
+#define FLAG_CH_ITEM_MUNSIYARI_3                 0x313
+#define FLAG_CH_ITEM_MUNSIYARI_4                 0x314
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.

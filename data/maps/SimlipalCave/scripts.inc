@@ -306,6 +306,7 @@ SimlipalCave_EventScript_Sign23::
 
 SimlipalCave_EventScript_Door::
 	lockall
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL12, SimlipalCave_EventScript_Door_open
 	setspeaker NULL
 	msgbox SimlipalCave_Text_51, MSGBOX_DEFAULT
 	setspeaker NULL
@@ -314,16 +315,34 @@ SimlipalCave_EventScript_Door::
 	msgbox SimlipalCave_Text_53, MSGBOX_DEFAULT
 	releaseall
 	end
+SimlipalCave_EventScript_Door_open::
+	setspeaker NULL
+	msgbox SimlipalCave_Text_54, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox SimlipalCave_Text_55, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SimlipalCave_EventScript_Door_stay
+	closemessage
+	setspeaker NULL
+	msgbox SimlipalCave_Text_56, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_MUNSIYARI, 12, 51
+	waitstate
+	releaseall
+	end
+SimlipalCave_EventScript_Door_stay::
+	closemessage
+	releaseall
+	end
 
 SimlipalCave_EventScript_Pool::
 	lockall
 	goto_if_set FLAG_CH_POOLED, SimlipalCave_EventScript_Pool_dark
 	setspeaker NULL
-	msgbox SimlipalCave_Text_54, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_57, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox SimlipalCave_Text_55, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_58, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox SimlipalCave_Text_56, MSGBOX_YESNO
+	msgbox SimlipalCave_Text_59, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SimlipalCave_EventScript_Pool_no
 	closemessage
 	special ChoosePartyMon
@@ -336,16 +355,16 @@ SimlipalCave_EventScript_Pool_look::
 	callnative ChakraPool_Look
 	goto_if_eq VAR_RESULT, 0, SimlipalCave_EventScript_Pool_nomore
 	setspeaker NULL
-	msgbox SimlipalCave_Text_57, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_60, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox SimlipalCave_Text_58, MSGBOX_YESNO
+	msgbox SimlipalCave_Text_61, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, SimlipalCave_EventScript_Pool_evolve
 	addvar VAR_0x8007, 1
 	goto SimlipalCave_EventScript_Pool_look
 SimlipalCave_EventScript_Pool_nomore::
 	goto_if_ge VAR_0x8007, 1, SimlipalCave_EventScript_Pool_no
 	setspeaker NULL
-	msgbox SimlipalCave_Text_59, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_62, MSGBOX_DEFAULT
 	releaseall
 	end
 SimlipalCave_EventScript_Pool_evolve::
@@ -358,17 +377,17 @@ SimlipalCave_EventScript_Pool_evolve::
 	callnative ChakraPool_Evolve
 	waitstate
 	setspeaker NULL
-	msgbox SimlipalCave_Text_60, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_63, MSGBOX_DEFAULT
 	releaseall
 	end
 SimlipalCave_EventScript_Pool_no::
 	setspeaker NULL
-	msgbox SimlipalCave_Text_61, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_64, MSGBOX_DEFAULT
 	releaseall
 	end
 SimlipalCave_EventScript_Pool_dark::
 	setspeaker NULL
-	msgbox SimlipalCave_Text_62, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_65, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -379,7 +398,7 @@ SimlipalCave_EventScript_Gem::
 	playmoncry SPECIES_CARBINK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalCave_Text_63, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_66, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -391,7 +410,7 @@ SimlipalCave_EventScript_Drop::
 	playmoncry SPECIES_WOOPER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox SimlipalCave_Text_64, MSGBOX_DEFAULT
+	msgbox SimlipalCave_Text_67, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -699,50 +718,64 @@ SimlipalCave_Text_53:
 	.string "It’s shut from the other side.$"
 
 SimlipalCave_Text_54:
+	.string "The stone’s been rolled back, about as\n"
+	.string "wide as you are. There’s snow on the\l"
+	.string "floor. Somebody’s left a lamp, and a\l"
+	.string "shovel.$"
+
+SimlipalCave_Text_55:
+	.string "Go through?$"
+
+SimlipalCave_Text_56:
+	.string "You walk uphill, in the dark, for a very\n"
+	.string "long time. Your ears pop. Then they pop\l"
+	.string "again.$"
+
+SimlipalCave_Text_57:
 	.string "The pool’s lit from the bottom. There’s\n"
 	.string "nothing down there to light it. It’s\l"
 	.string "humming, about as loudly as a cat.$"
 
-SimlipalCave_Text_55:
+SimlipalCave_Text_58:
 	.string "Your Poké Balls have all gone warm.$"
 
-SimlipalCave_Text_56:
+SimlipalCave_Text_59:
 	.string "Let one of your Pokémon go in?$"
 
-SimlipalCave_Text_57:
+SimlipalCave_Text_60:
 	.string "{STR_VAR_1} puts its face right down to\n"
 	.string "the water. There’s another face looking\l"
 	.string "back up. It isn’t the same one.$"
 
-SimlipalCave_Text_58:
+SimlipalCave_Text_61:
 	.string "It’s {STR_VAR_2}. It only happens ONCE,\n"
 	.string "this. Is that who {STR_VAR_1} would like\l"
 	.string "to be?$"
 
-SimlipalCave_Text_59:
+SimlipalCave_Text_62:
 	.string "{STR_VAR_1} looks into the pool, and\n"
 	.string "{STR_VAR_1} looks back out. It’s quite\l"
 	.string "happy with that.$"
 
-SimlipalCave_Text_60:
+SimlipalCave_Text_63:
 	.string "The light’s gone down. The water’s only\n"
 	.string "water now, and it’s warm, the way a bed’s\l"
 	.string "warm when somebody’s just got up.$"
 
-SimlipalCave_Text_61:
+SimlipalCave_Text_64:
 	.string "You sit with your feet in it for a while.$"
 
-SimlipalCave_Text_62:
+SimlipalCave_Text_65:
 	.string "It’s dark, and quite warm. Right at the\n"
 	.string "bottom, if you wait, there’s one small\l"
 	.string "spark, turning over.$"
 
-SimlipalCave_Text_63:
+SimlipalCave_Text_66:
 	.string "You’d thought it was a crystal. It had\n"
 	.string "thought you were one, too. You’re both a\l"
 	.string "bit disappointed.$"
 
-SimlipalCave_Text_64:
+SimlipalCave_Text_67:
 	.string "Wooper’s standing under a drip with its\n"
 	.string "mouth open. It’s been waiting a while.\l"
 	.string "…There.$"

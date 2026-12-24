@@ -31,4 +31,5 @@ static const struct EchoSpot sEchoSpots[] =
     {MAP_BALUGAON_WHOLE, 23, 33, 3},
     {MAP_JONAKI_HOLD, 23, 13, 3},
     {MAP_JONAKI_HOLD, 9, 13, 3},
+    {MAP_MEGHALAYA, 11, 60, 5},
 };

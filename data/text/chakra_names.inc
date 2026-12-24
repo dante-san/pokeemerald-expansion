@@ -1079,3 +1079,81 @@ Name_NurseMita::
 	.string "Mita$"
 Name_Kanai::
 	.string "Kanai$"
+Name_Hiren::
+	.string "Hiren$"
+Name_Jonmoni::
+	.string "Jonmoni$"
+Name_Loknath::
+	.string "Loknath$"
+Name_Bogi::
+	.string "Bogi$"
+Name_Mina9::
+	.string "Mina$"
+Name_Dhan2::
+	.string "Dhan$"
+Name_Rupali2::
+	.string "Rupali$"
+Name_Jiten2::
+	.string "Jiten$"
+Name_Hiren2::
+	.string "Hiren$"
+Name_NurseAnu::
+	.string "Anu$"
+Name_Hemo::
+	.string "Hemo$"
+Name_Tarun::
+	.string "Tarun$"
+Name_Moina::
+	.string "Moina$"
+Name_Banri::
+	.string "Banri$"
+Name_Daphi::
+	.string "Daphi$"
+Name_Wanlam::
+	.string "Wanlam$"
+Name_Kitbok::
+	.string "Kitbok$"
+Name_Ibansara::
+	.string "Ibansara$"
+Name_Phidalia::
+	.string "Phidalia$"
+Name_Bremly::
+	.string "Bremly$"
+Name_Shanlang::
+	.string "Shanlang$"
+Name_Kitbok2::
+	.string "Kitbok$"
+Name_Ibansara2::
+	.string "Ibansara$"
+Name_Neil2::
+	.string "Neil$"
+Name_Banri2::
+	.string "Banri$"
+Name_NurseRida::
+	.string "Rida$"
+Name_Bah::
+	.string "Bah$"
+Name_Dolma::
+	.string "Dolma$"
+Name_Harish7::
+	.string "Harish$"
+Name_Kamla::
+	.string "Kamla$"
+Name_Tashi::
+	.string "Tashi$"
+Name_Bhagat::
+	.string "Bhagat$"
+Name_Gomti::
+	.string "Gomti$"
+Name_Lobsang2::
+	.string "Lobsang$"
+Name_Rinchen2::
+	.string "Rinchen$"
+Name_Pema2::
+	.string "Pema$"
+Name_Dolma2::
+	.string "Dolma$"
+Name_NurseHema::
+	.string "Hema$"
+Name_Nandu::
+	.string "Nandu$"

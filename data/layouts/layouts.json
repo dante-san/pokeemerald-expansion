@@ -10852,6 +10852,127 @@
       "border_filepath": "data/layouts/Sundarbans/border.bin",
       "blockdata_filepath": "data/layouts/Sundarbans/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MAJULI_CENTRE",
+      "name": "MajuliCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_MajuliIn",
+      "secondary_tileset": "gTileset_MajuliInB",
+      "border_filepath": "data/layouts/MajuliCentre/border.bin",
+      "blockdata_filepath": "data/layouts/MajuliCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MAJULI_GYM",
+      "name": "MajuliGym_Layout",
+      "width": 20,
+      "height": 34,
+      "primary_tileset": "gTileset_MajuliIn",
+      "secondary_tileset": "gTileset_MajuliInB",
+      "border_filepath": "data/layouts/MajuliGym/border.bin",
+      "blockdata_filepath": "data/layouts/MajuliGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MAJULI_LOOM",
+      "name": "MajuliLoom_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_MajuliIn",
+      "secondary_tileset": "gTileset_MajuliInB",
+      "border_filepath": "data/layouts/MajuliLoom/border.bin",
+      "blockdata_filepath": "data/layouts/MajuliLoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MAJULI",
+      "name": "Majuli_Layout",
+      "width": 66,
+      "height": 58,
+      "primary_tileset": "gTileset_Majuli",
+      "secondary_tileset": "gTileset_MajuliB",
+      "border_filepath": "data/layouts/Majuli/border.bin",
+      "blockdata_filepath": "data/layouts/Majuli/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MEGHALAYA_CENTRE",
+      "name": "MeghalayaCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_MeghalayaIn",
+      "secondary_tileset": "gTileset_MeghalayaInB",
+      "border_filepath": "data/layouts/MeghalayaCentre/border.bin",
+      "blockdata_filepath": "data/layouts/MeghalayaCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MEGHALAYA_HOUSE",
+      "name": "MeghalayaHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_MeghalayaIn",
+      "secondary_tileset": "gTileset_MeghalayaInB",
+      "border_filepath": "data/layouts/MeghalayaHouse/border.bin",
+      "blockdata_filepath": "data/layouts/MeghalayaHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MEGHALAYA",
+      "name": "Meghalaya_Layout",
+      "width": 66,
+      "height": 70,
+      "primary_tileset": "gTileset_Meghalaya",
+      "secondary_tileset": "gTileset_MeghalayaB",
+      "border_filepath": "data/layouts/Meghalaya/border.bin",
+      "blockdata_filepath": "data/layouts/Meghalaya/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUNSIYARI_CENTRE",
+      "name": "MunsiyariCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_MunsiyariIn",
+      "secondary_tileset": "gTileset_MunsiyariInB",
+      "border_filepath": "data/layouts/MunsiyariCentre/border.bin",
+      "blockdata_filepath": "data/layouts/MunsiyariCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUNSIYARI_HOUSE",
+      "name": "MunsiyariHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_MunsiyariIn",
+      "secondary_tileset": "gTileset_MunsiyariInB",
+      "border_filepath": "data/layouts/MunsiyariHouse/border.bin",
+      "blockdata_filepath": "data/layouts/MunsiyariHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUNSIYARI_GYM",
+      "name": "MunsiyariGym_Layout",
+      "width": 21,
+      "height": 59,
+      "primary_tileset": "gTileset_MunsiyariIn",
+      "secondary_tileset": "gTileset_MunsiyariInB",
+      "border_filepath": "data/layouts/MunsiyariGym/border.bin",
+      "blockdata_filepath": "data/layouts/MunsiyariGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUNSIYARI",
+      "name": "Munsiyari_Layout",
+      "width": 60,
+      "height": 62,
+      "primary_tileset": "gTileset_Munsiyari",
+      "secondary_tileset": "gTileset_MunsiyariB",
+      "border_filepath": "data/layouts/Munsiyari/border.bin",
+      "blockdata_filepath": "data/layouts/Munsiyari/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

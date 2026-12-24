@@ -172,6 +172,18 @@ extern const struct Tileset gTileset_SundarbansIn;
 extern const struct Tileset gTileset_SundarbansInB;
 extern const struct Tileset gTileset_Sundarbans;
 extern const struct Tileset gTileset_SundarbansB;
+extern const struct Tileset gTileset_MajuliIn;
+extern const struct Tileset gTileset_MajuliInB;
+extern const struct Tileset gTileset_Majuli;
+extern const struct Tileset gTileset_MajuliB;
+extern const struct Tileset gTileset_MeghalayaIn;
+extern const struct Tileset gTileset_MeghalayaInB;
+extern const struct Tileset gTileset_Meghalaya;
+extern const struct Tileset gTileset_MeghalayaB;
+extern const struct Tileset gTileset_MunsiyariIn;
+extern const struct Tileset gTileset_MunsiyariInB;
+extern const struct Tileset gTileset_Munsiyari;
+extern const struct Tileset gTileset_MunsiyariB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

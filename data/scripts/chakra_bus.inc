@@ -5,6 +5,9 @@ Chakra_EventScript_Bus::
 	setspeaker Name_Driver
 	call_if_eq VAR_ACT1_STATE, ACT1_DONE, Chakra_EventScript_NewsDONE
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL9, Chakra_EventScript_NewsSEAL9
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL10, Chakra_EventScript_NewsSEAL10
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL11, Chakra_EventScript_NewsSEAL11
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL12, Chakra_EventScript_NewsSEAL12
 	msgbox Chakra_Text_Bus, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Chakra_EventScript_BusNo
 	message Chakra_Text_BusWhere
@@ -20,6 +23,9 @@ Chakra_EventScript_Bus::
 	call_if_set FLAG_CH_SEEN_SAMBALPUR, Chakra_EventScript_BusPush8
 	call_if_set FLAG_CH_SEEN_KORAPUT, Chakra_EventScript_BusPush9
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL9, Chakra_EventScript_BusPush10
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL10, Chakra_EventScript_BusPush11
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL11, Chakra_EventScript_BusPush12
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL13, Chakra_EventScript_BusPush13
 	dynmultistack 0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
 	goto_if_eq VAR_RESULT, 0, Chakra_EventScript_BusGo0
@@ -33,6 +39,9 @@ Chakra_EventScript_Bus::
 	goto_if_eq VAR_RESULT, 8, Chakra_EventScript_BusGo8
 	goto_if_eq VAR_RESULT, 9, Chakra_EventScript_BusGo9
 	goto_if_eq VAR_RESULT, 10, Chakra_EventScript_BusGo10
+	goto_if_eq VAR_RESULT, 11, Chakra_EventScript_BusGo11
+	goto_if_eq VAR_RESULT, 12, Chakra_EventScript_BusGo12
+	goto_if_eq VAR_RESULT, 13, Chakra_EventScript_BusGo13
 Chakra_EventScript_BusNo::
 	msgbox Chakra_Text_BusNo, MSGBOX_DEFAULT
 	closemessage
@@ -204,6 +213,51 @@ Chakra_EventScript_BusGo10::
 	release
 	end
 
+Chakra_EventScript_BusPush11::
+	dynmultipush Chakra_Text_BusStop11, 11
+	return
+
+Chakra_EventScript_BusGo11::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_MAJULI, 14, 13
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush12::
+	dynmultipush Chakra_Text_BusStop12, 12
+	return
+
+Chakra_EventScript_BusGo12::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_MEGHALAYA, 15, 21
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush13::
+	dynmultipush Chakra_Text_BusStop13, 13
+	return
+
+Chakra_EventScript_BusGo13::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_MUNSIYARI, 25, 54
+	waitstate
+	release
+	end
+
 Chakra_EventScript_NewsDONE::
 	msgbox Chakra_Text_NewsDONE, MSGBOX_DEFAULT
 	return
@@ -227,6 +281,46 @@ Chakra_Text_NewsSEAL9:
 	.string "The Sundarbans, is it? Three days, and a\n"
 	.string "ferry, and another ferry. I’ve brought a\l"
 	.string "flask. I’ve told the bus she can swim.$"
+
+Chakra_EventScript_NewsSEAL10::
+	msgbox Chakra_Text_NewsSEAL10, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL10:
+	.string "Your eyebrows! …No, no. They’re both\n"
+	.string "there. I counted wrong.\p"
+	.string "Majuli. It’s an island. In a RIVER. You go\n"
+	.string "up and up till the other bank’s\l"
+	.string "disappeared, and then somebody rows\l"
+	.string "out and laughs at the bus.$"
+
+Chakra_EventScript_NewsSEAL11::
+	msgbox Chakra_Text_NewsSEAL11, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL11:
+	.string "You carried a HOUSE? On your actual\n"
+	.string "back? Which corner?\p"
+	.string "Meghalaya. It means “where the clouds\n"
+	.string "live”. I’ve got the big umbrella, and the\l"
+	.string "other umbrella, and a towel. My mother\l"
+	.string "says that it isn’t enough towels.$"
+
+Chakra_EventScript_NewsSEAL12::
+	msgbox Chakra_Text_NewsSEAL12, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL12:
+	.string "You MADE some of it? With your hand?\n"
+	.string "And it’ll be there when… hang on. How old\l"
+	.string "will I be?\p"
+	.string "I can’t take you to Dolma. The pass is\n"
+	.string "shut. There’s snow on it. It’s been shut\l"
+	.string "since last winter, and it’s been last\l"
+	.string "winter ever since.\p"
+	.string "Behind the falls? In Simlipal? …I’ll drop\n"
+	.string "you at the bottom. I’ll wait. I’ve\l"
+	.string "brought a cake.$"
 
 Chakra_Text_Bus:
 	.string "Balugaon Express! Same bus, same horn.\n"
@@ -276,4 +370,13 @@ Chakra_Text_BusStop9:
 
 Chakra_Text_BusStop10:
 	.string "Sundarbans$"
+
+Chakra_Text_BusStop11:
+	.string "Majuli$"
+
+Chakra_Text_BusStop12:
+	.string "Meghalaya$"
+
+Chakra_Text_BusStop13:
+	.string "Munsiyari$"
 

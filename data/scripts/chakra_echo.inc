@@ -46,6 +46,7 @@ Chakra_EventScript_DhwaniLit::
 	call_if_eq VAR_0x8009, 27, BalugaonWhole_EventScript_Whale
 	call_if_eq VAR_0x8009, 28, JonakiHold_EventScript_Door
 	call_if_eq VAR_0x8009, 29, JonakiHold_EventScript_Shelf
+	call_if_eq VAR_0x8009, 30, Meghalaya_EventScript_Hum
 	goto Chakra_EventScript_DhwaniEnd
 Chakra_EventScript_DhwaniQuiet::
 	goto_if_ge VAR_0x8008, 2, Chakra_EventScript_DhwaniEnd

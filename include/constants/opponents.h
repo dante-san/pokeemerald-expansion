@@ -1033,6 +1033,18 @@
 #define TRAINER_CH_ANJALI2                   TRAINER_LAO_2
 #define TRAINER_CH_SUBIR2                    TRAINER_LAO_3
 #define TRAINER_CH_ROKEYA2                   TRAINER_LAO_4
+#define TRAINER_CH_DHAN2                     TRAINER_LAO_5
+#define TRAINER_CH_RUPALI2                   TRAINER_CYNDY_2
+#define TRAINER_CH_JITEN2                    TRAINER_CYNDY_3
+#define TRAINER_CH_HIREN2                    TRAINER_CYNDY_4
+#define TRAINER_CH_KITBOK2                   TRAINER_CYNDY_5
+#define TRAINER_CH_IBANSARA2                 TRAINER_MADELINE_2
+#define TRAINER_CH_NEIL2                     TRAINER_MADELINE_3
+#define TRAINER_CH_BANRI2                    TRAINER_MADELINE_4
+#define TRAINER_CH_LOBSANG2                  TRAINER_MADELINE_5
+#define TRAINER_CH_RINCHEN2                  TRAINER_JENNY_2
+#define TRAINER_CH_PEMA2                     TRAINER_JENNY_3
+#define TRAINER_CH_DOLMA2                    TRAINER_JENNY_4
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

@@ -28416,6 +28416,213 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_MAJULI",
+          "base_label": "gMajuli",
+          "land_mons": {
+            "encounter_rate": 18,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_COMBEE"
+              },
+              {
+                "min_level": 50,
+                "max_level": 51,
+                "species": "SPECIES_SURSKIT"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_VOLBEAT"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_ILLUMISE"
+              },
+              {
+                "min_level": 51,
+                "max_level": 52,
+                "species": "SPECIES_YANMA"
+              },
+              {
+                "min_level": 50,
+                "max_level": 50,
+                "species": "SPECIES_NYMBLE"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_DEWPIDER"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_PINSIR"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_LEDIAN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_LARVESTA"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_BEAUTIFLY"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_YANMEGA"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_MEGHALAYA",
+          "base_label": "gMeghalaya",
+          "land_mons": {
+            "encounter_rate": 18,
+            "mons": [
+              {
+                "min_level": 52,
+                "max_level": 53,
+                "species": "SPECIES_SWIRLIX"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_MORELULL"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_HATENNA"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_GOOMY"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_LOMBRE"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_RALTS"
+              },
+              {
+                "min_level": 52,
+                "max_level": 53,
+                "species": "SPECIES_CUTIEFLY"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_IMPIDIMP"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_CASTFORM"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_SNUBBULL"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_FLABEBE"
+              },
+              {
+                "min_level": 55,
+                "max_level": 55,
+                "species": "SPECIES_SLIGGOO"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_MUNSIYARI",
+          "base_label": "gMunsiyari",
+          "land_mons": {
+            "encounter_rate": 18,
+            "mons": [
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_SWINUB"
+              },
+              {
+                "min_level": 54,
+                "max_level": 54,
+                "species": "SPECIES_SNORUNT"
+              },
+              {
+                "min_level": 54,
+                "max_level": 54,
+                "species": "SPECIES_CUBCHOO"
+              },
+              {
+                "min_level": 54,
+                "max_level": 54,
+                "species": "SPECIES_BERGMITE"
+              },
+              {
+                "min_level": 55,
+                "max_level": 55,
+                "species": "SPECIES_SNEASEL"
+              },
+              {
+                "min_level": 54,
+                "max_level": 55,
+                "species": "SPECIES_SNOVER"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_VANILLITE"
+              },
+              {
+                "min_level": 54,
+                "max_level": 54,
+                "species": "SPECIES_CETODDLE"
+              },
+              {
+                "min_level": 55,
+                "max_level": 55,
+                "species": "SPECIES_ARCTIBAX"
+              },
+              {
+                "min_level": 56,
+                "max_level": 56,
+                "species": "SPECIES_PILOSWINE"
+              },
+              {
+                "min_level": 56,
+                "max_level": 56,
+                "species": "SPECIES_FROSLASS"
+              },
+              {
+                "min_level": 54,
+                "max_level": 54,
+                "species": "SPECIES_DELIBIRD"
+              }
+            ]
+          }
         }
       ]
     },

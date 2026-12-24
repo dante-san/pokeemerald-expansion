@@ -1,0 +1,367 @@
+{
+  "id": "MAP_MEGHALAYA",
+  "name": "Meghalaya",
+  "layout": "LAYOUT_MEGHALAYA",
+  "music": "MUS_RG_SEVII_45",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_ROUTE_130",
+  "requires_flash": false,
+  "weather": "WEATHER_RAIN",
+  "map_type": "MAP_TYPE_CITY",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_FOREST",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_MEGHALAYA_BIKASH",
+      "graphics_id": "OBJ_EVENT_GFX_DRIVER",
+      "x": 16,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Chakra_EventScript_Bus",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_DAPHI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
+      "x": 21,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Meghalaya_EventScript_Daphi",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_WANLAM",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 29,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Meghalaya_EventScript_Wanlam",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_SHANLANG",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KHASI_M",
+      "x": 46,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Meghalaya_EventScript_Shanlang",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_PHIDALIA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KHASI_F",
+      "x": 37,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Meghalaya_EventScript_Phidalia",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_KITBOK",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KHASI_M",
+      "x": 52,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "Meghalaya_EventScript_Kitbok",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_IBANSARA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KHASI_F",
+      "x": 52,
+      "y": 63,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "Meghalaya_EventScript_Ibansara",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_NEIL",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ANSWER_M",
+      "x": 33,
+      "y": 39,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "Meghalaya_EventScript_Neil",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_BANRI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_BANRI",
+      "x": 11,
+      "y": 60,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Meghalaya_EventScript_Banri",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_ITEM1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 27,
+      "y": 42,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_PIXIE_PLATE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MEGHALAYA_1"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_ITEM2",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 38,
+      "y": 66,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_MAX_REVIVE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MEGHALAYA_2"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_ITEM3",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 11,
+      "y": 26,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_RARE_CANDY",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MEGHALAYA_3"
+    },
+    {
+      "local_id": "LOCALID_MEGHALAYA_ITEM4",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 51,
+      "y": 41,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_FULL_RESTORE",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_CH_ITEM_MEGHALAYA_4"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 13,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 37,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 25,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 41,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_MEGHALAYA_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 33,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_MEGHALAYA_CENTRE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 41,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_MEGHALAYA_HOUSE",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 36,
+      "elevation": 0,
+      "var": "VAR_TEMP_F",
+      "var_value": "0",
+      "script": "Meghalaya_EventScript_CrossA"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 37,
+      "elevation": 0,
+      "var": "VAR_TEMP_F",
+      "var_value": "0",
+      "script": "Meghalaya_EventScript_CrossA"
+    },
+    {
+      "type": "trigger",
+      "x": 54,
+      "y": 53,
+      "elevation": 0,
+      "var": "VAR_TEMP_F",
+      "var_value": "0",
+      "script": "Meghalaya_EventScript_CrossB"
+    },
+    {
+      "type": "trigger",
+      "x": 55,
+      "y": 53,
+      "elevation": 0,
+      "var": "VAR_TEMP_F",
+      "var_value": "0",
+      "script": "Meghalaya_EventScript_CrossB"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 25,
+      "y": 19,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Meghalaya_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 22,
+      "y": 34,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Meghalaya_EventScript_Sign2"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 62,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Meghalaya_EventScript_Sign3"
+    },
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Meghalaya_EventScript_Bin0"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 17,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Meghalaya_EventScript_Bin1"
+    },
+    {
+      "type": "sign",
+      "x": 49,
+      "y": 16,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Meghalaya_EventScript_Bin2"
+    },
+    {
+      "type": "sign",
+      "x": 22,
+      "y": 27,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Meghalaya_EventScript_Bin3"
+    },
+    {
+      "type": "sign",
+      "x": 57,
+      "y": 42,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Meghalaya_EventScript_Bin4"
+    }
+  ]
+}
