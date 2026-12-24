@@ -25206,7 +25206,12 @@
               {
                 "min_level": 4,
                 "max_level": 5,
-                "species": "SPECIES_SURSKIT"
+                "species": "SPECIES_VOLBEAT"
+              },
+              {
+                "min_level": 4,
+                "max_level": 5,
+                "species": "SPECIES_ILLUMISE"
               },
               {
                 "min_level": 4,
@@ -25217,11 +25222,6 @@
                 "min_level": 4,
                 "max_level": 5,
                 "species": "SPECIES_WOOPER"
-              },
-              {
-                "min_level": 5,
-                "max_level": 6,
-                "species": "SPECIES_FLAMIGO"
               },
               {
                 "min_level": 6,
@@ -25282,6 +25282,75 @@
                 "min_level": 30,
                 "max_level": 30,
                 "species": "SPECIES_GYARADOS"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KHORDHA",
+          "base_label": "gKhordha",
+          "land_mons": {
+            "encounter_rate": 18,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_LILLIPUP"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_ROOKIDEE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_SPINARAK"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_VOLBEAT"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_MANKEY"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_ILLUMISE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_MACHOP"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_MAREEP"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_PHANPY"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_BIDOOF"
+              },
+              {
+                "min_level": 7,
+                "max_level": 7,
+                "species": "SPECIES_ROCKRUFF"
+              },
+              {
+                "min_level": 7,
+                "max_level": 7,
+                "species": "SPECIES_CHARCADET"
               }
             ]
           }
@@ -25374,7 +25443,7 @@
               {
                 "min_level": 9,
                 "max_level": 10,
-                "species": "SPECIES_GEODUDE"
+                "species": "SPECIES_VOLBEAT"
               },
               {
                 "min_level": 8,
@@ -25404,7 +25473,7 @@
               {
                 "min_level": 9,
                 "max_level": 10,
-                "species": "SPECIES_CUTIEFLY"
+                "species": "SPECIES_ILLUMISE"
               },
               {
                 "min_level": 12,
@@ -25508,12 +25577,12 @@
               {
                 "min_level": 13,
                 "max_level": 14,
-                "species": "SPECIES_SURSKIT"
+                "species": "SPECIES_VOLBEAT"
               },
               {
                 "min_level": 13,
                 "max_level": 14,
-                "species": "SPECIES_LOTAD"
+                "species": "SPECIES_ILLUMISE"
               },
               {
                 "min_level": 14,
@@ -25681,7 +25750,7 @@
               {
                 "min_level": 17,
                 "max_level": 18,
-                "species": "SPECIES_WOOPER"
+                "species": "SPECIES_VOLBEAT"
               },
               {
                 "min_level": 17,
@@ -25691,7 +25760,7 @@
               {
                 "min_level": 17,
                 "max_level": 18,
-                "species": "SPECIES_CORPHISH"
+                "species": "SPECIES_ILLUMISE"
               },
               {
                 "min_level": 17,
@@ -25988,7 +26057,7 @@
               {
                 "min_level": 23,
                 "max_level": 25,
-                "species": "SPECIES_LOTAD"
+                "species": "SPECIES_VOLBEAT"
               },
               {
                 "min_level": 23,
@@ -26003,7 +26072,7 @@
               {
                 "min_level": 23,
                 "max_level": 25,
-                "species": "SPECIES_KRABBY"
+                "species": "SPECIES_ILLUMISE"
               },
               {
                 "min_level": 24,
@@ -26106,13 +26175,13 @@
               },
               {
                 "min_level": 23,
-                "max_level": 24,
-                "species": "SPECIES_COMBEE"
+                "max_level": 25,
+                "species": "SPECIES_DEERLING"
               },
               {
                 "min_level": 23,
-                "max_level": 25,
-                "species": "SPECIES_DEERLING"
+                "max_level": 24,
+                "species": "SPECIES_VOLBEAT"
               },
               {
                 "min_level": 23,
@@ -26127,7 +26196,7 @@
               {
                 "min_level": 23,
                 "max_level": 24,
-                "species": "SPECIES_TEDDIURSA"
+                "species": "SPECIES_ILLUMISE"
               },
               {
                 "min_level": 23,
@@ -26556,8 +26625,8 @@
               },
               {
                 "min_level": 27,
-                "max_level": 29,
-                "species": "SPECIES_PHANPY"
+                "max_level": 28,
+                "species": "SPECIES_VOLBEAT"
               },
               {
                 "min_level": 27,
@@ -26571,8 +26640,8 @@
               },
               {
                 "min_level": 27,
-                "max_level": 29,
-                "species": "SPECIES_ROLYCOLY"
+                "max_level": 28,
+                "species": "SPECIES_ILLUMISE"
               },
               {
                 "min_level": 28,

@@ -1747,6 +1747,11 @@ enum NationalDexOrder
     F(SINISTCHA) \
     F(FINIZEN) \
     F(PALAFIN) \
+    F(LILEEP) \
+    F(CRADILY) \
+    F(IGGLYBUFF) \
+    F(JIGGLYPUFF) \
+    F(WIGGLYTUFF) \
     F(KYOGRE)
 
 // Hoenn Pokédex order
