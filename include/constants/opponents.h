@@ -1111,6 +1111,12 @@
 #define TRAINER_CH_PEMA3                     TRAINER_LILA_AND_ROY_5
 #define TRAINER_CH_BUDHAN8                   TRAINER_ROXANNE_2
 #define TRAINER_CH_BAHA8                     TRAINER_ROXANNE_3
+#define TRAINER_CH_NATABAR2                  TRAINER_ROXANNE_4
+#define TRAINER_CH_GOURI2                    TRAINER_ROXANNE_5
+#define TRAINER_CH_JHUNU2                    TRAINER_BRAWLY_2
+#define TRAINER_CH_BABULA2                   TRAINER_BRAWLY_3
+#define TRAINER_CH_SADHU2                    TRAINER_BRAWLY_4
+#define TRAINER_CH_KANAK2                    TRAINER_BRAWLY_5
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

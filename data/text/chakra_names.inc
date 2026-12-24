@@ -61,6 +61,18 @@ Name_Kanak::
 	.string "Kanak$"
 Name_Jhunu::
 	.string "Jhunu$"
+Name_Natabar2::
+	.string "Natabar$"
+Name_Gouri2::
+	.string "Gouri$"
+Name_Jhunu2::
+	.string "Jhunu$"
+Name_Babula2::
+	.string "Babula$"
+Name_Sadhu2::
+	.string "Sadhu$"
+Name_Kanak2::
+	.string "Kanak$"
 Name_Ritu::
 	.string "Ritu$"
 Name_Jagu::
