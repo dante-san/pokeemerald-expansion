@@ -458,7 +458,7 @@ ChandakaRoad_Movement_5:
 
 ChandakaRoad_Text_6:
 	.string "Ms Mohanty says a learner walking alone\n"
-	.string "gets one of these. She says the form is\l"
+	.string "should have this. She says the form is\l"
 	.string "optional. She has never said that\l"
 	.string "before.$"
 

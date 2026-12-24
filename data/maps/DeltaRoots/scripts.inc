@@ -1126,21 +1126,21 @@ DeltaRoots_EventScript_Release::
 	end
 
 DeltaRoots_EventScript_Alt_nest::
-	setmetatile 42, 35, 982, 0
-	setmetatile 43, 35, 983, 0
-	setmetatile 44, 35, 984, 0
-	setmetatile 42, 36, 985, 1
-	setmetatile 43, 36, 986, 1
-	setmetatile 44, 36, 987, 1
+	setmetatile 42, 35, 983, 0
+	setmetatile 43, 35, 984, 0
+	setmetatile 44, 35, 985, 0
+	setmetatile 42, 36, 986, 1
+	setmetatile 43, 36, 987, 1
+	setmetatile 44, 36, 988, 1
 	return
 
 DeltaRoots_EventScript_Alt_hatched::
-	setmetatile 42, 35, 988, 0
-	setmetatile 43, 35, 989, 0
-	setmetatile 44, 35, 984, 0
-	setmetatile 42, 36, 985, 1
-	setmetatile 43, 36, 990, 1
-	setmetatile 44, 36, 987, 1
+	setmetatile 42, 35, 989, 0
+	setmetatile 43, 35, 990, 0
+	setmetatile 44, 35, 985, 0
+	setmetatile 42, 36, 986, 1
+	setmetatile 43, 36, 991, 1
+	setmetatile 44, 36, 988, 1
 	return
 
 DeltaRoots_Text_1:
