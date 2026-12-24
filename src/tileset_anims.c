@@ -1452,6 +1452,7 @@ static const u16 gTilesetAnims_BalugaonStorm_Wind[] = INCBIN_U16("data/tilesets/
 static const u16 gTilesetAnims_BalugaonDawn_Wind[] = INCBIN_U16("data/tilesets/primary/balugaon_dawn/anim/wind.bin");
 static const u16 gTilesetAnims_BalugaonMend_Wind[] = INCBIN_U16("data/tilesets/primary/balugaon_mend/anim/wind.bin");
 static const u16 gTilesetAnims_BalugaonGrown_Wind[] = INCBIN_U16("data/tilesets/primary/balugaon_grown/anim/wind.bin");
+static const u16 gTilesetAnims_KhordhaRoad_Falls[] = INCBIN_U16("data/tilesets/primary/khordha_road/anim/falls.bin");
 static const u16 gTilesetAnims_KhordhaRoad_Wind[] = INCBIN_U16("data/tilesets/primary/khordha_road/anim/wind.bin");
 static const u16 gTilesetAnims_Khordha_Wind[] = INCBIN_U16("data/tilesets/primary/khordha/anim/wind.bin");
 static const u16 gTilesetAnims_ChandakaRoad_Wind[] = INCBIN_U16("data/tilesets/primary/chandaka/anim/wind.bin");
@@ -1464,8 +1465,11 @@ static const u16 gTilesetAnims_Paradip_Wind[] = INCBIN_U16("data/tilesets/primar
 static const u16 gTilesetAnims_DeltaRoad_Wind[] = INCBIN_U16("data/tilesets/primary/delta/anim/wind.bin");
 static const u16 gTilesetAnims_Dipajala_Wind[] = INCBIN_U16("data/tilesets/primary/dipajala/anim/wind.bin");
 static const u16 gTilesetAnims_NuaDipajala_Wind[] = INCBIN_U16("data/tilesets/primary/nua_dipajala/anim/wind.bin");
+static const u16 gTilesetAnims_SimlipalRoad_Falls[] = INCBIN_U16("data/tilesets/primary/simlipal_road/anim/falls.bin");
 static const u16 gTilesetAnims_SimlipalRoad_Wind[] = INCBIN_U16("data/tilesets/primary/simlipal_road/anim/wind.bin");
+static const u16 gTilesetAnims_SimlipalGym_Falls[] = INCBIN_U16("data/tilesets/primary/simlipal_gym/anim/falls.bin");
 static const u16 gTilesetAnims_SimlipalGym_Wind[] = INCBIN_U16("data/tilesets/primary/simlipal_gym/anim/wind.bin");
+static const u16 gTilesetAnims_Simlipal_Falls[] = INCBIN_U16("data/tilesets/primary/simlipal/anim/falls.bin");
 static const u16 gTilesetAnims_Simlipal_Wind[] = INCBIN_U16("data/tilesets/primary/simlipal/anim/wind.bin");
 static const u16 gTilesetAnims_RourkelaRoad_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_road/anim/wind.bin");
 static const u16 gTilesetAnims_RourkelaGym_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_gym/anim/wind.bin");
@@ -1488,6 +1492,7 @@ static const u16 gTilesetAnims_ChandiShore_Wind[] = INCBIN_U16("data/tilesets/pr
 static const u16 gTilesetAnims_BirdIsle_Wind[] = INCBIN_U16("data/tilesets/primary/bird_isle/anim/wind.bin");
 static const u16 gTilesetAnims_SambalpurGym_Wind[] = INCBIN_U16("data/tilesets/primary/sambalpur_gym/anim/wind.bin");
 static const u16 gTilesetAnims_IbValley_Wind[] = INCBIN_U16("data/tilesets/primary/ib_valley/anim/wind.bin");
+static const u16 gTilesetAnims_Sambalpur_Falls[] = INCBIN_U16("data/tilesets/primary/sambalpur/anim/falls.bin");
 static const u16 gTilesetAnims_Sambalpur_Wind[] = INCBIN_U16("data/tilesets/primary/sambalpur/anim/wind.bin");
 static const u16 gTilesetAnims_KoraputGym_Wind[] = INCBIN_U16("data/tilesets/primary/koraput_gym/anim/wind.bin");
 static const u16 gTilesetAnims_KoraputRoad_Wind[] = INCBIN_U16("data/tilesets/primary/koraput_road/anim/wind.bin");
@@ -1495,9 +1500,12 @@ static const u16 gTilesetAnims_Koraput_Wind[] = INCBIN_U16("data/tilesets/primar
 static const u16 gTilesetAnims_CoastRoad_Wind[] = INCBIN_U16("data/tilesets/primary/coast_road/anim/wind.bin");
 static const u16 gTilesetAnims_Sundarbans_Wind[] = INCBIN_U16("data/tilesets/primary/sundarbans/anim/wind.bin");
 static const u16 gTilesetAnims_Majuli_Wind[] = INCBIN_U16("data/tilesets/primary/majuli/anim/wind.bin");
+static const u16 gTilesetAnims_Meghalaya_Falls[] = INCBIN_U16("data/tilesets/primary/meghalaya/anim/falls.bin");
 static const u16 gTilesetAnims_Meghalaya_Wind[] = INCBIN_U16("data/tilesets/primary/meghalaya/anim/wind.bin");
+static const u16 gTilesetAnims_Munsiyari_Falls[] = INCBIN_U16("data/tilesets/primary/munsiyari/anim/falls.bin");
 static const u16 gTilesetAnims_Munsiyari_Wind[] = INCBIN_U16("data/tilesets/primary/munsiyari/anim/wind.bin");
 static const u16 gTilesetAnims_Kutch_Wind[] = INCBIN_U16("data/tilesets/primary/kutch/anim/wind.bin");
+static const u16 gTilesetAnims_Kuttanad_Falls[] = INCBIN_U16("data/tilesets/primary/kuttanad/anim/falls.bin");
 static const u16 gTilesetAnims_Kuttanad_Wind[] = INCBIN_U16("data/tilesets/primary/kuttanad/anim/wind.bin");
 static const u16 gTilesetAnims_Mumbai_Wind[] = INCBIN_U16("data/tilesets/primary/mumbai/anim/wind.bin");
 static const u16 gTilesetAnims_Thar_Wind[] = INCBIN_U16("data/tilesets/primary/thar/anim/wind.bin");
@@ -1523,6 +1531,34 @@ static void QueueAnimTiles_Wind(const u16 *frames, u32 tileCount, u32 ticks, u32
     for (u32 i = 0; i < partSize; i++)
         CpuFastCopy(&sWindTiles[frames[i] * (TILE_SIZE_4BPP / sizeof(u32))], &sWindPart[i * (TILE_SIZE_4BPP / sizeof(u32))], TILE_SIZE_4BPP);
     AppendTilesetAnimToBuffer((const u16 *)sWindPart, (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(1 + offset)), partSize * TILE_SIZE_4BPP);
+}
+
+// A waterfall runs twice as fast as the wind and changes all at once: its tiles are few, and each has FALL_STEPS pictures.
+// The list has, for every run of neighbouring tiles: the first tile, how many, and the numbers of its tiles for each step.
+#define FALL_STEPS 8
+#define FALL_TILES 128
+
+static EWRAM_DATA u32 sFallTiles[FALL_TILES * TILE_SIZE_4BPP / sizeof(u32)] = {0};
+
+static void QueueAnimTiles_Falls(const u16 *falls, u32 count, u32 ticks, u32 timer)
+{
+    u32 step = timer / (ticks / 2) % FALL_STEPS;
+    u32 used = 0;
+
+    if (timer % (ticks / 2) != 0)
+        return;
+
+    for (u32 i = 0; i < count;)
+    {
+        u32 dest = falls[i], run = falls[i + 1];
+        const u16 *tiles = &falls[i + 2 + step * run];
+
+        for (u32 j = 0; j < run; j++)
+            CpuFastCopy(&sWindTiles[tiles[j] * (TILE_SIZE_4BPP / sizeof(u32))], &sFallTiles[(used + j) * (TILE_SIZE_4BPP / sizeof(u32))], TILE_SIZE_4BPP);
+        AppendTilesetAnimToBuffer((const u16 *)&sFallTiles[used * (TILE_SIZE_4BPP / sizeof(u32))], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(dest)), run * TILE_SIZE_4BPP);
+        used += run;
+        i += 2 + run * FALL_STEPS;
+    }
 }
 
 // Running water and leaning grass cost no tiles: colours 8-15 of two palettes walk round one place at a time, and the
@@ -1551,7 +1587,7 @@ static void WalkPalette(u32 palette)
 static void UpdateWalkingColors(u32 ticks)
 {
     static EWRAM_DATA u16 sWalkTimer = 0;
-    u32 flow = ticks * 5 / 8, meadow = ticks * 7 / 8;
+    u32 flow = ticks * 3 / 8, meadow = ticks * 7 / 8;
 
     if (++sWalkTimer >= flow * meadow)
         sWalkTimer = 0;
@@ -1563,6 +1599,7 @@ static void UpdateWalkingColors(u32 ticks)
 
 #define WIND_ANIM(name, ticks)  WIND_ANIM_(name, ticks, )
 #define WIND_ANIM_WALK(name, ticks) WIND_ANIM_(name, ticks, UpdateWalkingColors(ticks);) // tileset has the two walking palettes
+#define WIND_ANIM_FALLS(name, ticks) WIND_ANIM_(name, ticks, UpdateWalkingColors(ticks); QueueAnimTiles_Falls(gTilesetAnims_##name##_Falls, ARRAY_COUNT(gTilesetAnims_##name##_Falls), ticks, timer);) // ... and a waterfall
 #define WIND_ANIM_(name, ticks, walk)                                                                                       \
     STATIC_ASSERT(ARRAY_COUNT(gTilesetAnims_##name##_Wind) % (WIND_FRAMES * WIND_PARTS) == 0, WindSheetSize_##name)          \
     STATIC_ASSERT(ARRAY_COUNT(gTilesetAnims_##name##_Wind) <= WIND_FRAMES * WIND_PARTS * WIND_PART_TILES, WindPartSize_##name) \
@@ -1583,7 +1620,7 @@ WIND_ANIM_WALK(BalugaonStorm, WIND_GALE)
 WIND_ANIM_WALK(BalugaonDawn, WIND_BREEZE)
 WIND_ANIM_WALK(BalugaonMend, WIND_BREEZE)
 WIND_ANIM_WALK(BalugaonGrown, WIND_BREEZE)
-WIND_ANIM_WALK(KhordhaRoad, WIND_BREEZE)
+WIND_ANIM_FALLS(KhordhaRoad, WIND_BREEZE)
 WIND_ANIM_WALK(Khordha, WIND_BREEZE)
 // [chakra windanims] written by world/build.py
 WIND_ANIM_WALK(ChandakaRoad, WIND_BREEZE)
@@ -1596,9 +1633,9 @@ WIND_ANIM_WALK(Paradip, WIND_BREEZE)
 WIND_ANIM_WALK(DeltaRoad, WIND_BREEZE)
 WIND_ANIM_WALK(Dipajala, WIND_BREEZE)
 WIND_ANIM_WALK(NuaDipajala, WIND_BREEZE)
-WIND_ANIM_WALK(SimlipalRoad, WIND_BREEZE)
-WIND_ANIM_WALK(SimlipalGym, WIND_BREEZE)
-WIND_ANIM_WALK(Simlipal, WIND_BREEZE)
+WIND_ANIM_FALLS(SimlipalRoad, WIND_BREEZE)
+WIND_ANIM_FALLS(SimlipalGym, WIND_BREEZE)
+WIND_ANIM_FALLS(Simlipal, WIND_BREEZE)
 WIND_ANIM_WALK(RourkelaRoad, WIND_BREEZE)
 WIND_ANIM(RourkelaGym, WIND_BREEZE)
 WIND_ANIM(RourkelaHot, WIND_BREEZE)
@@ -1620,17 +1657,17 @@ WIND_ANIM_WALK(ChandiShore, WIND_BREEZE)
 WIND_ANIM_WALK(BirdIsle, WIND_BREEZE)
 WIND_ANIM_WALK(SambalpurGym, WIND_BREEZE)
 WIND_ANIM_WALK(IbValley, WIND_BREEZE)
-WIND_ANIM_WALK(Sambalpur, WIND_BREEZE)
+WIND_ANIM_FALLS(Sambalpur, WIND_BREEZE)
 WIND_ANIM_WALK(KoraputGym, WIND_BREEZE)
 WIND_ANIM_WALK(KoraputRoad, WIND_BREEZE)
 WIND_ANIM_WALK(Koraput, WIND_BREEZE)
 WIND_ANIM_WALK(CoastRoad, WIND_BREEZE)
 WIND_ANIM_WALK(Sundarbans, WIND_BREEZE)
 WIND_ANIM_WALK(Majuli, WIND_BREEZE)
-WIND_ANIM_WALK(Meghalaya, WIND_BREEZE)
-WIND_ANIM_WALK(Munsiyari, WIND_BREEZE)
+WIND_ANIM_FALLS(Meghalaya, WIND_BREEZE)
+WIND_ANIM_FALLS(Munsiyari, WIND_BREEZE)
 WIND_ANIM_WALK(Kutch, WIND_BREEZE)
-WIND_ANIM_WALK(Kuttanad, WIND_BREEZE)
+WIND_ANIM_FALLS(Kuttanad, WIND_BREEZE)
 WIND_ANIM_WALK(Mumbai, WIND_BREEZE)
 WIND_ANIM_WALK(Thar, WIND_BREEZE)
 WIND_ANIM_WALK(Punjab, WIND_BREEZE)
