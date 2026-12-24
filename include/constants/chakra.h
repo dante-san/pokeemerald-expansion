@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x6837      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xA845      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -535,6 +535,36 @@
 #define FLAG_CH_NOCRAB                           0x0D2
 #define FLAG_CH_NOSHORE                          0x0D3
 #define FLAG_CH_SAJI_BOAT                        0x0D5
+#define FLAG_CH_DOOR14                           0x0D9
+#define FLAG_CH_SARATHI                          0x0DA
+#define FLAG_CH_SARATHI_GIFT                     0x0DB
+#define FLAG_CH_ISLE                             0x0DD
+#define FLAG_CH_RING_A                           0x0DE
+#define FLAG_CH_RING_ASK                         0x0DF
+#define FLAG_CH_RING_B                           0x0E0
+#define FLAG_CH_RING_C                           0x0E1
+#define FLAG_CH_RING_DONE                        0x0E2
+#define FLAG_CH_RING_GIFT                        0x0E3
+#define FLAG_CH_ITEM_BIRD_ISLE_1                 0x0E4
+#define FLAG_CH_ITEM_BIRD_ISLE_2                 0x0E5
+#define FLAG_CH_ITEM_BIRD_ISLE_3                 0x0E6
+#define FLAG_CH_ILA_TALK                         0x0E7
+#define FLAG_CH_ILA_GIFT                         0x0E8
+#define FLAG_CH_ITEM_GLASS_WALK_1                0x0EA
+#define FLAG_CH_ITEM_GLASS_WALK_2                0x0EB
+#define FLAG_CH_ITEM_GLASS_WALK_3                0x0EC
+#define FLAG_CH_KELU                             0x0ED
+#define FLAG_CH_FALSELIGHT                       0x0EE
+#define FLAG_CH_KELU_ASK                         0x0EF
+#define FLAG_CH_KELU_GIFT                        0x0F0
+#define FLAG_CH_ITEM_SUNK_BRIDGE_1               0x0F1
+#define FLAG_CH_ITEM_SUNK_BRIDGE_2               0x0F2
+#define FLAG_CH_WICK                             0x0F3
+#define FLAG_CH_DOME                             0x0F4
+#define FLAG_CH_DOME_GIFT                        0x0F5
+#define FLAG_CH_SWUNG                            0x0F6
+#define FLAG_CH_POND_TOLD                        0x0F7
+#define FLAG_CH_EKA                              0x0F8
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.
@@ -543,5 +573,10 @@
 #define FILM_YARD   2
 #define FILM_POUR   3
 #define FILM_TIDE   4
+#define FILM_DAWN   5
+#define FILM_SWING  6
+#define FILM_SWING_NIGHT 7
+#define FILM_DOME   8
+#define FILM_BOITA  9
 
 #endif // GUARD_CONSTANTS_CHAKRA_H

@@ -1538,6 +1538,9 @@ enum NationalDexOrder
     F(GRUBBIN) \
     F(CHARJABUG) \
     F(VIKAVOLT) \
+    F(SANDILE) \
+    F(KROKOROK) \
+    F(KROOKODILE) \
     F(KYOGRE)
 
 // Hoenn Pokédex order

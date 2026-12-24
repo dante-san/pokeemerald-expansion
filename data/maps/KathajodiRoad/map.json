@@ -8,7 +8,7 @@
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_ROUTE",
-  "allow_cycling": false,
+  "allow_cycling": true,
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
@@ -294,6 +294,104 @@
       "trainer_sight_or_berry_tree_id": "ITEM_REPEL",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_CH_ITEM_KATHAJODI_ROAD_6"
+    },
+    {
+      "local_id": "LOCALID_KATHAJODI_ROAD_BULA",
+      "graphics_id": "OBJ_EVENT_GFX_AKHADA_M",
+      "x": 34,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "KathajodiRoad_EventScript_Bula",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_KATHAJODI_ROAD_BASANTA",
+      "graphics_id": "OBJ_EVENT_GFX_AKHADA_M",
+      "x": 36,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "KathajodiRoad_EventScript_Basanta",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_KATHAJODI_ROAD_COOK",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MACHOKE)",
+      "x": 41,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KathajodiRoad_EventScript_Cook",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_KATHAJODI_ROAD_SHOUTER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_BOY",
+      "x": 32,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KathajodiRoad_EventScript_Shouter",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_KATHAJODI_ROAD_SARATHI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SILVERSMITH",
+      "x": 39,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KathajodiRoad_EventScript_Sarathi",
+      "flag": "FLAG_TEMP_13"
+    },
+    {
+      "local_id": "LOCALID_KATHAJODI_ROAD_MELON",
+      "graphics_id": "OBJ_EVENT_GFX_CH_HILL_WOMAN",
+      "x": 34,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "KathajodiRoad_EventScript_Melon",
+      "flag": "FLAG_TEMP_14"
+    },
+    {
+      "local_id": "LOCALID_KATHAJODI_ROAD_DIG2",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SANDILE)",
+      "x": 37,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KathajodiRoad_EventScript_Dig2",
+      "flag": "FLAG_TEMP_14"
     }
   ],
   "warp_events": [
@@ -324,6 +422,34 @@
       "elevation": 0,
       "dest_map": "MAP_CUTTACK",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 14,
+      "y": 12,
+      "elevation": 0,
+      "dest_map": "MAP_SUNK_BRIDGE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 14,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_SUNK_BRIDGE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 14,
+      "y": 14,
+      "elevation": 0,
+      "dest_map": "MAP_SUNK_BRIDGE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 14,
+      "y": 15,
+      "elevation": 0,
+      "dest_map": "MAP_SUNK_BRIDGE",
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [],
@@ -351,6 +477,102 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "KathajodiRoad_EventScript_Sign3"
+    },
+    {
+      "type": "sign",
+      "x": 35,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 36,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 37,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Shelf"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Bank38_15"
+    },
+    {
+      "type": "sign",
+      "x": 41,
+      "y": 12,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Bank41_12"
+    },
+    {
+      "type": "sign",
+      "x": 42,
+      "y": 12,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Bank41_12"
+    },
+    {
+      "type": "sign",
+      "x": 31,
+      "y": 14,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Bank31_14"
+    },
+    {
+      "type": "sign",
+      "x": 32,
+      "y": 14,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Bank31_14"
+    },
+    {
+      "type": "sign",
+      "x": 9,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Sign13"
+    },
+    {
+      "type": "sign",
+      "x": 10,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Sign13"
+    },
+    {
+      "type": "sign",
+      "x": 11,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KathajodiRoad_EventScript_Sign13"
     }
   ]
 }

@@ -129,6 +129,8 @@ Name_Dhira::
 	.string "Dhira$"
 Name_Tutu::
 	.string "Tutu$"
+Name_Chakradhar::
+	.string "Chakradhar$"
 Name_Kunal::
 	.string "Kunal$"
 Name_Teacher::
@@ -251,6 +253,14 @@ Name_Kaka::
 	.string "Kaka$"
 Name_Kundan::
 	.string "Kundan$"
+Name_Bula::
+	.string "Bula$"
+Name_Basanta::
+	.string "Basanta$"
+Name_Sarathi::
+	.string "Sarathi$"
+Name_Melon::
+	.string "Kalandi$"
 Name_Basudev::
 	.string "Basudev$"
 Name_Kuna::
@@ -689,6 +699,28 @@ Name_Bowl::
 	.string "Labanya$"
 Name_MrsDas::
 	.string "Mrs. Das$"
+Name_Rower::
+	.string "Nilamani$"
+Name_Ringer::
+	.string "Tilottama$"
+Name_Marit::
+	.string "Marit$"
+Name_Sudhir::
+	.string "Sudhir$"
+Name_Ila::
+	.string "Ila$"
+Name_Climber::
+	.string "Prafulla$"
+Name_Harihar::
+	.string "Harihar$"
+Name_Usher::
+	.string "Bisakha$"
+Name_Anadi::
+	.string "Anadi$"
+Name_Lokanath::
+	.string "Lokanath$"
+Name_Dulu::
+	.string "Dulu$"
 Name_Chandu::
 	.string "Chandu$"
 Name_Arakhita::

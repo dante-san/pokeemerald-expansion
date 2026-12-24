@@ -8,7 +8,7 @@
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_TOWN",
-  "allow_cycling": false,
+  "allow_cycling": true,
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
@@ -478,6 +478,34 @@
       "flag": "FLAG_TEMP_12"
     },
     {
+      "local_id": "LOCALID_BALUGAON_GROWN_SKIFF",
+      "graphics_id": "OBJ_EVENT_GFX_CH_ROWBOAT",
+      "x": 26,
+      "y": 33,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_15"
+    },
+    {
+      "local_id": "LOCALID_BALUGAON_GROWN_ROWER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_BOATMAN",
+      "x": 24,
+      "y": 32,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BalugaonGrown_EventScript_Rower",
+      "flag": "FLAG_TEMP_15"
+    },
+    {
       "local_id": "LOCALID_BALUGAON_GROWN_GUEST",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MANTYKE)",
       "x": 26,
@@ -489,7 +517,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0",
-      "flag": "FLAG_TEMP_15"
+      "flag": "FLAG_TEMP_16"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",

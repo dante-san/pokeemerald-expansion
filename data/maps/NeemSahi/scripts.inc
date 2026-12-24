@@ -1,6 +1,7 @@
 @ Written by world/build.py. Edit world/, not this file.
 NeemSahi_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, NeemSahi_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, NeemSahi_OnLoad
 	.byte 0
 
 NeemSahi_OnTransition:
@@ -21,6 +22,14 @@ NeemSahi_OnTransition:
 	call_if_unset FLAG_CH_FED, NeemSahi_EventScript_Show_TEMP_17
 	setflag FLAG_TEMP_18
 	call_if_eq VAR_0x8000, TIME_NIGHT, NeemSahi_EventScript_Show_TEMP_18
+	setflag FLAG_TEMP_19
+	call NeemSahi_EventScript_Show_TEMP_19
+	setflag FLAG_TEMP_1A
+	call NeemSahi_EventScript_Show_TEMP_1A
+	end
+
+NeemSahi_OnLoad:
+	call NeemSahi_EventScript_LitNow
 	end
 
 NeemSahi_EventScript_Show_TEMP_12::
@@ -49,6 +58,24 @@ NeemSahi_EventScript_Show_TEMP_17::
 
 NeemSahi_EventScript_Show_TEMP_18::
 	clearflag FLAG_TEMP_18
+	return
+
+NeemSahi_EventScript_Show_TEMP_19::
+	goto_if_lt VAR_CH_NEEM, 1, NeemSahi_EventScript_Show_TEMP_19No
+	goto_if_eq VAR_0x8000, TIME_NIGHT, NeemSahi_EventScript_Show_TEMP_191
+	goto NeemSahi_EventScript_Show_TEMP_19No
+NeemSahi_EventScript_Show_TEMP_191:
+	clearflag FLAG_TEMP_19
+NeemSahi_EventScript_Show_TEMP_19No:
+	return
+
+NeemSahi_EventScript_Show_TEMP_1A::
+	goto_if_lt VAR_CH_NEEM, 3, NeemSahi_EventScript_Show_TEMP_1ANo
+	goto_if_eq VAR_0x8000, TIME_NIGHT, NeemSahi_EventScript_Show_TEMP_1A1
+	goto NeemSahi_EventScript_Show_TEMP_1ANo
+NeemSahi_EventScript_Show_TEMP_1A1:
+	clearflag FLAG_TEMP_1A
+NeemSahi_EventScript_Show_TEMP_1ANo:
 	return
 
 NeemSahi_EventScript_Natabar::
@@ -820,6 +847,136 @@ NeemSahi_EventScript_Sign27::
 	msgbox NeemSahi_Text_133, MSGBOX_SIGN
 	end
 
+NeemSahi_EventScript_LampTree::
+	lockall
+	goto_if_ge VAR_CH_NEEM, 5, NeemSahi_EventScript_LampTree_all
+	gettimeofday
+	goto_if_eq VAR_0x8000, TIME_EVENING, NeemSahi_EventScript_LampTree_dark
+	goto_if_eq VAR_0x8000, TIME_NIGHT, NeemSahi_EventScript_LampTree_dark
+	setspeaker NULL
+	msgbox NeemSahi_Text_134, MSGBOX_DEFAULT
+	releaseall
+	end
+NeemSahi_EventScript_LampTree_dark::
+	goto_if_set FLAG_UNUSED_0x939, NeemSahi_EventScript_LampTree_today
+	setspeaker NULL
+	msgbox NeemSahi_Text_135, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, NeemSahi_EventScript_LampTree_no
+	setflag FLAG_UNUSED_0x939
+	addvar VAR_CH_NEEM, 1
+	closemessage
+	playse SE_M_FLAME_WHEEL
+	delay 50
+	call NeemSahi_EventScript_Lit
+	switch VAR_CH_NEEM
+	case 1, NeemSahi_EventScript_LampTree_one
+	case 2, NeemSahi_EventScript_LampTree_two
+	case 3, NeemSahi_EventScript_LampTree_three
+	case 4, NeemSahi_EventScript_LampTree_four
+	setspeaker NULL
+	msgbox NeemSahi_Text_136, MSGBOX_DEFAULT
+	releaseall
+	end
+NeemSahi_EventScript_LampTree_one::
+	setspeaker NULL
+	msgbox NeemSahi_Text_137, MSGBOX_DEFAULT
+	releaseall
+	end
+NeemSahi_EventScript_LampTree_two::
+	setspeaker NULL
+	msgbox NeemSahi_Text_138, MSGBOX_DEFAULT
+	releaseall
+	end
+NeemSahi_EventScript_LampTree_three::
+	setspeaker NULL
+	msgbox NeemSahi_Text_139, MSGBOX_DEFAULT
+	playse SE_CLICK
+	setspeaker NULL
+	msgbox NeemSahi_Text_140, MSGBOX_DEFAULT
+	releaseall
+	end
+NeemSahi_EventScript_LampTree_four::
+	setspeaker NULL
+	msgbox NeemSahi_Text_141, MSGBOX_DEFAULT
+	releaseall
+	end
+NeemSahi_EventScript_LampTree_today::
+	setspeaker NULL
+	msgbox NeemSahi_Text_142, MSGBOX_DEFAULT
+NeemSahi_EventScript_LampTree_no::
+	releaseall
+	end
+NeemSahi_EventScript_LampTree_all::
+	setspeaker NULL
+	msgbox NeemSahi_Text_143, MSGBOX_DEFAULT
+	releaseall
+	end
+
+NeemSahi_EventScript_Lit::
+	call_if_ge VAR_CH_NEEM, 1, NeemSahi_EventScript_Alt_n1
+	call_if_ge VAR_CH_NEEM, 2, NeemSahi_EventScript_Alt_n2
+	call_if_ge VAR_CH_NEEM, 3, NeemSahi_EventScript_Alt_n3
+	call_if_ge VAR_CH_NEEM, 4, NeemSahi_EventScript_Alt_n4
+	call_if_ge VAR_CH_NEEM, 5, NeemSahi_EventScript_Alt_n5
+	special DrawWholeMapView
+	return
+
+NeemSahi_EventScript_LitNow::
+	call_if_ge VAR_CH_NEEM, 1, NeemSahi_EventScript_Alt_n1
+	call_if_ge VAR_CH_NEEM, 2, NeemSahi_EventScript_Alt_n2
+	call_if_ge VAR_CH_NEEM, 3, NeemSahi_EventScript_Alt_n3
+	call_if_ge VAR_CH_NEEM, 4, NeemSahi_EventScript_Alt_n4
+	call_if_ge VAR_CH_NEEM, 5, NeemSahi_EventScript_Alt_n5
+	return
+
+NeemSahi_EventScript_Alt_n1::
+	setmetatile 29, 31, 871, 1
+	setmetatile 29, 32, 872, 0
+	return
+
+NeemSahi_EventScript_Alt_n2::
+	setmetatile 26, 29, 873, 1
+	setmetatile 26, 30, 874, 1
+	setmetatile 29, 31, 871, 1
+	setmetatile 29, 32, 872, 0
+	return
+
+NeemSahi_EventScript_Alt_n3::
+	setmetatile 26, 29, 873, 1
+	setmetatile 26, 30, 874, 1
+	setmetatile 29, 31, 871, 1
+	setmetatile 35, 31, 871, 1
+	setmetatile 29, 32, 872, 0
+	setmetatile 35, 32, 872, 0
+	setmetatile 32, 35, 875, 0
+	return
+
+NeemSahi_EventScript_Alt_n4::
+	setmetatile 26, 29, 873, 1
+	setmetatile 38, 29, 876, 1
+	setmetatile 26, 30, 874, 1
+	setmetatile 38, 30, 877, 1
+	setmetatile 29, 31, 871, 1
+	setmetatile 35, 31, 871, 1
+	setmetatile 29, 32, 872, 0
+	setmetatile 35, 32, 872, 0
+	setmetatile 32, 35, 875, 0
+	return
+
+NeemSahi_EventScript_Alt_n5::
+	setmetatile 32, 27, 878, 1
+	setmetatile 32, 28, 879, 1
+	setmetatile 26, 29, 873, 1
+	setmetatile 38, 29, 876, 1
+	setmetatile 26, 30, 874, 1
+	setmetatile 38, 30, 877, 1
+	setmetatile 29, 31, 871, 1
+	setmetatile 35, 31, 871, 1
+	setmetatile 29, 32, 872, 0
+	setmetatile 35, 32, 872, 0
+	setmetatile 32, 35, 875, 0
+	return
+
 NeemSahi_Text_1:
 	.string "Thirty-eight years I carried the post,\n"
 	.string "and Parcel here carried the stamps.\l"
@@ -1474,3 +1631,72 @@ NeemSahi_Text_132:
 NeemSahi_Text_133:
 	.string "It smells of frying. There’s a queue of\n"
 	.string "Pokémon, very well behaved.$"
+
+NeemSahi_Text_134:
+	.string "Five oil lamps, hung up in the branches,\n"
+	.string "and a box of matches in a knot in the\l"
+	.string "wood. There’s a card. “ONE A NIGHT.\l"
+	.string "WHOEVER’S PASSING.”$"
+
+NeemSahi_Text_135:
+	.string "Light one of the lamps?$"
+
+NeemSahi_Text_136:
+	.string "The last one’s right at the top. You\n"
+	.string "climb. Nobody tells you not to.\p"
+	.string "That’s everybody’s window you can see\n"
+	.string "from up here. Nineteen. …The light comes\l"
+	.string "on in number fourteen, too. Nobody’s\l"
+	.string "lived in number fourteen since the\l"
+	.string "storm.\p"
+	.string "It’s only the lamp, shining on the glass.\n"
+	.string "You’re nearly sure.$"
+
+NeemSahi_Text_137:
+	.string "The lowest one. You’ve hardly got to\n"
+	.string "reach.\p"
+	.string "In the top lane a window goes yellow.\n"
+	.string "It’s Natabar’s. He’s got an envelope\l"
+	.string "out. It’s one he never delivered. There\l"
+	.string "wasn’t a house there to deliver it to. He\l"
+	.string "reads it to Parcel, every word.$"
+
+NeemSahi_Text_138:
+	.string "The second one’s on the bough with the\n"
+	.string "swing.\p"
+	.string "Jejema’s got her pickle jars down. She’s\n"
+	.string "writing a name on every lid. You can see\l"
+	.string "her counting on her fingers. She’s done\l"
+	.string "nine. There are five in her family.$"
+
+NeemSahi_Text_139:
+	.string "The third one’s got a wasp in it. You let\n"
+	.string "the wasp have a minute.\p"
+	.string "By the tea stall, Kamala’s got her hand\n"
+	.string "flat on top of the radio. It’s turned up\l"
+	.string "as loud as it goes. She’s smiling at the\l"
+	.string "tune.$"
+
+NeemSahi_Text_140:
+	.string "…Behind you, down in the trunk,\n"
+	.string "something goes “click”.$"
+
+NeemSahi_Text_141:
+	.string "You’ve got to stand on the round seat\n"
+	.string "for this one.\p"
+	.string "Up in the study, Nanda Sir’s found a\n"
+	.string "cricket ball in a drawer. He looks at the\l"
+	.string "door. He takes a proper run-up, and\l"
+	.string "bowls it, very gently, at the\l"
+	.string "encyclopaedias.$"
+
+NeemSahi_Text_142:
+	.string "That’s tonight’s. The rest are for\n"
+	.string "whoever’s passing tomorrow. It’ll\l"
+	.string "probably be you.$"
+
+NeemSahi_Text_143:
+	.string "All five of them. On the card, under\n"
+	.string "“WHOEVER’S PASSING”, somebody’s put\l"
+	.string "your name, and rubbed it out, and\l"
+	.string "written “US”.$"

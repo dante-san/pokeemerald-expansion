@@ -8,7 +8,7 @@
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_ROUTE",
-  "allow_cycling": false,
+  "allow_cycling": true,
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
@@ -434,6 +434,62 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "KhordhaRoad_EventScript_Drip",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_ROAD_LOKANATH",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 32,
+      "y": 46,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KhordhaRoad_EventScript_Lokanath",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_ROAD_DULU",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
+      "x": 30,
+      "y": 46,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KhordhaRoad_EventScript_Dulu",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_ROAD_SKATE",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SURSKIT)",
+      "x": 23,
+      "y": 41,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KhordhaRoad_EventScript_Skate",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_ROAD_PADS",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(LOTAD)",
+      "x": 26,
+      "y": 46,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KhordhaRoad_EventScript_Pads",
       "flag": "0"
     },
     {
@@ -1352,11 +1408,91 @@
     },
     {
       "type": "sign",
+      "x": 28,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 28,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 28,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 28,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 28,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
       "x": 10,
       "y": 44,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "KhordhaRoad_EventScript_OurSign24"
+      "script": "KhordhaRoad_EventScript_OurSign34"
     },
     {
       "type": "sign",
@@ -1364,7 +1500,23 @@
       "y": 56,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "KhordhaRoad_EventScript_OurSign25"
+      "script": "KhordhaRoad_EventScript_OurSign35"
+    },
+    {
+      "type": "sign",
+      "x": 28,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
+    },
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 44,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_Swing"
     },
     {
       "type": "sign",

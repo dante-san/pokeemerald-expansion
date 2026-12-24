@@ -3103,5 +3103,125 @@ const struct Tileset gTileset_ChandiInB =
     .metatileAttributes = gMetatileAttributes_ChandiInB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_SunkBridge =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SunkBridge,
+    .palettes = gTilesetPalettes_SunkBridge,
+    .metatiles = gMetatiles_SunkBridge,
+    .metatileAttributes = gMetatileAttributes_SunkBridge,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SunkBridgeB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SunkBridgeB,
+    .palettes = gTilesetPalettes_SunkBridge,
+    .metatiles = gMetatiles_SunkBridgeB,
+    .metatileAttributes = gMetatileAttributes_SunkBridgeB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BirdIsle =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_BirdIsle,
+    .palettes = gTilesetPalettes_BirdIsle,
+    .metatiles = gMetatiles_BirdIsle,
+    .metatileAttributes = gMetatileAttributes_BirdIsle,
+    .callback = InitTilesetAnim_BirdIsle,
+};
+
+const struct Tileset gTileset_BirdIsleB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_BirdIsleB,
+    .palettes = gTilesetPalettes_BirdIsle,
+    .metatiles = gMetatiles_BirdIsleB,
+    .metatileAttributes = gMetatileAttributes_BirdIsleB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DomeRoom =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DomeRoom,
+    .palettes = gTilesetPalettes_DomeRoom,
+    .metatiles = gMetatiles_DomeRoom,
+    .metatileAttributes = gMetatileAttributes_DomeRoom,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DomeRoomB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DomeRoomB,
+    .palettes = gTilesetPalettes_DomeRoom,
+    .metatiles = gMetatiles_DomeRoomB,
+    .metatileAttributes = gMetatileAttributes_DomeRoomB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NeemHollow =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NeemHollow,
+    .palettes = gTilesetPalettes_NeemHollow,
+    .metatiles = gMetatiles_NeemHollow,
+    .metatileAttributes = gMetatileAttributes_NeemHollow,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NeemHollowB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NeemHollowB,
+    .palettes = gTilesetPalettes_NeemHollow,
+    .metatiles = gMetatiles_NeemHollowB,
+    .metatileAttributes = gMetatileAttributes_NeemHollowB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_GlassWalk =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_GlassWalk,
+    .palettes = gTilesetPalettes_GlassWalk,
+    .metatiles = gMetatiles_GlassWalk,
+    .metatileAttributes = gMetatileAttributes_GlassWalk,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_GlassWalkB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_GlassWalkB,
+    .palettes = gTilesetPalettes_GlassWalk,
+    .metatiles = gMetatiles_GlassWalkB,
+    .metatileAttributes = gMetatileAttributes_GlassWalkB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

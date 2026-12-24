@@ -664,5 +664,25 @@ const u16 gMetatiles_ChandiIn[] = INCBIN_U16("data/tilesets/primary/chandi_in/me
 const u16 gMetatileAttributes_ChandiIn[] = INCBIN_U16("data/tilesets/primary/chandi_in/metatile_attributes.bin");
 const u16 gMetatiles_ChandiInB[] = INCBIN_U16("data/tilesets/secondary/chandi_in_b/metatiles.bin");
 const u16 gMetatileAttributes_ChandiInB[] = INCBIN_U16("data/tilesets/secondary/chandi_in_b/metatile_attributes.bin");
+const u16 gMetatiles_SunkBridge[] = INCBIN_U16("data/tilesets/primary/sunk_bridge/metatiles.bin");
+const u16 gMetatileAttributes_SunkBridge[] = INCBIN_U16("data/tilesets/primary/sunk_bridge/metatile_attributes.bin");
+const u16 gMetatiles_SunkBridgeB[] = INCBIN_U16("data/tilesets/secondary/sunk_bridge_b/metatiles.bin");
+const u16 gMetatileAttributes_SunkBridgeB[] = INCBIN_U16("data/tilesets/secondary/sunk_bridge_b/metatile_attributes.bin");
+const u16 gMetatiles_BirdIsle[] = INCBIN_U16("data/tilesets/primary/bird_isle/metatiles.bin");
+const u16 gMetatileAttributes_BirdIsle[] = INCBIN_U16("data/tilesets/primary/bird_isle/metatile_attributes.bin");
+const u16 gMetatiles_BirdIsleB[] = INCBIN_U16("data/tilesets/secondary/bird_isle_b/metatiles.bin");
+const u16 gMetatileAttributes_BirdIsleB[] = INCBIN_U16("data/tilesets/secondary/bird_isle_b/metatile_attributes.bin");
+const u16 gMetatiles_DomeRoom[] = INCBIN_U16("data/tilesets/primary/dome_room/metatiles.bin");
+const u16 gMetatileAttributes_DomeRoom[] = INCBIN_U16("data/tilesets/primary/dome_room/metatile_attributes.bin");
+const u16 gMetatiles_DomeRoomB[] = INCBIN_U16("data/tilesets/secondary/dome_room_b/metatiles.bin");
+const u16 gMetatileAttributes_DomeRoomB[] = INCBIN_U16("data/tilesets/secondary/dome_room_b/metatile_attributes.bin");
+const u16 gMetatiles_NeemHollow[] = INCBIN_U16("data/tilesets/primary/neem_hollow/metatiles.bin");
+const u16 gMetatileAttributes_NeemHollow[] = INCBIN_U16("data/tilesets/primary/neem_hollow/metatile_attributes.bin");
+const u16 gMetatiles_NeemHollowB[] = INCBIN_U16("data/tilesets/secondary/neem_hollow_b/metatiles.bin");
+const u16 gMetatileAttributes_NeemHollowB[] = INCBIN_U16("data/tilesets/secondary/neem_hollow_b/metatile_attributes.bin");
+const u16 gMetatiles_GlassWalk[] = INCBIN_U16("data/tilesets/primary/glass_walk/metatiles.bin");
+const u16 gMetatileAttributes_GlassWalk[] = INCBIN_U16("data/tilesets/primary/glass_walk/metatile_attributes.bin");
+const u16 gMetatiles_GlassWalkB[] = INCBIN_U16("data/tilesets/secondary/glass_walk_b/metatiles.bin");
+const u16 gMetatileAttributes_GlassWalkB[] = INCBIN_U16("data/tilesets/secondary/glass_walk_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

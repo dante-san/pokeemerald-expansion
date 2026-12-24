@@ -56,6 +56,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BhubaneswarGym_EventScript_Barsha",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_GYM_USHER",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
+      "x": 14,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BhubaneswarGym_EventScript_Usher",
+      "flag": "FLAG_TEMP_12"
     }
   ],
   "warp_events": [
@@ -65,6 +79,13 @@
       "elevation": 0,
       "dest_map": "MAP_BHUBANESWAR",
       "dest_warp_id": "8"
+    },
+    {
+      "x": 14,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_DOME_ROOM",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

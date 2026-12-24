@@ -1,11 +1,21 @@
 @ Written by world/build.py. Edit world/, not this file.
 BhubaneswarGym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BhubaneswarGym_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, BhubaneswarGym_OnLoad
 	.byte 0
+
+BhubaneswarGym_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL2, BhubaneswarGym_EventScript_Show_TEMP_12
+	end
 
 BhubaneswarGym_OnLoad:
 	call_if_set FLAG_CH_SIRENS, BhubaneswarGym_EventScript_Alt_open
 	end
+
+BhubaneswarGym_EventScript_Show_TEMP_12::
+	clearflag FLAG_TEMP_12
+	return
 
 BhubaneswarGym_EventScript_SirenFleet::
 	lockall
@@ -224,6 +234,28 @@ BhubaneswarGym_EventScript_Barsha_later::
 	release
 	end
 
+BhubaneswarGym_EventScript_Usher::
+	lock
+	faceplayer
+	setspeaker Name_Usher
+	msgbox BhubaneswarGym_Text_46, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BhubaneswarGym_Text_47, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BhubaneswarGym_Text_48, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BhubaneswarGym_EventScript_Usher_no
+	closemessage
+	fadescreen FADE_TO_BLACK
+	warp MAP_DOME_ROOM, 10, 14
+	waitstate
+	release
+	end
+BhubaneswarGym_EventScript_Usher_no::
+	setspeaker Name_Usher
+	msgbox BhubaneswarGym_Text_49, MSGBOX_DEFAULT
+	release
+	end
+
 BhubaneswarGym_EventScript_Alt_open::
 	setmetatile 7, 9, 262, 0
 	setmetatile 8, 9, 263, 0
@@ -439,3 +471,20 @@ BhubaneswarGym_Text_45:
 	.string "I answered him in the end. I told him the\n"
 	.string "truth, that I didn’t know what to say.\l"
 	.string "He wrote back and thanked me for that.$"
+
+BhubaneswarGym_Text_46:
+	.string "The next show’s in two minutes. It’s\n"
+	.string "always in two minutes. Have you got a\l"
+	.string "ticket?$"
+
+BhubaneswarGym_Text_47:
+	.string "She’s got a torch and a hat. She gives\n"
+	.string "you a ticket. Then she tears it in half,\l"
+	.string "and gives you half of it back.$"
+
+BhubaneswarGym_Text_48:
+	.string "Go up into the dome?$"
+
+BhubaneswarGym_Text_49:
+	.string "You can keep the half. Grandpa says it\n"
+	.string "doesn’t run out.$"

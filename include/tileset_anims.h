@@ -79,6 +79,7 @@ void InitTilesetAnim_LastHalt(void);
 void InitTilesetAnim_RourkelaRoof(void);
 void InitTilesetAnim_MineHead(void);
 void InitTilesetAnim_ChandiShore(void);
+void InitTilesetAnim_BirdIsle(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

@@ -15,6 +15,8 @@ static const struct EchoSpot sEchoSpots[] =
     {MAP_PARADIP, 41, 37, 3},
     {MAP_SIMLIPAL, 18, 25, 3},
     {MAP_ROURKELA, 39, 37, 3},
+    {MAP_GLASS_WALK, 26, 38, 9},
+    {MAP_SUNK_BRIDGE, 40, 12, 60},
     {MAP_CUTTACK_WALL, 48, 7, 1},
     {MAP_CUTTACK_WALL, 48, 21, 1},
     {MAP_CUTTACK_WALL, 29, 21, 1},

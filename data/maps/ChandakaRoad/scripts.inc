@@ -346,32 +346,56 @@ ChandakaRoad_EventScript_Herd2_yes::
 	msgbox ChandakaRoad_Text_65, MSGBOX_DEFAULT
 	return
 
+ChandakaRoad_EventScript_Sudhir::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL2, ChandakaRoad_EventScript_Sudhir_open
+	setspeaker Name_Sudhir
+	msgbox ChandakaRoad_Text_66, MSGBOX_DEFAULT
+	setspeaker Name_Sudhir
+	msgbox ChandakaRoad_Text_67, MSGBOX_DEFAULT
+	release
+	end
+ChandakaRoad_EventScript_Sudhir_open::
+	goto_if_set FLAG_CH_ILA_TALK, ChandakaRoad_EventScript_Sudhir_after
+	setspeaker Name_Sudhir
+	msgbox ChandakaRoad_Text_68, MSGBOX_DEFAULT
+	setspeaker Name_Sudhir
+	msgbox ChandakaRoad_Text_69, MSGBOX_DEFAULT
+	release
+	end
+ChandakaRoad_EventScript_Sudhir_after::
+	setspeaker Name_Sudhir
+	msgbox ChandakaRoad_Text_70, MSGBOX_DEFAULT
+	release
+	end
+
 ChandakaRoad_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_66
+	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_71
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox ChandakaRoad_Text_67, MSGBOX_DEFAULT
+	msgbox ChandakaRoad_Text_72, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, ChandakaRoad_EventScript_Sit_alone
 	addobject LOCALID_CHANDAKA_ROAD_GUEST
-	applymovement LOCALID_CHANDAKA_ROAD_GUEST, ChandakaRoad_Movement_68
+	applymovement LOCALID_CHANDAKA_ROAD_GUEST, ChandakaRoad_Movement_73
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_DRATINI, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox ChandakaRoad_Text_69, MSGBOX_YESNO
+	msgbox ChandakaRoad_Text_74, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ChandakaRoad_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_CHANDAKA_ROAD_GUEST
-	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_70
+	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_75
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -381,12 +405,12 @@ ChandakaRoad_EventScript_Sit::
 	end
 ChandakaRoad_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox ChandakaRoad_Text_71, MSGBOX_DEFAULT
+	msgbox ChandakaRoad_Text_76, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_CHANDAKA_ROAD_GUEST
 ChandakaRoad_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_72
+	applymovement LOCALID_CAMERA, ChandakaRoad_Movement_77
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -695,7 +719,33 @@ ChandakaRoad_Text_65:
 	.string "answers. All your Pokémon stand up a\l"
 	.string "little straighter.$"
 
-ChandakaRoad_Movement_66:
+ChandakaRoad_Text_66:
+	.string "It’s not ready. There’s four sheets to\n"
+	.string "go in yet. It’s glass. Up there. You walk\l"
+	.string "about on it.$"
+
+ChandakaRoad_Text_67:
+	.string "No, I haven’t. I made it. I’m not going to\n"
+	.string "WALK on it.$"
+
+ChandakaRoad_Text_68:
+	.string "That’s the lift. It’ll take a chair with\n"
+	.string "wheels, and somebody to push. I\l"
+	.string "measured it.$"
+
+ChandakaRoad_Text_69:
+	.string "I cut every sheet. I carried every\n"
+	.string "sheet up. I laid them lying on my front\l"
+	.string "with my eyes shut, one hand on the\l"
+	.string "bamboo. My girl’s up there. If she waves,\l"
+	.string "would you tell her I waved?$"
+
+ChandakaRoad_Text_70:
+	.string "She said that, did she? …Purple. Well. I’d\n"
+	.string "never BEEN up there. I had to say\l"
+	.string "something.$"
+
+ChandakaRoad_Movement_71:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
@@ -703,20 +753,20 @@ ChandakaRoad_Movement_66:
 	walk_slow_right
 	step_end
 
-ChandakaRoad_Text_67:
+ChandakaRoad_Text_72:
 	.string "Bamboo makes a noise like somebody\n"
 	.string "turning over a page. Then the next one.\l"
 	.string "Then the next one.$"
 
-ChandakaRoad_Movement_68:
+ChandakaRoad_Movement_73:
 	walk_slow_left
 	walk_slow_left
 	step_end
 
-ChandakaRoad_Text_69:
+ChandakaRoad_Text_74:
 	.string "Dratini. It hasn’t seen you. Move?$"
 
-ChandakaRoad_Movement_70:
+ChandakaRoad_Movement_75:
 	walk_slow_left
 	walk_slow_left
 	walk_slow_up
@@ -724,11 +774,11 @@ ChandakaRoad_Movement_70:
 	walk_slow_up
 	step_end
 
-ChandakaRoad_Text_71:
+ChandakaRoad_Text_76:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-ChandakaRoad_Movement_72:
+ChandakaRoad_Movement_77:
 	walk_slow_left
 	walk_slow_left
 	walk_slow_up

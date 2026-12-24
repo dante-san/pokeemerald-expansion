@@ -986,6 +986,12 @@
 #define TRAINER_CH_WHEELS                    TRAINER_TIMOTHY_3
 #define TRAINER_CH_FIROZ                     TRAINER_TIMOTHY_4
 #define TRAINER_CH_NETTER                    TRAINER_TIMOTHY_5
+#define TRAINER_CH_BULA                      TRAINER_SHELBY_2
+#define TRAINER_CH_BASANTA                   TRAINER_SHELBY_3
+#define TRAINER_CH_MELON                     TRAINER_SHELBY_4
+#define TRAINER_CH_MARIT                     TRAINER_SHELBY_5
+#define TRAINER_CH_ILA                       TRAINER_CALVIN_2
+#define TRAINER_CH_CLIMBER                   TRAINER_CALVIN_3
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

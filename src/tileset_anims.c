@@ -1485,6 +1485,7 @@ static const u16 gTilesetAnims_LastHalt_Wind[] = INCBIN_U16("data/tilesets/prima
 static const u16 gTilesetAnims_RourkelaRoof_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_roof/anim/wind.bin");
 static const u16 gTilesetAnims_MineHead_Wind[] = INCBIN_U16("data/tilesets/primary/mine_head/anim/wind.bin");
 static const u16 gTilesetAnims_ChandiShore_Wind[] = INCBIN_U16("data/tilesets/primary/chandi_shore/anim/wind.bin");
+static const u16 gTilesetAnims_BirdIsle_Wind[] = INCBIN_U16("data/tilesets/primary/bird_isle/anim/wind.bin");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 tileCount, u32 ticks, u32 timer)
@@ -1595,4 +1596,5 @@ WIND_ANIM_WALK(LastHalt, WIND_BREEZE)
 WIND_ANIM(RourkelaRoof, WIND_BREEZE)
 WIND_ANIM_WALK(MineHead, WIND_BREEZE)
 WIND_ANIM_WALK(ChandiShore, WIND_BREEZE)
+WIND_ANIM_WALK(BirdIsle, WIND_BREEZE)
 // [/chakra windanims]

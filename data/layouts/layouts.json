@@ -10522,6 +10522,61 @@
       "border_filepath": "data/layouts/ChandiSudam/border.bin",
       "blockdata_filepath": "data/layouts/ChandiSudam/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SUNK_BRIDGE",
+      "name": "SunkBridge_Layout",
+      "width": 104,
+      "height": 24,
+      "primary_tileset": "gTileset_SunkBridge",
+      "secondary_tileset": "gTileset_SunkBridgeB",
+      "border_filepath": "data/layouts/SunkBridge/border.bin",
+      "blockdata_filepath": "data/layouts/SunkBridge/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BIRD_ISLE",
+      "name": "BirdIsle_Layout",
+      "width": 50,
+      "height": 40,
+      "primary_tileset": "gTileset_BirdIsle",
+      "secondary_tileset": "gTileset_BirdIsleB",
+      "border_filepath": "data/layouts/BirdIsle/border.bin",
+      "blockdata_filepath": "data/layouts/BirdIsle/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DOME_ROOM",
+      "name": "DomeRoom_Layout",
+      "width": 21,
+      "height": 17,
+      "primary_tileset": "gTileset_DomeRoom",
+      "secondary_tileset": "gTileset_DomeRoomB",
+      "border_filepath": "data/layouts/DomeRoom/border.bin",
+      "blockdata_filepath": "data/layouts/DomeRoom/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEEM_HOLLOW",
+      "name": "NeemHollow_Layout",
+      "width": 18,
+      "height": 17,
+      "primary_tileset": "gTileset_NeemHollow",
+      "secondary_tileset": "gTileset_NeemHollowB",
+      "border_filepath": "data/layouts/NeemHollow/border.bin",
+      "blockdata_filepath": "data/layouts/NeemHollow/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GLASS_WALK",
+      "name": "GlassWalk_Layout",
+      "width": 52,
+      "height": 58,
+      "primary_tileset": "gTileset_GlassWalk",
+      "secondary_tileset": "gTileset_GlassWalkB",
+      "border_filepath": "data/layouts/GlassWalk/border.bin",
+      "blockdata_filepath": "data/layouts/GlassWalk/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
