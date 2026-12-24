@@ -15113,21 +15113,20 @@ Double Battle: No
 AI: Basic Trainer
 
 Vibrava
-Level: 37
+Level: 35
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Dragon Breath
 - Bulldoze
 - Bug Bite
 
 Mudsdale
-Level: 38
+Level: 36
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - High Horsepower
-- Heavy Slam
 - Rock Slide
 
 Swanna
-Level: 38
+Level: 36
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Air Slash
 - Water Pulse
@@ -15257,32 +15256,31 @@ Double Battle: No
 AI: Basic Trainer
 
 Druddigon
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Level: 38
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Dragon Claw
 - Slash
 - Rock Tomb
 
 Drampa
 Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Dragon Breath
 - Extrasensory
 - Glare
 
 Tyrantrum
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Level: 38
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Dragon Tail
 - Rock Slide
 - Bulldoze
 
 Altaria @ Sitrus Berry
 Level: 41
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Dragon Pulse
 - Disarming Voice
-- Cotton Guard
 - Air Slash
 
 === TRAINER_CH_SUBAL8 ===
@@ -15420,7 +15418,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bug Bite
 
 Tiger (Stoutland) @ Sitrus Berry
-Level: 43
+Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Take Down
 - Crunch
@@ -16071,9 +16069,9 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Volcarona @ Sitrus Berry
 Level: 51
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Fiery Dance
+- Flame Burst
 - Bug Buzz
-- Quiver Dance
+- Silver Wind
 
 === TRAINER_CH_KITBOK2 ===
 Name: Kitbok
@@ -16269,36 +16267,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Abomasnow
-Level: 55
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 54
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Wood Hammer
 - Blizzard
 - Ice Shard
 
 Weavile
-Level: 55
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 54
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Ice Punch
 - Night Slash
 - Fake Out
 
 Mamoswine
-Level: 55
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-- Earthquake
+Level: 54
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Bulldoze
 - Icicle Crash
-- Ice Shard
 
 Froslass
 Level: 56
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Ice Beam
 - Shadow Ball
 - Will-O-Wisp
 
 Baxcalibur @ Sitrus Berry
 Level: 57
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Icicle Crash
 - Dragon Claw
 - Ice Shard
@@ -17401,43 +17398,43 @@ Double Battle: No
 AI: Basic Trainer
 
 Lanturn
-Level: 84
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Level: 82
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Thunderbolt
 - Surf
 - Confuse Ray
 
 Bastiodon
-Level: 85
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Level: 83
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Heavy Slam
 - Stone Edge
 - Iron Defense
 
 Tsareena
-Level: 85
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Level: 83
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Trop Kick
 - High Jump Kick
 - Play Rough
 
 Froslass
-Level: 85
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Level: 84
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Ice Beam
 - Shadow Ball
 - Confuse Ray
 
 Dragonite
-Level: 86
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Level: 84
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Dragon Claw
 - Fly
 - Extreme Speed
 
 Chandelure @ Sitrus Berry
 Level: 87
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Flamethrower
 - Shadow Ball
 - Energy Ball
@@ -17900,29 +17897,29 @@ Double Battle: No
 AI: Basic Trainer
 
 Flamigo
-Level: 86
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 85
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Close Combat
 - Brave Bird
 - Throat Chop
 
 Kilowattrel
-Level: 86
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 85
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Thunderbolt
 - Hurricane
 - Roost
 
 Bombirdier
-Level: 87
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 86
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Rock Slide
 - Sucker Punch
 - Brave Bird
 
 Swanna
-Level: 87
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 86
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Surf
 - Hurricane
 - Ice Beam
@@ -17930,7 +17927,7 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 Pelipper @ Sitrus Berry
 Level: 88
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Hurricane
 - Surf
 - U-turn
@@ -17946,38 +17943,37 @@ Double Battle: No
 AI: Basic Trainer
 
 Breloom
-Level: 86
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 85
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Spore
-- Close Combat
 - Seed Bomb
 - Mach Punch
 
 Komala
-Level: 86
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 85
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Double-Edge
 - Sucker Punch
 - U-turn
 - Yawn
 
 Shiinotic
-Level: 86
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 85
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Moonblast
 - Giga Drain
 - Sleep Powder
 
 Leavanny
-Level: 87
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Level: 86
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Leaf Blade
 - X-Scissor
 - Sticky Web
 
 Snorlax @ Leftovers
 Level: 88
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Body Slam
 - Crunch
 - Rest
@@ -17993,36 +17989,36 @@ Double Battle: No
 AI: Basic Trainer
 
 Chimecho
-Level: 87
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Level: 86
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Psychic
 - Dazzling Gleam
 - Recover
 
 Kingler
-Level: 87
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Level: 86
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Crabhammer
 - Superpower
 - Rock Slide
 
 Dhelmise
-Level: 87
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Level: 86
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Power Whip
 - Shadow Claw
 - Anchor Shot
 
 Crawdaunt
-Level: 88
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Level: 87
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Crabhammer
 - Knock Off
 - Aqua Jet
 
 Bronzong @ Leftovers
 Level: 89
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Gyro Ball
 - Earthquake
 - Hypnosis
@@ -18038,36 +18034,35 @@ Double Battle: No
 AI: Basic Trainer
 
 Revavroom
-Level: 88
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Level: 86
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Gunk Shot
 - Iron Head
-- Shift Gear
 
 Mudsdale
-Level: 88
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Level: 86
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Earthquake
 - Heavy Slam
 - Close Combat
 
 Cyclizar
-Level: 88
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Level: 87
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Dragon Claw
 - U-turn
 - Knock Off
 
 Coalossal
-Level: 88
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Level: 87
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Heat Crash
 - Stone Edge
 - Rapid Spin
 
 Gogoat @ Sitrus Berry
 Level: 89
-IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Horn Leech
 - Earthquake
 - Milk Drink
@@ -18083,38 +18078,38 @@ Double Battle: No
 AI: Basic Trainer
 
 Gliscor @ Leftovers
-Level: 89
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+Level: 87
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Earthquake
 - Acrobatics
 - Knock Off
 - Roost
 
 Magnezone
-Level: 89
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+Level: 87
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Thunderbolt
 - Flash Cannon
 - Tri Attack
 
 Sinistcha
-Level: 89
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+Level: 87
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Matcha Gotcha
 - Shadow Ball
 - Calm Mind
 
 Incineroar
-Level: 89
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+Level: 88
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Flare Blitz
 - Knock Off
 - Fake Out
 - Drain Punch
 
 Lanturn
-Level: 89
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+Level: 88
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Surf
 - Thunderbolt
 - Ice Beam
@@ -18122,11 +18117,10 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
 Vikavolt @ Sitrus Berry
 Level: 90
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Thunderbolt
 - Bug Buzz
 - Energy Ball
-- Agility
 
 === TRAINER_CH_KALPANA98 ===
 Name: Kalpana
