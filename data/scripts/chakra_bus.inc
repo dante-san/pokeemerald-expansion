@@ -27,6 +27,35 @@ Chakra_EventScript_Bus::
 	call_if_eq VAR_ACT1_STATE, ACT1_CHAKRA, Chakra_EventScript_NewsCHAKRA
 	call_if_eq VAR_ACT1_STATE, ACT1_CHAMPION, Chakra_EventScript_NewsCHAMPION
 	call Chakra_EventScript_Meet0
+	goto_if_set FLAG_CH_SEEN_BALUGAON, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_BHUBANESWAR, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_CUTTACK, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_PARADIP, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_SIMLIPAL, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_ROURKELA, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_CHANDI, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_SAMBALPUR, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_KORAPUT, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_SUNDARBANS, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_MAJULI, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_MEGHALAYA, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_MUNSIYARI, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_KUTCH, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_KUTTANAD, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_MUMBAI, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_THAR, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_PUNJAB, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_DELHI, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_LADAKH, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_DHANUSHKODI, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_ANDAMANS, Chakra_EventScript_BusAsk
+	goto_if_set FLAG_CH_SEEN_ERSAMA, Chakra_EventScript_BusAsk
+	msgbox Chakra_Text_BusFirst, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+Chakra_EventScript_BusAsk::
 	msgbox Chakra_Text_Bus, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Chakra_EventScript_BusNo
 	message Chakra_Text_BusWhere
@@ -839,6 +868,11 @@ Chakra_Text_Meet6:
 
 Chakra_EventScript_Meet7::
 	return
+
+Chakra_Text_BusFirst:
+	.string "Balugaon Express! Everyone rides free.\p"
+	.string "First walk to the next town yourself.\n"
+	.string "After that, I’ll drive you any time.$"
 
 Chakra_Text_Bus:
 	.string "Balugaon Express! Same bus, same horn.\n"

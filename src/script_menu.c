@@ -311,7 +311,8 @@ bool32 MultichoiceDynamic_StackEmpty(void)
 
 u32 MultichoiceDynamic_StackSize(void)
 {
-    AGB_ASSERT(sDynamicMultiChoiceStack != NULL);
+    if (sDynamicMultiChoiceStack == NULL)
+        return 0;
     return sDynamicMultiChoiceStack->top + 1;
 }
 

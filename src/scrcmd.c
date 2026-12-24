@@ -1857,6 +1857,11 @@ bool8 ScrCmd_dynmultichoice(struct ScriptContext *ctx)
     else
     {
         argc = MultichoiceDynamic_StackSize();
+        if (argc == 0) // nothing was pushed: the same as backing out, instead of a menu that isn't there
+        {
+            gSpecialVar_Result = MULTI_B_PRESSED;
+            return FALSE;
+        }
         items = AllocZeroed(sizeof(struct ListMenuItem) * argc);
         for (i = 0; i < argc; ++i)
         {
