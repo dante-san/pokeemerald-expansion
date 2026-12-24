@@ -127,5 +127,6 @@ const u8 *const gSpeakerNamesTable[SP_NAME_COUNT] =
     [SP_NAME_LOBSANG2] = COMPOUND_STRING("Lobsang"),
     [SP_NAME_RINCHEN2] = COMPOUND_STRING("Rinchen"),
     [SP_NAME_PEMA] = COMPOUND_STRING("Pema"),
+    [SP_NAME_JIVAN] = COMPOUND_STRING("Jivan"),
 // [/chakra names]
 };

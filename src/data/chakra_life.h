@@ -731,6 +731,12 @@ static const u8 sSteps_Munsiyari_Gomti[] = {15, 21, 16, 16, 14, 21, 10, 10, 22, 
 static const u8 sSteps_Munsiyari_Bhagat[] = {14, 21, 20, 20, 16, 21, 10, 10, 0};
 static const u8 sSteps_Munsiyari_Articuno[] = {16, 21, 12, 12, 13, 21, 10, 10, 16, 21, 8, 8, 0};
 static const u8 sSteps_MunsiyariHouse_Kamla[] = {16, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_Kutch_Umar[] = {14, 21, 16, 16, 22, 1, 21, 10, 10, 15, 21, 8, 8, 0};
+static const u8 sSteps_Kutch_Lakhi[] = {15, 21, 12, 12, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_Kutch_Velji[] = {14, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_Kutch_Camel[] = {15, 21, 20, 20, 0};
+static const u8 sSteps_KutchHouse_Rabia[] = {14, 21, 16, 16, 13, 21, 6, 6, 14, 21, 12, 12, 0};
+static const u8 sSteps_KutchHouse_Sakina[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 13, 21, 6, 6, 0};
 
 static const struct Life sLives[] =
 {
@@ -1477,4 +1483,10 @@ static const struct Life sLives[] =
     {MAP_MUNSIYARI, LOCALID_MUNSIYARI_BHAGAT, 0, 0, 2, sSteps_Munsiyari_Bhagat},
     {MAP_MUNSIYARI, LOCALID_MUNSIYARI_ARTICUNO, 0, 0, 4, sSteps_Munsiyari_Articuno},
     {MAP_MUNSIYARI_HOUSE, LOCALID_MUNSIYARI_HOUSE_KAMLA, 0, 0, 4, sSteps_MunsiyariHouse_Kamla},
+    {MAP_KUTCH, LOCALID_KUTCH_UMAR, 0, 0, 2, sSteps_Kutch_Umar},
+    {MAP_KUTCH, LOCALID_KUTCH_LAKHI, 0, 0, 3, sSteps_Kutch_Lakhi},
+    {MAP_KUTCH, LOCALID_KUTCH_VELJI, 0, 0, 2, sSteps_Kutch_Velji},
+    {MAP_KUTCH, LOCALID_KUTCH_CAMEL, 0, 0, 3, sSteps_Kutch_Camel},
+    {MAP_KUTCH_HOUSE, LOCALID_KUTCH_HOUSE_RABIA, 0, 0, 2, sSteps_KutchHouse_Rabia},
+    {MAP_KUTCH_HOUSE, LOCALID_KUTCH_HOUSE_SAKINA, 0, 0, 4, sSteps_KutchHouse_Sakina},
 };

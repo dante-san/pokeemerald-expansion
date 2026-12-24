@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0xE5B5      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x110B      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -700,6 +700,16 @@
 #define FLAG_CH_ITEM_MUNSIYARI_2                 0x311
 #define FLAG_CH_ITEM_MUNSIYARI_3                 0x313
 #define FLAG_CH_ITEM_MUNSIYARI_4                 0x314
+#define FLAG_CH_SEEN_KUTCH                       0x320
+#define FLAG_CH_TABLE0                           0x321
+#define FLAG_CH_TABLE1                           0x325
+#define FLAG_CH_TABLE2                           0x32A
+#define FLAG_CH_SEAL14                           0x32D
+#define FLAG_CH_TM_RAMJI                         0x331
+#define FLAG_CH_ITEM_KUTCH_1                     0x332
+#define FLAG_CH_ITEM_KUTCH_2                     0x333
+#define FLAG_CH_ITEM_KUTCH_3                     0x334
+#define FLAG_CH_ITEM_KUTCH_4                     0x335
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.

@@ -641,6 +641,9 @@ gStdScripts_End::
 	.include "data/maps/MunsiyariGym/scripts.inc"
 	.include "data/maps/MunsiyariCentre/scripts.inc"
 	.include "data/maps/MunsiyariHouse/scripts.inc"
+	.include "data/maps/Kutch/scripts.inc"
+	.include "data/maps/KutchCentre/scripts.inc"
+	.include "data/maps/KutchHouse/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

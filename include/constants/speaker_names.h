@@ -130,6 +130,7 @@ enum SpeakerNames {
     SP_NAME_LOBSANG2,
     SP_NAME_RINCHEN2,
     SP_NAME_PEMA,
+    SP_NAME_JIVAN,
 // [/chakra names]
     SP_NAME_COUNT
 };

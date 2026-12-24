@@ -479,6 +479,16 @@
       "respawn_npc": "LOCALID_MUNSIYARI_CENTRE_NURSE_HEMA",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_KUTCH",
+      "map": "MAP_KUTCH",
+      "x": 26,
+      "y": 46,
+      "respawn_map": "MAP_KUTCH_CENTRE",
+      "respawn_npc": "LOCALID_KUTCH_CENTRE_NURSE_ZARINA",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

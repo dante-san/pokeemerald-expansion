@@ -5474,27 +5474,6 @@ Seaking
 Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_JENNY_5 ===
-Name: JENNY
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
-Double Battle: No
-AI: Check Bad Move
-
-Luvdisc
-Level: 45
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Wailmer
-Level: 45
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Starmie
-Level: 45
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 === TRAINER_HEIDI ===
 Name: HEIDI
 Class: Picnicker
@@ -5650,69 +5629,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Marill
 Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_DIANA_2 ===
-Name: DIANA
-Class: Picnicker
-Pic: Picnicker
-Gender: Female
-Music: Girl
-Double Battle: No
-AI: Check Bad Move
-
-Shroomish
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Gloom
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Swablu
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-=== TRAINER_DIANA_3 ===
-Name: DIANA
-Class: Picnicker
-Pic: Picnicker
-Gender: Female
-Music: Girl
-Double Battle: No
-AI: Check Bad Move
-
-Breloom
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Gloom
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Swablu
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-=== TRAINER_DIANA_4 ===
-Name: DIANA
-Class: Picnicker
-Pic: Picnicker
-Gender: Female
-Music: Girl
-Double Battle: No
-AI: Check Bad Move
-
-Breloom
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Gloom
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Swablu
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DIANA_5 ===
 Name: DIANA
@@ -17786,8 +17702,8 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CH_PEMA2 ===
 Name: Pema
-Class: Answerer
-Pic: Chakra Caller|Pema
+Class: Caller
+Pic: Chakra Pema
 Gender: Female
 Music: Female
 Double Battle: No
@@ -17849,3 +17765,113 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Icicle Crash
 - Dragon Claw
 - Ice Shard
+
+=== TRAINER_CH_NARAN2 ===
+Name: Naran
+Class: Student
+Pic: Chakra Student
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Numel
+Level: 56
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Earth Power
+- Lava Plume
+
+Sandaconda
+Level: 57
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Earthquake
+- Glare
+- Rock Slide
+
+=== TRAINER_CH_MEENA2 ===
+Name: Meena
+Class: Student
+Pic: Chakra Student
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Clodsire
+Level: 57
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Earthquake
+- Poison Jab
+- Yawn
+
+Dugtrio
+Level: 57
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Earthquake
+- Sucker Punch
+
+=== TRAINER_CH_JIVAN2 ===
+Name: Jivan
+Class: Caller
+Pic: Chakra Jivan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Mudsdale
+Level: 57
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- High Horsepower
+- Heavy Slam
+
+Gliscor
+Level: 58
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Earthquake
+- Acrobatics
+- Knock Off
+
+=== TRAINER_CH_RAMJI2 ===
+Name: Ramji
+Class: Leader
+Pic: Chakra Ramji
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Garganacl
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Salt Cure
+- Body Press
+- Recover
+
+Camerupt
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Earth Power
+- Lava Plume
+- Yawn
+
+Krookodile
+Level: 60
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Earthquake
+- Crunch
+- Rock Slide
+
+Hippowdon
+Level: 60
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Earthquake
+- Crunch
+- Slack Off
+
+Rhyperior @ Sitrus Berry
+Level: 61
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Earthquake
+- Rock Wrecker
+- Megahorn

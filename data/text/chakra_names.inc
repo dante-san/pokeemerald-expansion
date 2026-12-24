@@ -1157,3 +1157,33 @@ Name_NurseHema::
 	.string "Hema$"
 Name_Nandu::
 	.string "Nandu$"
+Name_Ramji::
+	.string "Ramji$"
+Name_Rabia::
+	.string "Rabia$"
+Name_Umar::
+	.string "Umar$"
+Name_Lakhi::
+	.string "Lakhi$"
+Name_Naran7::
+	.string "Naran$"
+Name_Meena::
+	.string "Meena$"
+Name_Jaya::
+	.string "Jaya$"
+Name_Sakina::
+	.string "Sakina$"
+Name_Velji::
+	.string "Velji$"
+Name_Naran2::
+	.string "Naran$"
+Name_Meena2::
+	.string "Meena$"
+Name_Jivan2::
+	.string "Jivan$"
+Name_Ramji2::
+	.string "Ramji$"
+Name_NurseZarina::
+	.string "Zarina$"
+Name_Abdul::
+	.string "Abdul$"

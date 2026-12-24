@@ -91,6 +91,7 @@ void InitTilesetAnim_Sundarbans(void);
 void InitTilesetAnim_Majuli(void);
 void InitTilesetAnim_Meghalaya(void);
 void InitTilesetAnim_Munsiyari(void);
+void InitTilesetAnim_Kutch(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

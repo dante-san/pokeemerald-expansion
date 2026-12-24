@@ -764,5 +764,13 @@ const u16 gMetatiles_Munsiyari[] = INCBIN_U16("data/tilesets/primary/munsiyari/m
 const u16 gMetatileAttributes_Munsiyari[] = INCBIN_U16("data/tilesets/primary/munsiyari/metatile_attributes.bin");
 const u16 gMetatiles_MunsiyariB[] = INCBIN_U16("data/tilesets/secondary/munsiyari_b/metatiles.bin");
 const u16 gMetatileAttributes_MunsiyariB[] = INCBIN_U16("data/tilesets/secondary/munsiyari_b/metatile_attributes.bin");
+const u16 gMetatiles_KutchIn[] = INCBIN_U16("data/tilesets/primary/kutch_in/metatiles.bin");
+const u16 gMetatileAttributes_KutchIn[] = INCBIN_U16("data/tilesets/primary/kutch_in/metatile_attributes.bin");
+const u16 gMetatiles_KutchInB[] = INCBIN_U16("data/tilesets/secondary/kutch_in_b/metatiles.bin");
+const u16 gMetatileAttributes_KutchInB[] = INCBIN_U16("data/tilesets/secondary/kutch_in_b/metatile_attributes.bin");
+const u16 gMetatiles_Kutch[] = INCBIN_U16("data/tilesets/primary/kutch/metatiles.bin");
+const u16 gMetatileAttributes_Kutch[] = INCBIN_U16("data/tilesets/primary/kutch/metatile_attributes.bin");
+const u16 gMetatiles_KutchB[] = INCBIN_U16("data/tilesets/secondary/kutch_b/metatiles.bin");
+const u16 gMetatileAttributes_KutchB[] = INCBIN_U16("data/tilesets/secondary/kutch_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

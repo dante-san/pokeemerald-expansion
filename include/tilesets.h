@@ -184,6 +184,10 @@ extern const struct Tileset gTileset_MunsiyariIn;
 extern const struct Tileset gTileset_MunsiyariInB;
 extern const struct Tileset gTileset_Munsiyari;
 extern const struct Tileset gTileset_MunsiyariB;
+extern const struct Tileset gTileset_KutchIn;
+extern const struct Tileset gTileset_KutchInB;
+extern const struct Tileset gTileset_Kutch;
+extern const struct Tileset gTileset_KutchB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

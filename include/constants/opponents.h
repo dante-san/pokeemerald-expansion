@@ -1045,6 +1045,10 @@
 #define TRAINER_CH_RINCHEN2                  TRAINER_JENNY_2
 #define TRAINER_CH_PEMA2                     TRAINER_JENNY_3
 #define TRAINER_CH_DOLMA2                    TRAINER_JENNY_4
+#define TRAINER_CH_NARAN2                    TRAINER_JENNY_5
+#define TRAINER_CH_MEENA2                    TRAINER_DIANA_2
+#define TRAINER_CH_JIVAN2                    TRAINER_DIANA_3
+#define TRAINER_CH_RAMJI2                    TRAINER_DIANA_4
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

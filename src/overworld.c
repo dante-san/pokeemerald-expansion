@@ -1794,8 +1794,8 @@ void UpdateTimeOfDay(bool32 updateBlend)
         }
     }
 
-    // Aboard the Jonaki it is never day.
-    if (gMapHeader.regionMapSectionId == MAPSEC_ROUTE_126 && hours >= 4 && hours < 20)
+    // Aboard the Jonaki it is never day, and in Kutch they keep to the night, when the ground is cool enough to sit on.
+    if ((gMapHeader.regionMapSectionId == MAPSEC_ROUTE_126 || gMapHeader.regionMapSectionId == MAPSEC_ROUTE_134) && hours >= 4 && hours < 20)
         hours = 22;
 
     if (IsBetweenHours(hours, MORNING_HOUR_BEGIN, MORNING_HOUR_MIDDLE)) // night->morning

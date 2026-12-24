@@ -3703,5 +3703,53 @@ const struct Tileset gTileset_MunsiyariB =
     .metatileAttributes = gMetatileAttributes_MunsiyariB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_KutchIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KutchIn,
+    .palettes = gTilesetPalettes_KutchIn,
+    .metatiles = gMetatiles_KutchIn,
+    .metatileAttributes = gMetatileAttributes_KutchIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KutchInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KutchInB,
+    .palettes = gTilesetPalettes_KutchIn,
+    .metatiles = gMetatiles_KutchInB,
+    .metatileAttributes = gMetatileAttributes_KutchInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Kutch =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Kutch,
+    .palettes = gTilesetPalettes_Kutch,
+    .metatiles = gMetatiles_Kutch,
+    .metatileAttributes = gMetatileAttributes_Kutch,
+    .callback = InitTilesetAnim_Kutch,
+};
+
+const struct Tileset gTileset_KutchB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KutchB,
+    .palettes = gTilesetPalettes_Kutch,
+    .metatiles = gMetatiles_KutchB,
+    .metatileAttributes = gMetatileAttributes_KutchB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]
