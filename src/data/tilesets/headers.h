@@ -3943,5 +3943,149 @@ const struct Tileset gTileset_PunjabB =
     .metatileAttributes = gMetatileAttributes_PunjabB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_DelhiIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DelhiIn,
+    .palettes = gTilesetPalettes_DelhiIn,
+    .metatiles = gMetatiles_DelhiIn,
+    .metatileAttributes = gMetatileAttributes_DelhiIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DelhiInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DelhiInB,
+    .palettes = gTilesetPalettes_DelhiIn,
+    .metatiles = gMetatiles_DelhiInB,
+    .metatileAttributes = gMetatileAttributes_DelhiInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Delhi =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Delhi,
+    .palettes = gTilesetPalettes_Delhi,
+    .metatiles = gMetatiles_Delhi,
+    .metatileAttributes = gMetatileAttributes_Delhi,
+    .callback = InitTilesetAnim_Delhi,
+};
+
+const struct Tileset gTileset_DelhiB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DelhiB,
+    .palettes = gTilesetPalettes_Delhi,
+    .metatiles = gMetatiles_DelhiB,
+    .metatileAttributes = gMetatileAttributes_DelhiB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Ladakh =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Ladakh,
+    .palettes = gTilesetPalettes_Ladakh,
+    .metatiles = gMetatiles_Ladakh,
+    .metatileAttributes = gMetatileAttributes_Ladakh,
+    .callback = InitTilesetAnim_Ladakh,
+};
+
+const struct Tileset gTileset_LadakhB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_LadakhB,
+    .palettes = gTilesetPalettes_Ladakh,
+    .metatiles = gMetatiles_LadakhB,
+    .metatileAttributes = gMetatileAttributes_LadakhB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_LadakhIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_LadakhIn,
+    .palettes = gTilesetPalettes_LadakhIn,
+    .metatiles = gMetatiles_LadakhIn,
+    .metatileAttributes = gMetatileAttributes_LadakhIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_LadakhInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_LadakhInB,
+    .palettes = gTilesetPalettes_LadakhIn,
+    .metatiles = gMetatiles_LadakhInB,
+    .metatileAttributes = gMetatileAttributes_LadakhInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DhanushkodiIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DhanushkodiIn,
+    .palettes = gTilesetPalettes_DhanushkodiIn,
+    .metatiles = gMetatiles_DhanushkodiIn,
+    .metatileAttributes = gMetatileAttributes_DhanushkodiIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_DhanushkodiInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DhanushkodiInB,
+    .palettes = gTilesetPalettes_DhanushkodiIn,
+    .metatiles = gMetatiles_DhanushkodiInB,
+    .metatileAttributes = gMetatileAttributes_DhanushkodiInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Dhanushkodi =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Dhanushkodi,
+    .palettes = gTilesetPalettes_Dhanushkodi,
+    .metatiles = gMetatiles_Dhanushkodi,
+    .metatileAttributes = gMetatileAttributes_Dhanushkodi,
+    .callback = InitTilesetAnim_Dhanushkodi,
+};
+
+const struct Tileset gTileset_DhanushkodiB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_DhanushkodiB,
+    .palettes = gTilesetPalettes_Dhanushkodi,
+    .metatiles = gMetatiles_DhanushkodiB,
+    .metatileAttributes = gMetatileAttributes_DhanushkodiB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

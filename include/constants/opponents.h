@@ -1065,6 +1065,15 @@
 #define TRAINER_CH_BALBIR2                   TRAINER_EDWIN_5
 #define TRAINER_CH_JEETO2                    TRAINER_ISAAC_2
 #define TRAINER_CH_HARPREET2                 TRAINER_ISAAC_3
+#define TRAINER_CH_VICKY2                    TRAINER_ISAAC_4
+#define TRAINER_CH_MEENU2                    TRAINER_ISAAC_5
+#define TRAINER_CH_NAFISA2                   TRAINER_LYDIA_2
+#define TRAINER_CH_DISKET2                   TRAINER_LYDIA_3
+#define TRAINER_CH_NORBU2                    TRAINER_LYDIA_4
+#define TRAINER_CH_TSERING2                  TRAINER_LYDIA_5
+#define TRAINER_CH_KANNAN2                   TRAINER_JACKSON_2
+#define TRAINER_CH_THENMOZHI2                TRAINER_JACKSON_3
+#define TRAINER_CH_SELVI2                    TRAINER_JACKSON_4
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

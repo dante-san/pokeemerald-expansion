@@ -1502,6 +1502,9 @@ static const u16 gTilesetAnims_Kuttanad_Wind[] = INCBIN_U16("data/tilesets/prima
 static const u16 gTilesetAnims_Mumbai_Wind[] = INCBIN_U16("data/tilesets/primary/mumbai/anim/wind.bin");
 static const u16 gTilesetAnims_Thar_Wind[] = INCBIN_U16("data/tilesets/primary/thar/anim/wind.bin");
 static const u16 gTilesetAnims_Punjab_Wind[] = INCBIN_U16("data/tilesets/primary/punjab/anim/wind.bin");
+static const u16 gTilesetAnims_Delhi_Wind[] = INCBIN_U16("data/tilesets/primary/delhi/anim/wind.bin");
+static const u16 gTilesetAnims_Ladakh_Wind[] = INCBIN_U16("data/tilesets/primary/ladakh/anim/wind.bin");
+static const u16 gTilesetAnims_Dhanushkodi_Wind[] = INCBIN_U16("data/tilesets/primary/dhanushkodi/anim/wind.bin");
 // [/chakra wind]
 
 static void QueueAnimTiles_Wind(const u16 *frames, u32 tileCount, u32 ticks, u32 timer)
@@ -1629,4 +1632,7 @@ WIND_ANIM_WALK(Kuttanad, WIND_BREEZE)
 WIND_ANIM_WALK(Mumbai, WIND_BREEZE)
 WIND_ANIM_WALK(Thar, WIND_BREEZE)
 WIND_ANIM_WALK(Punjab, WIND_BREEZE)
+WIND_ANIM_WALK(Delhi, WIND_BREEZE)
+WIND_ANIM_WALK(Ladakh, WIND_BREEZE)
+WIND_ANIM_WALK(Dhanushkodi, WIND_BREEZE)
 // [/chakra windanims]

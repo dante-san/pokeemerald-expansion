@@ -288,25 +288,25 @@ Sundarbans_EventScript_Rokeya_after::
 	end
 
 Sundarbans_EventScript_Alt_free::
-	setmetatile 56, 10, 760, 1
-	setmetatile 58, 10, 761, 1
-	setmetatile 60, 10, 762, 0
-	setmetatile 61, 10, 763, 0
-	setmetatile 55, 12, 764, 0
-	setmetatile 56, 12, 765, 1
-	setmetatile 58, 12, 766, 0
-	setmetatile 60, 12, 767, 1
-	setmetatile 61, 12, 768, 0
-	setmetatile 56, 13, 769, 0
-	setmetatile 57, 13, 207, 0
-	setmetatile 58, 13, 770, 0
-	setmetatile 59, 13, 207, 0
-	setmetatile 60, 13, 771, 0
-	setmetatile 56, 14, 772, 0
-	setmetatile 57, 14, 186, 0
-	setmetatile 58, 14, 773, 0
-	setmetatile 59, 14, 186, 0
-	setmetatile 60, 14, 774, 0
+	setmetatile 56, 10, 747, 1
+	setmetatile 58, 10, 748, 1
+	setmetatile 60, 10, 749, 0
+	setmetatile 61, 10, 750, 0
+	setmetatile 55, 12, 751, 0
+	setmetatile 56, 12, 752, 1
+	setmetatile 58, 12, 753, 0
+	setmetatile 60, 12, 754, 1
+	setmetatile 61, 12, 755, 0
+	setmetatile 56, 13, 756, 0
+	setmetatile 57, 13, 202, 0
+	setmetatile 58, 13, 757, 0
+	setmetatile 59, 13, 202, 0
+	setmetatile 60, 13, 758, 0
+	setmetatile 56, 14, 759, 0
+	setmetatile 57, 14, 184, 0
+	setmetatile 58, 14, 760, 0
+	setmetatile 59, 14, 184, 0
+	setmetatile 60, 14, 761, 0
 	return
 
 Sundarbans_Text_1:

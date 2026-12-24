@@ -529,6 +529,36 @@
       "respawn_npc": "LOCALID_PUNJAB_CENTRE_NURSE_MANJIT",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_DELHI",
+      "map": "MAP_DELHI",
+      "x": 22,
+      "y": 33,
+      "respawn_map": "MAP_DELHI_CENTRE",
+      "respawn_npc": "LOCALID_DELHI_CENTRE_NURSE_SUDESH",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_LADAKH",
+      "map": "MAP_LADAKH",
+      "x": 35,
+      "y": 37,
+      "respawn_map": "MAP_LADAKH_CENTRE",
+      "respawn_npc": "LOCALID_LADAKH_CENTRE_NURSE_NILZA",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_DHANUSHKODI",
+      "map": "MAP_DHANUSHKODI",
+      "x": 32,
+      "y": 19,
+      "respawn_map": "MAP_DHANUSHKODI_CENTRE",
+      "respawn_npc": "LOCALID_DHANUSHKODI_CENTRE_NURSE_KAYAL",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

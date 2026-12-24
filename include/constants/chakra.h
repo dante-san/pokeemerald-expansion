@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0xD465      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x866F      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -742,6 +742,33 @@
 #define FLAG_CH_ITEM_PUNJAB_3                    0x39C
 #define FLAG_CH_SEAL18                           0x39E
 #define FLAG_CH_TM_HARPREET                      0x39F
+#define FLAG_CH_PLATES                           0x3A5
+#define FLAG_CH_SEEN_DELHI                       0x3A7
+#define FLAG_CH_ITEM_DELHI_1                     0x3A8
+#define FLAG_CH_ITEM_DELHI_2                     0x3A9
+#define FLAG_CH_ITEM_DELHI_3                     0x3AB
+#define FLAG_CH_METRO0                           0x3AD
+#define FLAG_CH_METRO1                           0x3AE
+#define FLAG_CH_METRO2                           0x3AF
+#define FLAG_CH_ITEM_DELHI_GYM_1                 0x3B2
+#define FLAG_CH_SEAL19                           0x3B5
+#define FLAG_CH_TM_NAFISA                        0x3B7
+#define FLAG_CH_SEEN_LADAKH                      0x3B8
+#define FLAG_CH_ITEM_LADAKH_1                    0x3B9
+#define FLAG_CH_ITEM_LADAKH_2                    0x3BA
+#define FLAG_CH_ITEM_LADAKH_3                    0x3BB
+#define FLAG_CH_RINGS                            0x3BC
+#define FLAG_CH_SEAL20                           0x3BD
+#define FLAG_CH_TM_TSERING                       0x3BE
+#define FLAG_CH_SEEN_DHANUSHKODI                 0x3BF
+#define FLAG_CH_ITEM_DHANUSHKODI_1               0x3C0
+#define FLAG_CH_ITEM_DHANUSHKODI_2               0x3C2
+#define FLAG_CH_ITEM_DHANUSHKODI_3               0x3C3
+#define FLAG_CH_DPOINT1                          0x3C4
+#define FLAG_CH_DPOINT2                          0x3C5
+#define FLAG_CH_DPOINT3                          0x3C6
+#define FLAG_CH_SEAL21                           0x3C9
+#define FLAG_CH_TM_SELVI                         0x3CA
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.

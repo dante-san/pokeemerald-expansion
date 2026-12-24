@@ -761,6 +761,25 @@ static const u8 sSteps_Punjab_Laddi[] = {18, 21, 4, 4, 18, 21, 12, 12, 15, 21, 8
 static const u8 sSteps_Punjab_Veeran[] = {15, 21, 12, 12, 13, 21, 12, 12, 0};
 static const u8 sSteps_Punjab_Stout[] = {21, 8, 8, 22, 1, 21, 30, 30, 0};
 static const u8 sSteps_PunjabHouse_Surinder[] = {15, 21, 12, 12, 13, 21, 14, 14, 0};
+static const u8 sSteps_Delhi_Dubey[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_Delhi_Chunni[] = {16, 21, 12, 12, 22, 0, 21, 14, 14, 0};
+static const u8 sSteps_Delhi_Ayaan[] = {14, 21, 20, 20, 18, 21, 6, 6, 15, 21, 4, 4, 14, 21, 20, 20, 0};
+static const u8 sSteps_Delhi_Harbans[] = {15, 21, 16, 16, 13, 21, 10, 10, 0};
+static const u8 sSteps_Delhi_Noor[] = {13, 21, 12, 12, 16, 21, 10, 10, 0};
+static const u8 sSteps_Delhi_Aipom[] = {15, 21, 10, 10, 18, 21, 8, 8, 3, 3, 21, 4, 4, 4, 4, 21, 12, 12, 0};
+static const u8 sSteps_DelhiHouse_Zubair[] = {15, 21, 12, 12, 13, 21, 14, 14, 0};
+static const u8 sSteps_Ladakh_Stanzin[] = {15, 21, 14, 14, 14, 21, 16, 16, 0};
+static const u8 sSteps_Ladakh_PadmaL[] = {13, 21, 20, 20, 22, 1, 21, 16, 16, 0};
+static const u8 sSteps_Ladakh_Jigmet[] = {4, 4, 21, 4, 4, 3, 3, 21, 6, 6, 18, 21, 8, 8, 0};
+static const u8 sSteps_Ladakh_Rigzin[] = {15, 21, 16, 16, 13, 21, 10, 10, 0};
+static const u8 sSteps_Ladakh_Yak[] = {21, 12, 12, 3, 3, 21, 20, 20, 22, 1, 21, 8, 8, 4, 4, 21, 14, 14, 0};
+static const u8 sSteps_LadakhHouse_Angmo[] = {15, 21, 16, 16, 13, 21, 12, 12, 0};
+static const u8 sSteps_Dhanushkodi_Kumaran[] = {13, 21, 14, 14, 15, 21, 10, 10, 0};
+static const u8 sSteps_Dhanushkodi_Valli[] = {13, 21, 16, 16, 22, 9, 21, 12, 12, 0};
+static const u8 sSteps_Dhanushkodi_Muthu[] = {18, 21, 8, 8, 4, 4, 21, 6, 6, 3, 3, 21, 10, 10, 0};
+static const u8 sSteps_Dhanushkodi_Arul[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_Dhanushkodi_Hen[] = {15, 21, 6, 6, 16, 21, 6, 6, 18, 21, 8, 8, 13, 21, 12, 12, 0};
+static const u8 sSteps_DhanushkodiHouse_Pandian[] = {15, 21, 20, 20, 22, 1, 21, 16, 16, 0};
 
 static const struct Life sLives[] =
 {
@@ -1537,4 +1556,23 @@ static const struct Life sLives[] =
     {MAP_PUNJAB, LOCALID_PUNJAB_VEERAN, 0, 0, 3, sSteps_Punjab_Veeran},
     {MAP_PUNJAB, LOCALID_PUNJAB_STOUT, 0, 0, 1, sSteps_Punjab_Stout},
     {MAP_PUNJAB_HOUSE, LOCALID_PUNJAB_HOUSE_SURINDER, 0, 0, 3, sSteps_PunjabHouse_Surinder},
+    {MAP_DELHI, LOCALID_DELHI_DUBEY, 0, 0, 1, sSteps_Delhi_Dubey},
+    {MAP_DELHI, LOCALID_DELHI_CHUNNI, 0, 0, 4, sSteps_Delhi_Chunni},
+    {MAP_DELHI, LOCALID_DELHI_AYAAN, 0, 0, 2, sSteps_Delhi_Ayaan},
+    {MAP_DELHI, LOCALID_DELHI_HARBANS, 0, 0, 3, sSteps_Delhi_Harbans},
+    {MAP_DELHI, LOCALID_DELHI_NOOR, 0, 0, 1, sSteps_Delhi_Noor},
+    {MAP_DELHI, LOCALID_DELHI_AIPOM, 0, 0, 3, sSteps_Delhi_Aipom},
+    {MAP_DELHI_HOUSE, LOCALID_DELHI_HOUSE_ZUBAIR, 0, 0, 3, sSteps_DelhiHouse_Zubair},
+    {MAP_LADAKH, LOCALID_LADAKH_STANZIN, 0, 0, 3, sSteps_Ladakh_Stanzin},
+    {MAP_LADAKH, LOCALID_LADAKH_PADMA_L, 0, 0, 1, sSteps_Ladakh_PadmaL},
+    {MAP_LADAKH, LOCALID_LADAKH_JIGMET, 0, 0, 4, sSteps_Ladakh_Jigmet},
+    {MAP_LADAKH, LOCALID_LADAKH_RIGZIN, 0, 0, 3, sSteps_Ladakh_Rigzin},
+    {MAP_LADAKH, LOCALID_LADAKH_YAK, 0, 0, 3, sSteps_Ladakh_Yak},
+    {MAP_LADAKH_HOUSE, LOCALID_LADAKH_HOUSE_ANGMO, 0, 0, 3, sSteps_LadakhHouse_Angmo},
+    {MAP_DHANUSHKODI, LOCALID_DHANUSHKODI_KUMARAN, 0, 0, 1, sSteps_Dhanushkodi_Kumaran},
+    {MAP_DHANUSHKODI, LOCALID_DHANUSHKODI_VALLI, 0, 0, 1, sSteps_Dhanushkodi_Valli},
+    {MAP_DHANUSHKODI, LOCALID_DHANUSHKODI_MUTHU, 0, 0, 4, sSteps_Dhanushkodi_Muthu},
+    {MAP_DHANUSHKODI, LOCALID_DHANUSHKODI_ARUL, 0, 0, 1, sSteps_Dhanushkodi_Arul},
+    {MAP_DHANUSHKODI, LOCALID_DHANUSHKODI_HEN, 0, 0, 3, sSteps_Dhanushkodi_Hen},
+    {MAP_DHANUSHKODI_HOUSE, LOCALID_DHANUSHKODI_HOUSE_PANDIAN, 0, 0, 3, sSteps_DhanushkodiHouse_Pandian},
 };

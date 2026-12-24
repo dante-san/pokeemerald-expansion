@@ -1,0 +1,125 @@
+{
+  "id": "MAP_DHANUSHKODI_GYM",
+  "name": "DhanushkodiGym",
+  "layout": "LAYOUT_DHANUSHKODI_GYM",
+  "music": "MUS_GYM",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_ROUTE_123",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_BEACH",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_DHANUSHKODI_GYM_TROLLEY",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TROLLEY",
+      "x": 17,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DhanushkodiGym_EventScript_Trolley",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DHANUSHKODI_GYM_PECHI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TAMIL_F",
+      "x": 14,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DhanushkodiGym_EventScript_Pechi",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DHANUSHKODI_GYM_KANNAN",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TAMIL_M",
+      "x": 3,
+      "y": 13,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "DhanushkodiGym_EventScript_Kannan",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DHANUSHKODI_GYM_THENMOZHI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TAMIL_F",
+      "x": 31,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "DhanushkodiGym_EventScript_Thenmozhi",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_DHANUSHKODI_GYM_SELVI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_SELVI",
+      "x": 14,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DhanushkodiGym_EventScript_Selvi",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 17,
+      "y": 29,
+      "elevation": 0,
+      "dest_map": "MAP_DHANUSHKODI",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 20,
+      "y": 26,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DhanushkodiGym_EventScript_Lever1"
+    },
+    {
+      "type": "sign",
+      "x": 19,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DhanushkodiGym_EventScript_Lever2"
+    },
+    {
+      "type": "sign",
+      "x": 31,
+      "y": 13,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DhanushkodiGym_EventScript_Lever3"
+    }
+  ]
+}

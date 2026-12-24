@@ -11182,6 +11182,138 @@
       "border_filepath": "data/layouts/Punjab/border.bin",
       "blockdata_filepath": "data/layouts/Punjab/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DELHI_CENTRE",
+      "name": "DelhiCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_DelhiIn",
+      "secondary_tileset": "gTileset_DelhiInB",
+      "border_filepath": "data/layouts/DelhiCentre/border.bin",
+      "blockdata_filepath": "data/layouts/DelhiCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DELHI_HOUSE",
+      "name": "DelhiHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_DelhiIn",
+      "secondary_tileset": "gTileset_DelhiInB",
+      "border_filepath": "data/layouts/DelhiHouse/border.bin",
+      "blockdata_filepath": "data/layouts/DelhiHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DELHI_GYM",
+      "name": "DelhiGym_Layout",
+      "width": 33,
+      "height": 39,
+      "primary_tileset": "gTileset_DelhiIn",
+      "secondary_tileset": "gTileset_DelhiInB",
+      "border_filepath": "data/layouts/DelhiGym/border.bin",
+      "blockdata_filepath": "data/layouts/DelhiGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DELHI",
+      "name": "Delhi_Layout",
+      "width": 60,
+      "height": 50,
+      "primary_tileset": "gTileset_Delhi",
+      "secondary_tileset": "gTileset_DelhiB",
+      "border_filepath": "data/layouts/Delhi/border.bin",
+      "blockdata_filepath": "data/layouts/Delhi/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LADAKH",
+      "name": "Ladakh_Layout",
+      "width": 56,
+      "height": 58,
+      "primary_tileset": "gTileset_Ladakh",
+      "secondary_tileset": "gTileset_LadakhB",
+      "border_filepath": "data/layouts/Ladakh/border.bin",
+      "blockdata_filepath": "data/layouts/Ladakh/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LADAKH_CENTRE",
+      "name": "LadakhCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_LadakhIn",
+      "secondary_tileset": "gTileset_LadakhInB",
+      "border_filepath": "data/layouts/LadakhCentre/border.bin",
+      "blockdata_filepath": "data/layouts/LadakhCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LADAKH_HOUSE",
+      "name": "LadakhHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_LadakhIn",
+      "secondary_tileset": "gTileset_LadakhInB",
+      "border_filepath": "data/layouts/LadakhHouse/border.bin",
+      "blockdata_filepath": "data/layouts/LadakhHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LADAKH_GYM",
+      "name": "LadakhGym_Layout",
+      "width": 31,
+      "height": 34,
+      "primary_tileset": "gTileset_LadakhIn",
+      "secondary_tileset": "gTileset_LadakhInB",
+      "border_filepath": "data/layouts/LadakhGym/border.bin",
+      "blockdata_filepath": "data/layouts/LadakhGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DHANUSHKODI_CENTRE",
+      "name": "DhanushkodiCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_DhanushkodiIn",
+      "secondary_tileset": "gTileset_DhanushkodiInB",
+      "border_filepath": "data/layouts/DhanushkodiCentre/border.bin",
+      "blockdata_filepath": "data/layouts/DhanushkodiCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DHANUSHKODI_HOUSE",
+      "name": "DhanushkodiHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_DhanushkodiIn",
+      "secondary_tileset": "gTileset_DhanushkodiInB",
+      "border_filepath": "data/layouts/DhanushkodiHouse/border.bin",
+      "blockdata_filepath": "data/layouts/DhanushkodiHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DHANUSHKODI_GYM",
+      "name": "DhanushkodiGym_Layout",
+      "width": 34,
+      "height": 32,
+      "primary_tileset": "gTileset_DhanushkodiIn",
+      "secondary_tileset": "gTileset_DhanushkodiInB",
+      "border_filepath": "data/layouts/DhanushkodiGym/border.bin",
+      "blockdata_filepath": "data/layouts/DhanushkodiGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DHANUSHKODI",
+      "name": "Dhanushkodi_Layout",
+      "width": 48,
+      "height": 66,
+      "primary_tileset": "gTileset_Dhanushkodi",
+      "secondary_tileset": "gTileset_DhanushkodiB",
+      "border_filepath": "data/layouts/Dhanushkodi/border.bin",
+      "blockdata_filepath": "data/layouts/Dhanushkodi/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

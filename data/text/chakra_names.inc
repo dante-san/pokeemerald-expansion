@@ -1303,3 +1303,91 @@ Name_Pammi::
 	.string "Pammi$"
 Name_Surinder::
 	.string "Surinder$"
+Name_Nafisa::
+	.string "Nafisa$"
+Name_Dubey::
+	.string "Dubey$"
+Name_Chunni::
+	.string "Chunni$"
+Name_Ayaan::
+	.string "Ayaan$"
+Name_Harbans::
+	.string "Harbans$"
+Name_Noor::
+	.string "Noor$"
+Name_Zubair::
+	.string "Zubair$"
+Name_Tilak::
+	.string "Tilak$"
+Name_Shakuntala::
+	.string "An old lady$"
+Name_Aman::
+	.string "Aman$"
+Name_Omi::
+	.string "Omi$"
+Name_Kapil::
+	.string "Kapil$"
+Name_Vicky::
+	.string "Vicky$"
+Name_Meenu::
+	.string "Meenu$"
+Name_Vicky2::
+	.string "Vicky$"
+Name_Meenu2::
+	.string "Meenu$"
+Name_Nafisa2::
+	.string "Nafisa$"
+Name_NurseSudesh::
+	.string "Sudesh$"
+Name_Monty::
+	.string "Monty$"
+Name_Tsering::
+	.string "Tsering$"
+Name_Stanzin::
+	.string "Stanzin$"
+Name_PadmaL::
+	.string "Padma$"
+Name_Jigmet::
+	.string "Jigmet$"
+Name_Rigzin::
+	.string "Rigzin$"
+Name_Disket::
+	.string "Disket$"
+Name_Norbu::
+	.string "Norbu$"
+Name_Angmo::
+	.string "Angmo$"
+Name_Disket2::
+	.string "Disket$"
+Name_Norbu2::
+	.string "Norbu$"
+Name_Tsering2::
+	.string "Tsering$"
+Name_Lhamo::
+	.string "Lhamo$"
+Name_NurseNilza::
+	.string "Nilza$"
+Name_Kumaran::
+	.string "Kumaran$"
+Name_Valli::
+	.string "Valli$"
+Name_Muthu::
+	.string "Muthu$"
+Name_Arul::
+	.string "Arul$"
+Name_Pandian::
+	.string "Pandian$"
+Name_Kannan::
+	.string "Kannan$"
+Name_Thenmozhi::
+	.string "Thenmozhi$"
+Name_Pechi::
+	.string "Pechi$"
+Name_Kannan2::
+	.string "Kannan$"
+Name_Thenmozhi2::
+	.string "Thenmozhi$"
+Name_NurseKayal::
+	.string "Kayal$"
+Name_Selvam::
+	.string "Selvam$"

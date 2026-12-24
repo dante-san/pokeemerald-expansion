@@ -204,6 +204,18 @@ extern const struct Tileset gTileset_PunjabIn;
 extern const struct Tileset gTileset_PunjabInB;
 extern const struct Tileset gTileset_Punjab;
 extern const struct Tileset gTileset_PunjabB;
+extern const struct Tileset gTileset_DelhiIn;
+extern const struct Tileset gTileset_DelhiInB;
+extern const struct Tileset gTileset_Delhi;
+extern const struct Tileset gTileset_DelhiB;
+extern const struct Tileset gTileset_Ladakh;
+extern const struct Tileset gTileset_LadakhB;
+extern const struct Tileset gTileset_LadakhIn;
+extern const struct Tileset gTileset_LadakhInB;
+extern const struct Tileset gTileset_DhanushkodiIn;
+extern const struct Tileset gTileset_DhanushkodiInB;
+extern const struct Tileset gTileset_Dhanushkodi;
+extern const struct Tileset gTileset_DhanushkodiB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

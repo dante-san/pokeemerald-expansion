@@ -8147,6 +8147,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRaft = {
     .anims = sAnimTable_Afloat,
     .images = sPicTable_ChRaft,
 };
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTrolley = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_CH_BOAT,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 2048,
+    .width = 64,
+    .height = 64,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_NONE,
+    .inanimate = TRUE,
+    .compressed = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_64x64,
+    .subspriteTables = sOamTables_64x64,
+    .anims = sAnimTable_Afloat,
+    .images = sPicTable_ChTrolley,
+};
 // [/chakra things]
 // [chakra ball] written by world/build.py
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBall = {

@@ -592,6 +592,7 @@ enum
     OBJ_EVENT_GFX_CH_FISHBOAT_A,
     OBJ_EVENT_GFX_CH_FISHBOAT_B,
     OBJ_EVENT_GFX_CH_RAFT,
+    OBJ_EVENT_GFX_CH_TROLLEY,
 // [/chakra things]
 // [chakra rides] written by world/build.py
     OBJ_EVENT_GFX_CH_CYC_BOY,
