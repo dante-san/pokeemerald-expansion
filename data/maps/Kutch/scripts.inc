@@ -428,31 +428,37 @@ Kutch_EventScript_Ramji::
 	setvar VAR_0x8007, 4
 	special ShakeCamera
 	waitstate
+	applymovement LOCALID_KUTCH_KID0, Kutch_Movement_62
+	applymovement LOCALID_KUTCH_KID1, Kutch_Movement_63
+	applymovement LOCALID_KUTCH_KID2, Kutch_Movement_64
+	applymovement LOCALID_KUTCH_KID3, Kutch_Movement_65
+	waitmovement 0
+	waitmovement 0
 	setspeaker NULL
-	msgbox Kutch_Text_62, MSGBOX_DEFAULT
+	msgbox Kutch_Text_66, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Kutch_Text_63, MSGBOX_DEFAULT
+	msgbox Kutch_Text_67, MSGBOX_DEFAULT
 	delay 40
 	setspeaker NULL
-	msgbox Kutch_Text_64, MSGBOX_DEFAULT
+	msgbox Kutch_Text_68, MSGBOX_DEFAULT
 	delay 30
 	setspeaker NULL
-	msgbox Kutch_Text_65, MSGBOX_DEFAULT
+	msgbox Kutch_Text_69, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	setspeaker Name_Ramji
-	msgbox Kutch_Text_66, MSGBOX_DEFAULT
+	msgbox Kutch_Text_70, MSGBOX_DEFAULT
 	delay 60
 	setspeaker Name_Ramji
-	msgbox Kutch_Text_67, MSGBOX_DEFAULT
+	msgbox Kutch_Text_71, MSGBOX_DEFAULT
 	closemessage
 	delay 40
-	applymovement LOCALID_KUTCH_RAMJI, Kutch_Movement_68
+	applymovement LOCALID_KUTCH_RAMJI, Kutch_Movement_72
 	waitmovement 0
 	setspeaker NULL
-	msgbox Kutch_Text_69, MSGBOX_DEFAULT
+	msgbox Kutch_Text_73, MSGBOX_DEFAULT
 	setspeaker Name_Ramji
-	msgbox Kutch_Text_70, MSGBOX_DEFAULT
+	msgbox Kutch_Text_74, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_WHITE
 	playmoncry SPECIES_GROUDON, CRY_MODE_ENCOUNTER
@@ -461,12 +467,12 @@ Kutch_EventScript_Ramji::
 	delay 60
 	fadescreen FADE_FROM_WHITE
 	setspeaker NULL
-	msgbox Kutch_Text_71, MSGBOX_DEFAULT
+	msgbox Kutch_Text_75, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Kutch_Text_72, MSGBOX_DEFAULT
+	msgbox Kutch_Text_76, MSGBOX_DEFAULT
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_BADGE
-	message Kutch_Text_73
+	message Kutch_Text_77
 	waitfanfare
 	waitmessage
 	waitbuttonpress
@@ -479,30 +485,30 @@ Kutch_EventScript_Ramji_tm::
 	goto_if_eq VAR_RESULT, FALSE, Kutch_EventScript_Ramji_bagfull
 	setflag FLAG_CH_TM_RAMJI
 	setspeaker Name_Ramji
-	msgbox Kutch_Text_74, MSGBOX_DEFAULT
-	setspeaker Name_Ramji
-	msgbox Kutch_Text_75, MSGBOX_DEFAULT
-	setspeaker Name_Ramji
-	msgbox Kutch_Text_76, MSGBOX_DEFAULT
-	setspeaker Name_Ramji
-	msgbox Kutch_Text_77, MSGBOX_DEFAULT
-	setspeaker Name_Ramji
 	msgbox Kutch_Text_78, MSGBOX_DEFAULT
-	release
-	end
-Kutch_EventScript_Ramji_bagfull::
 	setspeaker Name_Ramji
 	msgbox Kutch_Text_79, MSGBOX_DEFAULT
-	release
-	end
-Kutch_EventScript_Ramji_after::
-	goto_if_unset FLAG_CH_TM_RAMJI, Kutch_EventScript_Ramji_tm
-	setspeaker NULL
+	setspeaker Name_Ramji
 	msgbox Kutch_Text_80, MSGBOX_DEFAULT
 	setspeaker Name_Ramji
 	msgbox Kutch_Text_81, MSGBOX_DEFAULT
 	setspeaker Name_Ramji
 	msgbox Kutch_Text_82, MSGBOX_DEFAULT
+	release
+	end
+Kutch_EventScript_Ramji_bagfull::
+	setspeaker Name_Ramji
+	msgbox Kutch_Text_83, MSGBOX_DEFAULT
+	release
+	end
+Kutch_EventScript_Ramji_after::
+	goto_if_unset FLAG_CH_TM_RAMJI, Kutch_EventScript_Ramji_tm
+	setspeaker NULL
+	msgbox Kutch_Text_84, MSGBOX_DEFAULT
+	setspeaker Name_Ramji
+	msgbox Kutch_Text_85, MSGBOX_DEFAULT
+	setspeaker Name_Ramji
+	msgbox Kutch_Text_86, MSGBOX_DEFAULT
 	release
 	end
 
@@ -812,65 +818,109 @@ Kutch_Text_61:
 	.string "He can’t say it. He’s got his hand up,\n"
 	.string "and his mouth open, and he can’t say it.$"
 
-Kutch_Text_62:
+Kutch_Movement_62:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_in_place_faster_up
+	step_end
+
+Kutch_Movement_63:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_in_place_faster_up
+	step_end
+
+Kutch_Movement_64:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_in_place_faster_up
+	step_end
+
+Kutch_Movement_65:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_in_place_faster_left
+	step_end
+
+Kutch_Text_66:
 	.string "But they’ve already gone. Nobody’s\n"
 	.string "shouted. They’ve got up, and they’ve\l"
 	.string "picked up the small ones, and they’ve\l"
 	.string "walked out on to the salt, as far as you\l"
 	.string "can get from anything, and sat down.$"
 
-Kutch_Text_63:
+Kutch_Text_67:
 	.string "They’re holding hands. They’re lying on\n"
 	.string "their backs. Two of them are laughing.$"
 
-Kutch_Text_64:
+Kutch_Text_68:
 	.string "“ONE!” “Two!” “Three!”$"
 
-Kutch_Text_65:
+Kutch_Text_69:
 	.string "It goes all the way round. It gets to\n"
 	.string "forty-one. There’s a gap. “…OH!\l"
 	.string "Forty-TWO! Sorry. I was looking at the\l"
 	.string "moon.”$"
 
-Kutch_Text_66:
+Kutch_Text_70:
 	.string "…All of them.$"
 
-Kutch_Text_67:
+Kutch_Text_71:
 	.string "They didn’t wait for me to SAY it.$"
 
-Kutch_Movement_68:
+Kutch_Movement_72:
 	walk_in_place_faster_right
 	step_end
 
-Kutch_Text_69:
+Kutch_Text_73:
 	.string "He walks over to the great heap of salt,\n"
 	.string "on the ground that’s moving. He doesn’t\l"
 	.string "tap it first.$"
 
-Kutch_Text_70:
+Kutch_Text_74:
 	.string "You can turn over. I’m sorry. You must\n"
 	.string "be so stiff.$"
 
-Kutch_Text_71:
+Kutch_Text_75:
 	.string "It turns over. It goes down through the\n"
 	.string "salt as if it was water, and the whole\l"
 	.string "white floor lifts up about an inch, from\l"
 	.string "here to the edge of the sky, and sits\l"
 	.string "down again.$"
 
-Kutch_Text_72:
+Kutch_Text_76:
 	.string "Somewhere a long way off, a camel gets\n"
 	.string "up.$"
 
-Kutch_Text_73:
+Kutch_Text_77:
 	.string "{PLAYER} received the Salt Seal from\n"
 	.string "Ramji!$"
 
-Kutch_Text_74:
+Kutch_Text_78:
 	.string "You’ll know what to do with this. You\n"
 	.string "shake it off, and you go on.$"
 
-Kutch_Text_75:
+Kutch_Text_79:
 	.string "He came here to be taught, you know.\n"
 	.string "Prasanta. He sat at the back with his\l"
 	.string "knees up, and he wanted to know how you\l"
@@ -878,12 +928,12 @@ Kutch_Text_75:
 	.string "I told him, you practise till it’s boring.\l"
 	.string "He wrote that down.$"
 
-Kutch_Text_76:
+Kutch_Text_80:
 	.string "I gave him the cord on the last day of\n"
 	.string "term. I thought, that’s one more thing\l"
 	.string "that’ll keep still.$"
 
-Kutch_Text_77:
+Kutch_Text_81:
 	.string "There’s Ammini, after me. It’s the\n"
 	.string "opposite corner. She’s got a lake, and a\l"
 	.string "gate on it, and she’s got her hand on\l"
@@ -891,23 +941,23 @@ Kutch_Text_77:
 	.string "Saji will be there. Saji doesn’t talk\l"
 	.string "about it either.$"
 
-Kutch_Text_78:
+Kutch_Text_82:
 	.string "Now you’ll have to excuse me. I’m going\n"
 	.string "to go and sit down.$"
 
-Kutch_Text_79:
+Kutch_Text_83:
 	.string "Your bag’s full. That’s poor packing. See\n"
 	.string "me after.$"
 
-Kutch_Text_80:
+Kutch_Text_84:
 	.string "He’s sitting on the ground, with his\n"
 	.string "back against nothing at all.$"
 
-Kutch_Text_81:
+Kutch_Text_85:
 	.string "It was only a little one, this morning.\n"
 	.string "Did you feel it? Jaya got them all out in\l"
 	.string "nineteen seconds. I hadn’t finished my\l"
 	.string "tea.$"
 
-Kutch_Text_82:
+Kutch_Text_86:
 	.string "I finished it out there.$"

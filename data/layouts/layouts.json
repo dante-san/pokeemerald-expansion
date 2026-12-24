@@ -11006,6 +11006,182 @@
       "border_filepath": "data/layouts/Kutch/border.bin",
       "blockdata_filepath": "data/layouts/Kutch/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KUTTANAD_CENTRE",
+      "name": "KuttanadCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_KuttanadIn",
+      "secondary_tileset": "gTileset_KuttanadInB",
+      "border_filepath": "data/layouts/KuttanadCentre/border.bin",
+      "blockdata_filepath": "data/layouts/KuttanadCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KUTTANAD_HOUSE",
+      "name": "KuttanadHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_KuttanadIn",
+      "secondary_tileset": "gTileset_KuttanadInB",
+      "border_filepath": "data/layouts/KuttanadHouse/border.bin",
+      "blockdata_filepath": "data/layouts/KuttanadHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KUTTANAD_GYM",
+      "name": "KuttanadGym_Layout",
+      "width": 24,
+      "height": 47,
+      "primary_tileset": "gTileset_KuttanadIn",
+      "secondary_tileset": "gTileset_KuttanadInB",
+      "border_filepath": "data/layouts/KuttanadGym/border.bin",
+      "blockdata_filepath": "data/layouts/KuttanadGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KUTTANAD",
+      "name": "Kuttanad_Layout",
+      "width": 68,
+      "height": 60,
+      "primary_tileset": "gTileset_Kuttanad",
+      "secondary_tileset": "gTileset_KuttanadB",
+      "border_filepath": "data/layouts/Kuttanad/border.bin",
+      "blockdata_filepath": "data/layouts/Kuttanad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUMBAI_CENTRE",
+      "name": "MumbaiCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_MumbaiIn",
+      "secondary_tileset": "gTileset_MumbaiInB",
+      "border_filepath": "data/layouts/MumbaiCentre/border.bin",
+      "blockdata_filepath": "data/layouts/MumbaiCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUMBAI_HOUSE",
+      "name": "MumbaiHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_MumbaiIn",
+      "secondary_tileset": "gTileset_MumbaiInB",
+      "border_filepath": "data/layouts/MumbaiHouse/border.bin",
+      "blockdata_filepath": "data/layouts/MumbaiHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUMBAI_GYM",
+      "name": "MumbaiGym_Layout",
+      "width": 52,
+      "height": 19,
+      "primary_tileset": "gTileset_MumbaiIn",
+      "secondary_tileset": "gTileset_MumbaiInB",
+      "border_filepath": "data/layouts/MumbaiGym/border.bin",
+      "blockdata_filepath": "data/layouts/MumbaiGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MUMBAI",
+      "name": "Mumbai_Layout",
+      "width": 64,
+      "height": 54,
+      "primary_tileset": "gTileset_Mumbai",
+      "secondary_tileset": "gTileset_MumbaiB",
+      "border_filepath": "data/layouts/Mumbai/border.bin",
+      "blockdata_filepath": "data/layouts/Mumbai/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_THAR",
+      "name": "Thar_Layout",
+      "width": 52,
+      "height": 48,
+      "primary_tileset": "gTileset_Thar",
+      "secondary_tileset": "gTileset_TharB",
+      "border_filepath": "data/layouts/Thar/border.bin",
+      "blockdata_filepath": "data/layouts/Thar/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_THAR_CENTRE",
+      "name": "TharCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_TharIn",
+      "secondary_tileset": "gTileset_TharInB",
+      "border_filepath": "data/layouts/TharCentre/border.bin",
+      "blockdata_filepath": "data/layouts/TharCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_THAR_HOUSE",
+      "name": "TharHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_TharIn",
+      "secondary_tileset": "gTileset_TharInB",
+      "border_filepath": "data/layouts/TharHouse/border.bin",
+      "blockdata_filepath": "data/layouts/TharHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_THAR_GYM",
+      "name": "TharGym_Layout",
+      "width": 30,
+      "height": 51,
+      "primary_tileset": "gTileset_TharIn",
+      "secondary_tileset": "gTileset_TharInB",
+      "border_filepath": "data/layouts/TharGym/border.bin",
+      "blockdata_filepath": "data/layouts/TharGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PUNJAB_CENTRE",
+      "name": "PunjabCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_PunjabIn",
+      "secondary_tileset": "gTileset_PunjabInB",
+      "border_filepath": "data/layouts/PunjabCentre/border.bin",
+      "blockdata_filepath": "data/layouts/PunjabCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PUNJAB_HOUSE",
+      "name": "PunjabHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_PunjabIn",
+      "secondary_tileset": "gTileset_PunjabInB",
+      "border_filepath": "data/layouts/PunjabHouse/border.bin",
+      "blockdata_filepath": "data/layouts/PunjabHouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PUNJAB_GYM",
+      "name": "PunjabGym_Layout",
+      "width": 30,
+      "height": 34,
+      "primary_tileset": "gTileset_PunjabIn",
+      "secondary_tileset": "gTileset_PunjabInB",
+      "border_filepath": "data/layouts/PunjabGym/border.bin",
+      "blockdata_filepath": "data/layouts/PunjabGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PUNJAB",
+      "name": "Punjab_Layout",
+      "width": 58,
+      "height": 46,
+      "primary_tileset": "gTileset_Punjab",
+      "secondary_tileset": "gTileset_PunjabB",
+      "border_filepath": "data/layouts/Punjab/border.bin",
+      "blockdata_filepath": "data/layouts/Punjab/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

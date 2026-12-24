@@ -131,6 +131,17 @@ enum SpeakerNames {
     SP_NAME_RINCHEN2,
     SP_NAME_PEMA,
     SP_NAME_JIVAN,
+    SP_NAME_LEELA,
+    SP_NAME_SHAJI2,
+    SP_NAME_ANNAMMA2,
+    SP_NAME_RATNA2,
+    SP_NAME_LORNA2,
+    SP_NAME_BHANWAR,
+    SP_NAME_DHAPU,
+    SP_NAME_MOOL3,
+    SP_NAME_SUKHI,
+    SP_NAME_BALBIR,
+    SP_NAME_JEETO,
 // [/chakra names]
     SP_NAME_COUNT
 };

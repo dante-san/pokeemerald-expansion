@@ -1,0 +1,787 @@
+@ Written by world/build.py. Edit world/, not this file.
+BalugaonTenth_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BalugaonTenth_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, BalugaonTenth_OnLoad
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, BalugaonTenth_OnFrame
+	.byte 0
+
+BalugaonTenth_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_set FLAG_CH_TENTH, BalugaonTenth_EventScript_Show_TEMP_12
+	end
+
+BalugaonTenth_OnLoad:
+	call BalugaonTenth_EventScript_Alt_whole
+	end
+
+BalugaonTenth_OnFrame:
+	map_script_2 VAR_ACT1_STATE, ACT1_SEAL16, BalugaonTenth_EventScript_Tenth
+	.2byte 0
+
+BalugaonTenth_EventScript_Show_TEMP_12::
+	clearflag FLAG_TEMP_12
+	return
+
+BalugaonTenth_EventScript_Tenth::
+	lockall
+	goto_if_set FLAG_CH_TENTHLATE, BalugaonTenth_EventScript_Tenth_late
+	applymovement LOCALID_PLAYER, BalugaonTenth_Movement_1
+	waitmovement 0
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_2, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_3, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_4
+	waitmovement 0
+	setspeaker Name_Ma
+	msgbox BalugaonTenth_Text_5, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_TENTH_AJA_T, BalugaonTenth_Movement_6
+	waitmovement 0
+	setspeaker Name_Aja
+	msgbox BalugaonTenth_Text_7, MSGBOX_DEFAULT
+	setspeaker Name_Mausi
+	msgbox BalugaonTenth_Text_8, MSGBOX_DEFAULT
+	setspeaker Name_Kalia
+	msgbox BalugaonTenth_Text_9, MSGBOX_DEFAULT
+	setspeaker Name_Runu
+	msgbox BalugaonTenth_Text_10, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_BALUGAON_TENTH_AJA_T, BalugaonTenth_Movement_11
+	waitmovement 0
+	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_12
+	waitmovement 0
+	delay 40
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_13, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_14, MSGBOX_DEFAULT
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_15, MSGBOX_DEFAULT
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_16, MSGBOX_DEFAULT
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_17, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_CH_TENTHLATE
+	warp MAP_BALUGAON_TENTH, 24, 19
+	waitstate
+	end
+BalugaonTenth_EventScript_Tenth_late::
+	applymovement LOCALID_PLAYER, BalugaonTenth_Movement_18
+	waitmovement 0
+	delay 40
+	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_19
+	waitmovement 0
+	setspeaker Name_Runu
+	msgbox BalugaonTenth_Text_20, MSGBOX_DEFAULT
+	setspeaker Name_Ma
+	msgbox BalugaonTenth_Text_21, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	playse SE_PIN
+	applymovement LOCALID_BALUGAON_TENTH_KALIA_T, BalugaonTenth_Movement_22
+	waitmovement 0
+	setspeaker Name_Kalia
+	msgbox BalugaonTenth_Text_23, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_CH_TENTH
+	addobject LOCALID_BALUGAON_TENTH_PRAS_T
+	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_24
+	waitmovement 0
+	applymovement LOCALID_BALUGAON_TENTH_PRAS_T, BalugaonTenth_Movement_25
+	waitmovement 0
+	delay 20
+	applymovement LOCALID_BALUGAON_TENTH_PRAS_T, BalugaonTenth_Movement_26
+	waitmovement 0
+	delay 40
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_27, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Prasanta
+	msgbox BalugaonTenth_Text_28, MSGBOX_DEFAULT
+	closemessage
+	delay 120
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_29, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Prasanta
+	msgbox BalugaonTenth_Text_30, MSGBOX_DEFAULT
+	setspeaker Name_Prasanta
+	msgbox BalugaonTenth_Text_31, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	setspeaker Name_Kalia
+	msgbox BalugaonTenth_Text_32, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Kalia
+	msgbox BalugaonTenth_Text_33, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	applymovement LOCALID_BALUGAON_TENTH_PRAS_T, BalugaonTenth_Movement_34
+	waitmovement 0
+	delay 40
+	applymovement LOCALID_BALUGAON_TENTH_PRAS_T, BalugaonTenth_Movement_35
+	waitmovement 0
+	delay 40
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_36, MSGBOX_DEFAULT
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_37, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	applymovement LOCALID_BALUGAON_TENTH_PRAS_T, BalugaonTenth_Movement_38
+	waitmovement 0
+	setspeaker Name_Prasanta
+	msgbox BalugaonTenth_Text_39, MSGBOX_DEFAULT
+	setspeaker Name_Runu
+	msgbox BalugaonTenth_Text_40, MSGBOX_DEFAULT
+	closemessage
+	delay 100
+	setspeaker Name_Prasanta
+	msgbox BalugaonTenth_Text_41, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_BALUGAON_TENTH_PRAS_T, BalugaonTenth_Movement_42
+	waitmovement 0
+	delay 30
+	applymovement LOCALID_BALUGAON_TENTH_PRAS_T, BalugaonTenth_Movement_43
+	waitmovement 0
+	removeobject LOCALID_BALUGAON_TENTH_PRAS_T
+	clearflag FLAG_CH_TENTH
+	delay 80
+	applymovement LOCALID_BALUGAON_TENTH_AJA_T, BalugaonTenth_Movement_44
+	waitmovement 0
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_45, MSGBOX_DEFAULT
+	playse SE_CLICK
+	delay 50
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_46, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setvar VAR_ACT1_STATE, ACT1_NORAIN
+	delay 60
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_47, MSGBOX_DEFAULT
+	setspeaker Name_Aja
+	msgbox BalugaonTenth_Text_48, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Aja
+	msgbox BalugaonTenth_Text_49, MSGBOX_DEFAULT
+	delay 30
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_50, MSGBOX_DEFAULT
+	setspeaker Name_Bapa
+	msgbox BalugaonTenth_Text_51, MSGBOX_DEFAULT
+	setspeaker Name_Ma
+	msgbox BalugaonTenth_Text_52, MSGBOX_DEFAULT
+	closemessage
+	special HealPlayerParty
+	setrespawn HEAL_LOCATION_BALUGAON
+	warp MAP_BALUGAON_WHOLE, 24, 19
+	waitstate
+	releaseall
+	end
+
+BalugaonTenth_EventScript_Alt_whole::
+	setmetatile 36, 10, 717, 1
+	setmetatile 30, 11, 718, 1
+	setmetatile 31, 11, 719, 1
+	setmetatile 32, 11, 720, 1
+	setmetatile 36, 11, 721, 1
+	setmetatile 30, 12, 722, 1
+	setmetatile 31, 12, 723, 0
+	setmetatile 32, 12, 724, 1
+	setmetatile 36, 12, 725, 1
+	setmetatile 36, 13, 726, 1
+	setmetatile 7, 15, 727, 1
+	setmetatile 7, 16, 728, 0
+	setmetatile 7, 17, 729, 0
+	setmetatile 35, 17, 730, 0
+	setmetatile 21, 18, 731, 0
+	setmetatile 29, 18, 137, 0
+	setmetatile 30, 18, 116, 0
+	setmetatile 31, 18, 137, 0
+	setmetatile 32, 18, 732, 0
+	setmetatile 33, 18, 137, 0
+	setmetatile 34, 18, 116, 0
+	setmetatile 35, 18, 304, 1
+	setmetatile 36, 18, 733, 0
+	setmetatile 21, 19, 734, 1
+	setmetatile 22, 19, 377, 0
+	setmetatile 29, 19, 733, 0
+	setmetatile 30, 19, 735, 0
+	setmetatile 31, 19, 736, 0
+	setmetatile 32, 19, 737, 0
+	setmetatile 33, 19, 738, 0
+	setmetatile 34, 19, 739, 0
+	setmetatile 29, 20, 740, 0
+	setmetatile 30, 20, 741, 0
+	setmetatile 31, 20, 742, 0
+	setmetatile 32, 20, 743, 0
+	setmetatile 33, 20, 744, 0
+	setmetatile 34, 20, 745, 0
+	setmetatile 29, 21, 746, 1
+	setmetatile 30, 21, 747, 1
+	setmetatile 31, 21, 748, 1
+	setmetatile 32, 21, 749, 1
+	setmetatile 33, 21, 750, 1
+	setmetatile 34, 21, 751, 1
+	setmetatile 29, 22, 752, 1
+	setmetatile 30, 22, 753, 1
+	setmetatile 31, 22, 754, 1
+	setmetatile 32, 22, 755, 1
+	setmetatile 33, 22, 756, 1
+	setmetatile 34, 22, 757, 1
+	setmetatile 27, 23, 93, 0
+	setmetatile 28, 23, 186, 0
+	setmetatile 29, 23, 758, 1
+	setmetatile 30, 23, 759, 1
+	setmetatile 31, 23, 760, 1
+	setmetatile 32, 23, 761, 1
+	setmetatile 33, 23, 762, 1
+	setmetatile 34, 23, 225, 1
+	setmetatile 27, 24, 186, 0
+	setmetatile 28, 24, 186, 0
+	return
+
+BalugaonTenth_EventScript_Alt_dry::
+	setmetatile 36, 10, 717, 1
+	setmetatile 30, 11, 718, 1
+	setmetatile 31, 11, 719, 1
+	setmetatile 32, 11, 720, 1
+	setmetatile 36, 11, 721, 1
+	setmetatile 30, 12, 722, 1
+	setmetatile 31, 12, 723, 0
+	setmetatile 32, 12, 724, 1
+	setmetatile 36, 12, 725, 1
+	setmetatile 36, 13, 726, 1
+	setmetatile 7, 15, 727, 1
+	setmetatile 7, 16, 728, 0
+	setmetatile 7, 17, 729, 0
+	setmetatile 35, 17, 730, 0
+	setmetatile 21, 18, 731, 0
+	setmetatile 29, 18, 137, 0
+	setmetatile 30, 18, 116, 0
+	setmetatile 31, 18, 137, 0
+	setmetatile 32, 18, 732, 0
+	setmetatile 33, 18, 137, 0
+	setmetatile 34, 18, 116, 0
+	setmetatile 35, 18, 304, 1
+	setmetatile 36, 18, 733, 0
+	setmetatile 21, 19, 734, 1
+	setmetatile 22, 19, 377, 0
+	setmetatile 29, 19, 733, 0
+	setmetatile 30, 19, 735, 0
+	setmetatile 31, 19, 736, 0
+	setmetatile 32, 19, 737, 0
+	setmetatile 33, 19, 738, 0
+	setmetatile 34, 19, 739, 0
+	setmetatile 29, 20, 740, 0
+	setmetatile 30, 20, 741, 0
+	setmetatile 31, 20, 742, 0
+	setmetatile 32, 20, 743, 0
+	setmetatile 33, 20, 744, 0
+	setmetatile 34, 20, 745, 0
+	setmetatile 1, 21, 588, 1
+	setmetatile 2, 21, 763, 1
+	setmetatile 3, 21, 764, 1
+	setmetatile 4, 21, 765, 1
+	setmetatile 5, 21, 765, 1
+	setmetatile 6, 21, 766, 1
+	setmetatile 7, 21, 767, 1
+	setmetatile 9, 21, 93, 0
+	setmetatile 29, 21, 746, 1
+	setmetatile 30, 21, 747, 1
+	setmetatile 31, 21, 748, 1
+	setmetatile 32, 21, 749, 1
+	setmetatile 33, 21, 750, 1
+	setmetatile 34, 21, 751, 1
+	setmetatile 1, 22, 404, 1
+	setmetatile 2, 22, 404, 1
+	setmetatile 3, 22, 768, 1
+	setmetatile 4, 22, 769, 1
+	setmetatile 5, 22, 663, 1
+	setmetatile 6, 22, 664, 1
+	setmetatile 7, 22, 770, 1
+	setmetatile 8, 22, 186, 0
+	setmetatile 29, 22, 752, 1
+	setmetatile 30, 22, 753, 1
+	setmetatile 31, 22, 754, 1
+	setmetatile 32, 22, 755, 1
+	setmetatile 33, 22, 756, 1
+	setmetatile 34, 22, 757, 1
+	setmetatile 1, 23, 404, 1
+	setmetatile 2, 23, 404, 1
+	setmetatile 3, 23, 771, 1
+	setmetatile 4, 23, 772, 1
+	setmetatile 5, 23, 773, 1
+	setmetatile 6, 23, 774, 1
+	setmetatile 7, 23, 775, 1
+	setmetatile 8, 23, 186, 0
+	setmetatile 27, 23, 93, 0
+	setmetatile 28, 23, 186, 0
+	setmetatile 29, 23, 758, 1
+	setmetatile 30, 23, 759, 1
+	setmetatile 31, 23, 760, 1
+	setmetatile 32, 23, 761, 1
+	setmetatile 33, 23, 762, 1
+	setmetatile 34, 23, 225, 1
+	setmetatile 1, 24, 404, 1
+	setmetatile 2, 24, 404, 1
+	setmetatile 3, 24, 776, 1
+	setmetatile 4, 24, 777, 1
+	setmetatile 5, 24, 777, 1
+	setmetatile 6, 24, 777, 1
+	setmetatile 7, 24, 778, 1
+	setmetatile 8, 24, 186, 0
+	setmetatile 27, 24, 186, 0
+	setmetatile 28, 24, 186, 0
+	setmetatile 2, 25, 404, 1
+	setmetatile 3, 25, 404, 1
+	setmetatile 4, 25, 404, 1
+	setmetatile 5, 25, 615, 1
+	setmetatile 6, 25, 587, 1
+	setmetatile 7, 25, 485, 1
+	setmetatile 0, 29, 404, 1
+	setmetatile 1, 29, 482, 1
+	setmetatile 2, 29, 483, 1
+	setmetatile 3, 29, 779, 1
+	setmetatile 4, 29, 557, 1
+	setmetatile 5, 29, 615, 1
+	setmetatile 6, 29, 587, 1
+	setmetatile 7, 29, 638, 1
+	setmetatile 18, 29, 624, 0
+	setmetatile 19, 29, 624, 0
+	setmetatile 20, 29, 624, 0
+	setmetatile 21, 29, 624, 0
+	setmetatile 22, 29, 624, 0
+	setmetatile 41, 29, 652, 1
+	setmetatile 42, 29, 404, 1
+	setmetatile 43, 29, 404, 1
+	setmetatile 44, 29, 598, 1
+	setmetatile 45, 29, 599, 1
+	setmetatile 46, 29, 404, 1
+	setmetatile 47, 29, 404, 1
+	setmetatile 0, 30, 404, 1
+	setmetatile 1, 30, 518, 1
+	setmetatile 2, 30, 519, 1
+	setmetatile 3, 30, 520, 1
+	setmetatile 4, 30, 404, 1
+	setmetatile 5, 30, 598, 1
+	setmetatile 6, 30, 599, 1
+	setmetatile 7, 30, 780, 1
+	setmetatile 16, 30, 624, 0
+	setmetatile 17, 30, 624, 0
+	setmetatile 18, 30, 624, 0
+	setmetatile 19, 30, 624, 0
+	setmetatile 20, 30, 624, 0
+	setmetatile 21, 30, 624, 0
+	setmetatile 22, 30, 624, 0
+	setmetatile 23, 30, 781, 0
+	setmetatile 24, 30, 782, 0
+	setmetatile 25, 30, 624, 0
+	setmetatile 26, 30, 624, 0
+	setmetatile 41, 30, 652, 1
+	setmetatile 42, 30, 404, 1
+	setmetatile 43, 30, 404, 1
+	setmetatile 44, 30, 404, 1
+	setmetatile 45, 30, 404, 1
+	setmetatile 46, 30, 404, 1
+	setmetatile 47, 30, 404, 1
+	setmetatile 0, 31, 404, 1
+	setmetatile 1, 31, 556, 1
+	setmetatile 2, 31, 557, 1
+	setmetatile 3, 31, 404, 1
+	setmetatile 4, 31, 404, 1
+	setmetatile 5, 31, 404, 1
+	setmetatile 6, 31, 404, 1
+	setmetatile 7, 31, 638, 1
+	setmetatile 8, 31, 624, 0
+	setmetatile 9, 31, 624, 0
+	setmetatile 10, 31, 624, 0
+	setmetatile 11, 31, 624, 0
+	setmetatile 12, 31, 624, 0
+	setmetatile 13, 31, 624, 0
+	setmetatile 14, 31, 624, 0
+	setmetatile 15, 31, 624, 0
+	setmetatile 16, 31, 624, 0
+	setmetatile 17, 31, 624, 0
+	setmetatile 18, 31, 624, 0
+	setmetatile 19, 31, 624, 0
+	setmetatile 20, 31, 624, 0
+	setmetatile 21, 31, 624, 0
+	setmetatile 22, 31, 624, 0
+	setmetatile 23, 31, 783, 0
+	setmetatile 24, 31, 784, 0
+	setmetatile 25, 31, 624, 0
+	setmetatile 26, 31, 624, 0
+	setmetatile 27, 31, 624, 0
+	setmetatile 28, 31, 624, 0
+	setmetatile 29, 31, 624, 0
+	setmetatile 30, 31, 624, 0
+	setmetatile 31, 31, 624, 0
+	setmetatile 32, 31, 624, 0
+	setmetatile 33, 31, 624, 0
+	setmetatile 34, 31, 624, 0
+	setmetatile 35, 31, 624, 0
+	setmetatile 36, 31, 624, 0
+	setmetatile 37, 31, 624, 0
+	setmetatile 38, 31, 624, 0
+	setmetatile 39, 31, 624, 0
+	setmetatile 40, 31, 624, 0
+	setmetatile 41, 31, 652, 1
+	setmetatile 42, 31, 404, 1
+	setmetatile 43, 31, 404, 1
+	setmetatile 44, 31, 404, 1
+	setmetatile 45, 31, 404, 1
+	setmetatile 46, 31, 404, 1
+	setmetatile 47, 31, 404, 1
+	setmetatile 0, 32, 654, 1
+	setmetatile 1, 32, 785, 1
+	setmetatile 2, 32, 786, 1
+	setmetatile 3, 32, 654, 1
+	setmetatile 4, 32, 654, 1
+	setmetatile 5, 32, 654, 1
+	setmetatile 6, 32, 654, 1
+	setmetatile 7, 32, 661, 1
+	setmetatile 8, 32, 624, 0
+	setmetatile 9, 32, 624, 0
+	setmetatile 10, 32, 624, 0
+	setmetatile 11, 32, 624, 0
+	setmetatile 12, 32, 624, 0
+	setmetatile 13, 32, 624, 0
+	setmetatile 14, 32, 624, 0
+	setmetatile 15, 32, 787, 1
+	setmetatile 16, 32, 621, 1
+	setmetatile 17, 32, 622, 1
+	setmetatile 18, 32, 788, 1
+	setmetatile 19, 32, 663, 1
+	setmetatile 20, 32, 663, 1
+	setmetatile 21, 32, 663, 1
+	setmetatile 22, 32, 664, 1
+	setmetatile 23, 32, 789, 0
+	setmetatile 24, 32, 790, 0
+	setmetatile 25, 32, 624, 0
+	setmetatile 26, 32, 624, 0
+	setmetatile 27, 32, 624, 0
+	setmetatile 28, 32, 624, 0
+	setmetatile 29, 32, 624, 0
+	setmetatile 30, 32, 624, 0
+	setmetatile 31, 32, 624, 0
+	setmetatile 32, 32, 624, 0
+	setmetatile 33, 32, 624, 0
+	setmetatile 34, 32, 624, 0
+	setmetatile 35, 32, 624, 0
+	setmetatile 36, 32, 624, 0
+	setmetatile 37, 32, 624, 0
+	setmetatile 38, 32, 624, 0
+	setmetatile 39, 32, 624, 0
+	setmetatile 40, 32, 624, 0
+	setmetatile 41, 32, 667, 1
+	setmetatile 42, 32, 654, 1
+	setmetatile 43, 32, 654, 1
+	setmetatile 44, 32, 654, 1
+	setmetatile 45, 32, 654, 1
+	setmetatile 46, 32, 654, 1
+	setmetatile 47, 32, 654, 1
+	setmetatile 0, 33, 663, 1
+	setmetatile 1, 33, 663, 1
+	setmetatile 2, 33, 663, 1
+	setmetatile 3, 33, 663, 1
+	setmetatile 4, 33, 663, 1
+	setmetatile 5, 33, 663, 1
+	setmetatile 6, 33, 663, 1
+	setmetatile 7, 33, 664, 1
+	setmetatile 8, 33, 624, 0
+	setmetatile 9, 33, 624, 0
+	setmetatile 10, 33, 624, 0
+	setmetatile 11, 33, 624, 0
+	setmetatile 12, 33, 624, 0
+	setmetatile 13, 33, 624, 0
+	setmetatile 14, 33, 624, 0
+	setmetatile 15, 33, 639, 1
+	setmetatile 16, 33, 791, 1
+	setmetatile 17, 33, 792, 1
+	setmetatile 18, 33, 793, 1
+	setmetatile 22, 33, 681, 1
+	setmetatile 23, 33, 794, 0
+	setmetatile 24, 33, 795, 0
+	setmetatile 25, 33, 663, 1
+	setmetatile 26, 33, 664, 1
+	setmetatile 27, 33, 624, 0
+	setmetatile 28, 33, 624, 0
+	setmetatile 29, 33, 624, 0
+	setmetatile 30, 33, 796, 1
+	setmetatile 31, 33, 797, 1
+	setmetatile 32, 33, 798, 1
+	setmetatile 33, 33, 799, 1
+	setmetatile 34, 33, 624, 0
+	setmetatile 35, 33, 624, 0
+	setmetatile 36, 33, 624, 0
+	setmetatile 37, 33, 624, 0
+	setmetatile 38, 33, 624, 0
+	setmetatile 39, 33, 624, 0
+	setmetatile 40, 33, 624, 0
+	setmetatile 41, 33, 662, 1
+	setmetatile 42, 33, 663, 1
+	setmetatile 43, 33, 663, 1
+	setmetatile 44, 33, 663, 1
+	setmetatile 45, 33, 663, 1
+	setmetatile 46, 33, 663, 1
+	setmetatile 47, 33, 663, 1
+	setmetatile 7, 34, 800, 1
+	setmetatile 8, 34, 801, 1
+	setmetatile 9, 34, 802, 1
+	setmetatile 10, 34, 803, 1
+	setmetatile 11, 34, 804, 1
+	setmetatile 12, 34, 801, 1
+	setmetatile 13, 34, 802, 1
+	setmetatile 14, 34, 803, 1
+	setmetatile 15, 34, 804, 1
+	setmetatile 16, 34, 805, 1
+	setmetatile 26, 34, 806, 1
+	setmetatile 27, 34, 804, 1
+	setmetatile 28, 34, 801, 1
+	setmetatile 29, 34, 802, 1
+	setmetatile 30, 34, 807, 1
+	setmetatile 31, 34, 808, 1
+	setmetatile 32, 34, 809, 1
+	setmetatile 33, 34, 810, 1
+	setmetatile 34, 34, 803, 1
+	setmetatile 35, 34, 804, 1
+	setmetatile 36, 34, 801, 1
+	setmetatile 37, 34, 802, 1
+	setmetatile 38, 34, 803, 1
+	setmetatile 39, 34, 804, 1
+	setmetatile 40, 34, 801, 1
+	setmetatile 41, 34, 811, 1
+	return
+
+BalugaonTenth_Movement_1:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonTenth_Text_2:
+	.string "The tenth of June.$"
+
+BalugaonTenth_Text_3:
+	.string "It comes at about eleven. It’s come at\n"
+	.string "about eleven, on about the tenth, for\l"
+	.string "as long as anybody’s been writing it\l"
+	.string "down.$"
+
+BalugaonTenth_Movement_4:
+	walk_in_place_faster_right
+	step_end
+
+BalugaonTenth_Text_5:
+	.string "THERE you are. I said you’d be here. I’ve\n"
+	.string "got your umbrella.$"
+
+BalugaonTenth_Movement_6:
+	walk_in_place_faster_left
+	step_end
+
+BalugaonTenth_Text_7:
+	.string "It’s only for manners, the umbrella. You\n"
+	.string "hold it up, so as not to look too keen.\l"
+	.string "Then you feel the first drop, and you\l"
+	.string "put it DOWN.$"
+
+BalugaonTenth_Text_8:
+	.string "Last year I’d just done my hair.$"
+
+BalugaonTenth_Text_9:
+	.string "Seed’s in. It went in dry, on Sunday. It\n"
+	.string "can sit there for a day or two.$"
+
+BalugaonTenth_Text_10:
+	.string "I’m going to stand in the MIDDLE. I’m\n"
+	.string "going to have my mouth open.$"
+
+BalugaonTenth_Movement_11:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonTenth_Movement_12:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonTenth_Text_13:
+	.string "All of you look down the road, at the\n"
+	.string "lake. It’s quite flat. There isn’t a line\l"
+	.string "on it.$"
+
+BalugaonTenth_Text_14:
+	.string "Eleven.$"
+
+BalugaonTenth_Text_15:
+	.string "Twelve. Somebody goes to turn the rice\n"
+	.string "off, and runs all the way back.$"
+
+BalugaonTenth_Text_16:
+	.string "Two. There’s a cloud. It’s a small one.\n"
+	.string "Everybody looks at it so hard that it\l"
+	.string "goes away.$"
+
+BalugaonTenth_Text_17:
+	.string "Four o’clock. Nobody’s put their\n"
+	.string "umbrella down. If you put it down, you’d\l"
+	.string "have said something.$"
+
+BalugaonTenth_Movement_18:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonTenth_Movement_19:
+	walk_in_place_faster_up
+	step_end
+
+BalugaonTenth_Text_20:
+	.string "Is it late?$"
+
+BalugaonTenth_Text_21:
+	.string "It’s only late.$"
+
+BalugaonTenth_Movement_22:
+	walk_in_place_faster_right
+	step_end
+
+BalugaonTenth_Text_23:
+	.string "There’s somebody on the pier.$"
+
+BalugaonTenth_Movement_24:
+	walk_in_place_faster_down
+	step_end
+
+BalugaonTenth_Movement_25:
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+BalugaonTenth_Movement_26:
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+BalugaonTenth_Text_27:
+	.string "He’s wet through. It’s the only wet\n"
+	.string "thing you’ve seen all day.$"
+
+BalugaonTenth_Text_28:
+	.string "It’s done.$"
+
+BalugaonTenth_Text_29:
+	.string "Nobody claps.$"
+
+BalugaonTenth_Text_30:
+	.string "It went down. I had all five on it, and\n"
+	.string "it… it just lay down. It didn’t fight. I\l"
+	.string "thought that it’d fight.$"
+
+BalugaonTenth_Text_31:
+	.string "It won’t come any more. There won’t be\n"
+	.string "another one. You can sleep. You can\l"
+	.string "leave the door open, if you want to.\l"
+	.string "That’s all it was for.$"
+
+BalugaonTenth_Text_32:
+	.string "…Prasanta. That’s good. That’s a good\n"
+	.string "thing, that you’ve done.$"
+
+BalugaonTenth_Text_33:
+	.string "And the rain?$"
+
+BalugaonTenth_Movement_34:
+	walk_in_place_faster_left
+	step_end
+
+BalugaonTenth_Movement_35:
+	walk_in_place_faster_right
+	step_end
+
+BalugaonTenth_Text_36:
+	.string "He looks along the road. He looks at the\n"
+	.string "umbrellas. There are forty-one of them.$"
+
+BalugaonTenth_Text_37:
+	.string "You can see him counting.$"
+
+BalugaonTenth_Movement_38:
+	walk_in_place_faster_up
+	step_end
+
+BalugaonTenth_Text_39:
+	.string "It’s… what’s today?$"
+
+BalugaonTenth_Text_40:
+	.string "It’s the TENTH.$"
+
+BalugaonTenth_Text_41:
+	.string "I’ll go and look. I’ll just… I’ll go and\n"
+	.string "have a look at it.$"
+
+BalugaonTenth_Movement_42:
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+BalugaonTenth_Movement_43:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+BalugaonTenth_Movement_44:
+	walk_in_place_faster_left
+	step_end
+
+BalugaonTenth_Text_45:
+	.string "Aja puts his umbrella down.$"
+
+BalugaonTenth_Text_46:
+	.string "It’s quite a small noise. Then there’s\n"
+	.string "another one. It goes all the way along\l"
+	.string "the road, and round the corner, and you\l"
+	.string "can hear the last one from here.$"
+
+BalugaonTenth_Text_47:
+	.string "In the evening Aja gets the Professor’s\n"
+	.string "book down. He goes through it from the\l"
+	.string "back, with his glasses pushed up.$"
+
+BalugaonTenth_Text_48:
+	.string "She’s got a page for everything. She’s\n"
+	.string "GOT to have a page. …“When it comes\l"
+	.string "early.” “When it comes at night.” “When\l"
+	.string "it comes and it won’t go.”$"
+
+BalugaonTenth_Text_49:
+	.string "Here. “When it doesn’t.”$"
+
+BalugaonTenth_Text_50:
+	.string "There isn’t any advice on it. There’s a\n"
+	.string "drawing of some steps, going down, and\l"
+	.string "an address. “MOOMAL. THE THAR. She’s\l"
+	.string "lived on a cupful all her life. ASK HER.”\l"
+	.string "It’s underlined, three times.$"
+
+BalugaonTenth_Text_51:
+	.string "Seven left, aren’t there. You’d have\n"
+	.string "been going anyway.$"
+
+BalugaonTenth_Text_52:
+	.string "Take the big bottle.$"

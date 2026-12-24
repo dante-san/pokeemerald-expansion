@@ -92,6 +92,10 @@ void InitTilesetAnim_Majuli(void);
 void InitTilesetAnim_Meghalaya(void);
 void InitTilesetAnim_Munsiyari(void);
 void InitTilesetAnim_Kutch(void);
+void InitTilesetAnim_Kuttanad(void);
+void InitTilesetAnim_Mumbai(void);
+void InitTilesetAnim_Thar(void);
+void InitTilesetAnim_Punjab(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

@@ -732,6 +732,15 @@ static void ChakraStandIn(struct WarpData *warp)
         warp->mapGroup = MAP_GROUP(MAP_BALUGAON_WHOLE);
         warp->mapNum = MAP_NUM(MAP_BALUGAON_WHOLE);
     }
+    // The tenth of June: everybody's out in the road, waiting for the rain, and whichever way you come in you come in to that.
+    if (warp->mapGroup == MAP_GROUP(MAP_BALUGAON_WHOLE) && warp->mapNum == MAP_NUM(MAP_BALUGAON_WHOLE) && VarGet(VAR_ACT1_STATE) == ACT1_SEAL16)
+    {
+        warp->mapGroup = MAP_GROUP(MAP_BALUGAON_TENTH);
+        warp->mapNum = MAP_NUM(MAP_BALUGAON_TENTH);
+        warp->warpId = WARP_ID_NONE;
+        warp->x = 24;
+        warp->y = 19;
+    }
 }
 
 void SetWarpDestination(s8 mapGroup, s8 mapNum, s8 warpId, s8 x, s8 y)

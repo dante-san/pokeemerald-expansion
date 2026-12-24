@@ -844,4 +844,12 @@ const u32 gObjectEventPic_ChLadakhF[] = INCGFX_U32("graphics/object_events/pics/
 const u32 gObjectEventPic_ChTamilM[] = INCGFX_U32("graphics/object_events/pics/people/chakra/tamil_m.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChTamilF[] = INCGFX_U32("graphics/object_events/pics/people/chakra/tamil_f.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChDiver[] = INCGFX_U32("graphics/object_events/pics/people/chakra/diver.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChUmbMa[] = INCGFX_U32("graphics/object_events/pics/people/chakra/umb_ma.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChUmbAja[] = INCGFX_U32("graphics/object_events/pics/people/chakra/umb_aja.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChUmbBapa[] = INCGFX_U32("graphics/object_events/pics/people/chakra/umb_bapa.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChUmbMausi[] = INCGFX_U32("graphics/object_events/pics/people/chakra/umb_mausi.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChUmbFarmer[] = INCGFX_U32("graphics/object_events/pics/people/chakra/umb_farmer.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChUmbCollege[] = INCGFX_U32("graphics/object_events/pics/people/chakra/umb_college.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChUmbMarigold[] = INCGFX_U32("graphics/object_events/pics/people/chakra/umb_marigold.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChUmbStudent[] = INCGFX_U32("graphics/object_events/pics/people/chakra/umb_student.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

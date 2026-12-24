@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x110B      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0xD465      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -710,6 +710,38 @@
 #define FLAG_CH_ITEM_KUTCH_2                     0x333
 #define FLAG_CH_ITEM_KUTCH_3                     0x334
 #define FLAG_CH_ITEM_KUTCH_4                     0x335
+#define FLAG_CH_SEEN_KUTTANAD                    0x336
+#define FLAG_CH_SAJIHERE                         0x339
+#define FLAG_CH_SEAL15                           0x341
+#define FLAG_CH_TM_AMMINI                        0x344
+#define FLAG_CH_ITEM_KUTTANAD_1                  0x347
+#define FLAG_CH_ITEM_KUTTANAD_2                  0x34A
+#define FLAG_CH_ITEM_KUTTANAD_3                  0x34B
+#define FLAG_CH_ITEM_KUTTANAD_4                  0x34F
+#define FLAG_CH_FULL                             0x352
+#define FLAG_CH_SEEN_MUMBAI                      0x354
+#define FLAG_CH_ITEM_MUMBAI_1                    0x359
+#define FLAG_CH_ITEM_MUMBAI_2                    0x367
+#define FLAG_CH_ITEM_MUMBAI_3                    0x369
+#define FLAG_CH_PERIZAD                          0x372
+#define FLAG_CH_SEAL16                           0x373
+#define FLAG_CH_TM_FARROKH                       0x377
+#define FLAG_CH_TENTHLATE                        0x37A
+#define FLAG_CH_TENTH                            0x37D
+#define FLAG_CH_SEEN_THAR                        0x37E
+#define FLAG_CH_ITEM_THAR_1                      0x383
+#define FLAG_CH_ITEM_THAR_2                      0x384
+#define FLAG_CH_ITEM_THAR_3                      0x389
+#define FLAG_CH_ITEM_THAR_GYM_1                  0x38B
+#define FLAG_CH_ITEM_THAR_GYM_2                  0x38C
+#define FLAG_CH_SEAL17                           0x391
+#define FLAG_CH_TM_MOOMAL                        0x392
+#define FLAG_CH_SEEN_PUNJAB                      0x394
+#define FLAG_CH_ITEM_PUNJAB_1                    0x395
+#define FLAG_CH_ITEM_PUNJAB_2                    0x397
+#define FLAG_CH_ITEM_PUNJAB_3                    0x39C
+#define FLAG_CH_SEAL18                           0x39E
+#define FLAG_CH_TM_HARPREET                      0x39F
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.

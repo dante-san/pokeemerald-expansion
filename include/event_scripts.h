@@ -666,6 +666,10 @@ extern const u8 MajuliCentre_EventScript_WhiteOut[];
 extern const u8 MeghalayaCentre_EventScript_WhiteOut[];
 extern const u8 MunsiyariCentre_EventScript_WhiteOut[];
 extern const u8 KutchCentre_EventScript_WhiteOut[];
+extern const u8 KuttanadCentre_EventScript_WhiteOut[];
+extern const u8 MumbaiCentre_EventScript_WhiteOut[];
+extern const u8 TharCentre_EventScript_WhiteOut[];
+extern const u8 PunjabCentre_EventScript_WhiteOut[];
 // [/chakra whiteout]
 extern const u8 EventScript_AfterWhiteOutHeal_Frlg[];
 extern const u8 EventScript_AfterWhiteOutHealMsgPreFirstBoss[];

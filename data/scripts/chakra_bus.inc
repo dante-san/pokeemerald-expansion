@@ -9,6 +9,12 @@ Chakra_EventScript_Bus::
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL11, Chakra_EventScript_NewsSEAL11
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL12, Chakra_EventScript_NewsSEAL12
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL13, Chakra_EventScript_NewsSEAL13
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL14, Chakra_EventScript_NewsSEAL14
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL15, Chakra_EventScript_NewsSEAL15
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL16, Chakra_EventScript_NewsSEAL16
+	call_if_eq VAR_ACT1_STATE, ACT1_NORAIN, Chakra_EventScript_NewsNORAIN
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL17, Chakra_EventScript_NewsSEAL17
+	call_if_eq VAR_ACT1_STATE, ACT1_SEAL18, Chakra_EventScript_NewsSEAL18
 	msgbox Chakra_Text_Bus, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Chakra_EventScript_BusNo
 	message Chakra_Text_BusWhere
@@ -28,6 +34,10 @@ Chakra_EventScript_Bus::
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL11, Chakra_EventScript_BusPush12
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL13, Chakra_EventScript_BusPush13
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL13, Chakra_EventScript_BusPush14
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL14, Chakra_EventScript_BusPush15
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL15, Chakra_EventScript_BusPush16
+	call_if_ge VAR_ACT1_STATE, ACT1_NORAIN, Chakra_EventScript_BusPush17
+	call_if_ge VAR_ACT1_STATE, ACT1_SEAL17, Chakra_EventScript_BusPush18
 	dynmultistack 0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
 	goto_if_eq VAR_RESULT, 0, Chakra_EventScript_BusGo0
@@ -45,6 +55,10 @@ Chakra_EventScript_Bus::
 	goto_if_eq VAR_RESULT, 12, Chakra_EventScript_BusGo12
 	goto_if_eq VAR_RESULT, 13, Chakra_EventScript_BusGo13
 	goto_if_eq VAR_RESULT, 14, Chakra_EventScript_BusGo14
+	goto_if_eq VAR_RESULT, 15, Chakra_EventScript_BusGo15
+	goto_if_eq VAR_RESULT, 16, Chakra_EventScript_BusGo16
+	goto_if_eq VAR_RESULT, 17, Chakra_EventScript_BusGo17
+	goto_if_eq VAR_RESULT, 18, Chakra_EventScript_BusGo18
 Chakra_EventScript_BusNo::
 	msgbox Chakra_Text_BusNo, MSGBOX_DEFAULT
 	closemessage
@@ -276,6 +290,66 @@ Chakra_EventScript_BusGo14::
 	release
 	end
 
+Chakra_EventScript_BusPush15::
+	dynmultipush Chakra_Text_BusStop15, 15
+	return
+
+Chakra_EventScript_BusGo15::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_KUTTANAD, 11, 41
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush16::
+	dynmultipush Chakra_Text_BusStop16, 16
+	return
+
+Chakra_EventScript_BusGo16::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_MUMBAI, 16, 24
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush17::
+	dynmultipush Chakra_Text_BusStop17, 17
+	return
+
+Chakra_EventScript_BusGo17::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_THAR, 24, 39
+	waitstate
+	release
+	end
+
+Chakra_EventScript_BusPush18::
+	dynmultipush Chakra_Text_BusStop18, 18
+	return
+
+Chakra_EventScript_BusGo18::
+	msgbox Chakra_Text_BusGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 90
+	warp MAP_PUNJAB, 28, 37
+	waitstate
+	release
+	end
+
 Chakra_EventScript_NewsDONE::
 	msgbox Chakra_Text_NewsDONE, MSGBOX_DEFAULT
 	return
@@ -353,6 +427,80 @@ Chakra_Text_NewsSEAL13:
 	.string "there’s a moon. My mirror’s never been\l"
 	.string "so clean. There’s nothing in it.$"
 
+Chakra_EventScript_NewsSEAL14::
+	msgbox Chakra_Text_NewsSEAL14, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL14:
+	.string "My cousin felt that! In BHUJ. He said\n"
+	.string "his tea moved over to have a look at\l"
+	.string "him.\p"
+	.string "Kerala. It’s green. You wouldn’t believe\n"
+	.string "the green. The bus goes on a boat, and\l"
+	.string "then the boat goes past another boat,\l"
+	.string "and that’s the bus.$"
+
+Chakra_EventScript_NewsSEAL15::
+	msgbox Chakra_Text_NewsSEAL15, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL15:
+	.string "They opened the GATES? And nobody…\n"
+	.string "nobody at all?\p"
+	.string "…Give me a minute. I’ve got something in\n"
+	.string "my eye. It’s the engine.\p"
+	.string "Right. Bombay! I drove a bus there for a\n"
+	.string "week, once. I never found second gear. I\l"
+	.string "never needed it.$"
+
+Chakra_EventScript_NewsSEAL16::
+	msgbox Chakra_Text_NewsSEAL16, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL16:
+	.string "It’s the TENTH tomorrow. We’re going\n"
+	.string "HOME. I’ve cleaned the windows. I’ve\l"
+	.string "cleaned them on the outside, that’s how\l"
+	.string "stupid I am, they’ll only get wet!\p"
+	.string "Pick Balugaon. I’m not taking you\n"
+	.string "anywhere else. Not on the tenth.$"
+
+Chakra_EventScript_NewsNORAIN::
+	msgbox Chakra_Text_NewsNORAIN, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsNORAIN:
+	.string "I put the wipers on, this morning. Just\n"
+	.string "to hear them.\p"
+	.string "…The Thar. Right. It’s two days. You go\n"
+	.string "towards the sun till the trees stop.\l"
+	.string "I’ve filled everything that’ll hold\l"
+	.string "water. I’ve filled the horn.$"
+
+Chakra_EventScript_NewsSEAL17::
+	msgbox Chakra_Text_NewsSEAL17, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL17:
+	.string "She gave me a cup of water, for the bus.\n"
+	.string "ONE cup. I said, it takes nine litres. She\l"
+	.string "said, “It takes nine litres because\l"
+	.string "you’ve got nine litres.”\p"
+	.string "And it GOES. I don’t understand it.\n"
+	.string "Punjab? It’s green, up there. It’s\l"
+	.string "always green.$"
+
+Chakra_EventScript_NewsSEAL18::
+	msgbox Chakra_Text_NewsSEAL18, MSGBOX_DEFAULT
+	return
+
+Chakra_Text_NewsSEAL18:
+	.string "Eleven rotis. ELEVEN. I said, “I\n"
+	.string "couldn’t,” and she said, “I didn’t ask.”\p"
+	.string "Delhi, is it? There’s no lights on in\n"
+	.string "Delhi. It’s the dams. No water, no lights.\l"
+	.string "I’ve never seen it with the stars on.$"
+
 Chakra_Text_Bus:
 	.string "Balugaon Express! Same bus, same horn.\n"
 	.string "Everyone rides free, I never fixed the\l"
@@ -413,4 +561,16 @@ Chakra_Text_BusStop13:
 
 Chakra_Text_BusStop14:
 	.string "Kutch$"
+
+Chakra_Text_BusStop15:
+	.string "Kuttanad$"
+
+Chakra_Text_BusStop16:
+	.string "Mumbai$"
+
+Chakra_Text_BusStop17:
+	.string "The Thar$"
+
+Chakra_Text_BusStop18:
+	.string "Punjab$"
 

@@ -733,6 +733,25 @@ void ApplyWeatherColorMapIfIdle_Gradual(u8 colorMapIndex, u8 targetColorMapIndex
     }
 }
 
+// Fading out bakes the hour's tint into the palettes. If the same screen is then faded back in, the tint would go on a second time,
+// so whatever nobody has loaded over in the meantime is put back as it was.
+static EWRAM_DATA u32 sBeforeFade[2][PLTT_BUFFER_SIZE / 2] = {0};     // as it was, and as it was left
+
+static void RememberPalettes(void)
+{
+    CpuFastCopy(gPlttBufferUnfaded, sBeforeFade[0], PLTT_BUFFER_SIZE * 2);
+    CpuFastCopy(gPlttBufferFaded, sBeforeFade[1], PLTT_BUFFER_SIZE * 2);
+}
+
+static void PutBackPalettes(void)
+{
+    for (u32 i = 0; i < PLTT_BUFFER_SIZE; i += 16)
+    {
+        if (memcmp(&gPlttBufferUnfaded[i], &sBeforeFade[1][i / 2], 32) == 0)
+            memcpy(&gPlttBufferUnfaded[i], &sBeforeFade[0][i / 2], 32);
+    }
+}
+
 void FadeScreen(u8 mode, s8 delay)
 {
     FadeSelectedPals(mode, delay, PALETTES_ALL);
@@ -786,6 +805,7 @@ void FadeSelectedPals(u8 mode, s8 delay, u32 selectedPalettes)
         // Note: Copying faded -> unfaded like this works fine, except if the screen is faded back in
         // without transitioning to a different screen
         // For cases like that, use fadescreenswapbuffers
+        RememberPalettes();
         CpuFastCopy(gPlttBufferFaded, gPlttBufferUnfaded, PLTT_BUFFER_SIZE * 2);
 
         gPaletteFade.simultaneousFade = TRUE;
@@ -795,6 +815,7 @@ void FadeSelectedPals(u8 mode, s8 delay, u32 selectedPalettes)
     else
     {
         gWeatherPtr->fadeDestColor = fadeColor;
+        PutBackPalettes();
         UpdateTimeOfDay(TRUE);
         if (useWeatherPal)
         {

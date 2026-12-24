@@ -1,0 +1,176 @@
+{
+  "id": "MAP_MUMBAI_GYM",
+  "name": "MumbaiGym",
+  "layout": "LAYOUT_MUMBAI_GYM",
+  "music": "MUS_GYM",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_ROUTE_117",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_CITY",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_MUMBAI_GYM_BABAN",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TIFFIN",
+      "x": 9,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MumbaiGym_EventScript_Baban",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MUMBAI_GYM_RHEA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_MUMBAI_F",
+      "x": 18,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MumbaiGym_EventScript_Rhea",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MUMBAI_GYM_SALIM",
+      "graphics_id": "OBJ_EVENT_GFX_CH_TREKKER",
+      "x": 28,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "MumbaiGym_EventScript_Salim",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MUMBAI_GYM_PINTO",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 36,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MumbaiGym_EventScript_Pinto",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MUMBAI_GYM_LORNA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_MUMBAI_F",
+      "x": 31,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "MumbaiGym_EventScript_Lorna",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MUMBAI_GYM_PERIZAD",
+      "graphics_id": "OBJ_EVENT_GFX_CH_MUMBAI_F",
+      "x": 42,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
+      "local_id": "LOCALID_MUMBAI_GYM_FARROKH",
+      "graphics_id": "OBJ_EVENT_GFX_CH_FARROKH",
+      "x": 45,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MumbaiGym_EventScript_Farrokh",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 1,
+      "y": 4,
+      "elevation": 0,
+      "dest_map": "MAP_MUMBAI",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_MUMBAI",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 3,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MumbaiGym_EventScript_Strap"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MumbaiGym_EventScript_Strap"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MumbaiGym_EventScript_Strap"
+    },
+    {
+      "type": "sign",
+      "x": 30,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MumbaiGym_EventScript_Strap"
+    },
+    {
+      "type": "sign",
+      "x": 39,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "MumbaiGym_EventScript_Strap"
+    }
+  ]
+}

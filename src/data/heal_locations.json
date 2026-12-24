@@ -489,6 +489,46 @@
       "respawn_npc": "LOCALID_KUTCH_CENTRE_NURSE_ZARINA",
       "respawn_x": 5,
       "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_KUTTANAD",
+      "map": "MAP_KUTTANAD",
+      "x": 22,
+      "y": 27,
+      "respawn_map": "MAP_KUTTANAD_CENTRE",
+      "respawn_npc": "LOCALID_KUTTANAD_CENTRE_NURSE_JESSY",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_MUMBAI",
+      "map": "MAP_MUMBAI",
+      "x": 44,
+      "y": 18,
+      "respawn_map": "MAP_MUMBAI_CENTRE",
+      "respawn_npc": "LOCALID_MUMBAI_CENTRE_NURSE_FRENY",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_THAR",
+      "map": "MAP_THAR",
+      "x": 34,
+      "y": 13,
+      "respawn_map": "MAP_THAR_CENTRE",
+      "respawn_npc": "LOCALID_THAR_CENTRE_NURSE_SUGNI",
+      "respawn_x": 5,
+      "respawn_y": 5
+    },
+    {
+      "id": "HEAL_LOCATION_PUNJAB",
+      "map": "MAP_PUNJAB",
+      "x": 20,
+      "y": 16,
+      "respawn_map": "MAP_PUNJAB_CENTRE",
+      "respawn_npc": "LOCALID_PUNJAB_CENTRE_NURSE_MANJIT",
+      "respawn_x": 5,
+      "respawn_y": 5
     }
   ]
 }

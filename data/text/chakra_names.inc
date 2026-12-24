@@ -1187,3 +1187,119 @@ Name_NurseZarina::
 	.string "Zarina$"
 Name_Abdul::
 	.string "Abdul$"
+Name_Ammini::
+	.string "Ammini$"
+Name_Kuttan::
+	.string "Kuttan$"
+Name_Thankam::
+	.string "Thankam$"
+Name_Unni::
+	.string "Unni$"
+Name_Leela::
+	.string "Leela$"
+Name_Baby::
+	.string "Baby$"
+Name_Shaji2::
+	.string "Shaji$"
+Name_Annamma2::
+	.string "Annamma$"
+Name_Leela2::
+	.string "Leela$"
+Name_Ammini2::
+	.string "Ammini$"
+Name_NurseJessy::
+	.string "Jessy$"
+Name_Mathai::
+	.string "Mathai$"
+Name_Farrokh::
+	.string "Farrokh$"
+Name_Shantaram::
+	.string "Shantaram$"
+Name_Zoya::
+	.string "Zoya$"
+Name_Moosa::
+	.string "Moosa$"
+Name_Shirin::
+	.string "Shirin$"
+Name_Pinto::
+	.string "Mr. Pinto$"
+Name_Rhea::
+	.string "Rhea$"
+Name_Baban::
+	.string "Baban$"
+Name_Savita::
+	.string "Savita$"
+Name_Perizad::
+	.string "Perizad$"
+Name_Ratna2::
+	.string "Ratna$"
+Name_Salim2::
+	.string "Salim$"
+Name_Lorna2::
+	.string "Lorna$"
+Name_Farrokh2::
+	.string "Farrokh$"
+Name_NurseFreny::
+	.string "Freny$"
+Name_Moomal::
+	.string "Moomal$"
+Name_Bhanwar::
+	.string "Bhanwar$"
+Name_Kesar::
+	.string "Kesar$"
+Name_Ghewar::
+	.string "Ghewar$"
+Name_Dhapu::
+	.string "Dhapu$"
+Name_Lachhi::
+	.string "Lachhi$"
+Name_Meher::
+	.string "Meher$"
+Name_Bhanwar3::
+	.string "Bhanwar$"
+Name_Dhapu3::
+	.string "Dhapu$"
+Name_Mool3::
+	.string "Mool$"
+Name_Moomal2::
+	.string "Moomal$"
+Name_Hanwant::
+	.string "Hanwant$"
+Name_NurseSugni::
+	.string "Sugni$"
+Name_Kishan::
+	.string "Kishan$"
+Name_Punaram::
+	.string "Punaram$"
+Name_Harpreet::
+	.string "Harpreet$"
+Name_Gurnam::
+	.string "Gurnam$"
+Name_Simran::
+	.string "Simran$"
+Name_Laddi::
+	.string "Laddi$"
+Name_Veeran::
+	.string "Veeran$"
+Name_Jeeto::
+	.string "Jeeto$"
+Name_Balbir::
+	.string "Balbir$"
+Name_Sukhi::
+	.string "Sukhi$"
+Name_Preeto::
+	.string "Preeto$"
+Name_Sukhi2::
+	.string "Sukhi$"
+Name_Balbir2::
+	.string "Balbir$"
+Name_Jeeto2::
+	.string "Jeeto$"
+Name_Harpreet2::
+	.string "Harpreet$"
+Name_NurseManjit::
+	.string "Manjit$"
+Name_Pammi::
+	.string "Pammi$"
+Name_Surinder::
+	.string "Surinder$"

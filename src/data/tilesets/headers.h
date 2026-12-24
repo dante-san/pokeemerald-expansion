@@ -3751,5 +3751,197 @@ const struct Tileset gTileset_KutchB =
     .metatileAttributes = gMetatileAttributes_KutchB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_KuttanadIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KuttanadIn,
+    .palettes = gTilesetPalettes_KuttanadIn,
+    .metatiles = gMetatiles_KuttanadIn,
+    .metatileAttributes = gMetatileAttributes_KuttanadIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KuttanadInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KuttanadInB,
+    .palettes = gTilesetPalettes_KuttanadIn,
+    .metatiles = gMetatiles_KuttanadInB,
+    .metatileAttributes = gMetatileAttributes_KuttanadInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Kuttanad =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Kuttanad,
+    .palettes = gTilesetPalettes_Kuttanad,
+    .metatiles = gMetatiles_Kuttanad,
+    .metatileAttributes = gMetatileAttributes_Kuttanad,
+    .callback = InitTilesetAnim_Kuttanad,
+};
+
+const struct Tileset gTileset_KuttanadB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KuttanadB,
+    .palettes = gTilesetPalettes_Kuttanad,
+    .metatiles = gMetatiles_KuttanadB,
+    .metatileAttributes = gMetatileAttributes_KuttanadB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MumbaiIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MumbaiIn,
+    .palettes = gTilesetPalettes_MumbaiIn,
+    .metatiles = gMetatiles_MumbaiIn,
+    .metatileAttributes = gMetatileAttributes_MumbaiIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MumbaiInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MumbaiInB,
+    .palettes = gTilesetPalettes_MumbaiIn,
+    .metatiles = gMetatiles_MumbaiInB,
+    .metatileAttributes = gMetatileAttributes_MumbaiInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Mumbai =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Mumbai,
+    .palettes = gTilesetPalettes_Mumbai,
+    .metatiles = gMetatiles_Mumbai,
+    .metatileAttributes = gMetatileAttributes_Mumbai,
+    .callback = InitTilesetAnim_Mumbai,
+};
+
+const struct Tileset gTileset_MumbaiB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_MumbaiB,
+    .palettes = gTilesetPalettes_Mumbai,
+    .metatiles = gMetatiles_MumbaiB,
+    .metatileAttributes = gMetatileAttributes_MumbaiB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Thar =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Thar,
+    .palettes = gTilesetPalettes_Thar,
+    .metatiles = gMetatiles_Thar,
+    .metatileAttributes = gMetatileAttributes_Thar,
+    .callback = InitTilesetAnim_Thar,
+};
+
+const struct Tileset gTileset_TharB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_TharB,
+    .palettes = gTilesetPalettes_Thar,
+    .metatiles = gMetatiles_TharB,
+    .metatileAttributes = gMetatileAttributes_TharB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_TharIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_TharIn,
+    .palettes = gTilesetPalettes_TharIn,
+    .metatiles = gMetatiles_TharIn,
+    .metatileAttributes = gMetatileAttributes_TharIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_TharInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_TharInB,
+    .palettes = gTilesetPalettes_TharIn,
+    .metatiles = gMetatiles_TharInB,
+    .metatileAttributes = gMetatileAttributes_TharInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_PunjabIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_PunjabIn,
+    .palettes = gTilesetPalettes_PunjabIn,
+    .metatiles = gMetatiles_PunjabIn,
+    .metatileAttributes = gMetatileAttributes_PunjabIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_PunjabInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_PunjabInB,
+    .palettes = gTilesetPalettes_PunjabIn,
+    .metatiles = gMetatiles_PunjabInB,
+    .metatileAttributes = gMetatileAttributes_PunjabInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Punjab =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Punjab,
+    .palettes = gTilesetPalettes_Punjab,
+    .metatiles = gMetatiles_Punjab,
+    .metatileAttributes = gMetatileAttributes_Punjab,
+    .callback = InitTilesetAnim_Punjab,
+};
+
+const struct Tileset gTileset_PunjabB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_PunjabB,
+    .palettes = gTilesetPalettes_Punjab,
+    .metatiles = gMetatiles_PunjabB,
+    .metatileAttributes = gMetatileAttributes_PunjabB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

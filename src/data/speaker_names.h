@@ -128,5 +128,16 @@ const u8 *const gSpeakerNamesTable[SP_NAME_COUNT] =
     [SP_NAME_RINCHEN2] = COMPOUND_STRING("Rinchen"),
     [SP_NAME_PEMA] = COMPOUND_STRING("Pema"),
     [SP_NAME_JIVAN] = COMPOUND_STRING("Jivan"),
+    [SP_NAME_LEELA] = COMPOUND_STRING("Leela"),
+    [SP_NAME_SHAJI2] = COMPOUND_STRING("Shaji"),
+    [SP_NAME_ANNAMMA2] = COMPOUND_STRING("Annamma"),
+    [SP_NAME_RATNA2] = COMPOUND_STRING("Ratna"),
+    [SP_NAME_LORNA2] = COMPOUND_STRING("Lorna"),
+    [SP_NAME_BHANWAR] = COMPOUND_STRING("Bhanwar"),
+    [SP_NAME_DHAPU] = COMPOUND_STRING("Dhapu"),
+    [SP_NAME_MOOL3] = COMPOUND_STRING("Mool"),
+    [SP_NAME_SUKHI] = COMPOUND_STRING("Sukhi"),
+    [SP_NAME_BALBIR] = COMPOUND_STRING("Balbir"),
+    [SP_NAME_JEETO] = COMPOUND_STRING("Jeeto"),
 // [/chakra names]
 };

@@ -737,6 +737,30 @@ static const u8 sSteps_Kutch_Velji[] = {14, 21, 20, 20, 22, 1, 21, 14, 14, 0};
 static const u8 sSteps_Kutch_Camel[] = {15, 21, 20, 20, 0};
 static const u8 sSteps_KutchHouse_Rabia[] = {14, 21, 16, 16, 13, 21, 6, 6, 14, 21, 12, 12, 0};
 static const u8 sSteps_KutchHouse_Sakina[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 13, 21, 6, 6, 0};
+static const u8 sSteps_Kuttanad_Thankam[] = {14, 21, 16, 16, 15, 21, 10, 10, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_Kuttanad_Kuttan[] = {13, 21, 8, 8, 22, 9, 21, 12, 12, 15, 21, 6, 6, 0};
+static const u8 sSteps_Kuttanad_Unni[] = {13, 21, 10, 10, 16, 21, 8, 8, 22, 0, 21, 6, 6, 0};
+static const u8 sSteps_Kuttanad_Duck[] = {4, 4, 4, 21, 6, 6, 3, 3, 3, 21, 6, 6, 0};
+static const u8 sSteps_KuttanadHouse_Mathai[] = {15, 21, 20, 20, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_Mumbai_Shantaram[] = {15, 21, 12, 12, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_Mumbai_Zoya[] = {14, 21, 10, 10, 15, 21, 8, 8, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_Mumbai_Moosa[] = {15, 21, 16, 16, 13, 21, 10, 10, 0};
+static const u8 sSteps_Mumbai_Shirin[] = {13, 21, 20, 20, 22, 0, 21, 14, 14, 0};
+static const u8 sSteps_Mumbai_Savita[] = {13, 21, 14, 14, 16, 21, 6, 6, 0};
+static const u8 sSteps_Mumbai_Crow[] = {3, 3, 3, 21, 6, 6, 4, 4, 4, 21, 9, 9, 0};
+static const u8 sSteps_MumbaiHouse_Dolly[] = {15, 21, 12, 12, 13, 21, 14, 14, 0};
+static const u8 sSteps_Thar_Kesar[] = {18, 21, 8, 8, 14, 21, 12, 12, 22, 9, 21, 8, 8, 0};
+static const u8 sSteps_Thar_Ghewar[] = {15, 21, 16, 16, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_Thar_Lachhi[] = {16, 21, 14, 14, 13, 21, 8, 8, 0};
+static const u8 sSteps_Thar_Meher[] = {13, 21, 20, 20, 15, 21, 8, 8, 0};
+static const u8 sSteps_Thar_Numel[] = {21, 10, 10, 22, 1, 21, 20, 20, 0};
+static const u8 sSteps_TharHouse_Punaram[] = {15, 21, 12, 12, 13, 21, 14, 14, 0};
+static const u8 sSteps_Punjab_Gurnam[] = {14, 21, 20, 20, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_Punjab_Simran[] = {16, 21, 14, 14, 22, 9, 21, 10, 10, 0};
+static const u8 sSteps_Punjab_Laddi[] = {18, 21, 4, 4, 18, 21, 12, 12, 15, 21, 8, 8, 0};
+static const u8 sSteps_Punjab_Veeran[] = {15, 21, 12, 12, 13, 21, 12, 12, 0};
+static const u8 sSteps_Punjab_Stout[] = {21, 8, 8, 22, 1, 21, 30, 30, 0};
+static const u8 sSteps_PunjabHouse_Surinder[] = {15, 21, 12, 12, 13, 21, 14, 14, 0};
 
 static const struct Life sLives[] =
 {
@@ -1489,4 +1513,28 @@ static const struct Life sLives[] =
     {MAP_KUTCH, LOCALID_KUTCH_CAMEL, 0, 0, 3, sSteps_Kutch_Camel},
     {MAP_KUTCH_HOUSE, LOCALID_KUTCH_HOUSE_RABIA, 0, 0, 2, sSteps_KutchHouse_Rabia},
     {MAP_KUTCH_HOUSE, LOCALID_KUTCH_HOUSE_SAKINA, 0, 0, 4, sSteps_KutchHouse_Sakina},
+    {MAP_KUTTANAD, LOCALID_KUTTANAD_THANKAM, 0, 0, 2, sSteps_Kuttanad_Thankam},
+    {MAP_KUTTANAD, LOCALID_KUTTANAD_KUTTAN, 0, 0, 1, sSteps_Kuttanad_Kuttan},
+    {MAP_KUTTANAD, LOCALID_KUTTANAD_UNNI, 0, 0, 1, sSteps_Kuttanad_Unni},
+    {MAP_KUTTANAD, LOCALID_KUTTANAD_DUCK, 0, 0, 4, sSteps_Kuttanad_Duck},
+    {MAP_KUTTANAD_HOUSE, LOCALID_KUTTANAD_HOUSE_MATHAI, 0, 0, 3, sSteps_KuttanadHouse_Mathai},
+    {MAP_MUMBAI, LOCALID_MUMBAI_SHANTARAM, 0, 0, 3, sSteps_Mumbai_Shantaram},
+    {MAP_MUMBAI, LOCALID_MUMBAI_ZOYA, 0, 0, 2, sSteps_Mumbai_Zoya},
+    {MAP_MUMBAI, LOCALID_MUMBAI_MOOSA, 0, 0, 3, sSteps_Mumbai_Moosa},
+    {MAP_MUMBAI, LOCALID_MUMBAI_SHIRIN, 0, 0, 1, sSteps_Mumbai_Shirin},
+    {MAP_MUMBAI, LOCALID_MUMBAI_SAVITA, 0, 0, 1, sSteps_Mumbai_Savita},
+    {MAP_MUMBAI, LOCALID_MUMBAI_CROW, 0, 0, 3, sSteps_Mumbai_Crow},
+    {MAP_MUMBAI_HOUSE, LOCALID_MUMBAI_HOUSE_DOLLY, 0, 0, 3, sSteps_MumbaiHouse_Dolly},
+    {MAP_THAR, LOCALID_THAR_KESAR, 0, 0, 2, sSteps_Thar_Kesar},
+    {MAP_THAR, LOCALID_THAR_GHEWAR, 0, 0, 3, sSteps_Thar_Ghewar},
+    {MAP_THAR, LOCALID_THAR_LACHHI, 0, 0, 4, sSteps_Thar_Lachhi},
+    {MAP_THAR, LOCALID_THAR_MEHER, 0, 0, 1, sSteps_Thar_Meher},
+    {MAP_THAR, LOCALID_THAR_NUMEL, 0, 0, 4, sSteps_Thar_Numel},
+    {MAP_THAR_HOUSE, LOCALID_THAR_HOUSE_PUNARAM, 0, 0, 3, sSteps_TharHouse_Punaram},
+    {MAP_PUNJAB, LOCALID_PUNJAB_GURNAM, 0, 0, 2, sSteps_Punjab_Gurnam},
+    {MAP_PUNJAB, LOCALID_PUNJAB_SIMRAN, 0, 0, 4, sSteps_Punjab_Simran},
+    {MAP_PUNJAB, LOCALID_PUNJAB_LADDI, 0, 0, 3, sSteps_Punjab_Laddi},
+    {MAP_PUNJAB, LOCALID_PUNJAB_VEERAN, 0, 0, 3, sSteps_Punjab_Veeran},
+    {MAP_PUNJAB, LOCALID_PUNJAB_STOUT, 0, 0, 1, sSteps_Punjab_Stout},
+    {MAP_PUNJAB_HOUSE, LOCALID_PUNJAB_HOUSE_SURINDER, 0, 0, 3, sSteps_PunjabHouse_Surinder},
 };

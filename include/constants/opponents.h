@@ -1049,6 +1049,22 @@
 #define TRAINER_CH_MEENA2                    TRAINER_DIANA_2
 #define TRAINER_CH_JIVAN2                    TRAINER_DIANA_3
 #define TRAINER_CH_RAMJI2                    TRAINER_DIANA_4
+#define TRAINER_CH_SHAJI2                    TRAINER_DIANA_5
+#define TRAINER_CH_ANNAMMA2                  TRAINER_AMY_AND_LIV_2
+#define TRAINER_CH_LEELA2                    TRAINER_AMY_AND_LIV_3
+#define TRAINER_CH_AMMINI2                   TRAINER_GINA_AND_MIA_2
+#define TRAINER_CH_RATNA2                    TRAINER_AMY_AND_LIV_4
+#define TRAINER_CH_SALIM2                    TRAINER_AMY_AND_LIV_5
+#define TRAINER_CH_LORNA2                    TRAINER_ERNEST_2
+#define TRAINER_CH_FARROKH2                  TRAINER_ERNEST_3
+#define TRAINER_CH_BHANWAR3                  TRAINER_ERNEST_4
+#define TRAINER_CH_DHAPU3                    TRAINER_ERNEST_5
+#define TRAINER_CH_MOOL3                     TRAINER_EDWIN_2
+#define TRAINER_CH_MOOMAL2                   TRAINER_EDWIN_3
+#define TRAINER_CH_SUKHI2                    TRAINER_EDWIN_4
+#define TRAINER_CH_BALBIR2                   TRAINER_EDWIN_5
+#define TRAINER_CH_JEETO2                    TRAINER_ISAAC_2
+#define TRAINER_CH_HARPREET2                 TRAINER_ISAAC_3
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

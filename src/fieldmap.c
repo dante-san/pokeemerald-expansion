@@ -21,6 +21,7 @@
 #include "constants/metatile_behaviors.h"
 #include "constants/metatile_behaviors_frlg.h"
 #include "wild_encounter.h"
+#include "chakra_dry.h"
 
 struct ConnectionFlags
 {
@@ -1016,6 +1017,7 @@ static void LoadTilesetPalette(struct Tileset const *tileset, u16 destOffset, u1
             LoadPalette((const u16 *)tileset->palettes, destOffset, size);
             ApplyGlobalTintToPaletteEntries(destOffset, size >> 1);
         }
+        ChakraDry(destOffset, size >> 1);
     }
 }
 

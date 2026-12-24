@@ -1,0 +1,340 @@
+@ Written by world/build.py. Edit world/, not this file.
+PunjabGym_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, PunjabGym_OnLoad
+	.byte 0
+
+PunjabGym_OnLoad:
+	call PunjabGym_EventScript_Gate
+	end
+
+PunjabGym_EventScript_Gate::
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL18, PunjabGym_EventScript_Gate_open
+	goto_if_defeated TRAINER:Sukhi2, PunjabGym_EventScript_Gate_a
+	return
+PunjabGym_EventScript_Gate_a::
+	goto_if_defeated TRAINER:Balbir2, PunjabGym_EventScript_Gate_b
+	return
+PunjabGym_EventScript_Gate_b::
+	goto_if_defeated TRAINER:Jeeto2, PunjabGym_EventScript_Gate_open
+	return
+PunjabGym_EventScript_Gate_open::
+	setvar VAR_TEMP_F, 1
+	call PunjabGym_EventScript_Alt_open
+	return
+
+PunjabGym_EventScript_Breath::
+	addvar VAR_TEMP_2, 1
+	goto_if_ge VAR_TEMP_2, 40, PunjabGym_EventScript_Breath_out
+	goto_if_ge VAR_TEMP_2, 34, PunjabGym_EventScript_Breath_gasp
+	end
+PunjabGym_EventScript_Breath_gasp::
+	playse SE_PIN
+	end
+PunjabGym_EventScript_Breath_out::
+	lockall
+	setspeaker NULL
+	msgbox PunjabGym_Text_1, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox PunjabGym_Text_2, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	warp MAP_PUNJAB_GYM, 15, 26
+	waitstate
+	end
+
+PunjabGym_EventScript_Home::
+	setvar VAR_TEMP_2, 0
+	end
+
+PunjabGym_EventScript_Preeto::
+	lock
+	faceplayer
+	setspeaker Name_Preeto
+	msgbox PunjabGym_Text_3, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_Sukhi::
+	trainerbattle_single TRAINER_CH_SUKHI2, PunjabGym_Text_4, PunjabGym_Text_5
+	setspeaker Name_Sukhi
+	msgbox PunjabGym_Text_6, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_Balbir::
+	trainerbattle_single TRAINER_CH_BALBIR2, PunjabGym_Text_7, PunjabGym_Text_8
+	setspeaker Name_Balbir
+	msgbox PunjabGym_Text_9, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_Jeeto::
+	trainerbattle_single TRAINER_CH_JEETO2, PunjabGym_Text_10, PunjabGym_Text_11
+	setspeaker Name_Jeeto
+	msgbox PunjabGym_Text_12, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_Harpreet::
+	lock
+	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL18, PunjabGym_EventScript_Harpreet_after
+	setspeaker NULL
+	msgbox PunjabGym_Text_13, MSGBOX_DEFAULT
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_14, MSGBOX_DEFAULT
+	delay 20
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_15, MSGBOX_DEFAULT
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_16, MSGBOX_DEFAULT
+	delay 30
+	setspeaker NULL
+	msgbox PunjabGym_Text_17, MSGBOX_DEFAULT
+	delay 20
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_18, MSGBOX_DEFAULT
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_19, MSGBOX_DEFAULT
+	closemessage
+	setspeaker NULL
+	setvar VAR_LAST_TALKED, LOCALID_PUNJAB_GYM_HARPREET
+	trainerbattle_no_intro TRAINER_CH_HARPREET2, PunjabGym_Text_20
+	delay 30
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_21, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_22, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_23, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_24, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	setspeaker NULL
+	msgbox PunjabGym_Text_25, MSGBOX_DEFAULT
+	setspeaker NULL
+	playfanfare MUS_OBTAIN_BADGE
+	message PunjabGym_Text_26
+	waitfanfare
+	waitmessage
+	waitbuttonpress
+	setflag FLAG_CH_SEAL18
+	setvar VAR_ACT1_STATE, ACT1_SEAL18
+	delay 20
+PunjabGym_EventScript_Harpreet_tm::
+	setspeaker NULL
+	giveitem ITEM_TM_BULK_UP
+	goto_if_eq VAR_RESULT, FALSE, PunjabGym_EventScript_Harpreet_bagfull
+	setflag FLAG_CH_TM_HARPREET
+	setspeaker NULL
+	msgbox PunjabGym_Text_27, MSGBOX_DEFAULT
+	delay 20
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_28, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox PunjabGym_Text_29, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_30, MSGBOX_DEFAULT
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_31, MSGBOX_DEFAULT
+	release
+	end
+PunjabGym_EventScript_Harpreet_bagfull::
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_32, MSGBOX_DEFAULT
+	release
+	end
+PunjabGym_EventScript_Harpreet_after::
+	goto_if_unset FLAG_CH_TM_HARPREET, PunjabGym_EventScript_Harpreet_tm
+	goto_if_ge VAR_ACT1_STATE, ACT1_SAFE, PunjabGym_EventScript_Harpreet_green
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_33, MSGBOX_DEFAULT
+	release
+	end
+PunjabGym_EventScript_Harpreet_green::
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_34, MSGBOX_DEFAULT
+	delay 20
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_35, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_36, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_Alt_open::
+	setmetatile 14, 10, 161, 0
+	setmetatile 15, 10, 160, 0
+	setmetatile 14, 11, 160, 0
+	setmetatile 15, 11, 161, 0
+	setmetatile 14, 12, 161, 0
+	setmetatile 15, 12, 160, 0
+	return
+
+PunjabGym_Text_1:
+	.string "Your breath’s gone.$"
+
+PunjabGym_Text_2:
+	.string "There’s a great kind groan, from\n"
+	.string "everybody, with their mouths full.\l"
+	.string "Somebody gives you a pat, and turns you\l"
+	.string "round.$"
+
+PunjabGym_Text_3:
+	.string "You take one breath, on this side. You\n"
+	.string "go over the line, and you touch one of\l"
+	.string "them, and you come BACK. That’s the\l"
+	.string "game. That’s all it is.\p"
+	.string "It’s 40 steps. After that you’ve got to\n"
+	.string "breathe, and then you’re out. Coming\l"
+	.string "back’s the hard bit. Everybody forgets\l"
+	.string "about coming back.$"
+
+PunjabGym_Text_4:
+	.string "{SPEAKER SP_NAME_SUKHI}You got over! Now, you’ve got to touch\n"
+	.string "me. I’m very hard to touch.$"
+
+PunjabGym_Text_5:
+	.string "You TOUCHED me!$"
+
+PunjabGym_Text_6:
+	.string "Go on! BACK! Go BACK! You can talk to me\n"
+	.string "when you’re breathing!$"
+
+PunjabGym_Text_7:
+	.string "{SPEAKER SP_NAME_BALBIR}I’m not hard to touch. I’m hard to get\n"
+	.string "past.$"
+
+PunjabGym_Text_8:
+	.string "Right down. Like a sack.$"
+
+PunjabGym_Text_9:
+	.string "Go on! BACK! Go BACK! You can talk to me\n"
+	.string "when you’re breathing!$"
+
+PunjabGym_Text_10:
+	.string "{SPEAKER SP_NAME_JEETO}Shh. Don’t waste it. I know what you’ve\n"
+	.string "come for.$"
+
+PunjabGym_Text_11:
+	.string "Ooh, that was tidy.$"
+
+PunjabGym_Text_12:
+	.string "Go on! BACK! Go BACK! You can talk to me\n"
+	.string "when you’re breathing!$"
+
+PunjabGym_Text_13:
+	.string "She’s stirring a pot with something\n"
+	.string "that’s very nearly an oar.$"
+
+PunjabGym_Text_14:
+	.string "Have you eaten? No. Plate. Sit. …Fine,\n"
+	.string "stand. But hold the plate.$"
+
+PunjabGym_Text_15:
+	.string "It’s off one field, now. That one. The\n"
+	.string "rest of it’s blown to Delhi. People bring\l"
+	.string "what they’ve got. A man came four\l"
+	.string "hundred kilometres with an onion.$"
+
+PunjabGym_Text_16:
+	.string "They ask me, who’s it FOR? I say, well,\n"
+	.string "who’s here?$"
+
+PunjabGym_Text_17:
+	.string "There’s a line of plates by the door.\n"
+	.string "They’re all being used, but the last one.\l"
+	.string "It’s turned over, to keep the dust off.$"
+
+PunjabGym_Text_18:
+	.string "You got over the line three times. You\n"
+	.string "got BACK three times. I was watching. Do\l"
+	.string "you know how many people can do the\l"
+	.string "second one?$"
+
+PunjabGym_Text_19:
+	.string "Go on. Once more. I’ll hold the spoon.$"
+
+PunjabGym_Text_20:
+	.string "And back over the line. Look at that.$"
+
+PunjabGym_Text_21:
+	.string "My brother was better than you. Jeet.\n"
+	.string "He could go over with the whole lot of\l"
+	.string "them on his back, saying it. Kabaddi,\l"
+	.string "kabaddi, kabaddi. You’d see his lips.$"
+
+PunjabGym_Text_22:
+	.string "He went to get a job. Over the sea.\n"
+	.string "There was a man, who knew a man, who had\l"
+	.string "a boat. He rang us from a port, in 2009.\l"
+	.string "He said, “I’ll ring you when I’m across.”$"
+
+PunjabGym_Text_23:
+	.string "So he’s over the line. That’s all.$"
+
+PunjabGym_Text_24:
+	.string "He’s got a very good breath.$"
+
+PunjabGym_Text_25:
+	.string "She turns the last plate the right way\n"
+	.string "up, and she looks at it, and she turns it\l"
+	.string "back.$"
+
+PunjabGym_Text_26:
+	.string "{PLAYER} received the Plough Seal from\n"
+	.string "Harpreet!$"
+
+PunjabGym_Text_27:
+	.string "You give her Moomal’s cup.$"
+
+PunjabGym_Text_28:
+	.string "What’s this? …It’s MILLET. Nobody’s\n"
+	.string "grown millet here since my grandmother.\l"
+	.string "She used to say, it only wants asking.$"
+
+PunjabGym_Text_29:
+	.string "She goes to the back door, in her apron.\n"
+	.string "She puts it in with her thumb, one at a\l"
+	.string "time, all along the side of the road.$"
+
+PunjabGym_Text_30:
+	.string "Tell Moomal it’s in.$"
+
+PunjabGym_Text_31:
+	.string "The League’s shut its doors. They say\n"
+	.string "it’s the lights. Go and see Nafisa, at\l"
+	.string "the metro. She was in here last week,\l"
+	.string "washing up. She never SAID who she was.\l"
+	.string "I only found out because everybody\l"
+	.string "says hello to her.$"
+
+PunjabGym_Text_32:
+	.string "You can’t take this with your hands full\n"
+	.string "of THAT. Go and put something down. I’m\l"
+	.string "here till four. And then I’m here from\l"
+	.string "five.$"
+
+PunjabGym_Text_33:
+	.string "Have you eaten?$"
+
+PunjabGym_Text_34:
+	.string "It’s up to my KNEE. All along the road,\n"
+	.string "on both sides. Somebody’s cow’s been at\l"
+	.string "it, and I didn’t even shout.$"
+
+PunjabGym_Text_35:
+	.string "The phone went. On Sunday, at four in\n"
+	.string "the morning. There wasn’t anybody\l"
+	.string "there. You could just hear somebody\l"
+	.string "breathing.$"
+
+PunjabGym_Text_36:
+	.string "I said, “It’s all right. Take your time.”$"
