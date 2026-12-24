@@ -507,24 +507,24 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 40, 24, 147, 0
 	setmetatile 45, 24, 146, 0
 	setmetatile 49, 24, 164, 0
-	setmetatile 52, 24, 221, 1
-	setmetatile 53, 24, 579, 1
-	setmetatile 54, 24, 580, 1
+	setmetatile 52, 24, 191, 1
+	setmetatile 53, 24, 575, 1
+	setmetatile 54, 24, 576, 1
 	setmetatile 55, 24, 569, 1
 	setmetatile 57, 24, 253, 1
-	setmetatile 52, 25, 581, 1
-	setmetatile 53, 25, 582, 1
-	setmetatile 54, 25, 583, 1
-	setmetatile 52, 26, 584, 1
-	setmetatile 53, 26, 585, 1
-	setmetatile 54, 26, 586, 1
-	setmetatile 52, 27, 587, 1
-	setmetatile 53, 27, 588, 1
-	setmetatile 54, 27, 589, 1
+	setmetatile 52, 25, 579, 1
+	setmetatile 53, 25, 580, 1
+	setmetatile 54, 25, 581, 1
+	setmetatile 52, 26, 582, 1
+	setmetatile 53, 26, 583, 1
+	setmetatile 54, 26, 584, 1
+	setmetatile 52, 27, 585, 1
+	setmetatile 53, 27, 586, 1
+	setmetatile 54, 27, 587, 1
 	setmetatile 2, 28, 271, 1
 	setmetatile 3, 28, 272, 1
 	setmetatile 7, 28, 510, 1
-	setmetatile 8, 28, 590, 1
+	setmetatile 8, 28, 588, 1
 	setmetatile 27, 28, 164, 0
 	setmetatile 28, 28, 163, 0
 	setmetatile 34, 28, 147, 0
@@ -535,23 +535,23 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 47, 28, 215, 0
 	setmetatile 49, 28, 215, 0
 	setmetatile 50, 28, 163, 0
-	setmetatile 52, 28, 172, 1
-	setmetatile 53, 28, 572, 1
-	setmetatile 54, 28, 573, 1
-	setmetatile 55, 28, 591, 1
+	setmetatile 52, 28, 191, 1
+	setmetatile 53, 28, 575, 1
+	setmetatile 54, 28, 576, 1
+	setmetatile 55, 28, 589, 1
 	setmetatile 56, 28, 133, 1
 	setmetatile 57, 28, 273, 1
 	setmetatile 58, 28, 287, 1
 	setmetatile 10, 29, 144, 0
 	setmetatile 33, 29, 145, 0
-	setmetatile 34, 29, 592, 0
+	setmetatile 34, 29, 590, 0
 	setmetatile 37, 29, 145, 0
 	setmetatile 44, 29, 147, 0
 	setmetatile 50, 29, 147, 0
 	setmetatile 52, 29, 191, 1
 	setmetatile 53, 29, 578, 1
 	setmetatile 54, 29, 576, 1
-	setmetatile 55, 29, 593, 1
+	setmetatile 55, 29, 591, 1
 	setmetatile 56, 29, 167, 1
 	setmetatile 11, 30, 164, 0
 	setmetatile 29, 30, 147, 0
@@ -586,13 +586,13 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 54, 33, 576, 1
 	setmetatile 55, 33, 196, 1
 	setmetatile 56, 33, 188, 1
-	setmetatile 8, 34, 594, 1
+	setmetatile 8, 34, 592, 1
 	setmetatile 11, 34, 146, 0
 	setmetatile 20, 34, 163, 0
 	setmetatile 52, 34, 191, 1
 	setmetatile 53, 34, 575, 1
 	setmetatile 54, 34, 576, 1
-	setmetatile 55, 34, 595, 1
+	setmetatile 55, 34, 593, 1
 	setmetatile 56, 34, 178, 1
 	setmetatile 9, 35, 145, 0
 	setmetatile 29, 35, 146, 0
@@ -606,7 +606,7 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 52, 35, 191, 1
 	setmetatile 53, 35, 578, 1
 	setmetatile 54, 35, 576, 1
-	setmetatile 55, 35, 596, 1
+	setmetatile 55, 35, 594, 1
 	setmetatile 56, 35, 188, 1
 	setmetatile 8, 36, 212, 1
 	setmetatile 51, 36, 147, 0
@@ -633,7 +633,7 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 52, 38, 191, 1
 	setmetatile 53, 38, 575, 1
 	setmetatile 54, 38, 576, 1
-	setmetatile 55, 38, 597, 1
+	setmetatile 55, 38, 595, 1
 	setmetatile 56, 38, 178, 1
 	setmetatile 29, 39, 145, 0
 	setmetatile 33, 39, 145, 0
@@ -656,7 +656,7 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 54, 40, 576, 1
 	setmetatile 55, 40, 187, 1
 	setmetatile 56, 40, 178, 1
-	setmetatile 8, 41, 598, 1
+	setmetatile 8, 41, 596, 1
 	setmetatile 9, 41, 145, 0
 	setmetatile 13, 41, 145, 0
 	setmetatile 29, 41, 146, 0
@@ -683,7 +683,7 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 54, 43, 576, 1
 	setmetatile 55, 43, 196, 1
 	setmetatile 56, 43, 469, 1
-	setmetatile 8, 44, 594, 1
+	setmetatile 8, 44, 592, 1
 	setmetatile 9, 44, 146, 0
 	setmetatile 10, 44, 163, 0
 	setmetatile 22, 44, 147, 0
@@ -703,19 +703,19 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 52, 45, 191, 1
 	setmetatile 53, 45, 578, 1
 	setmetatile 54, 45, 576, 1
-	setmetatile 55, 45, 599, 1
+	setmetatile 55, 45, 597, 1
 	setmetatile 56, 45, 479, 1
 	setmetatile 9, 46, 147, 0
 	setmetatile 50, 46, 147, 0
 	setmetatile 52, 46, 191, 1
 	setmetatile 53, 46, 575, 1
 	setmetatile 54, 46, 576, 1
-	setmetatile 55, 46, 600, 1
+	setmetatile 55, 46, 598, 1
 	setmetatile 56, 46, 482, 1
-	setmetatile 1, 47, 601, 1
+	setmetatile 1, 47, 599, 1
 	setmetatile 2, 47, 253, 1
 	setmetatile 6, 47, 487, 1
-	setmetatile 8, 47, 602, 1
+	setmetatile 8, 47, 600, 1
 	setmetatile 15, 47, 146, 0
 	setmetatile 20, 47, 147, 0
 	setmetatile 26, 47, 144, 0
@@ -728,21 +728,21 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 39, 47, 147, 0
 	setmetatile 48, 47, 144, 0
 	setmetatile 51, 47, 145, 0
-	setmetatile 52, 47, 221, 1
-	setmetatile 53, 47, 579, 1
-	setmetatile 54, 47, 580, 1
-	setmetatile 55, 47, 603, 1
+	setmetatile 52, 47, 191, 1
+	setmetatile 53, 47, 578, 1
+	setmetatile 54, 47, 576, 1
+	setmetatile 55, 47, 601, 1
 	setmetatile 56, 47, 252, 1
 	setmetatile 59, 47, 254, 1
-	setmetatile 52, 48, 581, 1
-	setmetatile 53, 48, 582, 1
-	setmetatile 54, 48, 583, 1
-	setmetatile 52, 49, 584, 1
-	setmetatile 53, 49, 585, 1
-	setmetatile 54, 49, 586, 1
-	setmetatile 52, 50, 587, 1
-	setmetatile 53, 50, 588, 1
-	setmetatile 54, 50, 589, 1
+	setmetatile 52, 48, 579, 1
+	setmetatile 53, 48, 580, 1
+	setmetatile 54, 48, 581, 1
+	setmetatile 52, 49, 582, 1
+	setmetatile 53, 49, 583, 1
+	setmetatile 54, 49, 584, 1
+	setmetatile 52, 50, 585, 1
+	setmetatile 53, 50, 586, 1
+	setmetatile 54, 50, 587, 1
 	setmetatile 6, 51, 134, 1
 	setmetatile 12, 51, 144, 0
 	setmetatile 20, 51, 146, 0
@@ -753,9 +753,9 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 46, 51, 144, 0
 	setmetatile 50, 51, 147, 0
 	setmetatile 51, 51, 146, 0
-	setmetatile 52, 51, 172, 1
-	setmetatile 53, 51, 572, 1
-	setmetatile 54, 51, 573, 1
+	setmetatile 52, 51, 191, 1
+	setmetatile 53, 51, 578, 1
+	setmetatile 54, 51, 576, 1
 	setmetatile 55, 51, 151, 1
 	setmetatile 56, 51, 130, 1
 	setmetatile 13, 52, 146, 0
@@ -767,7 +767,7 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 52, 52, 191, 1
 	setmetatile 53, 52, 575, 1
 	setmetatile 54, 52, 576, 1
-	setmetatile 55, 52, 604, 1
+	setmetatile 55, 52, 602, 1
 	setmetatile 56, 52, 153, 1
 	setmetatile 48, 53, 144, 0
 	setmetatile 50, 53, 147, 0
@@ -775,7 +775,7 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 52, 53, 191, 1
 	setmetatile 53, 53, 578, 1
 	setmetatile 54, 53, 576, 1
-	setmetatile 55, 53, 593, 1
+	setmetatile 55, 53, 591, 1
 	setmetatile 56, 53, 167, 1
 	setmetatile 48, 54, 146, 0
 	setmetatile 50, 54, 146, 0
@@ -802,22 +802,22 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 54, 55, 576, 1
 	setmetatile 55, 55, 196, 1
 	setmetatile 56, 55, 188, 1
-	setmetatile 7, 56, 605, 1
+	setmetatile 7, 56, 603, 1
 	setmetatile 26, 56, 287, 1
-	setmetatile 40, 56, 606, 1
-	setmetatile 41, 56, 607, 1
+	setmetatile 40, 56, 604, 1
+	setmetatile 41, 56, 605, 1
 	setmetatile 46, 56, 133, 1
-	setmetatile 47, 56, 608, 1
+	setmetatile 47, 56, 606, 1
 	setmetatile 50, 56, 548, 1
 	setmetatile 52, 56, 191, 1
 	setmetatile 53, 56, 575, 1
 	setmetatile 54, 56, 576, 1
 	setmetatile 55, 56, 187, 1
 	setmetatile 56, 56, 178, 1
-	setmetatile 12, 57, 609, 1
-	setmetatile 27, 57, 610, 1
-	setmetatile 28, 57, 611, 1
-	setmetatile 44, 57, 612, 1
+	setmetatile 12, 57, 607, 1
+	setmetatile 27, 57, 608, 1
+	setmetatile 28, 57, 609, 1
+	setmetatile 44, 57, 610, 1
 	setmetatile 52, 57, 191, 1
 	setmetatile 53, 57, 578, 1
 	setmetatile 54, 57, 576, 1
@@ -828,12 +828,12 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 18, 58, 271, 1
 	setmetatile 19, 58, 272, 1
 	setmetatile 20, 58, 271, 1
-	setmetatile 22, 58, 613, 1
+	setmetatile 22, 58, 611, 1
 	setmetatile 51, 58, 521, 1
 	setmetatile 52, 58, 191, 1
 	setmetatile 53, 58, 575, 1
 	setmetatile 54, 58, 576, 1
-	setmetatile 55, 58, 595, 1
+	setmetatile 55, 58, 593, 1
 	setmetatile 56, 58, 178, 1
 	setmetatile 31, 59, 131, 1
 	setmetatile 32, 59, 132, 1
@@ -844,25 +844,25 @@ Munsiyari_EventScript_Alt_thaw::
 	setmetatile 38, 59, 152, 1
 	setmetatile 40, 59, 273, 1
 	setmetatile 50, 59, 166, 1
-	setmetatile 51, 59, 614, 1
-	setmetatile 52, 59, 615, 1
+	setmetatile 51, 59, 612, 1
+	setmetatile 52, 59, 613, 1
 	setmetatile 53, 59, 578, 1
 	setmetatile 54, 59, 576, 1
 	setmetatile 55, 59, 196, 1
 	setmetatile 56, 59, 188, 1
 	setmetatile 50, 60, 177, 1
 	setmetatile 51, 60, 521, 1
-	setmetatile 52, 60, 615, 1
+	setmetatile 52, 60, 613, 1
 	setmetatile 53, 60, 575, 1
 	setmetatile 54, 60, 576, 1
-	setmetatile 55, 60, 616, 1
+	setmetatile 55, 60, 614, 1
 	setmetatile 56, 60, 178, 1
 	setmetatile 50, 61, 224, 1
-	setmetatile 51, 61, 614, 1
-	setmetatile 52, 61, 615, 1
+	setmetatile 51, 61, 612, 1
+	setmetatile 52, 61, 613, 1
 	setmetatile 53, 61, 578, 1
 	setmetatile 54, 61, 576, 1
-	setmetatile 55, 61, 617, 1
+	setmetatile 55, 61, 615, 1
 	return
 
 Munsiyari_EventScript_Early::

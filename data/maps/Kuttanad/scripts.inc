@@ -318,16 +318,16 @@ Kuttanad_EventScript_Alt_open::
 	setmetatile 42, 12, 532, 0
 	setmetatile 49, 12, 531, 0
 	setmetatile 50, 12, 532, 0
-	setmetatile 17, 13, 531, 0
-	setmetatile 18, 13, 532, 0
-	setmetatile 25, 13, 531, 0
-	setmetatile 26, 13, 532, 0
-	setmetatile 33, 13, 531, 0
-	setmetatile 34, 13, 532, 0
-	setmetatile 41, 13, 531, 0
-	setmetatile 42, 13, 532, 0
-	setmetatile 49, 13, 531, 0
-	setmetatile 50, 13, 532, 0
+	setmetatile 17, 13, 533, 0
+	setmetatile 18, 13, 534, 0
+	setmetatile 25, 13, 533, 0
+	setmetatile 26, 13, 534, 0
+	setmetatile 33, 13, 533, 0
+	setmetatile 34, 13, 534, 0
+	setmetatile 41, 13, 533, 0
+	setmetatile 42, 13, 534, 0
+	setmetatile 49, 13, 533, 0
+	setmetatile 50, 13, 534, 0
 	setmetatile 17, 14, 531, 0
 	setmetatile 18, 14, 532, 0
 	setmetatile 25, 14, 531, 0
@@ -338,16 +338,16 @@ Kuttanad_EventScript_Alt_open::
 	setmetatile 42, 14, 532, 0
 	setmetatile 49, 14, 531, 0
 	setmetatile 50, 14, 532, 0
-	setmetatile 17, 15, 533, 0
-	setmetatile 18, 15, 534, 0
-	setmetatile 25, 15, 533, 0
-	setmetatile 26, 15, 534, 0
-	setmetatile 33, 15, 533, 0
-	setmetatile 34, 15, 534, 0
-	setmetatile 41, 15, 533, 0
-	setmetatile 42, 15, 534, 0
-	setmetatile 49, 15, 533, 0
-	setmetatile 50, 15, 534, 0
+	setmetatile 17, 15, 535, 0
+	setmetatile 18, 15, 536, 0
+	setmetatile 25, 15, 535, 0
+	setmetatile 26, 15, 536, 0
+	setmetatile 33, 15, 535, 0
+	setmetatile 34, 15, 536, 0
+	setmetatile 41, 15, 535, 0
+	setmetatile 42, 15, 536, 0
+	setmetatile 49, 15, 535, 0
+	setmetatile 50, 15, 536, 0
 	return
 
 Kuttanad_Text_1:
