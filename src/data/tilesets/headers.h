@@ -3463,5 +3463,101 @@ const struct Tileset gTileset_CoastRoadB =
     .metatileAttributes = gMetatileAttributes_CoastRoadB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_JonakiDeck =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_JonakiDeck,
+    .palettes = gTilesetPalettes_JonakiDeck,
+    .metatiles = gMetatiles_JonakiDeck,
+    .metatileAttributes = gMetatileAttributes_JonakiDeck,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_JonakiDeckB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_JonakiDeckB,
+    .palettes = gTilesetPalettes_JonakiDeck,
+    .metatiles = gMetatiles_JonakiDeckB,
+    .metatileAttributes = gMetatileAttributes_JonakiDeckB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_JonakiIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_JonakiIn,
+    .palettes = gTilesetPalettes_JonakiIn,
+    .metatiles = gMetatiles_JonakiIn,
+    .metatileAttributes = gMetatileAttributes_JonakiIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_JonakiInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_JonakiInB,
+    .palettes = gTilesetPalettes_JonakiIn,
+    .metatiles = gMetatiles_JonakiInB,
+    .metatileAttributes = gMetatileAttributes_JonakiInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SundarbansIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SundarbansIn,
+    .palettes = gTilesetPalettes_SundarbansIn,
+    .metatiles = gMetatiles_SundarbansIn,
+    .metatileAttributes = gMetatileAttributes_SundarbansIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SundarbansInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SundarbansInB,
+    .palettes = gTilesetPalettes_SundarbansIn,
+    .metatiles = gMetatiles_SundarbansInB,
+    .metatileAttributes = gMetatileAttributes_SundarbansInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Sundarbans =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Sundarbans,
+    .palettes = gTilesetPalettes_Sundarbans,
+    .metatiles = gMetatiles_Sundarbans,
+    .metatileAttributes = gMetatileAttributes_Sundarbans,
+    .callback = InitTilesetAnim_Sundarbans,
+};
+
+const struct Tileset gTileset_SundarbansB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_SundarbansB,
+    .palettes = gTilesetPalettes_Sundarbans,
+    .metatiles = gMetatiles_SundarbansB,
+    .metatileAttributes = gMetatileAttributes_SundarbansB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

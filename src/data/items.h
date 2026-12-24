@@ -14097,8 +14097,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .description = COMPOUND_STRING(
             "A brass drum with a\n"
-            "crystal in it. Strike\n"
-            "it: the dark answers."),
+            "crystal in it. The\n"
+            "dark answers it."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,

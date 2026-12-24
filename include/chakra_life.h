@@ -4,6 +4,7 @@
 bool8 MovementType_ChakraLife_Step(struct ObjectEvent *obj, struct Sprite *sprite);
 void ChakraLife_Startle(void);
 void ChakraLife_WaitFor(void);
+void ChakraLife_Hour(void);
 void ChakraLife_Sleeper(void);
 bool32 ChakraLife_TryWake(u32 metatileBehavior);             // the gym at Simlipal: called after every step
 bool32 ChakraLife_IsFlying(const struct ObjectEvent *obj);   // off the ground just now

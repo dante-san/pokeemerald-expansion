@@ -5,6 +5,8 @@ ParadipHouse_MapScripts::
 ParadipHouse_EventScript_Jhuna::
 	lock
 	faceplayer
+	goto_if_set FLAG_CH_BIJU_TOLD, ParadipHouse_EventScript_Jhuna_warm
+	goto_if_set FLAG_CH_BIJU, ParadipHouse_EventScript_Jhuna_biju
 	goto_if_set FLAG_CH_SHARE_C, ParadipHouse_EventScript_Jhuna_met
 	goto_if_unset FLAG_CH_SHARE, ParadipHouse_EventScript_Jhuna_met
 	setflag FLAG_CH_SHARE_C
@@ -94,13 +96,62 @@ ParadipHouse_EventScript_Jhuna_found::
 	msgbox ParadipHouse_Text_24, MSGBOX_DEFAULT
 	release
 	end
+ParadipHouse_EventScript_Jhuna_biju::
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_25, MSGBOX_DEFAULT
+	closemessage
+	delay 40
+	setspeaker NULL
+	msgbox ParadipHouse_Text_26, MSGBOX_DEFAULT
+	closemessage
+	fadeoutbgm 4
+	delay 80
+	applymovement LOCALID_PARADIP_HOUSE_JHUNA, ParadipHouse_Movement_27
+	waitmovement 0
+	delay 100
+	applymovement LOCALID_PARADIP_HOUSE_JHUNA, ParadipHouse_Movement_28
+	waitmovement 0
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_29, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox ParadipHouse_Text_30, MSGBOX_DEFAULT
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_31, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox ParadipHouse_Text_32, MSGBOX_DEFAULT
+	closemessage
+	delay 80
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_33, MSGBOX_DEFAULT
+	closemessage
+	delay 100
+	applymovement LOCALID_PARADIP_HOUSE_JHUNA, ParadipHouse_Movement_34
+	waitmovement 0
+	delay 40
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_35, MSGBOX_DEFAULT
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_36, MSGBOX_DEFAULT
+	applymovement LOCALID_PARADIP_HOUSE_JHUNA, ParadipHouse_Movement_37
+	waitmovement 0
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_38, MSGBOX_DEFAULT
+	setflag FLAG_CH_BIJU_TOLD
+	fadedefaultbgm
+	release
+	end
+ParadipHouse_EventScript_Jhuna_warm::
+	setspeaker Name_Jhuna
+	msgbox ParadipHouse_Text_39, MSGBOX_DEFAULT
+	release
+	end
 ParadipHouse_EventScript_Jhuna_after::
 	goto_if_unset FLAG_CH_BAND, ParadipHouse_EventScript_Jhuna_give
 	goto_if_unset FLAG_CH_SAGARIKA, ParadipHouse_EventScript_Jhuna_slept
 	goto_if_unset FLAG_CH_SAGARIKA_TOLD, ParadipHouse_EventScript_Jhuna_found
 ParadipHouse_EventScript_Jhuna_slept::
 	setspeaker Name_Jhuna
-	msgbox ParadipHouse_Text_25, MSGBOX_DEFAULT
+	msgbox ParadipHouse_Text_40, MSGBOX_DEFAULT
 	release
 	end
 
@@ -111,13 +162,13 @@ ParadipHouse_EventScript_Wick::
 	playmoncry SPECIES_LITWICK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox ParadipHouse_Text_26, MSGBOX_DEFAULT
+	msgbox ParadipHouse_Text_41, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
 ParadipHouse_EventScript_Sign1::
-	msgbox ParadipHouse_Text_27, MSGBOX_SIGN
+	msgbox ParadipHouse_Text_42, MSGBOX_SIGN
 	end
 
 ParadipHouse_Text_1:
@@ -234,17 +285,75 @@ ParadipHouse_Text_24:
 	.string "you said thank you to it.$"
 
 ParadipHouse_Text_25:
+	.string "You’ve gone a funny colour. Sit. Have\n"
+	.string "you eaten?$"
+
+ParadipHouse_Text_26:
+	.string "You tell her about the ship. You tell her\n"
+	.string "about the top bunk, and the cards, and\l"
+	.string "what he asked.$"
+
+ParadipHouse_Movement_27:
+	walk_in_place_faster_up
+	step_end
+
+ParadipHouse_Movement_28:
+	walk_in_place_faster_down
+	step_end
+
+ParadipHouse_Text_29:
+	.string "Is he warm?$"
+
+ParadipHouse_Text_30:
+	.string "He’s warm.$"
+
+ParadipHouse_Text_31:
+	.string "Has he got people?$"
+
+ParadipHouse_Text_32:
+	.string "He’s got people. They play cards. He’s\n"
+	.string "got the top one, so that he can see out.$"
+
+ParadipHouse_Text_33:
+	.string "And I’ve only to go down there, and say\n"
+	.string "his name.$"
+
+ParadipHouse_Movement_34:
+	walk_in_place_faster_up
+	step_end
+
+ParadipHouse_Text_35:
+	.string "Well, then there’s no hurry, is there? He\n"
+	.string "can wait. He was always late. It’ll do him\l"
+	.string "good.$"
+
+ParadipHouse_Text_36:
+	.string "I’ve got the oil till March. I’ll go when\n"
+	.string "I’m ready. I’ll put my good sari on.$"
+
+ParadipHouse_Movement_37:
+	walk_in_place_faster_down
+	step_end
+
+ParadipHouse_Text_38:
+	.string "He can see it. Did he say it like that?\n"
+	.string "“I can see it”? …That’s what it’s FOR.$"
+
+ParadipHouse_Text_39:
+	.string "It’s his turn to wait up for ME.$"
+
+ParadipHouse_Text_40:
 	.string "I slept right through. Litwick lit it by\n"
 	.string "itself. I came down in the morning, and\l"
 	.string "it looked so PLEASED with itself.$"
 
-ParadipHouse_Text_26:
+ParadipHouse_Text_41:
 	.string "Litwick sits under the lamp in the\n"
 	.string "window. It turned up in the third winter\l"
 	.string "and got to work, without being asked.\l"
 	.string "It’s never once let the flame go out.$"
 
-ParadipHouse_Text_27:
+ParadipHouse_Text_42:
 	.string "One plate, one cup. And one more plate,\n"
 	.string "and one more cup, washed and turned\l"
 	.string "over.$"

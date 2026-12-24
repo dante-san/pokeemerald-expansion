@@ -1529,6 +1529,10 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             {
                 ScriptContext_SetupScript(KoraputCentre_EventScript_WhiteOut);
             }
+            else if (gMapHeader.regionMapSectionId == MAPSEC_ROUTE_127)
+            {
+                ScriptContext_SetupScript(SundarbansCentre_EventScript_WhiteOut);
+            }
 // [/chakra whiteout]
             else if (gTasks[taskId].tIsPlayerHouse)
             {

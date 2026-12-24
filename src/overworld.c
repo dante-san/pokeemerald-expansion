@@ -1754,6 +1754,7 @@ static bool32 KeepsHour(void)
     return sec == MAPSEC_SIMLIPAL || sec == MAPSEC_SIMLIPAL_HILLS || sec == MAPSEC_ROURKELA || sec == MAPSEC_PALASH_PLATEAU
      || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD || sec == MAPSEC_PHERIBA || sec == MAPSEC_DALAGAON || sec == MAPSEC_BEHIND_THE_FALLS
      || sec == MAPSEC_PALASH_NO__1 || sec == MAPSEC_THE_LAST_HALT || sec == MAPSEC_CHANDIPUR || sec == MAPSEC_IB_VALLEY || sec == MAPSEC_SAMBALPUR || sec == MAPSEC_KORAPUT || sec == MAPSEC_COAST_ROAD
+     || sec == MAPSEC_ROUTE_126
      || (sec == MAPSEC_BALUGAON && VarGet(VAR_ACT1_STATE) >= ACT1_TEST1 && VarGet(VAR_ACT1_STATE) <= ACT1_DONE);
 }
 
@@ -1792,6 +1793,10 @@ void UpdateTimeOfDay(bool32 updateBlend)
             minutes = 50;
         }
     }
+
+    // Aboard the Jonaki it is never day.
+    if (gMapHeader.regionMapSectionId == MAPSEC_ROUTE_126 && hours >= 4 && hours < 20)
+        hours = 22;
 
     if (IsBetweenHours(hours, MORNING_HOUR_BEGIN, MORNING_HOUR_MIDDLE)) // night->morning
     {

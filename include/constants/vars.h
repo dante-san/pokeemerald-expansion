@@ -346,5 +346,6 @@
 #define VAR_CH_PATTERN                           0x405B
 #define VAR_CH_GATES                             0x405C
 #define VAR_CH_GYMTYPE                           0x405F
+#define VAR_CH_JONAKI                            0x4061
 // [/chakra saved numbers]
 #endif // GUARD_CONSTANTS_VARS_H

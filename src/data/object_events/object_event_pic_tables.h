@@ -3016,4 +3016,106 @@ static const struct SpriteFrameImage sPicTable_ChHugh[] = {
 static const struct SpriteFrameImage sPicTable_ChKanchan[] = {
     overworld_ascending_frames(gObjectEventPic_ChKanchan, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_ChIsmat[] = {
+    overworld_ascending_frames(gObjectEventPic_ChIsmat, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChRokeya[] = {
+    overworld_ascending_frames(gObjectEventPic_ChRokeya, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChHiren[] = {
+    overworld_ascending_frames(gObjectEventPic_ChHiren, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChBanri[] = {
+    overworld_ascending_frames(gObjectEventPic_ChBanri, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChDolma[] = {
+    overworld_ascending_frames(gObjectEventPic_ChDolma, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChRamji[] = {
+    overworld_ascending_frames(gObjectEventPic_ChRamji, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChAmmini[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAmmini, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChFarrokh[] = {
+    overworld_ascending_frames(gObjectEventPic_ChFarrokh, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChAssamF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAssamF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChAssamM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAssamM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKhasiF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKhasiF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKhasiM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKhasiM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChPahariM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChPahariM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChPahariF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChPahariF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKutchM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKutchM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKutchF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKutchF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKeralaM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKeralaM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChKeralaF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChKeralaF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChTiffin[] = {
+    overworld_ascending_frames(gObjectEventPic_ChTiffin, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMumbaiF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMumbaiF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChMoomal[] = {
+    overworld_ascending_frames(gObjectEventPic_ChMoomal, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChHarpreet[] = {
+    overworld_ascending_frames(gObjectEventPic_ChHarpreet, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChNafisa[] = {
+    overworld_ascending_frames(gObjectEventPic_ChNafisa, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChTsering[] = {
+    overworld_ascending_frames(gObjectEventPic_ChTsering, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSelvi[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSelvi, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChJoseph[] = {
+    overworld_ascending_frames(gObjectEventPic_ChJoseph, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChRajM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChRajM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSikhM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSikhM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSikhF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSikhF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChDelhiM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChDelhiM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChLadakhF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChLadakhF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChTamilM[] = {
+    overworld_ascending_frames(gObjectEventPic_ChTamilM, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChTamilF[] = {
+    overworld_ascending_frames(gObjectEventPic_ChTamilF, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChDiver[] = {
+    overworld_ascending_frames(gObjectEventPic_ChDiver, 2, 4),
+};
 // [/chakra cast]

@@ -18,6 +18,7 @@
 #include "strings.h"
 #include "string_util.h"
 #include "trainer_card.h"
+#include "constants/chakra.h"
 #include "gpu_regs.h"
 #include "international_string_util.h"
 #include "pokedex.h"
@@ -188,6 +189,16 @@ static const u16 sTrainerCardSticker2_Pal[]      = INCGFX_U16("graphics/trainer_
 static const u16 sTrainerCardSticker3_Pal[]      = INCGFX_U16("graphics/trainer_card/frlg/stickers3.pal", ".gbapal");
 static const u16 sTrainerCardSticker4_Pal[]      = INCGFX_U16("graphics/trainer_card/frlg/stickers4.pal", ".gbapal");
 static const u32 sHoennTrainerCardBadges_Gfx[]   = INCGFX_U32("graphics/trainer_card/badges.png", ".4bpp.smol");
+static const u32 sSeals2_Gfx[] = INCGFX_U32("graphics/trainer_card/badges2.png", ".4bpp.smol"); // 9 to 16
+static const u32 sSeals3_Gfx[] = INCGFX_U32("graphics/trainer_card/badges3.png", ".4bpp.smol"); // 17 to 23
+
+// Twenty-three seals and eight places on the card: it shows those of the act you're in.
+static u32 CardAct(void)
+{
+    u32 state = VarGet(VAR_ACT1_STATE);
+    return state >= ACT1_NORAIN ? 2 : state >= ACT1_SEAL9 ? 1 : 0;
+}
+
 static const u32 sKantoTrainerCardBadges_Gfx[]   = INCGFX_U32("graphics/trainer_card/frlg/badges.png", ".4bpp.smol");
 
 static const struct BgTemplate sTrainerCardBgTemplates[4] =
@@ -563,7 +574,7 @@ static bool8 LoadCardGfx(void)
         break;
     case 3:
         if (sData->cardType != CARD_TYPE_FRLG)
-            DecompressDataWithHeaderWram(sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
+            DecompressDataWithHeaderWram(CardAct() == 2 ? sSeals3_Gfx : CardAct() == 1 ? sSeals2_Gfx : sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
         else
             DecompressDataWithHeaderWram(sKantoTrainerCardBadges_Gfx, sData->badgeTiles);
         break;
@@ -854,7 +865,7 @@ static void SetDataFromTrainerCard(void)
 
     for (i = 0, badgeFlag = FLAG_BADGE01_GET; badgeFlag < FLAG_BADGE01_GET + NUM_BADGES; badgeFlag++, i++)
     {
-        if (FlagGet(badgeFlag))
+        if (CardAct() == 0 ? FlagGet(badgeFlag) : CardAct() == 1 ? VarGet(VAR_ACT1_STATE) >= ACT1_SEAL9 + i : i < 7 && VarGet(VAR_ACT1_STATE) >= ACT1_SEAL17 + i)
             sData->badgeCount[i]++;
     }
 }

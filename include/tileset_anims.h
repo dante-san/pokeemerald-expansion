@@ -87,6 +87,7 @@ void InitTilesetAnim_KoraputGym(void);
 void InitTilesetAnim_KoraputRoad(void);
 void InitTilesetAnim_Koraput(void);
 void InitTilesetAnim_CoastRoad(void);
+void InitTilesetAnim_Sundarbans(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

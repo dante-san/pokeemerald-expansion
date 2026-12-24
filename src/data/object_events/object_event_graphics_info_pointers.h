@@ -206,6 +206,40 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMarit;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNeel;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHugh;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKanchan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChIsmat;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRokeya;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHiren;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChBanri;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChDolma;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRamji;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChAmmini;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChFarrokh;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChAssamF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChAssamM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKhasiF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKhasiM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPahariM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChPahariF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKutchM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKutchF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKeralaM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChKeralaF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTiffin;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMumbaiF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChMoomal;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChHarpreet;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNafisa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTsering;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSelvi;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChJoseph;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRajM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSikhM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSikhF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChDelhiM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChLadakhF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTamilM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTamilF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChDiver;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -717,6 +751,40 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_NEEL] = &gObjectEventGraphicsInfo_ChNeel,
     [OBJ_EVENT_GFX_CH_HUGH] = &gObjectEventGraphicsInfo_ChHugh,
     [OBJ_EVENT_GFX_CH_KANCHAN] = &gObjectEventGraphicsInfo_ChKanchan,
+    [OBJ_EVENT_GFX_CH_ISMAT] = &gObjectEventGraphicsInfo_ChIsmat,
+    [OBJ_EVENT_GFX_CH_ROKEYA] = &gObjectEventGraphicsInfo_ChRokeya,
+    [OBJ_EVENT_GFX_CH_HIREN] = &gObjectEventGraphicsInfo_ChHiren,
+    [OBJ_EVENT_GFX_CH_BANRI] = &gObjectEventGraphicsInfo_ChBanri,
+    [OBJ_EVENT_GFX_CH_DOLMA] = &gObjectEventGraphicsInfo_ChDolma,
+    [OBJ_EVENT_GFX_CH_RAMJI] = &gObjectEventGraphicsInfo_ChRamji,
+    [OBJ_EVENT_GFX_CH_AMMINI] = &gObjectEventGraphicsInfo_ChAmmini,
+    [OBJ_EVENT_GFX_CH_FARROKH] = &gObjectEventGraphicsInfo_ChFarrokh,
+    [OBJ_EVENT_GFX_CH_ASSAM_F] = &gObjectEventGraphicsInfo_ChAssamF,
+    [OBJ_EVENT_GFX_CH_ASSAM_M] = &gObjectEventGraphicsInfo_ChAssamM,
+    [OBJ_EVENT_GFX_CH_KHASI_F] = &gObjectEventGraphicsInfo_ChKhasiF,
+    [OBJ_EVENT_GFX_CH_KHASI_M] = &gObjectEventGraphicsInfo_ChKhasiM,
+    [OBJ_EVENT_GFX_CH_PAHARI_M] = &gObjectEventGraphicsInfo_ChPahariM,
+    [OBJ_EVENT_GFX_CH_PAHARI_F] = &gObjectEventGraphicsInfo_ChPahariF,
+    [OBJ_EVENT_GFX_CH_KUTCH_M] = &gObjectEventGraphicsInfo_ChKutchM,
+    [OBJ_EVENT_GFX_CH_KUTCH_F] = &gObjectEventGraphicsInfo_ChKutchF,
+    [OBJ_EVENT_GFX_CH_KERALA_M] = &gObjectEventGraphicsInfo_ChKeralaM,
+    [OBJ_EVENT_GFX_CH_KERALA_F] = &gObjectEventGraphicsInfo_ChKeralaF,
+    [OBJ_EVENT_GFX_CH_TIFFIN] = &gObjectEventGraphicsInfo_ChTiffin,
+    [OBJ_EVENT_GFX_CH_MUMBAI_F] = &gObjectEventGraphicsInfo_ChMumbaiF,
+    [OBJ_EVENT_GFX_CH_MOOMAL] = &gObjectEventGraphicsInfo_ChMoomal,
+    [OBJ_EVENT_GFX_CH_HARPREET] = &gObjectEventGraphicsInfo_ChHarpreet,
+    [OBJ_EVENT_GFX_CH_NAFISA] = &gObjectEventGraphicsInfo_ChNafisa,
+    [OBJ_EVENT_GFX_CH_TSERING] = &gObjectEventGraphicsInfo_ChTsering,
+    [OBJ_EVENT_GFX_CH_SELVI] = &gObjectEventGraphicsInfo_ChSelvi,
+    [OBJ_EVENT_GFX_CH_JOSEPH] = &gObjectEventGraphicsInfo_ChJoseph,
+    [OBJ_EVENT_GFX_CH_RAJ_M] = &gObjectEventGraphicsInfo_ChRajM,
+    [OBJ_EVENT_GFX_CH_SIKH_M] = &gObjectEventGraphicsInfo_ChSikhM,
+    [OBJ_EVENT_GFX_CH_SIKH_F] = &gObjectEventGraphicsInfo_ChSikhF,
+    [OBJ_EVENT_GFX_CH_DELHI_M] = &gObjectEventGraphicsInfo_ChDelhiM,
+    [OBJ_EVENT_GFX_CH_LADAKH_F] = &gObjectEventGraphicsInfo_ChLadakhF,
+    [OBJ_EVENT_GFX_CH_TAMIL_M] = &gObjectEventGraphicsInfo_ChTamilM,
+    [OBJ_EVENT_GFX_CH_TAMIL_F] = &gObjectEventGraphicsInfo_ChTamilF,
+    [OBJ_EVENT_GFX_CH_DIVER] = &gObjectEventGraphicsInfo_ChDiver,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

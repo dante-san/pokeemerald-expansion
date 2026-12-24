@@ -705,6 +705,16 @@ static const u8 sSteps_BalugaonWhole_Sahoo[] = {16, 21, 8, 8, 22, 0, 21, 8, 8, 1
 static const u8 sSteps_BalugaonWhole_Miltank[] = {15, 21, 10, 10, 13, 21, 2, 2, 15, 21, 2, 2, 22, 9, 21, 12, 12, 0};
 static const u8 sSteps_BalugaonWhole_Boatman[] = {15, 21, 10, 10, 19, 21, 3, 3, 19, 21, 12, 12, 0};
 static const u8 sSteps_BalugaonWhole_Gull[] = {31, 23, 29, 27, 27, 27, 27, 27, 27, 27, 27, 26, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 25, 25, 25, 25, 25, 27, 27, 27, 27, 27, 27, 30, 21, 4, 9, 0};
+static const u8 sSteps_JonakiDeck_Nazir[] = {15, 21, 12, 12, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_JonakiDeck_Pel[] = {15, 21, 14, 14, 22, 5, 21, 10, 10, 0};
+static const u8 sSteps_JonakiBelow_Peter[] = {14, 21, 20, 20, 22, 0, 21, 8, 8, 14, 21, 12, 12, 0};
+static const u8 sSteps_JonakiBelow_Biju[] = {15, 21, 16, 16, 22, 5, 21, 10, 10, 13, 21, 10, 10, 0};
+static const u8 sSteps_JonakiBelow_Montu[] = {15, 21, 8, 8, 22, 0, 21, 8, 8, 13, 21, 6, 6, 17, 21, 4, 4, 0};
+static const u8 sSteps_Sundarbans_Phulmoni[] = {13, 21, 20, 20, 22, 5, 21, 2, 2, 16, 21, 12, 12, 0};
+static const u8 sSteps_Sundarbans_Kalu[] = {14, 21, 16, 16, 22, 1, 21, 12, 12, 15, 21, 2, 2, 0};
+static const u8 sSteps_Sundarbans_Tuktuki[] = {13, 21, 8, 8, 17, 21, 4, 4, 22, 0, 21, 8, 8, 15, 21, 8, 8, 0};
+static const u8 sSteps_Sundarbans_Gouri[] = {15, 21, 18, 18, 22, 5, 21, 2, 2, 0};
+static const u8 sSteps_SundarbansSchool_Anil[] = {14, 21, 20, 20, 22, 5, 21, 8, 8, 13, 21, 2, 2, 0};
 
 static const struct Life sLives[] =
 {
@@ -1425,4 +1435,14 @@ static const struct Life sLives[] =
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_MILTANK, 0, 0, 3, sSteps_BalugaonWhole_Miltank},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_BOATMAN, 0, 0, 3, sSteps_BalugaonWhole_Boatman},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_GULL, 0, 0, 3, sSteps_BalugaonWhole_Gull},
+    {MAP_JONAKI_DECK, LOCALID_JONAKI_DECK_NAZIR, 0, 0, 3, sSteps_JonakiDeck_Nazir},
+    {MAP_JONAKI_DECK, LOCALID_JONAKI_DECK_PEL, 0, 0, 3, sSteps_JonakiDeck_Pel},
+    {MAP_JONAKI_BELOW, LOCALID_JONAKI_BELOW_PETER, 0, 0, 2, sSteps_JonakiBelow_Peter},
+    {MAP_JONAKI_BELOW, LOCALID_JONAKI_BELOW_BIJU, 0, 0, 3, sSteps_JonakiBelow_Biju},
+    {MAP_JONAKI_BELOW, LOCALID_JONAKI_BELOW_MONTU, 0, 0, 3, sSteps_JonakiBelow_Montu},
+    {MAP_SUNDARBANS, LOCALID_SUNDARBANS_PHULMONI, 0, 0, 1, sSteps_Sundarbans_Phulmoni},
+    {MAP_SUNDARBANS, LOCALID_SUNDARBANS_KALU, 0, 0, 2, sSteps_Sundarbans_Kalu},
+    {MAP_SUNDARBANS, LOCALID_SUNDARBANS_TUKTUKI, 0, 0, 1, sSteps_Sundarbans_Tuktuki},
+    {MAP_SUNDARBANS, LOCALID_SUNDARBANS_GOURI, 0, 0, 3, sSteps_Sundarbans_Gouri},
+    {MAP_SUNDARBANS_SCHOOL, LOCALID_SUNDARBANS_SCHOOL_ANIL, 0, 0, 2, sSteps_SundarbansSchool_Anil},
 };

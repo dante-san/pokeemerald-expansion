@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x9CD7      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x7AF5      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -57,6 +57,32 @@
 #define ACT1_TYPED        40
 #define ACT1_LAMPS        41
 #define ACT1_DONE         42
+#define ACT1_SEAL9        43
+#define ACT1_SEAL10       44
+#define ACT1_SEAL11       45
+#define ACT1_SEAL12       46
+#define ACT1_SEAL13       47
+#define ACT1_SEAL14       48
+#define ACT1_SEAL15       49
+#define ACT1_SEAL16       50
+#define ACT1_NORAIN       51
+#define ACT1_SEAL17       52
+#define ACT1_SEAL18       53
+#define ACT1_SEAL19       54
+#define ACT1_SEAL20       55
+#define ACT1_SEAL21       56
+#define ACT1_SEAL22       57
+#define ACT1_SEAL23       58
+#define ACT1_DEEP         59
+#define ACT1_RAIN         60
+#define ACT1_COUNT        61
+#define ACT1_SAFE         62
+#define ACT1_CHAKRA       63
+#define ACT1_FOUR1        64
+#define ACT1_FOUR2        65
+#define ACT1_FOUR3        66
+#define ACT1_FOUR4        67
+#define ACT1_CHAMPION     68
 
 // Flags the base game leaves unused
 #define FLAG_CH_EXP_SHARE                        0x032
@@ -612,6 +638,38 @@
 #define FLAG_CH_STOODWITH                        0x134
 #define FLAG_CH_SAHOO_OUT                        0x135
 #define FLAG_CH_TOLDHIMNO                        0x136
+#define FLAG_CH_BIJU_TOLD                        0x137
+#define FLAG_CH_BIJU                             0x138
+#define FLAG_CH_ABOARD                           0x139
+#define FLAG_CH_MONTU                            0x14F
+#define FLAG_CH_MOU_TOLD                         0x150
+#define FLAG_CH_JL0                              0x151
+#define FLAG_CH_JL1                              0x153
+#define FLAG_CH_JL2                              0x154
+#define FLAG_CH_JL3                              0x155
+#define FLAG_CH_JDOOR                            0x156
+#define FLAG_CH_ITEM_JONAKI_HOLD_1               0x157
+#define FLAG_CH_ITEM_JONAKI_HOLD_2               0x15A
+#define FLAG_CH_ITEM_JONAKI_HOLD_3               0x15B
+#define FLAG_CH_ITEM_JONAKI_HOLD_4               0x1BB
+#define FLAG_CH_JCALLED                          0x1BC
+#define FLAG_CH_JHAUNT                           0x1BD
+#define FLAG_CH_JWATCH                           0x1C0
+#define FLAG_CH_SEAL9                            0x1C1
+#define FLAG_CH_TM_ISMAT                         0x1C2
+#define FLAG_CH_SEEN_SUNDARBANS                  0x1C3
+#define FLAG_CH_SEAL10                           0x1C4
+#define FLAG_CH_TM_ROKEYA                        0x1C5
+#define FLAG_CH_FIFTH                            0x1C6
+#define FLAG_CH_PAT0                             0x1C9
+#define FLAG_CH_PAT1                             0x1CB
+#define FLAG_CH_PAT2                             0x1CC
+#define FLAG_CH_PAT3                             0x1CD
+#define FLAG_CH_ITEM_SUNDARBANS_1                0x1CE
+#define FLAG_CH_ITEM_SUNDARBANS_2                0x1CF
+#define FLAG_CH_ITEM_SUNDARBANS_3                0x1D1
+#define FLAG_CH_ITEM_SUNDARBANS_4                0x1D2
+#define FLAG_CH_JANCHOR                          0x2C7
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.

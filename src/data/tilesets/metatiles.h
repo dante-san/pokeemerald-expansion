@@ -724,5 +724,21 @@ const u16 gMetatiles_CoastRoad[] = INCBIN_U16("data/tilesets/primary/coast_road/
 const u16 gMetatileAttributes_CoastRoad[] = INCBIN_U16("data/tilesets/primary/coast_road/metatile_attributes.bin");
 const u16 gMetatiles_CoastRoadB[] = INCBIN_U16("data/tilesets/secondary/coast_road_b/metatiles.bin");
 const u16 gMetatileAttributes_CoastRoadB[] = INCBIN_U16("data/tilesets/secondary/coast_road_b/metatile_attributes.bin");
+const u16 gMetatiles_JonakiDeck[] = INCBIN_U16("data/tilesets/primary/jonaki_deck/metatiles.bin");
+const u16 gMetatileAttributes_JonakiDeck[] = INCBIN_U16("data/tilesets/primary/jonaki_deck/metatile_attributes.bin");
+const u16 gMetatiles_JonakiDeckB[] = INCBIN_U16("data/tilesets/secondary/jonaki_deck_b/metatiles.bin");
+const u16 gMetatileAttributes_JonakiDeckB[] = INCBIN_U16("data/tilesets/secondary/jonaki_deck_b/metatile_attributes.bin");
+const u16 gMetatiles_JonakiIn[] = INCBIN_U16("data/tilesets/primary/jonaki_in/metatiles.bin");
+const u16 gMetatileAttributes_JonakiIn[] = INCBIN_U16("data/tilesets/primary/jonaki_in/metatile_attributes.bin");
+const u16 gMetatiles_JonakiInB[] = INCBIN_U16("data/tilesets/secondary/jonaki_in_b/metatiles.bin");
+const u16 gMetatileAttributes_JonakiInB[] = INCBIN_U16("data/tilesets/secondary/jonaki_in_b/metatile_attributes.bin");
+const u16 gMetatiles_SundarbansIn[] = INCBIN_U16("data/tilesets/primary/sundarbans_in/metatiles.bin");
+const u16 gMetatileAttributes_SundarbansIn[] = INCBIN_U16("data/tilesets/primary/sundarbans_in/metatile_attributes.bin");
+const u16 gMetatiles_SundarbansInB[] = INCBIN_U16("data/tilesets/secondary/sundarbans_in_b/metatiles.bin");
+const u16 gMetatileAttributes_SundarbansInB[] = INCBIN_U16("data/tilesets/secondary/sundarbans_in_b/metatile_attributes.bin");
+const u16 gMetatiles_Sundarbans[] = INCBIN_U16("data/tilesets/primary/sundarbans/metatiles.bin");
+const u16 gMetatileAttributes_Sundarbans[] = INCBIN_U16("data/tilesets/primary/sundarbans/metatile_attributes.bin");
+const u16 gMetatiles_SundarbansB[] = INCBIN_U16("data/tilesets/secondary/sundarbans_b/metatiles.bin");
+const u16 gMetatileAttributes_SundarbansB[] = INCBIN_U16("data/tilesets/secondary/sundarbans_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

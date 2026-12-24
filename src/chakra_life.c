@@ -454,6 +454,16 @@ void ChakraLife_WaitFor(void)
     SetTimeOfDay(gSpecialVar_0x8004);
 }
 
+// The hour it seems to be, 0 to 23: a cot's, or the clock's.
+void ChakraLife_Hour(void)
+{
+    u32 kept = SetTimeOfDay(0);
+
+    SetTimeOfDay(kept);
+    RtcCalcLocalTime();
+    gSpecialVar_Result = kept ? kept % 24 : gLocalTime.hours;
+}
+
 // Seven of them share the clearing, a day each.
 void ChakraLife_Sleeper(void)
 {

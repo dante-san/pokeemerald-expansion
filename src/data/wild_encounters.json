@@ -28278,6 +28278,144 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_JONAKI_HOLD",
+          "base_label": "gJonakiHold",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 44,
+                "max_level": 46,
+                "species": "SPECIES_DUSKULL"
+              },
+              {
+                "min_level": 44,
+                "max_level": 46,
+                "species": "SPECIES_SHUPPET"
+              },
+              {
+                "min_level": 44,
+                "max_level": 46,
+                "species": "SPECIES_FRILLISH"
+              },
+              {
+                "min_level": 45,
+                "max_level": 46,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_YAMASK"
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRIFLOON"
+              },
+              {
+                "min_level": 45,
+                "max_level": 46,
+                "species": "SPECIES_HONEDGE"
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SINISTEA"
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DREEPY"
+              },
+              {
+                "min_level": 46,
+                "max_level": 46,
+                "species": "SPECIES_GOLETT"
+              },
+              {
+                "min_level": 46,
+                "max_level": 46,
+                "species": "SPECIES_MIMIKYU"
+              },
+              {
+                "min_level": 47,
+                "max_level": 47,
+                "species": "SPECIES_SPIRITOMB"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_SUNDARBANS",
+          "base_label": "gSundarbans",
+          "land_mons": {
+            "encounter_rate": 18,
+            "mons": [
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_CROAGUNK"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_MAREANIE"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_SKRELP"
+              },
+              {
+                "min_level": 49,
+                "max_level": 49,
+                "species": "SPECIES_SEVIPER"
+              },
+              {
+                "min_level": 49,
+                "max_level": 49,
+                "species": "SPECIES_CARNIVINE"
+              },
+              {
+                "min_level": 48,
+                "max_level": 49,
+                "species": "SPECIES_WOOPER_PALDEA"
+              },
+              {
+                "min_level": 48,
+                "max_level": 49,
+                "species": "SPECIES_SALANDIT"
+              },
+              {
+                "min_level": 48,
+                "max_level": 48,
+                "species": "SPECIES_EKANS"
+              },
+              {
+                "min_level": 49,
+                "max_level": 49,
+                "species": "SPECIES_GLOOM"
+              },
+              {
+                "min_level": 49,
+                "max_level": 49,
+                "species": "SPECIES_BRUXISH"
+              },
+              {
+                "min_level": 50,
+                "max_level": 50,
+                "species": "SPECIES_TOXICROAK"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_DRAPION"
+              }
+            ]
+          }
         }
       ]
     },

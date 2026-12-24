@@ -621,6 +621,15 @@ gStdScripts_End::
 	.include "data/maps/CoastRoad/scripts.inc"
 	.include "data/maps/BalugaonWhole/scripts.inc"
 	.include "data/maps/BalugaonHallWhole/scripts.inc"
+	.include "data/maps/JonakiDeck/scripts.inc"
+	.include "data/maps/JonakiBelow/scripts.inc"
+	.include "data/maps/JonakiHold/scripts.inc"
+	.include "data/maps/JonakiBridge/scripts.inc"
+	.include "data/maps/Sundarbans/scripts.inc"
+	.include "data/maps/SundarbansGym/scripts.inc"
+	.include "data/maps/SundarbansCentre/scripts.inc"
+	.include "data/maps/SundarbansHoney/scripts.inc"
+	.include "data/maps/SundarbansSchool/scripts.inc"
 @ [/chakra maps]
 @ [chakra bus] written by world/build.py
 	.include "data/scripts/chakra_bus.inc"

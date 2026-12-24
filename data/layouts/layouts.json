@@ -10753,6 +10753,105 @@
       "border_filepath": "data/layouts/CoastRoad/border.bin",
       "blockdata_filepath": "data/layouts/CoastRoad/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_JONAKI_DECK",
+      "name": "JonakiDeck_Layout",
+      "width": 64,
+      "height": 36,
+      "primary_tileset": "gTileset_JonakiDeck",
+      "secondary_tileset": "gTileset_JonakiDeckB",
+      "border_filepath": "data/layouts/JonakiDeck/border.bin",
+      "blockdata_filepath": "data/layouts/JonakiDeck/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_JONAKI_BELOW",
+      "name": "JonakiBelow_Layout",
+      "width": 52,
+      "height": 40,
+      "primary_tileset": "gTileset_JonakiIn",
+      "secondary_tileset": "gTileset_JonakiInB",
+      "border_filepath": "data/layouts/JonakiBelow/border.bin",
+      "blockdata_filepath": "data/layouts/JonakiBelow/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_JONAKI_HOLD",
+      "name": "JonakiHold_Layout",
+      "width": 49,
+      "height": 46,
+      "primary_tileset": "gTileset_JonakiIn",
+      "secondary_tileset": "gTileset_JonakiInB",
+      "border_filepath": "data/layouts/JonakiHold/border.bin",
+      "blockdata_filepath": "data/layouts/JonakiHold/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_JONAKI_BRIDGE",
+      "name": "JonakiBridge_Layout",
+      "width": 22,
+      "height": 16,
+      "primary_tileset": "gTileset_JonakiIn",
+      "secondary_tileset": "gTileset_JonakiInB",
+      "border_filepath": "data/layouts/JonakiBridge/border.bin",
+      "blockdata_filepath": "data/layouts/JonakiBridge/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SUNDARBANS_CENTRE",
+      "name": "SundarbansCentre_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_SundarbansIn",
+      "secondary_tileset": "gTileset_SundarbansInB",
+      "border_filepath": "data/layouts/SundarbansCentre/border.bin",
+      "blockdata_filepath": "data/layouts/SundarbansCentre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SUNDARBANS_GYM",
+      "name": "SundarbansGym_Layout",
+      "width": 30,
+      "height": 18,
+      "primary_tileset": "gTileset_SundarbansIn",
+      "secondary_tileset": "gTileset_SundarbansInB",
+      "border_filepath": "data/layouts/SundarbansGym/border.bin",
+      "blockdata_filepath": "data/layouts/SundarbansGym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SUNDARBANS_HONEY",
+      "name": "SundarbansHoney_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_SundarbansIn",
+      "secondary_tileset": "gTileset_SundarbansInB",
+      "border_filepath": "data/layouts/SundarbansHoney/border.bin",
+      "blockdata_filepath": "data/layouts/SundarbansHoney/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SUNDARBANS_SCHOOL",
+      "name": "SundarbansSchool_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_SundarbansIn",
+      "secondary_tileset": "gTileset_SundarbansInB",
+      "border_filepath": "data/layouts/SundarbansSchool/border.bin",
+      "blockdata_filepath": "data/layouts/SundarbansSchool/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SUNDARBANS",
+      "name": "Sundarbans_Layout",
+      "width": 72,
+      "height": 54,
+      "primary_tileset": "gTileset_Sundarbans",
+      "secondary_tileset": "gTileset_SundarbansB",
+      "border_filepath": "data/layouts/Sundarbans/border.bin",
+      "blockdata_filepath": "data/layouts/Sundarbans/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

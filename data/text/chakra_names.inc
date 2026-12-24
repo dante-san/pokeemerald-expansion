@@ -1017,3 +1017,65 @@ Name_Anand8::
 	.string "Anand$"
 Name_Ananya8::
 	.string "Ananya$"
+Name_Ismat::
+	.string "Ismat$"
+Name_Nazir::
+	.string "Nazir$"
+Name_Gafur::
+	.string "Gafur$"
+Name_Abani::
+	.string "Abani$"
+Name_Peter::
+	.string "Peter$"
+Name_Biju::
+	.string "Biju$"
+Name_Lipika::
+	.string "Lipika$"
+Name_Nobody9::
+	.string "Nobody$"
+Name_Nazir9::
+	.string "Nazir$"
+Name_Gafur9::
+	.string "Gafur$"
+Name_Abani9::
+	.string "Abani$"
+Name_Peter9::
+	.string "Peter$"
+Name_Tapas9::
+	.string "Tapas$"
+Name_Lipika9::
+	.string "Lipika$"
+Name_Mousumi9::
+	.string "Mousumi$"
+Name_Ismat9::
+	.string "Ismat$"
+Name_Rokeya::
+	.string "Rokeya$"
+Name_Shefali::
+	.string "Shefali$"
+Name_Phulmoni::
+	.string "Phulmoni$"
+Name_Kalu::
+	.string "Kalu$"
+Name_Tuktuki::
+	.string "Tuktuki$"
+Name_Anil::
+	.string "Anil$"
+Name_Bapi::
+	.string "Bapi$"
+Name_Haren::
+	.string "Haren$"
+Name_Shefali2::
+	.string "Shefali$"
+Name_Bapi2::
+	.string "Bapi$"
+Name_Anjali2::
+	.string "Anjali$"
+Name_Subir2::
+	.string "Subir$"
+Name_Rokeya2::
+	.string "Rokeya$"
+Name_NurseMita::
+	.string "Mita$"
+Name_Kanai::
+	.string "Kanai$"
