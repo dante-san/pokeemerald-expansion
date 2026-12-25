@@ -451,21 +451,19 @@ KhordhaRoad_EventScript_Sit::
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, KhordhaRoad_EventScript_Sit_alone
+	addobject LOCALID_KHORDHA_ROAD_GUEST
 	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_69
-	waitmovement 0
-	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_70
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_RALTS, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_71, MSGBOX_YESNO
+	msgbox KhordhaRoad_Text_70, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, KhordhaRoad_EventScript_Sit_still
 	closemessage
-	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_72
-	waitmovement 0
-	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_73
+	removeobject LOCALID_KHORDHA_ROAD_GUEST
+	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_71
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -475,13 +473,12 @@ KhordhaRoad_EventScript_Sit::
 	end
 KhordhaRoad_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox KhordhaRoad_Text_74, MSGBOX_DEFAULT
+	msgbox KhordhaRoad_Text_72, MSGBOX_DEFAULT
 	closemessage
 	delay 90
-	applymovement LOCALID_KHORDHA_ROAD_GUEST, KhordhaRoad_Movement_75
-	waitmovement 0
+	removeobject LOCALID_KHORDHA_ROAD_GUEST
 KhordhaRoad_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_76
+	applymovement LOCALID_CAMERA, KhordhaRoad_Movement_73
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -808,21 +805,13 @@ KhordhaRoad_Text_68:
 	.string "It’s been talking the whole time.$"
 
 KhordhaRoad_Movement_69:
-	set_visible
-	step_end
-
-KhordhaRoad_Movement_70:
 	walk_slow_down
 	step_end
 
-KhordhaRoad_Text_71:
+KhordhaRoad_Text_70:
 	.string "Ralts. It hasn’t seen you. Move?$"
 
-KhordhaRoad_Movement_72:
-	set_invisible
-	step_end
-
-KhordhaRoad_Movement_73:
+KhordhaRoad_Movement_71:
 	walk_slow_right
 	walk_slow_right
 	walk_slow_right
@@ -830,15 +819,11 @@ KhordhaRoad_Movement_73:
 	walk_slow_down
 	step_end
 
-KhordhaRoad_Text_74:
+KhordhaRoad_Text_72:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-KhordhaRoad_Movement_75:
-	set_invisible
-	step_end
-
-KhordhaRoad_Movement_76:
+KhordhaRoad_Movement_73:
 	walk_slow_right
 	walk_slow_right
 	walk_slow_right
@@ -852,6 +837,7 @@ KhordhaRoad_MapScripts::
 
 @ Farida and Sumati are at the League office while the answer is read out.
 KhordhaRoad_OnTransition:
+	setflag FLAG_TEMP_12          @ whoever comes to the seat by the falls isn't there until it comes (world/quiet.py)
 	clearflag FLAG_HIDE_ROAD_CROWD
 	call_if_eq VAR_ACT1_STATE, ACT1_SEAL, KhordhaRoad_EventScript_CrowdGone
 	end
