@@ -1283,7 +1283,9 @@ bool8 ScrCmd_applymovement(struct ScriptContext *ctx)
 
     if (TryGetObjectEventIdByLocalIdAndMap(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId))
     {
-        errorf("Trying to apply movement for local id %d on current map but no object found", localId);
+        // Somebody on this map who is too far off to be loaded: nobody can see them, so there's nothing to move.
+        if (GetObjectEventTemplateByLocalIdAndMap(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup) == NULL)
+            errorf("Trying to apply movement for local id %d on current map but no object found", localId);
         return FALSE;
     }
     Script_RequestEffects(SCREFF_V1 | SCREFF_HARDWARE);
@@ -1318,7 +1320,8 @@ bool8 ScrCmd_applymovementat(struct ScriptContext *ctx)
 
     if (TryGetObjectEventIdByLocalIdAndMap(localId, mapNum, mapGroup, &objectEventId))
     {
-        errorf("Trying to apply movement for local id %d on map %d but no object found", localId, (mapNum | mapGroup << 8));
+        if (GetObjectEventTemplateByLocalIdAndMap(localId, mapNum, mapGroup) == NULL)
+            errorf("Trying to apply movement for local id %d on map %d but no object found", localId, (mapNum | mapGroup << 8));
         return FALSE;
     }
 
