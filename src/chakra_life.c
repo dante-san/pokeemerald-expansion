@@ -221,6 +221,15 @@ static bool32 Follow(struct ObjectEvent *pet, struct Sprite *sprite, struct Obje
 {
     u32 far = Away(owner->currentCoords.x, pet->currentCoords.x) + Away(owner->currentCoords.y, pet->currentCoords.y);
 
+    if (far == 0)          // the player has walked through it: change places, as with the Pokémon that walks behind you
+    {
+        u32 dir = Towards(owner->previousCoords.x - pet->currentCoords.x, owner->previousCoords.y - pet->currentCoords.y);
+
+        if (owner->previousCoords.x != pet->currentCoords.x || owner->previousCoords.y != pet->currentCoords.y)
+            return Act(pet, sprite, GetWalkNormalMovementAction(dir));
+        dir = GetOppositeDirection(owner->movementDirection);
+        return Step(pet, sprite, dir, OP_WALK);
+    }
     if (far > 1)
     {
         s->wait = 60;
@@ -237,6 +246,12 @@ static bool32 Follow(struct ObjectEvent *pet, struct Sprite *sprite, struct Obje
             return Act(pet, sprite, GetFaceDirectionMovementAction(TowardsObject(pet, owner)));
     }
     return FALSE;
+}
+
+// Whoever follows the player mustn't shut them in: they can be walked through, or there'd be no way back out of a lane
+bool32 ChakraLife_FollowsPlayer(u32 objectEventId)
+{
+    return gObjectEvents[objectEventId].movementType == MOVEMENT_TYPE_CHAKRA_LIFE && sLife[objectEventId].life != NULL && sLife[objectEventId].life->owner == LOCALID_PLAYER;
 }
 
 // The one who is chased may dodge past whoever is chasing it, or the two would block each other in a corner for good
