@@ -1,0 +1,67 @@
+{
+  "id": "MAP_BHUBANESWAR_FLUTE",
+  "name": "BhubaneswarFlute",
+  "layout": "LAYOUT_BHUBANESWAR_FLUTE",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_BHUBANESWAR",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_BHUBANESWAR_FLUTE_NILAKANTHA",
+      "graphics_id": "OBJ_EVENT_GFX_CH_OLD_MAN",
+      "x": 6,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BhubaneswarFlute_EventScript_Nilakantha",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BHUBANESWAR_FLUTE_CHARULATA",
+      "graphics_id": "OBJ_EVENT_GFX_AAI",
+      "x": 5,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "BhubaneswarFlute_EventScript_Charulata",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 5,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_BHUBANESWAR",
+      "dest_warp_id": "14"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 8,
+      "y": 3,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "BhubaneswarFlute_EventScript_Sign1"
+    }
+  ]
+}

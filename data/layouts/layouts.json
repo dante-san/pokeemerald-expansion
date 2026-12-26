@@ -11567,6 +11567,61 @@
       "border_filepath": "data/layouts/KhordhaRoadSeeds/border.bin",
       "blockdata_filepath": "data/layouts/KhordhaRoadSeeds/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEEM_SAHI_SHOP",
+      "name": "NeemSahiShop_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/NeemSahiShop/border.bin",
+      "blockdata_filepath": "data/layouts/NeemSahiShop/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEEM_SAHI_MATCH",
+      "name": "NeemSahiMatch_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/NeemSahiMatch/border.bin",
+      "blockdata_filepath": "data/layouts/NeemSahiMatch/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEEM_SAHI_KEY",
+      "name": "NeemSahiKey_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/NeemSahiKey/border.bin",
+      "blockdata_filepath": "data/layouts/NeemSahiKey/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_HILL",
+      "name": "BhubaneswarHill_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/BhubaneswarHill/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarHill/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BHUBANESWAR_FLUTE",
+      "name": "BhubaneswarFlute_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/BhubaneswarFlute/border.bin",
+      "blockdata_filepath": "data/layouts/BhubaneswarFlute/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

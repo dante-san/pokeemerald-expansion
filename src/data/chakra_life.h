@@ -802,6 +802,27 @@ static const u8 sSteps_Ersama_Tuku[] = {14, 21, 10, 10, 18, 21, 4, 4, 18, 21, 10
 static const u8 sSteps_Ersama_Cow[] = {21, 16, 16, 22, 1, 21, 20, 20, 16, 21, 8, 8, 15, 21, 8, 8, 0};
 static const u8 sSteps_ErsamaHouse_Sabita2[] = {15, 21, 20, 20, 22, 1, 21, 16, 16, 0};
 static const u8 sSteps_TheDeep_GyaraD[] = {14, 21, 20, 20, 16, 21, 20, 20, 0};
+static const u8 sSteps_KhordhaDrum_Paltu[] = {13, 21, 3, 3, 17, 21, 1, 1, 17, 21, 3, 3, 17, 21, 8, 8, 16, 21, 6, 6, 13, 21, 4, 4, 0};
+static const u8 sSteps_KhordhaDrum_Bilasini[] = {15, 21, 16, 16, 22, 1, 21, 10, 10, 14, 21, 6, 6, 0};
+static const u8 sSteps_KhordhaSix_Renu[] = {16, 21, 10, 10, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaSix_Munu[] = {13, 21, 8, 8, 17, 21, 6, 6, 15, 21, 6, 6, 0};
+static const u8 sSteps_KhordhaSix_Guard[] = {16, 21, 20, 20, 22, 1, 21, 20, 20, 0};
+static const u8 sSteps_KhordhaDalma_Sarojini[] = {13, 21, 8, 8, 22, 9, 21, 10, 10, 14, 21, 10, 10, 0};
+static const u8 sSteps_KhordhaDalma_Khusi[] = {13, 21, 10, 10, 15, 21, 4, 4, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaRoadMilk_Bhagirathi[] = {13, 21, 14, 14, 16, 21, 10, 10, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaRoadMilk_Ranju[] = {13, 21, 12, 12, 16, 21, 8, 8, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_KhordhaRoadSeeds_Rashmi[] = {13, 21, 12, 12, 22, 5, 21, 8, 8, 15, 21, 6, 6, 0};
+static const u8 sSteps_KhordhaRoadSeeds_Seedot[] = {16, 21, 12, 12, 20, 21, 10, 10, 13, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahiShop_Satyabhama[] = {13, 21, 14, 14, 14, 21, 8, 8, 13, 21, 8, 8, 22, 1, 21, 10, 10, 0};
+static const u8 sSteps_NeemSahiMatch_Giridhari[] = {14, 21, 20, 20, 22, 7, 21, 10, 10, 18, 21, 14, 14, 22, 0, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahiMatch_Bijaya[] = {15, 21, 16, 16, 14, 21, 12, 12, 22, 1, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahiMatch_Dinu[] = {14, 21, 14, 14, 16, 21, 4, 4, 14, 21, 10, 10, 18, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahiKey_Swagatika[] = {13, 21, 14, 14, 15, 21, 8, 8, 22, 5, 21, 8, 8, 0};
+static const u8 sSteps_NeemSahiKey_Parrot[] = {15, 21, 12, 12, 19, 21, 6, 6, 13, 21, 10, 10, 0};
+static const u8 sSteps_BhubaneswarHill_Dinabandhu[] = {15, 21, 12, 12, 22, 5, 21, 8, 8, 14, 21, 12, 12, 0};
+static const u8 sSteps_BhubaneswarHill_Uma[] = {16, 21, 16, 16, 22, 1, 21, 8, 8, 13, 21, 6, 6, 0};
+static const u8 sSteps_BhubaneswarFlute_Nilakantha[] = {13, 21, 14, 14, 22, 9, 21, 8, 8, 22, 2, 21, 8, 8, 15, 21, 6, 6, 0};
+static const u8 sSteps_BhubaneswarFlute_Charulata[] = {13, 21, 16, 16, 16, 21, 10, 10, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_FourBoat_Duck[] = {16, 21, 14, 14, 13, 21, 12, 12, 0};
 static const u8 sSteps_FourBell_Crab[] = {4, 4, 21, 6, 6, 3, 3, 21, 10, 10, 0};
 static const u8 sSteps_FourBus_Bikash25[] = {14, 21, 20, 20, 13, 21, 8, 8, 0};
@@ -1622,6 +1643,27 @@ static const struct Life sLives[] =
     {MAP_ERSAMA, LOCALID_ERSAMA_COW, 0, 0, 3, sSteps_Ersama_Cow},
     {MAP_ERSAMA_HOUSE, LOCALID_ERSAMA_HOUSE_SABITA2, 0, 0, 3, sSteps_ErsamaHouse_Sabita2},
     {MAP_THE_DEEP, LOCALID_THE_DEEP_GYARA_D, 0, 0, 2, sSteps_TheDeep_GyaraD},
+    {MAP_KHORDHA_DRUM, LOCALID_KHORDHA_DRUM_PALTU, 0, 1, 1, sSteps_KhordhaDrum_Paltu},
+    {MAP_KHORDHA_DRUM, LOCALID_KHORDHA_DRUM_BILASINI, 0, 0, 3, sSteps_KhordhaDrum_Bilasini},
+    {MAP_KHORDHA_SIX, LOCALID_KHORDHA_SIX_RENU, 0, 0, 4, sSteps_KhordhaSix_Renu},
+    {MAP_KHORDHA_SIX, LOCALID_KHORDHA_SIX_MUNU, 0, 9, 1, sSteps_KhordhaSix_Munu},
+    {MAP_KHORDHA_SIX, LOCALID_KHORDHA_SIX_GUARD, 0, 0, 4, sSteps_KhordhaSix_Guard},
+    {MAP_KHORDHA_DALMA, LOCALID_KHORDHA_DALMA_SAROJINI, 0, 0, 1, sSteps_KhordhaDalma_Sarojini},
+    {MAP_KHORDHA_DALMA, LOCALID_KHORDHA_DALMA_KHUSI, 0, 0, 1, sSteps_KhordhaDalma_Khusi},
+    {MAP_KHORDHA_ROAD_MILK, LOCALID_KHORDHA_ROAD_MILK_BHAGIRATHI, 0, 0, 1, sSteps_KhordhaRoadMilk_Bhagirathi},
+    {MAP_KHORDHA_ROAD_MILK, LOCALID_KHORDHA_ROAD_MILK_RANJU, 0, 0, 1, sSteps_KhordhaRoadMilk_Ranju},
+    {MAP_KHORDHA_ROAD_SEEDS, LOCALID_KHORDHA_ROAD_SEEDS_RASHMI, 0, 0, 1, sSteps_KhordhaRoadSeeds_Rashmi},
+    {MAP_KHORDHA_ROAD_SEEDS, LOCALID_KHORDHA_ROAD_SEEDS_SEEDOT, 0, 8, 4, sSteps_KhordhaRoadSeeds_Seedot},
+    {MAP_NEEM_SAHI_SHOP, LOCALID_NEEM_SAHI_SHOP_SATYABHAMA, 0, 0, 1, sSteps_NeemSahiShop_Satyabhama},
+    {MAP_NEEM_SAHI_MATCH, LOCALID_NEEM_SAHI_MATCH_GIRIDHARI, 0, 0, 2, sSteps_NeemSahiMatch_Giridhari},
+    {MAP_NEEM_SAHI_MATCH, LOCALID_NEEM_SAHI_MATCH_BIJAYA, 0, 0, 3, sSteps_NeemSahiMatch_Bijaya},
+    {MAP_NEEM_SAHI_MATCH, LOCALID_NEEM_SAHI_MATCH_DINU, 0, 0, 2, sSteps_NeemSahiMatch_Dinu},
+    {MAP_NEEM_SAHI_KEY, LOCALID_NEEM_SAHI_KEY_SWAGATIKA, 0, 0, 1, sSteps_NeemSahiKey_Swagatika},
+    {MAP_NEEM_SAHI_KEY, LOCALID_NEEM_SAHI_KEY_PARROT, 0, 9, 3, sSteps_NeemSahiKey_Parrot},
+    {MAP_BHUBANESWAR_HILL, LOCALID_BHUBANESWAR_HILL_DINABANDHU, 0, 0, 3, sSteps_BhubaneswarHill_Dinabandhu},
+    {MAP_BHUBANESWAR_HILL, LOCALID_BHUBANESWAR_HILL_UMA, 0, 0, 4, sSteps_BhubaneswarHill_Uma},
+    {MAP_BHUBANESWAR_FLUTE, LOCALID_BHUBANESWAR_FLUTE_NILAKANTHA, 0, 0, 1, sSteps_BhubaneswarFlute_Nilakantha},
+    {MAP_BHUBANESWAR_FLUTE, LOCALID_BHUBANESWAR_FLUTE_CHARULATA, 0, 0, 1, sSteps_BhubaneswarFlute_Charulata},
     {MAP_FOUR_BOAT, LOCALID_FOUR_BOAT_DUCK, 0, 0, 4, sSteps_FourBoat_Duck},
     {MAP_FOUR_BELL, LOCALID_FOUR_BELL_CRAB, 0, 0, 4, sSteps_FourBell_Crab},
     {MAP_FOUR_BUS, LOCALID_FOUR_BUS_BIKASH25, 0, 0, 2, sSteps_FourBus_Bikash25},

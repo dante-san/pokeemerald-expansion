@@ -835,18 +835,6 @@ NeemSahi_EventScript_Sign24::
 	msgbox NeemSahi_Text_130, MSGBOX_SIGN
 	end
 
-NeemSahi_EventScript_Sign25::
-	msgbox NeemSahi_Text_131, MSGBOX_SIGN
-	end
-
-NeemSahi_EventScript_Sign26::
-	msgbox NeemSahi_Text_132, MSGBOX_SIGN
-	end
-
-NeemSahi_EventScript_Sign27::
-	msgbox NeemSahi_Text_133, MSGBOX_SIGN
-	end
-
 NeemSahi_EventScript_LampTree::
 	lockall
 	goto_if_ge VAR_CH_NEEM, 5, NeemSahi_EventScript_LampTree_all
@@ -854,13 +842,13 @@ NeemSahi_EventScript_LampTree::
 	goto_if_eq VAR_0x8000, TIME_EVENING, NeemSahi_EventScript_LampTree_dark
 	goto_if_eq VAR_0x8000, TIME_NIGHT, NeemSahi_EventScript_LampTree_dark
 	setspeaker NULL
-	msgbox NeemSahi_Text_134, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_131, MSGBOX_DEFAULT
 	releaseall
 	end
 NeemSahi_EventScript_LampTree_dark::
 	goto_if_set FLAG_UNUSED_0x939, NeemSahi_EventScript_LampTree_today
 	setspeaker NULL
-	msgbox NeemSahi_Text_135, MSGBOX_YESNO
+	msgbox NeemSahi_Text_132, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, NeemSahi_EventScript_LampTree_no
 	setflag FLAG_UNUSED_0x939
 	addvar VAR_CH_NEEM, 1
@@ -874,41 +862,41 @@ NeemSahi_EventScript_LampTree_dark::
 	case 3, NeemSahi_EventScript_LampTree_three
 	case 4, NeemSahi_EventScript_LampTree_four
 	setspeaker NULL
-	msgbox NeemSahi_Text_136, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_133, MSGBOX_DEFAULT
 	releaseall
 	end
 NeemSahi_EventScript_LampTree_one::
 	setspeaker NULL
-	msgbox NeemSahi_Text_137, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_134, MSGBOX_DEFAULT
 	releaseall
 	end
 NeemSahi_EventScript_LampTree_two::
 	setspeaker NULL
-	msgbox NeemSahi_Text_138, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_135, MSGBOX_DEFAULT
 	releaseall
 	end
 NeemSahi_EventScript_LampTree_three::
 	setspeaker NULL
-	msgbox NeemSahi_Text_139, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_136, MSGBOX_DEFAULT
 	playse SE_CLICK
 	setspeaker NULL
-	msgbox NeemSahi_Text_140, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_137, MSGBOX_DEFAULT
 	releaseall
 	end
 NeemSahi_EventScript_LampTree_four::
 	setspeaker NULL
-	msgbox NeemSahi_Text_141, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_138, MSGBOX_DEFAULT
 	releaseall
 	end
 NeemSahi_EventScript_LampTree_today::
 	setspeaker NULL
-	msgbox NeemSahi_Text_142, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_139, MSGBOX_DEFAULT
 NeemSahi_EventScript_LampTree_no::
 	releaseall
 	end
 NeemSahi_EventScript_LampTree_all::
 	setspeaker NULL
-	msgbox NeemSahi_Text_143, MSGBOX_DEFAULT
+	msgbox NeemSahi_Text_140, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -930,51 +918,51 @@ NeemSahi_EventScript_LitNow::
 	return
 
 NeemSahi_EventScript_Alt_n1::
-	setmetatile 29, 31, 850, 1
-	setmetatile 29, 32, 851, 0
+	setmetatile 29, 31, 851, 1
+	setmetatile 29, 32, 852, 0
 	return
 
 NeemSahi_EventScript_Alt_n2::
-	setmetatile 26, 29, 852, 1
-	setmetatile 26, 30, 853, 1
-	setmetatile 29, 31, 850, 1
-	setmetatile 29, 32, 851, 0
+	setmetatile 26, 29, 853, 1
+	setmetatile 26, 30, 854, 1
+	setmetatile 29, 31, 851, 1
+	setmetatile 29, 32, 852, 0
 	return
 
 NeemSahi_EventScript_Alt_n3::
-	setmetatile 26, 29, 852, 1
-	setmetatile 26, 30, 853, 1
-	setmetatile 29, 31, 850, 1
-	setmetatile 35, 31, 850, 1
-	setmetatile 29, 32, 851, 0
-	setmetatile 35, 32, 851, 0
-	setmetatile 32, 35, 854, 0
+	setmetatile 26, 29, 853, 1
+	setmetatile 26, 30, 854, 1
+	setmetatile 29, 31, 851, 1
+	setmetatile 35, 31, 851, 1
+	setmetatile 29, 32, 852, 0
+	setmetatile 35, 32, 852, 0
+	setmetatile 32, 35, 855, 0
 	return
 
 NeemSahi_EventScript_Alt_n4::
-	setmetatile 26, 29, 852, 1
-	setmetatile 38, 29, 855, 1
-	setmetatile 26, 30, 853, 1
-	setmetatile 38, 30, 856, 1
-	setmetatile 29, 31, 850, 1
-	setmetatile 35, 31, 850, 1
-	setmetatile 29, 32, 851, 0
-	setmetatile 35, 32, 851, 0
-	setmetatile 32, 35, 854, 0
+	setmetatile 26, 29, 853, 1
+	setmetatile 38, 29, 856, 1
+	setmetatile 26, 30, 854, 1
+	setmetatile 38, 30, 857, 1
+	setmetatile 29, 31, 851, 1
+	setmetatile 35, 31, 851, 1
+	setmetatile 29, 32, 852, 0
+	setmetatile 35, 32, 852, 0
+	setmetatile 32, 35, 855, 0
 	return
 
 NeemSahi_EventScript_Alt_n5::
-	setmetatile 32, 27, 857, 1
-	setmetatile 32, 28, 858, 1
-	setmetatile 26, 29, 852, 1
-	setmetatile 38, 29, 855, 1
-	setmetatile 26, 30, 853, 1
-	setmetatile 38, 30, 856, 1
-	setmetatile 29, 31, 850, 1
-	setmetatile 35, 31, 850, 1
-	setmetatile 29, 32, 851, 0
-	setmetatile 35, 32, 851, 0
-	setmetatile 32, 35, 854, 0
+	setmetatile 32, 27, 858, 1
+	setmetatile 32, 28, 859, 1
+	setmetatile 26, 29, 853, 1
+	setmetatile 38, 29, 856, 1
+	setmetatile 26, 30, 854, 1
+	setmetatile 38, 30, 857, 1
+	setmetatile 29, 31, 851, 1
+	setmetatile 35, 31, 851, 1
+	setmetatile 29, 32, 852, 0
+	setmetatile 35, 32, 852, 0
+	setmetatile 32, 35, 855, 0
 	return
 
 NeemSahi_Text_1:
@@ -1567,7 +1555,7 @@ NeemSahi_Text_116:
 
 NeemSahi_Text_117:
 	.string "A ladder. “RETURN TO JAGU” is painted\n"
-	.string "on one side. “RETURN TO BHOLA” is\l"
+	.string "on one side. “RETURN TO SHANKAR” is\l"
 	.string "painted on the other, older.$"
 
 NeemSahi_Text_118:
@@ -1581,67 +1569,53 @@ NeemSahi_Text_120:
 	.string "“Have you eaten? Then eat again!”$"
 
 NeemSahi_Text_121:
-	.string "A shop the size of a cupboard. “Shut\n"
-	.string "for five minutes”, says the card. The\l"
-	.string "card looks years old.$"
-
-NeemSahi_Text_122:
 	.string "“Have you eaten?”$"
 
-NeemSahi_Text_123:
+NeemSahi_Text_122:
 	.string "“Whoever it is, have you eaten?”$"
 
-NeemSahi_Text_124:
+NeemSahi_Text_123:
 	.string "“You’ve eaten? At THEIR house? Come in\n"
 	.string "and eat properly.”$"
 
-NeemSahi_Text_125:
+NeemSahi_Text_124:
 	.string "A wedding video is playing. Someone\n"
 	.string "says, “Look, that’s the ladder!”$"
 
-NeemSahi_Text_126:
+NeemSahi_Text_125:
 	.string "“If it’s about the ladder, it’s next\n"
 	.string "door.”$"
 
-NeemSahi_Text_127:
+NeemSahi_Text_126:
 	.string "Somebody’s learning the tabla.\n"
 	.string "Somebody else has gone to live with\l"
 	.string "their sister for a week.$"
 
-NeemSahi_Text_128:
+NeemSahi_Text_127:
 	.string "“If it’s about the ladder, it’s next\n"
 	.string "door.”$"
 
-NeemSahi_Text_129:
-	.string "Four families, one television, one over\n"
-	.string "left. Best not to knock.$"
-
-NeemSahi_Text_130:
+NeemSahi_Text_128:
 	.string "“We’re not in!” calls someone who is in.$"
 
-NeemSahi_Text_131:
+NeemSahi_Text_129:
 	.string "“Have you eaten?” It’s the fifth house.\n"
 	.string "You’re beginning to feel you haven’t.$"
 
-NeemSahi_Text_132:
-	.string "A note: “Key is with Usha. If Usha’s out,\n"
-	.string "key is with Asha. If they’re not\l"
-	.string "speaking, key is under the pot.”$"
-
-NeemSahi_Text_133:
+NeemSahi_Text_130:
 	.string "It smells of frying. There’s a queue of\n"
 	.string "Pokémon, very well behaved.$"
 
-NeemSahi_Text_134:
+NeemSahi_Text_131:
 	.string "Five oil lamps, hung up in the branches,\n"
 	.string "and a box of matches in a knot in the\l"
 	.string "wood. There’s a card. “ONE A NIGHT.\l"
 	.string "WHOEVER’S PASSING.”$"
 
-NeemSahi_Text_135:
+NeemSahi_Text_132:
 	.string "Light one of the lamps?$"
 
-NeemSahi_Text_136:
+NeemSahi_Text_133:
 	.string "The last one’s right at the top. You\n"
 	.string "climb. Nobody tells you not to.\p"
 	.string "That’s everybody’s window you can see\n"
@@ -1652,7 +1626,7 @@ NeemSahi_Text_136:
 	.string "It’s only the lamp, shining on the glass.\n"
 	.string "You’re nearly sure.$"
 
-NeemSahi_Text_137:
+NeemSahi_Text_134:
 	.string "The lowest one. You’ve hardly got to\n"
 	.string "reach.\p"
 	.string "In the top lane a window goes yellow.\n"
@@ -1661,7 +1635,7 @@ NeemSahi_Text_137:
 	.string "wasn’t a house there to deliver it to. He\l"
 	.string "reads it to Parcel, every word.$"
 
-NeemSahi_Text_138:
+NeemSahi_Text_135:
 	.string "The second one’s on the bough with the\n"
 	.string "swing.\p"
 	.string "Jejema’s got her pickle jars down. She’s\n"
@@ -1669,7 +1643,7 @@ NeemSahi_Text_138:
 	.string "her counting on her fingers. She’s done\l"
 	.string "nine. There are five in her family.$"
 
-NeemSahi_Text_139:
+NeemSahi_Text_136:
 	.string "The third one’s got a wasp in it. You let\n"
 	.string "the wasp have a minute.\p"
 	.string "By the tea stall, Kamala’s got her hand\n"
@@ -1677,11 +1651,11 @@ NeemSahi_Text_139:
 	.string "as loud as it goes. She’s smiling at the\l"
 	.string "tune.$"
 
-NeemSahi_Text_140:
+NeemSahi_Text_137:
 	.string "…Behind you, down in the trunk,\n"
 	.string "something goes “click”.$"
 
-NeemSahi_Text_141:
+NeemSahi_Text_138:
 	.string "You’ve got to stand on the round seat\n"
 	.string "for this one.\p"
 	.string "Up in the study, Nanda Sir’s found a\n"
@@ -1690,12 +1664,12 @@ NeemSahi_Text_141:
 	.string "bowls it, very gently, at the\l"
 	.string "encyclopaedias.$"
 
-NeemSahi_Text_142:
+NeemSahi_Text_139:
 	.string "That’s tonight’s. The rest are for\n"
 	.string "whoever’s passing tomorrow. It’ll\l"
 	.string "probably be you.$"
 
-NeemSahi_Text_143:
+NeemSahi_Text_140:
 	.string "All five of them. On the card, under\n"
 	.string "“WHOEVER’S PASSING”, somebody’s put\l"
 	.string "your name, and rubbed it out, and\l"

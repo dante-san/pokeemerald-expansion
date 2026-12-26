@@ -710,6 +710,48 @@
       "elevation": 0,
       "dest_map": "MAP_KHORDHA_ROAD_SEEDS",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 10,
+      "y": 44,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_ROAD_MILK",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 36,
+      "y": 56,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_ROAD_SEEDS",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 10,
+      "y": 44,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_ROAD_MILK",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 36,
+      "y": 56,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_ROAD_SEEDS",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 10,
+      "y": 44,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_ROAD_MILK",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 36,
+      "y": 56,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_ROAD_SEEDS",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [

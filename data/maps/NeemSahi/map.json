@@ -818,6 +818,27 @@
       "elevation": 0,
       "dest_map": "MAP_NEEM_HOLLOW",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 13,
+      "y": 12,
+      "elevation": 0,
+      "dest_map": "MAP_NEEM_SAHI_SHOP",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 21,
+      "y": 42,
+      "elevation": 0,
+      "dest_map": "MAP_NEEM_SAHI_MATCH",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 28,
+      "y": 53,
+      "elevation": 0,
+      "dest_map": "MAP_NEEM_SAHI_KEY",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -936,7 +957,7 @@
     },
     {
       "type": "sign",
-      "x": 13,
+      "x": 19,
       "y": 12,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -944,19 +965,11 @@
     },
     {
       "type": "sign",
-      "x": 19,
-      "y": 12,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign16"
-    },
-    {
-      "type": "sign",
       "x": 27,
       "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign17"
+      "script": "NeemSahi_EventScript_Sign16"
     },
     {
       "type": "sign",
@@ -964,7 +977,7 @@
       "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign18"
+      "script": "NeemSahi_EventScript_Sign17"
     },
     {
       "type": "sign",
@@ -972,7 +985,7 @@
       "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign19"
+      "script": "NeemSahi_EventScript_Sign18"
     },
     {
       "type": "sign",
@@ -980,7 +993,7 @@
       "y": 34,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign20"
+      "script": "NeemSahi_EventScript_Sign19"
     },
     {
       "type": "sign",
@@ -988,7 +1001,7 @@
       "y": 42,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign21"
+      "script": "NeemSahi_EventScript_Sign20"
     },
     {
       "type": "sign",
@@ -996,15 +1009,7 @@
       "y": 42,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign22"
-    },
-    {
-      "type": "sign",
-      "x": 21,
-      "y": 42,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign23"
+      "script": "NeemSahi_EventScript_Sign21"
     },
     {
       "type": "sign",
@@ -1012,7 +1017,7 @@
       "y": 43,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign24"
+      "script": "NeemSahi_EventScript_Sign22"
     },
     {
       "type": "sign",
@@ -1020,15 +1025,7 @@
       "y": 52,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign25"
-    },
-    {
-      "type": "sign",
-      "x": 28,
-      "y": 53,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign26"
+      "script": "NeemSahi_EventScript_Sign23"
     },
     {
       "type": "sign",
@@ -1036,7 +1033,7 @@
       "y": 53,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NeemSahi_EventScript_Sign27"
+      "script": "NeemSahi_EventScript_Sign24"
     },
     {
       "type": "sign",
