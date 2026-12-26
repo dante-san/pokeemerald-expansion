@@ -77,6 +77,10 @@ Name_Ritu::
 	.string "Ritu$"
 Name_Jagu::
 	.string "Jagu$"
+Name_Maker::
+	.string "???$"
+Name_Maker2::
+	.string "???$"
 Name_Sabita::
 	.string "Sabita$"
 Name_Barsha::

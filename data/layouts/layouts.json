@@ -11501,6 +11501,17 @@
       "border_filepath": "data/layouts/MumbaiPort/border.bin",
       "blockdata_filepath": "data/layouts/MumbaiPort/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_HILL_HOUSE",
+      "name": "HillHouse_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_HillHouseIn",
+      "secondary_tileset": "gTileset_HillHouseInB",
+      "border_filepath": "data/layouts/HillHouse/border.bin",
+      "blockdata_filepath": "data/layouts/HillHouse/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

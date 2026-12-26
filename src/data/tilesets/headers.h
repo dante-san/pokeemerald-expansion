@@ -4279,5 +4279,29 @@ const struct Tileset gTileset_ChakraUpB =
     .metatileAttributes = gMetatileAttributes_ChakraUpB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_HillHouseIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_HillHouseIn,
+    .palettes = gTilesetPalettes_HillHouseIn,
+    .metatiles = gMetatiles_HillHouseIn,
+    .metatileAttributes = gMetatileAttributes_HillHouseIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HillHouseInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_HillHouseInB,
+    .palettes = gTilesetPalettes_HillHouseIn,
+    .metatiles = gMetatiles_HillHouseInB,
+    .metatileAttributes = gMetatileAttributes_HillHouseInB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

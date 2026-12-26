@@ -1117,6 +1117,7 @@
 #define TRAINER_CH_BABULA2                   TRAINER_BRAWLY_3
 #define TRAINER_CH_SADHU2                    TRAINER_BRAWLY_4
 #define TRAINER_CH_KANAK2                    TRAINER_BRAWLY_5
+#define TRAINER_CH_MAKER2                    TRAINER_WATTSON_2
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

@@ -397,8 +397,8 @@
     {
       "local_id": "LOCALID_KHORDHA_ROAD_SEED",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MANKEY)",
-      "x": 33,
-      "y": 11,
+      "x": 38,
+      "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
       "movement_range_x": 0,
@@ -583,6 +583,19 @@
       "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
       "script": "0",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 28,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "script": "0",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -619,6 +632,13 @@
       "y": 14,
       "elevation": 0,
       "dest_map": "MAP_KHORDHA_CAVE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 32,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_HILL_HOUSE",
       "dest_warp_id": "0"
     }
   ],
@@ -1421,6 +1441,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "KhordhaRoad_EventScript_OurSign25"
+    },
+    {
+      "type": "sign",
+      "x": 32,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoad_EventScript_OurHillDoor"
     },
     {
       "type": "sign",

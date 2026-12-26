@@ -860,5 +860,9 @@ const u16 gMetatiles_ChakraUp[] = INCBIN_U16("data/tilesets/primary/chakra_up/me
 const u16 gMetatileAttributes_ChakraUp[] = INCBIN_U16("data/tilesets/primary/chakra_up/metatile_attributes.bin");
 const u16 gMetatiles_ChakraUpB[] = INCBIN_U16("data/tilesets/secondary/chakra_up_b/metatiles.bin");
 const u16 gMetatileAttributes_ChakraUpB[] = INCBIN_U16("data/tilesets/secondary/chakra_up_b/metatile_attributes.bin");
+const u16 gMetatiles_HillHouseIn[] = INCBIN_U16("data/tilesets/primary/hillhouse_in/metatiles.bin");
+const u16 gMetatileAttributes_HillHouseIn[] = INCBIN_U16("data/tilesets/primary/hillhouse_in/metatile_attributes.bin");
+const u16 gMetatiles_HillHouseInB[] = INCBIN_U16("data/tilesets/secondary/hillhouse_in_b/metatiles.bin");
+const u16 gMetatileAttributes_HillHouseInB[] = INCBIN_U16("data/tilesets/secondary/hillhouse_in_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

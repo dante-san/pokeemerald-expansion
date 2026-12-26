@@ -506,6 +506,7 @@ gStdScripts_End::
 @ [chakra maps] written by world/build.py
 	.include "data/maps/BalugaonGrown/scripts.inc"
 	.include "data/maps/KhordhaCave/scripts.inc"
+	.include "data/maps/HillHouse/scripts.inc"
 	.include "data/maps/ChandakaRoad/scripts.inc"
 	.include "data/maps/Bhubaneswar/scripts.inc"
 	.include "data/maps/BhubaneswarNew/scripts.inc"
