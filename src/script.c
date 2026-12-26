@@ -275,6 +275,7 @@ void ScriptContext_Init(void)
 {
     InitScriptContext(&sGlobalScriptContext, gScriptCmdTable, gScriptCmdTableEnd);
     sGlobalScriptContextStatus = CONTEXT_SHUTDOWN;
+    FadeOutLoopingSE();
 }
 
 // Runs the script until the script makes a wait* call, then returns true if
@@ -295,6 +296,7 @@ bool8 ScriptContext_RunScript(void)
     {
         sGlobalScriptContextStatus = CONTEXT_SHUTDOWN;
         UnlockPlayerFieldControls();
+        FadeOutLoopingSE();
         return FALSE;
     }
 

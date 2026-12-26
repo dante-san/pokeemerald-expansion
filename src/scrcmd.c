@@ -53,6 +53,7 @@
 #include "script_pokemon_util.h"
 #include "shop.h"
 #include "slot_machine.h"
+#include "m4a.h"
 #include "sound.h"
 #include "string_util.h"
 #include "text.h"
@@ -63,6 +64,7 @@
 #include "list_menu.h"
 #include "malloc.h"
 #include "battle.h"
+#include "constants/songs.h"
 #include "constants/comparison_operators.h"
 #include "constants/event_objects.h"
 #include "constants/map_types.h"
@@ -1146,6 +1148,31 @@ bool8 ScrCmd_getpartysize(struct ScriptContext *ctx)
     return FALSE;
 }
 
+// Some sound effects go round for ever: the engine, the wind. A scene may leave one running, and whatever waits
+// for the sound to finish afterwards (picking up an item, for one) would then wait for ever.
+static EWRAM_DATA u16 sLoopingSE = 0;
+
+static struct MusicPlayerInfo *LoopingSEPlayer(void)
+{
+    if (sLoopingSE == 0)
+        return NULL;
+    if (gMPlayInfo_SE1.songHeader == gSongTable[sLoopingSE].header && !(gMPlayInfo_SE1.status & MUSICPLAYER_STATUS_PAUSE))
+        return &gMPlayInfo_SE1;
+    if (gMPlayInfo_SE2.songHeader == gSongTable[sLoopingSE].header && !(gMPlayInfo_SE2.status & MUSICPLAYER_STATUS_PAUSE))
+        return &gMPlayInfo_SE2;
+    return NULL;
+}
+
+// When the scene is over, so is its engine or its wind. It dies away in about two seconds.
+void FadeOutLoopingSE(void)
+{
+    struct MusicPlayerInfo *player = LoopingSEPlayer();
+
+    if (player != NULL)
+        m4aMPlayFadeOut(player, 8);
+    sLoopingSE = 0;
+}
+
 bool8 ScrCmd_playse(struct ScriptContext *ctx)
 {
     u32 songId = ScriptReadHalfword(ctx);
@@ -1153,12 +1180,14 @@ bool8 ScrCmd_playse(struct ScriptContext *ctx)
     Script_RequestEffects(SCREFF_V1 | SCREFF_HARDWARE);
 
     PlaySE(songId);
+    if (songId == SE_TRUCK_MOVE || songId == SE_M_GUST)
+        sLoopingSE = songId;
     return FALSE;
 }
 
 static bool8 WaitForSoundEffectFinish(void)
 {
-    if (!IsSEPlaying())
+    if (!IsSEPlaying() || LoopingSEPlayer() != NULL)
         return TRUE;
     else
         return FALSE;
