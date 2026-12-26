@@ -444,10 +444,6 @@ SimlipalCrown_EventScript_Sign34::
 	msgbox SimlipalCrown_Text_82, MSGBOX_SIGN
 	end
 
-SimlipalCrown_EventScript_Sign35::
-	msgbox SimlipalCrown_Text_83, MSGBOX_SIGN
-	end
-
 SimlipalCrown_Text_1:
 	.string "THE GAP. Children under seven: hold a\n"
 	.string "hand. Everybody else: hold a hand.$"
@@ -834,24 +830,20 @@ SimlipalCrown_Text_78:
 	.string "“If it’s about the goat, I’m OUT.”$"
 
 SimlipalCrown_Text_79:
-	.string "A window full of paper birds. One’s got a\n"
-	.string "bus ticket for a tail.$"
-
-SimlipalCrown_Text_80:
 	.string "Three generations of slippers. The\n"
 	.string "smallest pair’s on the wrong feet, even\l"
 	.string "with nobody in them.$"
 
-SimlipalCrown_Text_81:
+SimlipalCrown_Text_80:
 	.string "It smells of chalk and wet socks. “MISS\n"
 	.string "KANDEI. If I’m not here, I’m there.”$"
 
-SimlipalCrown_Text_82:
+SimlipalCrown_Text_81:
 	.string "Somebody’s singing the times tables, to\n"
 	.string "the tune of something that used to be\l"
 	.string "sad.$"
 
-SimlipalCrown_Text_83:
+SimlipalCrown_Text_82:
 	.string "“BHIMA’S JAM.” And under that: “Yes, I\n"
 	.string "KNOW it’s dripping on you. That’s\l"
 	.string "advertising.”$"

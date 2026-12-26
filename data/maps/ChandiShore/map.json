@@ -587,6 +587,13 @@
       "elevation": 0,
       "dest_map": "MAP_CHANDI_SUDAM",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 39,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_CHANDI_BELLS",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -646,14 +653,6 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "ChandiShore_EventScript_Board"
-    },
-    {
-      "type": "sign",
-      "x": 39,
-      "y": 24,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "ChandiShore_EventScript_Sign8"
     }
   ]
 }

@@ -475,6 +475,13 @@
       "elevation": 0,
       "dest_map": "MAP_SIMLIPAL_BOAT",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 43,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_DALAGAON_BIRDS",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -721,7 +728,7 @@
     },
     {
       "type": "sign",
-      "x": 43,
+      "x": 53,
       "y": 25,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -729,19 +736,11 @@
     },
     {
       "type": "sign",
-      "x": 53,
-      "y": 25,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "SimlipalCrown_EventScript_Sign32"
-    },
-    {
-      "type": "sign",
       "x": 14,
       "y": 42,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "SimlipalCrown_EventScript_Sign33"
+      "script": "SimlipalCrown_EventScript_Sign32"
     },
     {
       "type": "sign",
@@ -749,7 +748,7 @@
       "y": 41,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "SimlipalCrown_EventScript_Sign34"
+      "script": "SimlipalCrown_EventScript_Sign33"
     },
     {
       "type": "sign",
@@ -757,7 +756,7 @@
       "y": 43,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "SimlipalCrown_EventScript_Sign35"
+      "script": "SimlipalCrown_EventScript_Sign34"
     }
   ]
 }

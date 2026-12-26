@@ -49,7 +49,7 @@
       "x": 4,
       "y": 5,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -58,9 +58,23 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_KHORDHA_SIX_UPENDRA",
+      "graphics_id": "OBJ_EVENT_GFX_LINE_FISHER",
+      "x": 7,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KhordhaSix_EventScript_Upendra",
+      "flag": "FLAG_TEMP_12"
+    },
+    {
       "local_id": "LOCALID_KHORDHA_SIX_GUARD",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(STOUTLAND)",
-      "x": 4,
+      "x": 3,
       "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_CHAKRA_LIFE",
@@ -89,7 +103,7 @@
       "y": 7,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "KhordhaSix_EventScript_Sign1"
+      "script": "KhordhaSix_EventScript_Sandals"
     },
     {
       "type": "sign",
@@ -97,7 +111,7 @@
       "y": 7,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "KhordhaSix_EventScript_Sign1"
+      "script": "KhordhaSix_EventScript_Sandals"
     }
   ]
 }

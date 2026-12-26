@@ -4327,5 +4327,77 @@ const struct Tileset gTileset_KhordhaHomesB =
     .metatileAttributes = gMetatileAttributes_KhordhaHomesB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_KinCity =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KinCity,
+    .palettes = gTilesetPalettes_KinCity,
+    .metatiles = gMetatiles_KinCity,
+    .metatileAttributes = gMetatileAttributes_KinCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KinCityB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KinCityB,
+    .palettes = gTilesetPalettes_KinCity,
+    .metatiles = gMetatiles_KinCityB,
+    .metatileAttributes = gMetatileAttributes_KinCityB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KinWood =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KinWood,
+    .palettes = gTilesetPalettes_KinWood,
+    .metatiles = gMetatiles_KinWood,
+    .metatileAttributes = gMetatileAttributes_KinWood,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KinWoodB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KinWoodB,
+    .palettes = gTilesetPalettes_KinWood,
+    .metatiles = gMetatiles_KinWoodB,
+    .metatileAttributes = gMetatileAttributes_KinWoodB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KinSteel =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KinSteel,
+    .palettes = gTilesetPalettes_KinSteel,
+    .metatiles = gMetatiles_KinSteel,
+    .metatileAttributes = gMetatileAttributes_KinSteel,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KinSteelB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KinSteelB,
+    .palettes = gTilesetPalettes_KinSteel,
+    .metatiles = gMetatiles_KinSteelB,
+    .metatileAttributes = gMetatileAttributes_KinSteelB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

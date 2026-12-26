@@ -407,6 +407,20 @@
       "elevation": 0,
       "dest_map": "MAP_KORAPUT_ROAD",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 30,
+      "y": 58,
+      "elevation": 0,
+      "dest_map": "MAP_SAMBALPUR_MAP",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 15,
+      "y": 29,
+      "elevation": 0,
+      "dest_map": "MAP_SAMBALPUR_CHAIR",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -509,19 +523,11 @@
     },
     {
       "type": "sign",
-      "x": 15,
-      "y": 29,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign13"
-    },
-    {
-      "type": "sign",
       "x": 14,
       "y": 58,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign14"
+      "script": "Sambalpur_EventScript_Sign13"
     },
     {
       "type": "sign",
@@ -529,15 +535,7 @@
       "y": 58,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign15"
-    },
-    {
-      "type": "sign",
-      "x": 30,
-      "y": 58,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign16"
+      "script": "Sambalpur_EventScript_Sign14"
     },
     {
       "type": "sign",
@@ -545,7 +543,7 @@
       "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign17"
+      "script": "Sambalpur_EventScript_Sign15"
     },
     {
       "type": "sign",
@@ -553,7 +551,7 @@
       "y": 39,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign18"
+      "script": "Sambalpur_EventScript_Sign16"
     },
     {
       "type": "sign",
@@ -561,7 +559,7 @@
       "y": 39,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign19"
+      "script": "Sambalpur_EventScript_Sign17"
     },
     {
       "type": "sign",
@@ -569,7 +567,7 @@
       "y": 38,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign20"
+      "script": "Sambalpur_EventScript_Sign18"
     },
     {
       "type": "sign",
@@ -577,7 +575,7 @@
       "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign21"
+      "script": "Sambalpur_EventScript_Sign19"
     },
     {
       "type": "sign",
@@ -585,7 +583,7 @@
       "y": 55,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign22"
+      "script": "Sambalpur_EventScript_Sign20"
     },
     {
       "type": "sign",
@@ -593,7 +591,7 @@
       "y": 56,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign23"
+      "script": "Sambalpur_EventScript_Sign21"
     },
     {
       "type": "sign",
@@ -601,7 +599,7 @@
       "y": 56,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sambalpur_EventScript_Sign24"
+      "script": "Sambalpur_EventScript_Sign22"
     }
   ]
 }

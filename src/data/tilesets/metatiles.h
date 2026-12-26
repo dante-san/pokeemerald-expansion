@@ -868,5 +868,17 @@ const u16 gMetatiles_KhordhaHomes[] = INCBIN_U16("data/tilesets/primary/khordha_
 const u16 gMetatileAttributes_KhordhaHomes[] = INCBIN_U16("data/tilesets/primary/khordha_homes/metatile_attributes.bin");
 const u16 gMetatiles_KhordhaHomesB[] = INCBIN_U16("data/tilesets/secondary/khordha_homes_b/metatiles.bin");
 const u16 gMetatileAttributes_KhordhaHomesB[] = INCBIN_U16("data/tilesets/secondary/khordha_homes_b/metatile_attributes.bin");
+const u16 gMetatiles_KinCity[] = INCBIN_U16("data/tilesets/primary/kin_city/metatiles.bin");
+const u16 gMetatileAttributes_KinCity[] = INCBIN_U16("data/tilesets/primary/kin_city/metatile_attributes.bin");
+const u16 gMetatiles_KinCityB[] = INCBIN_U16("data/tilesets/secondary/kin_city_b/metatiles.bin");
+const u16 gMetatileAttributes_KinCityB[] = INCBIN_U16("data/tilesets/secondary/kin_city_b/metatile_attributes.bin");
+const u16 gMetatiles_KinWood[] = INCBIN_U16("data/tilesets/primary/kin_wood/metatiles.bin");
+const u16 gMetatileAttributes_KinWood[] = INCBIN_U16("data/tilesets/primary/kin_wood/metatile_attributes.bin");
+const u16 gMetatiles_KinWoodB[] = INCBIN_U16("data/tilesets/secondary/kin_wood_b/metatiles.bin");
+const u16 gMetatileAttributes_KinWoodB[] = INCBIN_U16("data/tilesets/secondary/kin_wood_b/metatile_attributes.bin");
+const u16 gMetatiles_KinSteel[] = INCBIN_U16("data/tilesets/primary/kin_steel/metatiles.bin");
+const u16 gMetatileAttributes_KinSteel[] = INCBIN_U16("data/tilesets/primary/kin_steel/metatile_attributes.bin");
+const u16 gMetatiles_KinSteelB[] = INCBIN_U16("data/tilesets/secondary/kin_steel_b/metatiles.bin");
+const u16 gMetatileAttributes_KinSteelB[] = INCBIN_U16("data/tilesets/secondary/kin_steel_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

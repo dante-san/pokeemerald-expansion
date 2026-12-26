@@ -11622,6 +11622,237 @@
       "border_filepath": "data/layouts/BhubaneswarFlute/border.bin",
       "blockdata_filepath": "data/layouts/BhubaneswarFlute/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_LATCH",
+      "name": "CuttackLatch_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinCity",
+      "secondary_tileset": "gTileset_KinCityB",
+      "border_filepath": "data/layouts/CuttackLatch/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackLatch/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_BANGLE",
+      "name": "CuttackBangle_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinCity",
+      "secondary_tileset": "gTileset_KinCityB",
+      "border_filepath": "data/layouts/CuttackBangle/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackBangle/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CUTTACK_TIN",
+      "name": "CuttackTin_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinCity",
+      "secondary_tileset": "gTileset_KinCityB",
+      "border_filepath": "data/layouts/CuttackTin/border.bin",
+      "blockdata_filepath": "data/layouts/CuttackTin/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_RUPA_MARKS",
+      "name": "RupaMarks_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinCity",
+      "secondary_tileset": "gTileset_KinCityB",
+      "border_filepath": "data/layouts/RupaMarks/border.bin",
+      "blockdata_filepath": "data/layouts/RupaMarks/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_RUPA_SPEECH",
+      "name": "RupaSpeech_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinCity",
+      "secondary_tileset": "gTileset_KinCityB",
+      "border_filepath": "data/layouts/RupaSpeech/border.bin",
+      "blockdata_filepath": "data/layouts/RupaSpeech/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_RUPA_WHITES",
+      "name": "RupaWhites_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinCity",
+      "secondary_tileset": "gTileset_KinCityB",
+      "border_filepath": "data/layouts/RupaWhites/border.bin",
+      "blockdata_filepath": "data/layouts/RupaWhites/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHANDI_BELLS",
+      "name": "ChandiBells_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinCity",
+      "secondary_tileset": "gTileset_KinCityB",
+      "border_filepath": "data/layouts/ChandiBells/border.bin",
+      "blockdata_filepath": "data/layouts/ChandiBells/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_SONG",
+      "name": "SimlipalSong_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinWood",
+      "secondary_tileset": "gTileset_KinWoodB",
+      "border_filepath": "data/layouts/SimlipalSong/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalSong/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SIMLIPAL_PRINTS",
+      "name": "SimlipalPrints_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinWood",
+      "secondary_tileset": "gTileset_KinWoodB",
+      "border_filepath": "data/layouts/SimlipalPrints/border.bin",
+      "blockdata_filepath": "data/layouts/SimlipalPrints/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DALAGAON_BIRDS",
+      "name": "DalagaonBirds_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinWood",
+      "secondary_tileset": "gTileset_KinWoodB",
+      "border_filepath": "data/layouts/DalagaonBirds/border.bin",
+      "blockdata_filepath": "data/layouts/DalagaonBirds/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NUA_KHEER",
+      "name": "NuaKheer_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinWood",
+      "secondary_tileset": "gTileset_KinWoodB",
+      "border_filepath": "data/layouts/NuaKheer/border.bin",
+      "blockdata_filepath": "data/layouts/NuaKheer/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NUA_CHAIR",
+      "name": "NuaChair_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinWood",
+      "secondary_tileset": "gTileset_KinWoodB",
+      "border_filepath": "data/layouts/NuaChair/border.bin",
+      "blockdata_filepath": "data/layouts/NuaChair/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SUNDARBANS_DOOR",
+      "name": "SundarbansDoor_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinWood",
+      "secondary_tileset": "gTileset_KinWoodB",
+      "border_filepath": "data/layouts/SundarbansDoor/border.bin",
+      "blockdata_filepath": "data/layouts/SundarbansDoor/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROURKELA_SHIFT",
+      "name": "RourkelaShift_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinSteel",
+      "secondary_tileset": "gTileset_KinSteelB",
+      "border_filepath": "data/layouts/RourkelaShift/border.bin",
+      "blockdata_filepath": "data/layouts/RourkelaShift/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROURKELA_NIGHT",
+      "name": "RourkelaNight_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinSteel",
+      "secondary_tileset": "gTileset_KinSteelB",
+      "border_filepath": "data/layouts/RourkelaNight/border.bin",
+      "blockdata_filepath": "data/layouts/RourkelaNight/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROURKELA_CLOCKS",
+      "name": "RourkelaClocks_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinSteel",
+      "secondary_tileset": "gTileset_KinSteelB",
+      "border_filepath": "data/layouts/RourkelaClocks/border.bin",
+      "blockdata_filepath": "data/layouts/RourkelaClocks/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROURKELA_TUBA",
+      "name": "RourkelaTuba_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinSteel",
+      "secondary_tileset": "gTileset_KinSteelB",
+      "border_filepath": "data/layouts/RourkelaTuba/border.bin",
+      "blockdata_filepath": "data/layouts/RourkelaTuba/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAMBALPUR_MAP",
+      "name": "SambalpurMap_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinSteel",
+      "secondary_tileset": "gTileset_KinSteelB",
+      "border_filepath": "data/layouts/SambalpurMap/border.bin",
+      "blockdata_filepath": "data/layouts/SambalpurMap/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SAMBALPUR_CHAIR",
+      "name": "SambalpurChair_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinWood",
+      "secondary_tileset": "gTileset_KinWoodB",
+      "border_filepath": "data/layouts/SambalpurChair/border.bin",
+      "blockdata_filepath": "data/layouts/SambalpurChair/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT_WHISTLE",
+      "name": "KoraputWhistle_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KinSteel",
+      "secondary_tileset": "gTileset_KinSteelB",
+      "border_filepath": "data/layouts/KoraputWhistle/border.bin",
+      "blockdata_filepath": "data/layouts/KoraputWhistle/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KORAPUT_CHAIRS",
+      "name": "KoraputChairs_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_KinSteel",
+      "secondary_tileset": "gTileset_KinSteelB",
+      "border_filepath": "data/layouts/KoraputChairs/border.bin",
+      "blockdata_filepath": "data/layouts/KoraputChairs/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

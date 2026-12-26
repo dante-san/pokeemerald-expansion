@@ -111,10 +111,6 @@ Sundarbans_EventScript_Sign3::
 	msgbox Sundarbans_Text_12, MSGBOX_SIGN
 	end
 
-Sundarbans_EventScript_Sign4::
-	msgbox Sundarbans_Text_13, MSGBOX_SIGN
-	end
-
 Sundarbans_EventScript_Goat2::
 	lock
 	faceplayer
@@ -122,7 +118,7 @@ Sundarbans_EventScript_Goat2::
 	playmoncry SPECIES_SKIDDO, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Sundarbans_Text_14, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_13, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -132,25 +128,25 @@ Sundarbans_EventScript_Gate::
 	faceplayer
 	setspeaker NULL
 	setspeaker NULL
+	msgbox Sundarbans_Text_14, MSGBOX_DEFAULT
+	setspeaker NULL
 	msgbox Sundarbans_Text_15, MSGBOX_DEFAULT
 	setspeaker NULL
 	msgbox Sundarbans_Text_16, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox Sundarbans_Text_17, MSGBOX_DEFAULT
 	release
 	end
 
 Sundarbans_EventScript_Anjali::
-	trainerbattle_single TRAINER_CH_ANJALI2, Sundarbans_Text_18, Sundarbans_Text_19
+	trainerbattle_single TRAINER_CH_ANJALI2, Sundarbans_Text_17, Sundarbans_Text_18
 	setspeaker Name_Anjali2
-	msgbox Sundarbans_Text_20, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_19, MSGBOX_DEFAULT
 	release
 	end
 
 Sundarbans_EventScript_Subir::
-	trainerbattle_single TRAINER_CH_SUBIR2, Sundarbans_Text_21, Sundarbans_Text_22
+	trainerbattle_single TRAINER_CH_SUBIR2, Sundarbans_Text_20, Sundarbans_Text_21
 	setspeaker Name_Subir2
-	msgbox Sundarbans_Text_23, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_22, MSGBOX_DEFAULT
 	release
 	end
 
@@ -159,57 +155,57 @@ Sundarbans_EventScript_Rokeya::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL10, Sundarbans_EventScript_Rokeya_after
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_24, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_23, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	setspeaker NULL
+	msgbox Sundarbans_Text_24, MSGBOX_DEFAULT
+	setspeaker Name_Rokeya
 	msgbox Sundarbans_Text_25, MSGBOX_DEFAULT
 	setspeaker Name_Rokeya
 	msgbox Sundarbans_Text_26, MSGBOX_DEFAULT
-	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_27, MSGBOX_DEFAULT
 	delay 30
-	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_28
+	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_27
 	waitmovement 0
 	delay 30
+	setspeaker Name_Rokeya
+	msgbox Sundarbans_Text_28, MSGBOX_DEFAULT
 	setspeaker Name_Rokeya
 	msgbox Sundarbans_Text_29, MSGBOX_DEFAULT
-	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_30, MSGBOX_DEFAULT
 	delay 40
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_31, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_30, MSGBOX_DEFAULT
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_32, MSGBOX_DEFAULT
-	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_33
+	msgbox Sundarbans_Text_31, MSGBOX_DEFAULT
+	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_32
 	waitmovement 0
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_34, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_33, MSGBOX_DEFAULT
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_35, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_34, MSGBOX_DEFAULT
 	closemessage
 	setspeaker NULL
 	setvar VAR_LAST_TALKED, LOCALID_SUNDARBANS_ROKEYA
-	trainerbattle_no_intro TRAINER_CH_ROKEYA2, Sundarbans_Text_36
+	trainerbattle_no_intro TRAINER_CH_ROKEYA2, Sundarbans_Text_35
 	delay 30
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_37, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_36, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_38
+	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_37
 	waitmovement 0
 	delay 60
 	setspeaker NULL
+	msgbox Sundarbans_Text_38, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Rokeya
 	msgbox Sundarbans_Text_39, MSGBOX_DEFAULT
 	delay 40
 	setspeaker Name_Rokeya
 	msgbox Sundarbans_Text_40, MSGBOX_DEFAULT
-	delay 40
-	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_41, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	setspeaker NULL
-	msgbox Sundarbans_Text_42, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_41, MSGBOX_DEFAULT
 	closemessage
 	playse SE_SWITCH
 	delay 40
@@ -218,15 +214,15 @@ Sundarbans_EventScript_Rokeya::
 	playse SE_M_THUNDERBOLT
 	delay 60
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_43, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_42, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playmoncry SPECIES_RAIKOU, CRY_MODE_NORMAL
-	applymovement LOCALID_SUNDARBANS_RAIKOU, Sundarbans_Movement_44
+	applymovement LOCALID_SUNDARBANS_RAIKOU, Sundarbans_Movement_43
 	waitmovement 0
 	waitmoncry
 	setspeaker NULL
-	msgbox Sundarbans_Text_45, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_44, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	playse SE_THUNDER
@@ -236,20 +232,20 @@ Sundarbans_EventScript_Rokeya::
 	fadescreen FADE_FROM_WHITE
 	delay 60
 	setspeaker NULL
-	msgbox Sundarbans_Text_46, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_45, MSGBOX_DEFAULT
 	delay 60
-	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_47
+	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_46
 	waitmovement 0
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_48, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_47, MSGBOX_DEFAULT
 	delay 60
-	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_49
+	applymovement LOCALID_SUNDARBANS_ROKEYA, Sundarbans_Movement_48
 	waitmovement 0
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_50, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_49, MSGBOX_DEFAULT
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_BADGE
-	message Sundarbans_Text_51
+	message Sundarbans_Text_50
 	waitfanfare
 	waitmessage
 	waitbuttonpress
@@ -262,6 +258,8 @@ Sundarbans_EventScript_Rokeya_tm::
 	goto_if_eq VAR_RESULT, FALSE, Sundarbans_EventScript_Rokeya_bagfull
 	setflag FLAG_CH_TM_ROKEYA
 	setspeaker Name_Rokeya
+	msgbox Sundarbans_Text_51, MSGBOX_DEFAULT
+	setspeaker Name_Rokeya
 	msgbox Sundarbans_Text_52, MSGBOX_DEFAULT
 	setspeaker Name_Rokeya
 	msgbox Sundarbans_Text_53, MSGBOX_DEFAULT
@@ -269,21 +267,19 @@ Sundarbans_EventScript_Rokeya_tm::
 	msgbox Sundarbans_Text_54, MSGBOX_DEFAULT
 	setspeaker Name_Rokeya
 	msgbox Sundarbans_Text_55, MSGBOX_DEFAULT
-	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_56, MSGBOX_DEFAULT
 	release
 	end
 Sundarbans_EventScript_Rokeya_bagfull::
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_57, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_56, MSGBOX_DEFAULT
 	release
 	end
 Sundarbans_EventScript_Rokeya_after::
 	goto_if_unset FLAG_CH_TM_ROKEYA, Sundarbans_EventScript_Rokeya_tm
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_58, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_57, MSGBOX_DEFAULT
 	setspeaker Name_Rokeya
-	msgbox Sundarbans_Text_59, MSGBOX_DEFAULT
+	msgbox Sundarbans_Text_58, MSGBOX_DEFAULT
 	release
 	end
 
@@ -400,102 +396,97 @@ Sundarbans_Text_12:
 	.string "isn’t. “It’s going to rain ONE day.”$"
 
 Sundarbans_Text_13:
-	.string "Kalu and wife, it says. Under it,\n"
-	.string "somebody’s added a third face, in chalk.\l"
-	.string "It’s smiling at the other two.$"
-
-Sundarbans_Text_14:
 	.string "It’s eating a mask. It’s started with\n"
 	.string "the nose.$"
 
-Sundarbans_Text_15:
+Sundarbans_Text_14:
 	.string "“No further. There’s a… there’s a\n"
 	.string "tiger.”$"
 
-Sundarbans_Text_16:
+Sundarbans_Text_15:
 	.string "They look at one another.$"
 
-Sundarbans_Text_17:
+Sundarbans_Text_16:
 	.string "“Two tigers,” says the other one.$"
 
-Sundarbans_Text_18:
+Sundarbans_Text_17:
 	.string "{SPEAKER SP_NAME_ANJALI2}You’ve been in the clinic. You smell of\n"
 	.string "it. …She doesn’t let US help with the\l"
 	.string "patients.$"
 
-Sundarbans_Text_19:
+Sundarbans_Text_18:
 	.string "All right. ALL right. I’ve got a stitch.$"
 
-Sundarbans_Text_20:
+Sundarbans_Text_19:
 	.string "I was a ward sister. In Khulna. We’d no\n"
 	.string "power, and I held a torch in my teeth\l"
 	.string "for six hours.\p"
 	.string "I know what she’s doing it for. I’d just\n"
 	.string "like it to stop making that NOISE.$"
 
-Sundarbans_Text_21:
+Sundarbans_Text_20:
 	.string "{SPEAKER SP_NAME_SUBIR2}Don’t touch the posts. Don’t touch the\n"
 	.string "mud NEAR the posts. I had eyebrows on\l"
 	.string "Monday.$"
 
-Sundarbans_Text_22:
+Sundarbans_Text_21:
 	.string "I’m going to go and sit in some water.$"
 
-Sundarbans_Text_23:
+Sundarbans_Text_22:
 	.string "It hasn’t lain down. Not once. I bring it\n"
 	.string "fish, and it just looks at the river.\p"
 	.string "I can’t look at it any more. So I look at\n"
 	.string "the river as well.$"
 
-Sundarbans_Text_24:
+Sundarbans_Text_23:
 	.string "Don’t stand on the copper.$"
 
-Sundarbans_Text_25:
+Sundarbans_Text_24:
 	.string "It’s inside, on its feet. It looks at you,\n"
 	.string "and then it looks past you. There’s a\l"
 	.string "sound coming off it, very low, like a\l"
 	.string "fridge in the next room.$"
 
-Sundarbans_Text_26:
+Sundarbans_Text_25:
 	.string "You did my four. Shefali rang. You read\n"
 	.string "the chart first. Nobody ever reads the\l"
 	.string "chart first.$"
 
-Sundarbans_Text_27:
+Sundarbans_Text_26:
 	.string "This is my fifth. It’s not in the book.$"
 
-Sundarbans_Movement_28:
+Sundarbans_Movement_27:
 	walk_in_place_faster_up
 	step_end
 
-Sundarbans_Text_29:
+Sundarbans_Text_28:
 	.string "The night the water came over, I’d got\n"
 	.string "four vials on this side. The other sixty\l"
 	.string "were in the fridge at Gosaba. You can\l"
 	.string "see Gosaba. It’s THERE. It’s got a light\l"
 	.string "on.$"
 
-Sundarbans_Text_30:
+Sundarbans_Text_29:
 	.string "Snakes climb, you know, when it floods.\n"
 	.string "They go up the same trees as everybody\l"
 	.string "else. There were nineteen people. I had\l"
 	.string "four vials. I’d a torch, and I went along,\l"
 	.string "and I… picked.$"
 
-Sundarbans_Text_31:
+Sundarbans_Text_30:
 	.string "And at about three, THIS came. It went\n"
 	.string "over that river in one jump. As if it\l"
 	.string "weren’t there.$"
 
-Sundarbans_Text_32:
+Sundarbans_Text_31:
 	.string "I thought, why’s it YOU that can do\n"
 	.string "that?$"
 
-Sundarbans_Movement_33:
+Sundarbans_Movement_32:
 	walk_in_place_faster_down
 	step_end
 
-Sundarbans_Text_34:
+Sundarbans_Text_33:
 	.string "He says that if there’s a storm in the\n"
 	.string "iron, it’s a storm that isn’t on\l"
 	.string "somebody’s roof. And I know what it\l"
@@ -504,115 +495,115 @@ Sundarbans_Text_34:
 	.string "you. It’s only ever how much. So I’ve\l"
 	.string "been telling myself it’s a small dose.$"
 
-Sundarbans_Text_35:
+Sundarbans_Text_34:
 	.string "Go on, then. You’ve come to take it off\n"
 	.string "me. Everybody’s always in such a hurry.$"
 
-Sundarbans_Text_36:
+Sundarbans_Text_35:
 	.string "Well. There’s nothing the matter with\n"
 	.string "YOU.$"
 
-Sundarbans_Text_37:
+Sundarbans_Text_36:
 	.string "Five patients. Not one of them’s asked\n"
 	.string "me for anything. That one’s never\l"
 	.string "asked.$"
 
-Sundarbans_Movement_38:
+Sundarbans_Movement_37:
 	walk_in_place_faster_up
 	step_end
 
-Sundarbans_Text_39:
+Sundarbans_Text_38:
 	.string "It hasn’t lain down. It hasn’t shut its\n"
 	.string "eyes. It’s looking across the water at\l"
 	.string "the light.$"
 
-Sundarbans_Text_40:
+Sundarbans_Text_39:
 	.string "When they’ve been bitten, you sit with\n"
 	.string "them. You talk. You say, don’t go to\l"
 	.string "sleep. Whatever you do, don’t go to\l"
 	.string "sleep. Stay with me.$"
 
-Sundarbans_Text_41:
+Sundarbans_Text_40:
 	.string "I’ve been coming here every night for\n"
 	.string "four months, and saying that.$"
 
-Sundarbans_Text_42:
+Sundarbans_Text_41:
 	.string "She gets something out of her bag. It’s\n"
 	.string "only pliers. They’ve got a plaster round\l"
 	.string "the handle.$"
 
-Sundarbans_Text_43:
+Sundarbans_Text_42:
 	.string "Go on. It’s all right. You can go.$"
 
-Sundarbans_Movement_44:
+Sundarbans_Movement_43:
 	walk_down
 	step_end
 
-Sundarbans_Text_45:
+Sundarbans_Text_44:
 	.string "It stops in front of her. All her hair\n"
 	.string "stands up, very slowly. It puts its head\l"
 	.string "down, and leans it on her, for about as\l"
 	.string "long as you’d hold a wrist.$"
 
-Sundarbans_Text_46:
+Sundarbans_Text_45:
 	.string "On the far side of the river, by the\n"
 	.string "light, something’s lying down.$"
 
-Sundarbans_Movement_47:
+Sundarbans_Movement_46:
 	walk_in_place_faster_right
 	step_end
 
-Sundarbans_Text_48:
+Sundarbans_Text_47:
 	.string "It’s across.$"
 
-Sundarbans_Movement_49:
+Sundarbans_Movement_48:
 	walk_in_place_faster_left
 	step_end
 
-Sundarbans_Text_50:
+Sundarbans_Text_49:
 	.string "So that’s how you do it.$"
 
-Sundarbans_Text_51:
+Sundarbans_Text_50:
 	.string "{PLAYER} received the Remedy Seal from\n"
 	.string "Rupsa!$"
 
-Sundarbans_Text_52:
+Sundarbans_Text_51:
 	.string "Sludge Bomb. Read the label. Then read\n"
 	.string "it again.$"
 
-Sundarbans_Text_53:
+Sundarbans_Text_52:
 	.string "I’m going round the houses, now. All\n"
 	.string "fifteen. I know the way.$"
 
-Sundarbans_Text_54:
+Sundarbans_Text_53:
 	.string "Listen to me. The cord went to him at\n"
 	.string "New Year. You twist it out of the mane,\l"
 	.string "and it’s got its voice in it, and he\l"
 	.string "THANKED me. He thought it was rope. I’ll\l"
 	.string "write to him. I’m a coward, so I’ll write.$"
 
-Sundarbans_Text_55:
+Sundarbans_Text_54:
 	.string "There are five of us. Hiren’s next, up\n"
 	.string "the big river, on Majuli. The bank goes a\l"
 	.string "bit more every year. He’s got the one\l"
 	.string "that makes the lightning fall UP.$"
 
-Sundarbans_Text_56:
+Sundarbans_Text_55:
 	.string "Take him this from me. Tell him it’s what\n"
 	.string "I should’ve said to him before. “How are\l"
 	.string "you sleeping?”$"
 
-Sundarbans_Text_57:
+Sundarbans_Text_56:
 	.string "You’ve no room. Come back. I’m not hard\n"
 	.string "to find. I’m the one with the bag.$"
 
-Sundarbans_Text_58:
+Sundarbans_Text_57:
 	.string "They’ve moved the fridge. It’s on THIS\n"
 	.string "side, now. I went to Gosaba, and I stood\l"
 	.string "in front of the man’s desk till he got\l"
 	.string "embarrassed.$"
 
-Sundarbans_Text_59:
+Sundarbans_Text_58:
 	.string "It comes back, some nights. It lies down\n"
 	.string "over there, where I can see it. I say, go\l"
 	.string "to SLEEP.$"

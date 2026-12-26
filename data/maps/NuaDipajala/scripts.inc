@@ -15,6 +15,8 @@ NuaDipajala_OnTransition:
 	call NuaDipajala_EventScript_Show_TEMP_14
 	setflag FLAG_TEMP_15
 	call NuaDipajala_EventScript_Show_TEMP_15
+	setflag FLAG_TEMP_16
+	call NuaDipajala_EventScript_Show_TEMP_16
 	call NuaDipajala_EventScript_Dark
 	call NuaDipajala_EventScript_Busy
 	end
@@ -38,20 +40,30 @@ NuaDipajala_EventScript_Show_TEMP_13::
 
 NuaDipajala_EventScript_Show_TEMP_14::
 	goto_if_unset FLAG_CH_V_HOME, NuaDipajala_EventScript_Show_TEMP_14No
-	goto_if_set FLAG_CH_KUM_GO, NuaDipajala_EventScript_Show_TEMP_14No
+	goto_if_eq VAR_0x8000, TIME_MORNING, NuaDipajala_EventScript_Show_TEMP_141
+	goto_if_eq VAR_0x8000, TIME_DAY, NuaDipajala_EventScript_Show_TEMP_141
+	goto NuaDipajala_EventScript_Show_TEMP_14No
+NuaDipajala_EventScript_Show_TEMP_141:
 	clearflag FLAG_TEMP_14
 NuaDipajala_EventScript_Show_TEMP_14No:
 	return
 
 NuaDipajala_EventScript_Show_TEMP_15::
-	goto_if_eq VAR_0x8000, TIME_MORNING, NuaDipajala_EventScript_Show_TEMP_150
-	goto_if_eq VAR_0x8000, TIME_DAY, NuaDipajala_EventScript_Show_TEMP_150
-	goto_if_eq VAR_0x8000, TIME_NIGHT, NuaDipajala_EventScript_Show_TEMP_150
-	goto NuaDipajala_EventScript_Show_TEMP_15No
-NuaDipajala_EventScript_Show_TEMP_150:
-	goto_if_unset FLAG_CH_KUM_GO, NuaDipajala_EventScript_Show_TEMP_15No
+	goto_if_unset FLAG_CH_V_HOME, NuaDipajala_EventScript_Show_TEMP_15No
+	goto_if_set FLAG_CH_KUM_GO, NuaDipajala_EventScript_Show_TEMP_15No
 	clearflag FLAG_TEMP_15
 NuaDipajala_EventScript_Show_TEMP_15No:
+	return
+
+NuaDipajala_EventScript_Show_TEMP_16::
+	goto_if_eq VAR_0x8000, TIME_MORNING, NuaDipajala_EventScript_Show_TEMP_160
+	goto_if_eq VAR_0x8000, TIME_DAY, NuaDipajala_EventScript_Show_TEMP_160
+	goto_if_eq VAR_0x8000, TIME_NIGHT, NuaDipajala_EventScript_Show_TEMP_160
+	goto NuaDipajala_EventScript_Show_TEMP_16No
+NuaDipajala_EventScript_Show_TEMP_160:
+	goto_if_unset FLAG_CH_KUM_GO, NuaDipajala_EventScript_Show_TEMP_16No
+	clearflag FLAG_TEMP_16
+NuaDipajala_EventScript_Show_TEMP_16No:
 	return
 
 NuaDipajala_EventScript_Dark::
@@ -1020,19 +1032,11 @@ NuaDipajala_EventScript_Sign16::
 	msgbox NuaDipajala_Text_156, MSGBOX_SIGN
 	end
 
-NuaDipajala_EventScript_Sign17::
-	msgbox NuaDipajala_Text_157, MSGBOX_SIGN
-	end
-
-NuaDipajala_EventScript_Sign18::
-	msgbox NuaDipajala_Text_158, MSGBOX_SIGN
-	end
-
 NuaDipajala_EventScript_Bidyadhar::
 	lock
 	faceplayer
 	setspeaker Name_Bidyadhar
-	msgbox NuaDipajala_Text_159, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_157, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1041,47 +1045,47 @@ NuaDipajala_EventScript_Kumudini::
 	faceplayer
 	goto_if_set FLAG_CH_LOW_BELLS, NuaDipajala_EventScript_Kumudini_bells
 	setspeaker Name_Kumudini
+	msgbox NuaDipajala_Text_158, MSGBOX_DEFAULT
+	setspeaker Name_Kumudini
+	msgbox NuaDipajala_Text_159, MSGBOX_DEFAULT
+	setspeaker Name_Kumudini
 	msgbox NuaDipajala_Text_160, MSGBOX_DEFAULT
+	delay 30
 	setspeaker Name_Kumudini
 	msgbox NuaDipajala_Text_161, MSGBOX_DEFAULT
 	setspeaker Name_Kumudini
 	msgbox NuaDipajala_Text_162, MSGBOX_DEFAULT
-	delay 30
-	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_163, MSGBOX_DEFAULT
-	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_164, MSGBOX_DEFAULT
 	release
 	end
 NuaDipajala_EventScript_Kumudini_bells::
 	setspeaker NULL
-	msgbox NuaDipajala_Text_165, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_163, MSGBOX_DEFAULT
 	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_166, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_164, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_167, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_165, MSGBOX_DEFAULT
 	goto_if_set FLAG_CH_PH_DANCE, NuaDipajala_EventScript_Kumudini_dance
 	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_168, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_166, MSGBOX_DEFAULT
 	release
 	end
 NuaDipajala_EventScript_Kumudini_dance::
 	closemessage
 	delay 50
 	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_169, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_167, MSGBOX_DEFAULT
 	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_170, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_168, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker NULL
+	msgbox NuaDipajala_Text_169, MSGBOX_DEFAULT
+	setspeaker Name_Kumudini
+	msgbox NuaDipajala_Text_170, MSGBOX_DEFAULT
+	setspeaker Name_Kumudini
 	msgbox NuaDipajala_Text_171, MSGBOX_DEFAULT
-	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_172, MSGBOX_DEFAULT
-	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_173, MSGBOX_DEFAULT
 	setflag FLAG_CH_KUM_GO
 	release
 	end
@@ -1091,12 +1095,12 @@ NuaDipajala_EventScript_Kumudini2::
 	faceplayer
 	goto_if_set FLAG_CH_RIT_RALTS, NuaDipajala_EventScript_Kumudini2_c0
 	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_174, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_172, MSGBOX_DEFAULT
 	release
 	end
 NuaDipajala_EventScript_Kumudini2_c0::
 	setspeaker Name_Kumudini
-	msgbox NuaDipajala_Text_175, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_173, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1104,7 +1108,7 @@ NuaDipajala_EventScript_Debu::
 	lock
 	faceplayer
 	setspeaker Name_Debu
-	msgbox NuaDipajala_Text_176, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_174, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1115,7 +1119,7 @@ NuaDipajala_EventScript_Lean::
 	playmoncry SPECIES_ARCANINE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox NuaDipajala_Text_177, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_175, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -1124,7 +1128,7 @@ NuaDipajala_EventScript_Punam::
 	lock
 	faceplayer
 	setspeaker Name_Punam
-	msgbox NuaDipajala_Text_178, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_176, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1135,22 +1139,22 @@ NuaDipajala_EventScript_Wing::
 	playmoncry SPECIES_ALTARIA, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox NuaDipajala_Text_179, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_177, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
-NuaDipajala_EventScript_Sign19::
-	msgbox NuaDipajala_Text_180, MSGBOX_SIGN
+NuaDipajala_EventScript_Sign17::
+	msgbox NuaDipajala_Text_178, MSGBOX_SIGN
 	end
 
 NuaDipajala_EventScript_Wheel::
 	lockall
 	setspeaker NULL
-	msgbox NuaDipajala_Text_181, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_179, MSGBOX_DEFAULT
 	goto_if_set FLAG_CH_WHEEL, NuaDipajala_EventScript_Wheel_done
 	setspeaker NULL
-	msgbox NuaDipajala_Text_182, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_180, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_LUMINOUS_MOSS
 	goto_if_eq VAR_RESULT, FALSE, NuaDipajala_EventScript_Wheel_bagfull
@@ -1159,12 +1163,12 @@ NuaDipajala_EventScript_Wheel::
 	end
 NuaDipajala_EventScript_Wheel_bagfull::
 	setspeaker NULL
-	msgbox NuaDipajala_Text_183, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_181, MSGBOX_DEFAULT
 	releaseall
 	end
 NuaDipajala_EventScript_Wheel_done::
 	setspeaker NULL
-	msgbox NuaDipajala_Text_184, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_182, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1172,7 +1176,7 @@ NuaDipajala_EventScript_Wheelman::
 	lock
 	faceplayer
 	setspeaker Name_Wheelman
-	msgbox NuaDipajala_Text_185, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_183, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1182,14 +1186,14 @@ NuaDipajala_EventScript_Lights::
 	goto_if_eq VAR_0x8000, TIME_NIGHT, NuaDipajala_EventScript_Lights_night
 	goto_if_eq VAR_0x8000, TIME_EVENING, NuaDipajala_EventScript_Lights_night
 	setspeaker NULL
-	msgbox NuaDipajala_Text_186, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_184, MSGBOX_DEFAULT
 	releaseall
 	end
 NuaDipajala_EventScript_Lights_night::
 	setspeaker NULL
-	msgbox NuaDipajala_Text_187, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_185, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox NuaDipajala_Text_188, MSGBOX_DEFAULT
+	msgbox NuaDipajala_Text_186, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -2013,54 +2017,43 @@ NuaDipajala_Text_149:
 	.string "in where the words would be.$"
 
 NuaDipajala_Text_150:
-	.string "“It just sits there. On his chair. It’s\n"
-	.string "been keeping it warm.” A pause. “No, it’s\l"
-	.string "not warm. It’s FREEZING. I don’t like to\l"
-	.string "say.”$"
-
-NuaDipajala_Text_151:
-	.string "Every pot in the house is out. “TWELVE\n"
-	.string "birthdays,” somebody’s saying. “Twelve.\l"
-	.string "So that’s twelve lots of kheer. Get up.”$"
-
-NuaDipajala_Text_152:
 	.string "A drawing on the door. Five round\n"
 	.string "things, and a lot of people, all holding\l"
 	.string "hands. Somebody’s drawn the hands on\l"
 	.string "the round things very carefully,\l"
 	.string "because there aren’t any.$"
 
-NuaDipajala_Text_153:
+NuaDipajala_Text_151:
 	.string "You can hear a story. It’s the one about\n"
 	.string "the village under the water. It’s got a\l"
 	.string "new ending, and it’s being asked for\l"
 	.string "again.$"
 
-NuaDipajala_Text_154:
+NuaDipajala_Text_152:
 	.string "“Leave the lamp on.” “It’s daytime.”\n"
 	.string "“LEAVE it.”$"
 
-NuaDipajala_Text_155:
+NuaDipajala_Text_153:
 	.string "Somebody’s snoring. Something else is\n"
 	.string "snoring too, a bit higher up.$"
 
-NuaDipajala_Text_156:
+NuaDipajala_Text_154:
 	.string "“When we go home,” somebody old begins.\n"
 	.string "There’s a pause. “When we go to BED,”\l"
 	.string "they say.$"
 
-NuaDipajala_Text_157:
+NuaDipajala_Text_155:
 	.string "There’s a drawer being opened, and a key\n"
 	.string "being looked at, and a drawer being\l"
 	.string "shut.$"
 
-NuaDipajala_Text_158:
+NuaDipajala_Text_156:
 	.string "NUA SANJABATI SCHOOL\p"
 	.string "Sixty-one children, five others.\n"
 	.string "Lessons till four. The bell will be rung\l"
 	.string "CORRECTLY, thank you.$"
 
-NuaDipajala_Text_159:
+NuaDipajala_Text_157:
 	.string "There was a wall by the tea shop, and at\n"
 	.string "five o’clock the sun used to come and\l"
 	.string "sit on it. I’d sit next to it. I’d move up.\p"
@@ -2074,11 +2067,11 @@ NuaDipajala_Text_159:
 	.string "make a hundred and six. The rest are in\l"
 	.string "the shed.$"
 
-NuaDipajala_Text_160:
+NuaDipajala_Text_158:
 	.string "They all say it. “Every lamp twice, how\n"
 	.string "pretty!” It’s a very nice pond.$"
 
-NuaDipajala_Text_161:
+NuaDipajala_Text_159:
 	.string "At home I’d get up in the morning, and\n"
 	.string "the whole sea would get up with me. You\l"
 	.string "people don’t know. You look at the\l"
@@ -2086,68 +2079,68 @@ NuaDipajala_Text_161:
 	.string "never saw it. It was paradise. I’d burn\l"
 	.string "the rice, looking at it.$"
 
-NuaDipajala_Text_162:
+NuaDipajala_Text_160:
 	.string "To live away from paradise, child, is not\n"
 	.string "to live at all.$"
 
-NuaDipajala_Text_163:
+NuaDipajala_Text_161:
 	.string "…Have a mango. They’re not bad, for\n"
 	.string "here.$"
 
-NuaDipajala_Text_164:
+NuaDipajala_Text_162:
 	.string "Dance? Who told you I danced? I’ve got\n"
 	.string "nothing to put on my feet. It’s in a box,\l"
 	.string "under a bed, under the sea.$"
 
-NuaDipajala_Text_165:
+NuaDipajala_Text_163:
 	.string "You hold out the box. She looks at the\n"
 	.string "blue wool. She doesn’t take it.$"
 
-NuaDipajala_Text_166:
+NuaDipajala_Text_164:
 	.string "I tied that knot. That’s a granny knot.\n"
 	.string "My mother said it would never hold.$"
 
-NuaDipajala_Text_167:
+NuaDipajala_Text_165:
 	.string "I told Phuli they weren’t there. I\n"
 	.string "thought, if she goes on looking for\l"
 	.string "them, then they’re still somewhere.$"
 
-NuaDipajala_Text_168:
+NuaDipajala_Text_166:
 	.string "You’re a good child. But what would I do\n"
 	.string "in them? There’s nobody left who knows\l"
 	.string "the steps. You put them down there, on\l"
 	.string "the wall. I’ll look at them.$"
 
-NuaDipajala_Text_169:
+NuaDipajala_Text_167:
 	.string "Who’s this about? The green ones? Up at\n"
 	.string "the DANCING floor? They do OUR dance?$"
 
-NuaDipajala_Text_170:
+NuaDipajala_Text_168:
 	.string "They do it as far as the arm. And then\n"
 	.string "they stop. Every night, for twelve\l"
 	.string "YEARS?$"
 
-NuaDipajala_Text_171:
+NuaDipajala_Text_169:
 	.string "She’s sat down on the step. She’s\n"
 	.string "undoing the knot.$"
 
-NuaDipajala_Text_172:
+NuaDipajala_Text_170:
 	.string "That’s not the end. That’s only where\n"
 	.string "the milk used to boil over. Nobody ever\l"
 	.string "stayed for the end bit.$"
 
-NuaDipajala_Text_173:
+NuaDipajala_Text_171:
 	.string "Well, they can’t leave it like THAT.\n"
 	.string "Sundown, you say? I’ll have to set off\l"
 	.string "at three.$"
 
-NuaDipajala_Text_174:
+NuaDipajala_Text_172:
 	.string "Sundown. Up past the ring water, and\n"
 	.string "through the wood. You go on ahead. I’ve\l"
 	.string "got to remember it with my feet, and\l"
 	.string "they don’t like to be watched.$"
 
-NuaDipajala_Text_175:
+NuaDipajala_Text_173:
 	.string "My knees! I’ve got four girls coming\n"
 	.string "tomorrow, and Haladhar’s boy. They want\l"
 	.string "to know the end bit.\p"
@@ -2155,7 +2148,7 @@ NuaDipajala_Text_175:
 	.string "paradise. But I burnt the rice this\l"
 	.string "morning.$"
 
-NuaDipajala_Text_176:
+NuaDipajala_Text_174:
 	.string "What was it like? It was fine. It was a\n"
 	.string "village. There was a, there was this\l"
 	.string "desk, and I used to…\p"
@@ -2163,14 +2156,14 @@ NuaDipajala_Text_176:
 	.string "Arcanine, sit. Look at that. That’s good,\l"
 	.string "isn’t it? He’s really good at it.$"
 
-NuaDipajala_Text_177:
+NuaDipajala_Text_175:
 	.string "Arcanine was a Growlithe, in the third\n"
 	.string "boat, sitting on a small boy’s feet. It’s\l"
 	.string "never really got off them.\p"
 	.string "It’s leaning on him now. It leans until\n"
 	.string "he has to put a hand out.$"
 
-NuaDipajala_Text_178:
+NuaDipajala_Text_176:
 	.string "I was six. I don’t remember it. I\n"
 	.string "remember a swing. I remember it was\l"
 	.string "blue, and if you went high enough you\l"
@@ -2178,34 +2171,34 @@ NuaDipajala_Text_178:
 	.string "Anyway! I’m doing nursing. Second year.\n"
 	.string "Have you had something to eat?$"
 
-NuaDipajala_Text_179:
+NuaDipajala_Text_177:
 	.string "Altaria has put one wing round her. It\n"
 	.string "does it whenever she stops in the\l"
 	.string "middle of something.$"
 
-NuaDipajala_Text_180:
+NuaDipajala_Text_178:
 	.string "A finger post, painted by hand: PHERIBA.\n"
 	.string "Under that, smaller: “It means ‘coming\l"
 	.string "back’. Please walk. Please don’t clap.”$"
 
-NuaDipajala_Text_181:
+NuaDipajala_Text_179:
 	.string "Eight buckets, and a lamp in each. They\n"
 	.string "go down into the pond dark. They come\l"
 	.string "up lit.$"
 
-NuaDipajala_Text_182:
+NuaDipajala_Text_180:
 	.string "There’s something in the bottom of one\n"
 	.string "of them, glowing on its own account.$"
 
-NuaDipajala_Text_183:
+NuaDipajala_Text_181:
 	.string "It’ll be round again.$"
 
-NuaDipajala_Text_184:
+NuaDipajala_Text_182:
 	.string "You count to eight, and there’s the\n"
 	.string "first one again. You could do this for\l"
 	.string "quite a while.$"
 
-NuaDipajala_Text_185:
+NuaDipajala_Text_183:
 	.string "That’s my boat. No, look at it sideways.\n"
 	.string "That’s her ribs, and that’s her keel.\l"
 	.string "That bit’s got my name on it, where I\l"
@@ -2215,14 +2208,14 @@ NuaDipajala_Text_185:
 	.string "round.\p"
 	.string "…So I said, “All right, then.”$"
 
-NuaDipajala_Text_186:
+NuaDipajala_Text_184:
 	.string "Eight lamp posts round the pond, and\n"
 	.string "eight lamp posts upside down in it.$"
 
-NuaDipajala_Text_187:
+NuaDipajala_Text_185:
 	.string "Eight lamps round the pond. You count\n"
 	.string "the ones in the water. Nine.$"
 
-NuaDipajala_Text_188:
+NuaDipajala_Text_186:
 	.string "You count them again. One of them goes\n"
 	.string "out. Then it comes on, a bit nearer.$"

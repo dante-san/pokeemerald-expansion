@@ -598,24 +598,16 @@ Simlipal_EventScript_Sign9::
 	msgbox Simlipal_Text_76, MSGBOX_SIGN
 	end
 
-Simlipal_EventScript_Sign10::
-	msgbox Simlipal_Text_77, MSGBOX_SIGN
-	end
-
-Simlipal_EventScript_Sign11::
-	msgbox Simlipal_Text_78, MSGBOX_SIGN
-	end
-
 Simlipal_EventScript_Empty::
 	lockall
 	goto_if_set FLAG_CH_JHOME, Simlipal_EventScript_Empty_mine
 	setspeaker NULL
-	msgbox Simlipal_Text_79, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_77, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Empty_mine::
 	setspeaker NULL
-	msgbox Simlipal_Text_80, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_78, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -636,11 +628,11 @@ Simlipal_EventScript_Wall::
 	waitmovement 0
 	delay 40
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_81, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_79, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Simlipal_Movement_82
+	applymovement LOCALID_CAMERA, Simlipal_Movement_80
 	waitmovement 0
 	delay 70
 	getpartysize
@@ -648,49 +640,49 @@ Simlipal_EventScript_Wall::
 	copyvar VAR_0x8006, VAR_RESULT
 	bufferpartymonnick STR_VAR_1, 0
 	setspeaker NULL
-	msgbox Simlipal_Text_83, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_81, MSGBOX_DEFAULT
 	goto_if_lt VAR_0x8006, 2, Simlipal_EventScript_Wall_one
 	bufferpartymonnick STR_VAR_1, 1
 	goto_if_lt VAR_0x8006, 3, Simlipal_EventScript_Wall_two
 	bufferpartymonnick STR_VAR_2, 2
 	setspeaker NULL
-	msgbox Simlipal_Text_84, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_82, MSGBOX_DEFAULT
 	goto Simlipal_EventScript_Wall_one
 Simlipal_EventScript_Wall_two::
 	setspeaker NULL
-	msgbox Simlipal_Text_85, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_83, MSGBOX_DEFAULT
 Simlipal_EventScript_Wall_one::
 	setspeaker NULL
-	msgbox Simlipal_Text_86, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_84, MSGBOX_DEFAULT
 	closemessage
 	delay 60
-	applymovement LOCALID_CAMERA, Simlipal_Movement_87
+	applymovement LOCALID_CAMERA, Simlipal_Movement_85
 	waitmovement 0
 	special RemoveCameraObject
-	applymovement LOCALID_SIMLIPAL_JHANO3, Simlipal_Movement_88
+	applymovement LOCALID_SIMLIPAL_JHANO3, Simlipal_Movement_86
 	waitmovement 0
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_89, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_87, MSGBOX_DEFAULT
 	closemessage
 	delay 50
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_90, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_88, MSGBOX_DEFAULT
 	closemessage
 	delay 70
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_91, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_89, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_92, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_90, MSGBOX_DEFAULT
 	closemessage
 	delay 120
 	setspeaker NULL
-	msgbox Simlipal_Text_93, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_91, MSGBOX_DEFAULT
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_94, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_92, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	delay 60
@@ -704,95 +696,95 @@ Simlipal_EventScript_Home::
 	setvar VAR_0x8009, 0
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
-	applymovement LOCALID_SIMLIPAL_JHANO3, Simlipal_Movement_95
+	applymovement LOCALID_SIMLIPAL_JHANO3, Simlipal_Movement_93
 	waitmovement 0
 	delay 30
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_96, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_94, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	addobject LOCALID_SIMLIPAL_LANTERN
-	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_97
+	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_95
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_98, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_96, MSGBOX_DEFAULT
 	closemessage
 	waitmovement 0
 	delay 20
-	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_99
+	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_97
 	waitmovement 0
 	setspeaker NULL
-	msgbox Simlipal_Text_100, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_98, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PLAYER, Simlipal_Movement_101
+	applymovement LOCALID_PLAYER, Simlipal_Movement_99
+	waitmovement 0
+	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_100
+	setspeaker Name_Jhano
+	msgbox Simlipal_Text_101, MSGBOX_DEFAULT
+	closemessage
 	waitmovement 0
 	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_102
-	setspeaker Name_Jhano
-	msgbox Simlipal_Text_103, MSGBOX_DEFAULT
-	closemessage
-	waitmovement 0
-	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_104
 	waitmovement 0
 	delay 40
 	setspeaker NULL
-	msgbox Simlipal_Text_105, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_103, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_106, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_104, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SIMLIPAL_JHANO3, Simlipal_Movement_107
+	applymovement LOCALID_SIMLIPAL_JHANO3, Simlipal_Movement_105
 	waitmovement 0
 	delay 40
-	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_108
+	applymovement LOCALID_SIMLIPAL_LANTERN, Simlipal_Movement_106
 	waitmovement 0
 	removeobject LOCALID_SIMLIPAL_LANTERN
 	delay 60
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_109, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_107, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SIMLIPAL_JHANO3, Simlipal_Movement_110
+	applymovement LOCALID_SIMLIPAL_JHANO3, Simlipal_Movement_108
 	waitmovement 0
 	delay 40
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_111, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_109, MSGBOX_DEFAULT
 	closemessage
 	playse SE_DOOR
 	addobject LOCALID_SIMLIPAL_POTTER2
-	applymovement LOCALID_SIMLIPAL_POTTER2, Simlipal_Movement_112
+	applymovement LOCALID_SIMLIPAL_POTTER2, Simlipal_Movement_110
 	waitmovement 0
 	delay 30
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_113, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_111, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker NULL
-	msgbox Simlipal_Text_114, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_112, MSGBOX_DEFAULT
 	closemessage
 	delay 110
 	setspeaker Name_Potter2
-	msgbox Simlipal_Text_115, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_113, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_116, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_114, MSGBOX_DEFAULT
 	closemessage
 	delay 90
-	applymovement LOCALID_SIMLIPAL_POTTER2, Simlipal_Movement_117
+	applymovement LOCALID_SIMLIPAL_POTTER2, Simlipal_Movement_115
 	waitmovement 0
 	setspeaker NULL
-	msgbox Simlipal_Text_118, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_116, MSGBOX_DEFAULT
 	closemessage
 	delay 70
 	setspeaker Name_Potter2
-	msgbox Simlipal_Text_119, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_117, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	setspeaker Name_Jhano
-	msgbox Simlipal_Text_120, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_118, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	setspeaker Name_Potter2
-	msgbox Simlipal_Text_121, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_119, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	fadeoutbgm 2
@@ -809,12 +801,12 @@ Simlipal_EventScript_Lift::
 	lockall
 	goto_if_set FLAG_CH_LIFT, Simlipal_EventScript_Lift_up
 	setspeaker NULL
-	msgbox Simlipal_Text_122, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_120, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Lift_up::
 	setspeaker NULL
-	msgbox Simlipal_Text_123, MSGBOX_YESNO
+	msgbox Simlipal_Text_121, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Lift_no
 	closemessage
 	playse SE_M_STRING_SHOT
@@ -830,14 +822,14 @@ Simlipal_EventScript_Pots::
 	lockall
 	goto_if_set FLAG_CH_EARTH, Simlipal_EventScript_Pots_had
 	setspeaker NULL
-	msgbox Simlipal_Text_124, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_122, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_125, MSGBOX_YESNO
+	msgbox Simlipal_Text_123, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Pots_had
 	setflag FLAG_CH_EARTH
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_ITEM
-	message Simlipal_Text_126
+	message Simlipal_Text_124
 	waitfanfare
 	waitmessage
 	waitbuttonpress
@@ -845,7 +837,7 @@ Simlipal_EventScript_Pots::
 	end
 Simlipal_EventScript_Pots_had::
 	setspeaker NULL
-	msgbox Simlipal_Text_127, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_125, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -854,12 +846,12 @@ Simlipal_EventScript_Etwa::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL5, Simlipal_EventScript_Etwa_c0
 	setspeaker Name_Etwa
-	msgbox Simlipal_Text_128, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_126, MSGBOX_DEFAULT
 	release
 	end
 Simlipal_EventScript_Etwa_c0::
 	setspeaker Name_Etwa
-	msgbox Simlipal_Text_129, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_127, MSGBOX_DEFAULT
 	release
 	end
 
@@ -870,7 +862,7 @@ Simlipal_EventScript_Bee1::
 	playmoncry SPECIES_COMBEE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Simlipal_Text_130, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_128, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -882,13 +874,13 @@ Simlipal_EventScript_Bee2::
 	playmoncry SPECIES_COMBEE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Simlipal_Text_131, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_129, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
-Simlipal_EventScript_Sign17::
-	msgbox Simlipal_Text_132, MSGBOX_SIGN
+Simlipal_EventScript_Sign15::
+	msgbox Simlipal_Text_130, MSGBOX_SIGN
 	end
 
 Simlipal_EventScript_Post::
@@ -898,7 +890,7 @@ Simlipal_EventScript_Post::
 	playmoncry SPECIES_GROWLITHE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Simlipal_Text_133, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_131, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -907,7 +899,7 @@ Simlipal_EventScript_Notice2::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Simlipal_Text_134, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_132, MSGBOX_DEFAULT
 	release
 	end
 
@@ -915,7 +907,7 @@ Simlipal_EventScript_Notice3::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Simlipal_Text_135, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_133, MSGBOX_DEFAULT
 	release
 	end
 
@@ -926,7 +918,7 @@ Simlipal_EventScript_Snap::
 	playmoncry SPECIES_PIKIPEK, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Simlipal_Text_136, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_134, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -938,7 +930,7 @@ Simlipal_EventScript_Fly1::
 	playmoncry SPECIES_VOLBEAT, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Simlipal_Text_137, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_135, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -950,7 +942,7 @@ Simlipal_EventScript_Fly2::
 	playmoncry SPECIES_ILLUMISE, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Simlipal_Text_138, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_136, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -962,7 +954,7 @@ Simlipal_EventScript_Fly3::
 	playmoncry SPECIES_VOLBEAT, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Simlipal_Text_139, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_137, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -973,11 +965,11 @@ Simlipal_EventScript_Phulmani::
 	goto_if_set FLAG_UNUSED_0x924, Simlipal_EventScript_Phulmani_done
 	goto_if_set FLAG_CH_PICKING, Simlipal_EventScript_Phulmani_back
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_140, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_138, MSGBOX_DEFAULT
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_141, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_139, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_142, MSGBOX_YESNO
+	msgbox Simlipal_Text_140, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Phulmani_no
 	setflag FLAG_CH_PICKING
 	setvar VAR_TEMP_5, 0
@@ -986,7 +978,7 @@ Simlipal_EventScript_Phulmani::
 	end
 Simlipal_EventScript_Phulmani_no::
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_143, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_141, MSGBOX_DEFAULT
 	release
 	end
 Simlipal_EventScript_Phulmani_back::
@@ -994,39 +986,39 @@ Simlipal_EventScript_Phulmani_back::
 	goto_if_ge VAR_TEMP_5, 6, Simlipal_EventScript_Phulmani_many
 	goto_if_ge VAR_TEMP_5, 4, Simlipal_EventScript_Phulmani_right
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_144, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_142, MSGBOX_DEFAULT
 	release
 	end
 Simlipal_EventScript_Phulmani_none::
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_145, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_143, MSGBOX_DEFAULT
 	release
 	end
 Simlipal_EventScript_Phulmani_many::
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_146, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_144, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_SIMLIPAL_PHULMANI, Simlipal_Movement_147
+	applymovement LOCALID_SIMLIPAL_PHULMANI, Simlipal_Movement_145
 	waitmovement 0
 	delay 40
 	setspeaker NULL
+	msgbox Simlipal_Text_146, MSGBOX_DEFAULT
+	setspeaker Name_Phulmani
+	msgbox Simlipal_Text_147, MSGBOX_DEFAULT
+	setspeaker Name_Phulmani
 	msgbox Simlipal_Text_148, MSGBOX_DEFAULT
+	goto Simlipal_EventScript_Phulmani_thanks
+Simlipal_EventScript_Phulmani_right::
 	setspeaker Name_Phulmani
 	msgbox Simlipal_Text_149, MSGBOX_DEFAULT
 	setspeaker Name_Phulmani
 	msgbox Simlipal_Text_150, MSGBOX_DEFAULT
-	goto Simlipal_EventScript_Phulmani_thanks
-Simlipal_EventScript_Phulmani_right::
-	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_151, MSGBOX_DEFAULT
-	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_152, MSGBOX_DEFAULT
 Simlipal_EventScript_Phulmani_thanks::
 	setflag FLAG_UNUSED_0x924
 	clearflag FLAG_CH_PICKING
 	goto_if_set FLAG_CH_MAHUA, Simlipal_EventScript_Phulmani_daily
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_153, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_151, MSGBOX_DEFAULT
 Simlipal_EventScript_Phulmani_give::
 	setspeaker NULL
 	giveitem ITEM_LEFTOVERS
@@ -1036,7 +1028,7 @@ Simlipal_EventScript_Phulmani_give::
 	end
 Simlipal_EventScript_Phulmani_daily::
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_154, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_152, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_SITRUS_BERRY, 2
 	release
@@ -1045,12 +1037,12 @@ Simlipal_EventScript_Phulmani_full::
 	clearflag FLAG_UNUSED_0x924
 	setflag FLAG_CH_PICKING
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_155, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_153, MSGBOX_DEFAULT
 	release
 	end
 Simlipal_EventScript_Phulmani_done::
 	setspeaker Name_Phulmani
-	msgbox Simlipal_Text_156, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_154, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1080,27 +1072,27 @@ Simlipal_EventScript_Pile0_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_157, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_155, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile0_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_158, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_156, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_159, MSGBOX_YESNO
+	msgbox Simlipal_Text_157, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile0_take
 	setspeaker NULL
-	msgbox Simlipal_Text_160, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_158, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile0_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_161, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_159, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile0_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_162, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_160, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1117,27 +1109,27 @@ Simlipal_EventScript_Pile1_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_163, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_161, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile1_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_164, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_162, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_165, MSGBOX_YESNO
+	msgbox Simlipal_Text_163, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile1_take
 	setspeaker NULL
-	msgbox Simlipal_Text_166, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_164, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile1_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_167, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_165, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile1_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_168, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_166, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1154,27 +1146,27 @@ Simlipal_EventScript_Pile2_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_169, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_167, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile2_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_170, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_168, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_171, MSGBOX_YESNO
+	msgbox Simlipal_Text_169, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile2_take
 	setspeaker NULL
-	msgbox Simlipal_Text_172, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_170, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile2_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_173, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_171, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile2_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_174, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_172, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1191,27 +1183,27 @@ Simlipal_EventScript_Pile3_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_175, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_173, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile3_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_176, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_174, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_177, MSGBOX_YESNO
+	msgbox Simlipal_Text_175, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile3_take
 	setspeaker NULL
-	msgbox Simlipal_Text_178, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_176, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile3_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_179, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_177, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile3_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_180, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_178, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1228,27 +1220,27 @@ Simlipal_EventScript_Pile4_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_181, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_179, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile4_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_182, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_180, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_183, MSGBOX_YESNO
+	msgbox Simlipal_Text_181, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile4_take
 	setspeaker NULL
-	msgbox Simlipal_Text_184, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_182, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile4_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_185, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_183, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile4_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_186, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_184, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1265,27 +1257,27 @@ Simlipal_EventScript_Pile5_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_187, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_185, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile5_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_188, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_186, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_189, MSGBOX_YESNO
+	msgbox Simlipal_Text_187, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile5_take
 	setspeaker NULL
-	msgbox Simlipal_Text_190, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_188, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile5_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_191, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_189, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile5_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_192, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_190, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1302,27 +1294,27 @@ Simlipal_EventScript_Pile6_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_193, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_191, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile6_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_194, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_192, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_195, MSGBOX_YESNO
+	msgbox Simlipal_Text_193, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile6_take
 	setspeaker NULL
-	msgbox Simlipal_Text_196, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_194, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile6_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_197, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_195, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile6_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_198, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_196, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1339,27 +1331,27 @@ Simlipal_EventScript_Pile7_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_199, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_197, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile7_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_200, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_198, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_201, MSGBOX_YESNO
+	msgbox Simlipal_Text_199, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile7_take
 	setspeaker NULL
-	msgbox Simlipal_Text_202, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_200, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile7_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_203, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_201, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile7_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_204, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_202, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1376,27 +1368,27 @@ Simlipal_EventScript_Pile8_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_205, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_203, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile8_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_206, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_204, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_207, MSGBOX_YESNO
+	msgbox Simlipal_Text_205, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile8_take
 	setspeaker NULL
-	msgbox Simlipal_Text_208, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_206, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile8_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_209, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_207, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile8_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_210, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_208, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1413,27 +1405,27 @@ Simlipal_EventScript_Pile9_take::
 	playse SE_BALL_TRAY_ENTER
 	buffernumberstring 0, VAR_TEMP_5
 	setspeaker NULL
-	msgbox Simlipal_Text_211, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_209, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile9_enough::
 	setspeaker NULL
-	msgbox Simlipal_Text_212, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_210, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Simlipal_Text_213, MSGBOX_YESNO
+	msgbox Simlipal_Text_211, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Simlipal_EventScript_Pile9_take
 	setspeaker NULL
-	msgbox Simlipal_Text_214, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_212, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile9_gone::
 	setspeaker NULL
-	msgbox Simlipal_Text_215, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_213, MSGBOX_DEFAULT
 	releaseall
 	end
 Simlipal_EventScript_Pile9_old::
 	setspeaker NULL
-	msgbox Simlipal_Text_216, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_214, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1441,7 +1433,7 @@ Simlipal_EventScript_Turi2::
 	lock
 	faceplayer
 	setspeaker Name_Turi2
-	msgbox Simlipal_Text_217, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_215, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1452,7 +1444,7 @@ Simlipal_EventScript_Bear::
 	playmoncry SPECIES_TEDDIURSA, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Simlipal_Text_218, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_216, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -1461,24 +1453,24 @@ Simlipal_EventScript_Picker2::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox Simlipal_Text_219, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_217, MSGBOX_DEFAULT
 	release
 	end
 
 Simlipal_EventScript_Leaf::
 	lockall
 	setspeaker NULL
-	msgbox Simlipal_Text_220, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_218, MSGBOX_DEFAULT
 	goto_if_set FLAG_UNUSED_0x93B, Simlipal_EventScript_Leaf_used
 	setspeaker NULL
-	msgbox Simlipal_Text_221, MSGBOX_YESNO
+	msgbox Simlipal_Text_219, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Leaf_used
 	closemessage
 	setflag FLAG_UNUSED_0x93B
 	playse SE_M_GRASSWHISTLE
 	delay 70
 	setspeaker NULL
-	msgbox Simlipal_Text_222, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_220, MSGBOX_DEFAULT
 	closemessage
 	random 5
 	switch VAR_RESULT
@@ -1505,7 +1497,7 @@ Simlipal_EventScript_Leaf_go::
 	end
 Simlipal_EventScript_Leaf_used::
 	setspeaker NULL
-	msgbox Simlipal_Text_223, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_221, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1514,25 +1506,25 @@ Simlipal_EventScript_Leafman::
 	faceplayer
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL6, Simlipal_EventScript_Leafman_c0
 	setspeaker Name_Leafman
-	msgbox Simlipal_Text_224, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_222, MSGBOX_DEFAULT
 	release
 	end
 Simlipal_EventScript_Leafman_c0::
 	setspeaker Name_Leafman
-	msgbox Simlipal_Text_225, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_223, MSGBOX_DEFAULT
 	release
 	end
 
 Simlipal_EventScript_Cam::
 	lockall
 	setspeaker NULL
+	msgbox Simlipal_Text_224, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Simlipal_Text_225, MSGBOX_DEFAULT
+	setspeaker NULL
 	msgbox Simlipal_Text_226, MSGBOX_DEFAULT
 	setspeaker NULL
 	msgbox Simlipal_Text_227, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox Simlipal_Text_228, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox Simlipal_Text_229, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1544,7 +1536,7 @@ Simlipal_EventScript_Song::
 	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
 	waitmoncry
 	setspeaker NULL
-	msgbox Simlipal_Text_230, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_228, MSGBOX_DEFAULT
 	setvar VAR_0x8004, 0
 	call_if_set FLAG_CH_SONG_KHORDHA, Simlipal_EventScript_Song_one
 	call_if_set FLAG_CH_SONG_BBSR, Simlipal_EventScript_Song_one
@@ -1557,18 +1549,18 @@ Simlipal_EventScript_Song::
 	buffernumberstring STR_VAR_1, VAR_0x8004
 	goto_if_eq VAR_0x8004, 1, Simlipal_EventScript_Song_first
 	setspeaker NULL
-	msgbox Simlipal_Text_231, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_229, MSGBOX_DEFAULT
 	return
 Simlipal_EventScript_Song_first::
 	setspeaker NULL
-	msgbox Simlipal_Text_232, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_230, MSGBOX_DEFAULT
 	return
 Simlipal_EventScript_Song_one::
 	addvar VAR_0x8004, 1
 	return
 Simlipal_EventScript_Song_had::
 	setspeaker NULL
-	msgbox Simlipal_Text_233, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_231, MSGBOX_DEFAULT
 	return
 
 Simlipal_EventScript_Jema::
@@ -1576,12 +1568,12 @@ Simlipal_EventScript_Jema::
 	faceplayer
 	goto_if_set FLAG_CH_SONG_SIMLIPAL, Simlipal_EventScript_Jema_c0
 	setspeaker Name_Jema
-	msgbox Simlipal_Text_234, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_232, MSGBOX_DEFAULT
 	release
 	end
 Simlipal_EventScript_Jema_c0::
 	setspeaker Name_Jema
-	msgbox Simlipal_Text_235, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_233, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1590,12 +1582,12 @@ Simlipal_EventScript_Bapu::
 	faceplayer
 	goto_if_set FLAG_CH_LAMPS_HALF, Simlipal_EventScript_Bapu_again
 	setspeaker Name_Bapu
-	msgbox Simlipal_Text_236, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_234, MSGBOX_DEFAULT
 	setspeaker Name_Bapu
-	msgbox Simlipal_Text_237, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_235, MSGBOX_DEFAULT
 Simlipal_EventScript_Bapu_ask::
 	setspeaker NULL
-	msgbox Simlipal_Text_238, MSGBOX_YESNO
+	msgbox Simlipal_Text_236, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Bapu_no
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -1607,19 +1599,19 @@ Simlipal_EventScript_Bapu_ask::
 	end
 Simlipal_EventScript_Bapu_no::
 	setspeaker Name_Bapu
-	msgbox Simlipal_Text_239, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_237, MSGBOX_DEFAULT
 	release
 	end
 Simlipal_EventScript_Bapu_again::
 	setspeaker Name_Bapu
-	msgbox Simlipal_Text_240, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_238, MSGBOX_DEFAULT
 	goto Simlipal_EventScript_Bapu_ask
 
 Simlipal_EventScript_Dolu::
 	lock
 	faceplayer
 	setspeaker Name_Dolu
-	msgbox Simlipal_Text_241, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_239, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1627,28 +1619,28 @@ Simlipal_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Simlipal_Movement_242
+	applymovement LOCALID_CAMERA, Simlipal_Movement_240
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Simlipal_Text_243, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_241, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Simlipal_EventScript_Sit_alone
 	addobject LOCALID_SIMLIPAL_GUEST
-	applymovement LOCALID_SIMLIPAL_GUEST, Simlipal_Movement_244
+	applymovement LOCALID_SIMLIPAL_GUEST, Simlipal_Movement_242
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_GOOMY, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Simlipal_Text_245, MSGBOX_YESNO
+	msgbox Simlipal_Text_243, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Simlipal_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_SIMLIPAL_GUEST
-	applymovement LOCALID_CAMERA, Simlipal_Movement_246
+	applymovement LOCALID_CAMERA, Simlipal_Movement_244
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -1658,12 +1650,12 @@ Simlipal_EventScript_Sit::
 	end
 Simlipal_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Simlipal_Text_247, MSGBOX_DEFAULT
+	msgbox Simlipal_Text_245, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_SIMLIPAL_GUEST
 Simlipal_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Simlipal_Movement_248
+	applymovement LOCALID_CAMERA, Simlipal_Movement_246
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -1674,7 +1666,7 @@ Simlipal_EventScript_Sit_alone::
 Simlipal_EventScript_Alt_p5::
 	setmetatile 9, 35, 895, 1
 	setmetatile 11, 35, 896, 1
-	setmetatile 12, 35, 677, 1
+	setmetatile 12, 35, 678, 1
 	setmetatile 9, 36, 897, 1
 	setmetatile 11, 36, 898, 1
 	setmetatile 12, 36, 899, 1
@@ -1690,7 +1682,7 @@ Simlipal_EventScript_Alt_p6::
 	setmetatile 17, 56, 906, 1
 	setmetatile 19, 56, 907, 1
 	setmetatile 20, 56, 908, 1
-	setmetatile 17, 57, 724, 1
+	setmetatile 17, 57, 725, 1
 	setmetatile 19, 57, 909, 1
 	setmetatile 20, 57, 910, 1
 	return
@@ -1729,7 +1721,7 @@ Simlipal_EventScript_Alt_myblue::
 	setmetatile 50, 47, 598, 1
 	setmetatile 51, 47, 599, 0
 	setmetatile 52, 47, 591, 1
-	setmetatile 53, 47, 720, 1
+	setmetatile 53, 47, 721, 1
 	return
 
 Simlipal_EventScript_Alt_mygold::
@@ -2138,128 +2130,120 @@ Simlipal_Text_71:
 	.string "A BIG log. On THAT leg!$"
 
 Simlipal_Text_72:
-	.string "Somebody’s singing a baby to sleep. The\n"
-	.string "baby’s joining in.$"
-
-Simlipal_Text_73:
 	.string "A blue door. Somebody’s written on it,\n"
 	.string "very small: “INDIGO”.$"
 
-Simlipal_Text_74:
+Simlipal_Text_73:
 	.string "Drums, very quietly. Somebody’s\n"
 	.string "practising for a wedding, with two\l"
 	.string "fingers.$"
 
-Simlipal_Text_75:
+Simlipal_Text_74:
 	.string "“Is it the ladder? Friday! We said\n"
 	.string "FRIDAY!”$"
 
-Simlipal_Text_76:
+Simlipal_Text_75:
 	.string "It smells of rice, and woodsmoke, and\n"
 	.string "something with a lot of ginger in it.$"
 
-Simlipal_Text_77:
+Simlipal_Text_76:
 	.string "A card: “GONE TO THE TOWER. FOR THE\n"
 	.string "VIEW.”$"
 
-Simlipal_Text_78:
-	.string "Three pairs of shoes outside, and one\n"
-	.string "pair of very large footprints, going in.$"
-
-Simlipal_Text_79:
+Simlipal_Text_77:
 	.string "Nobody lives here. It’s been swept,\n"
 	.string "though. The wall’s still plain white, the\l"
 	.string "only one left in the village.$"
 
-Simlipal_Text_80:
+Simlipal_Text_78:
 	.string "The paint’s still a bit wet, just by the\n"
 	.string "handle. There’s a thumbprint in it.$"
 
-Simlipal_Text_81:
+Simlipal_Text_79:
 	.string "Now.$"
 
-Simlipal_Movement_82:
+Simlipal_Movement_80:
 	walk_slow_up
 	step_end
 
-Simlipal_Text_83:
+Simlipal_Text_81:
 	.string "It’s you. You’ve got both arms up.\n"
 	.string "You’ve got a very large head. And next\l"
 	.string "to you there’s {STR_VAR_1}, to the life,\l"
 	.string "if you know what you’re looking at.$"
 
-Simlipal_Text_84:
+Simlipal_Text_82:
 	.string "And {STR_VAR_1}. And {STR_VAR_2},\n"
 	.string "running to catch up.$"
 
-Simlipal_Text_85:
+Simlipal_Text_83:
 	.string "And {STR_VAR_1}, running to catch up.$"
 
-Simlipal_Text_86:
+Simlipal_Text_84:
 	.string "And under everybody’s feet, all the way\n"
 	.string "along, there’s a little row of waves.$"
 
-Simlipal_Movement_87:
+Simlipal_Movement_85:
 	walk_slow_down
 	step_end
 
-Simlipal_Movement_88:
+Simlipal_Movement_86:
 	walk_in_place_faster_left
 	step_end
 
-Simlipal_Text_89:
+Simlipal_Text_87:
 	.string "I got the colour off you. The first day.\n"
 	.string "I had to guess how it’d be with the sun\l"
 	.string "on it.$"
 
-Simlipal_Text_90:
+Simlipal_Text_88:
 	.string "It isn’t only a wall. There’s a roof at\n"
 	.string "the back of it, and a bed, and Ma’s put a\l"
 	.string "pot in. Nobody was using it. It’s been\l"
 	.string "waiting there my whole life, and I never\l"
 	.string "knew what for.$"
 
-Simlipal_Text_91:
+Simlipal_Text_89:
 	.string "You said “was”. I kept thinking about\n"
 	.string "that. I was doing somebody’s doorstep,\l"
 	.string "and I’d think, “was”.$"
 
-Simlipal_Text_92:
+Simlipal_Text_90:
 	.string "Now you’ve got one to come back to.$"
 
-Simlipal_Text_93:
+Simlipal_Text_91:
 	.string "You can’t think of anything to say. She\n"
 	.string "doesn’t seem to need you to.$"
 
-Simlipal_Text_94:
+Simlipal_Text_92:
 	.string "Your nose is running. Come on. Walk me\n"
 	.string "home, it’s MILES. It’s all the way over\l"
 	.string "there.$"
 
-Simlipal_Movement_95:
+Simlipal_Movement_93:
 	walk_in_place_faster_right
 	step_end
 
-Simlipal_Text_96:
+Simlipal_Text_94:
 	.string "That’s all of them. I’ve been trying to\n"
 	.string "get to the end since I was four. I\l"
 	.string "thought I’d feel different.$"
 
-Simlipal_Movement_97:
+Simlipal_Movement_95:
 	walk_slow_left
 	walk_slow_left
 	walk_slow_left
 	walk_slow_left
 	step_end
 
-Simlipal_Text_98:
+Simlipal_Text_96:
 	.string "It’s only that a plain one looks so\n"
 	.string "lonely. When I was little, they were ALL\l"
 	.string "plain. The whole village. You’d have\l"
 	.string "thought it was one house, going round\l"
 	.string "and round.$"
 
-Simlipal_Movement_99:
+Simlipal_Movement_97:
 	walk_slow_left
 	walk_slow_left
 	walk_slow_left
@@ -2267,17 +2251,32 @@ Simlipal_Movement_99:
 	delay_16
 	step_end
 
-Simlipal_Text_100:
+Simlipal_Text_98:
 	.string "There’s a lamp, coming along the lane\n"
 	.string "behind you. It’s going past the painted\l"
 	.string "walls, one after another. It isn’t in any\l"
 	.string "hurry.$"
 
-Simlipal_Movement_101:
+Simlipal_Movement_99:
 	walk_in_place_faster_left
 	step_end
 
+Simlipal_Movement_100:
+	walk_slow_left
+	walk_slow_left
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+Simlipal_Text_101:
+	.string "So now if anybody’s out late, they’ve\n"
+	.string "only got to look. That’s Sonali’s. That’s\l"
+	.string "the drums. That’s the one with the silly\l"
+	.string "root. And then that’s…$"
+
 Simlipal_Movement_102:
+	walk_slow_left
+	walk_slow_left
 	walk_slow_left
 	walk_slow_left
 	walk_slow_left
@@ -2285,71 +2284,56 @@ Simlipal_Movement_102:
 	step_end
 
 Simlipal_Text_103:
-	.string "So now if anybody’s out late, they’ve\n"
-	.string "only got to look. That’s Sonali’s. That’s\l"
-	.string "the drums. That’s the one with the silly\l"
-	.string "root. And then that’s…$"
-
-Simlipal_Movement_104:
-	walk_slow_left
-	walk_slow_left
-	walk_slow_left
-	walk_slow_left
-	walk_slow_left
-	walk_slow_left
-	step_end
-
-Simlipal_Text_105:
 	.string "It’s stopped, in front of her door.$"
 
-Simlipal_Text_106:
+Simlipal_Text_104:
 	.string "What? You’ve gone all funny. What’re you\n"
 	.string "looking at?$"
 
-Simlipal_Movement_107:
+Simlipal_Movement_105:
 	walk_in_place_faster_left
 	step_end
 
-Simlipal_Movement_108:
+Simlipal_Movement_106:
 	set_invisible
 	step_end
 
-Simlipal_Text_109:
+Simlipal_Text_107:
 	.string "There’s nobody there.$"
 
-Simlipal_Movement_110:
+Simlipal_Movement_108:
 	walk_slow_left
 	walk_slow_left
 	walk_in_place_faster_up
 	step_end
 
-Simlipal_Text_111:
+Simlipal_Text_109:
 	.string "Somebody’s left something. On the step.\n"
 	.string "It’s… it’s honey. It’s one comb, in a\l"
 	.string "leaf. It’s still WARM.$"
 
-Simlipal_Movement_112:
+Simlipal_Movement_110:
 	walk_down
 	step_end
 
-Simlipal_Text_113:
+Simlipal_Text_111:
 	.string "Ma! Did you see who it was? They’ve done\n"
 	.string "it up funny. It’s folded the wrong way\l"
 	.string "round.$"
 
-Simlipal_Text_114:
+Simlipal_Text_112:
 	.string "Her mother takes the leaf. She doesn’t\n"
 	.string "look at the honey. She turns it over,\l"
 	.string "and looks at the fold.$"
 
-Simlipal_Text_115:
+Simlipal_Text_113:
 	.string "…That’s a left-handed fold.$"
 
-Simlipal_Text_116:
+Simlipal_Text_114:
 	.string "Who’s left-handed? Nobody here’s\n"
 	.string "left-handed.$"
 
-Simlipal_Movement_117:
+Simlipal_Movement_115:
 	walk_in_place_faster_right
 	delay_16
 	walk_in_place_faster_left
@@ -2357,50 +2341,50 @@ Simlipal_Movement_117:
 	walk_in_place_faster_down
 	step_end
 
-Simlipal_Text_118:
+Simlipal_Text_116:
 	.string "She looks along the lane, one way and\n"
 	.string "then the other. At the root, and the\l"
 	.string "waves, and the big gold flowers. Every\l"
 	.string "wall’s got a lamp under it, and they’re\l"
 	.string "all different.$"
 
-Simlipal_Text_119:
+Simlipal_Text_117:
 	.string "No. Come in, both of you. Sit down. I’m\n"
 	.string "going to put out the good plates.$"
 
-Simlipal_Text_120:
+Simlipal_Text_118:
 	.string "How many?$"
 
-Simlipal_Text_121:
+Simlipal_Text_119:
 	.string "Four.$"
 
-Simlipal_Text_122:
+Simlipal_Text_120:
 	.string "A basket on a rope. The rope goes up,\n"
 	.string "and up, and into the leaves, and a long\l"
 	.string "way above it somebody’s whistling.$"
 
-Simlipal_Text_123:
+Simlipal_Text_121:
 	.string "You pull the string twice. A long way up,\n"
 	.string "somebody shouts, “THREE CHECKS!” Get\l"
 	.string "in?$"
 
-Simlipal_Text_124:
+Simlipal_Text_122:
 	.string "Pots of red earth, put out to dry.\n"
 	.string "Jhano’s mother makes them. You could\l"
 	.string "plant something in one, or stand in it.$"
 
-Simlipal_Text_125:
+Simlipal_Text_123:
 	.string "“TAKE ONE IF YOU’VE GOT A USE FOR IT”,\n"
 	.string "says a stick. Take one?$"
 
-Simlipal_Text_126:
+Simlipal_Text_124:
 	.string "{PLAYER} took a pot of red earth.$"
 
-Simlipal_Text_127:
+Simlipal_Text_125:
 	.string "They’re still warm from the sun, all the\n"
 	.string "way down.$"
 
-Simlipal_Text_128:
+Simlipal_Text_126:
 	.string "I’m practising. Heel, side, toe. Heel,\n"
 	.string "side, toe. If I can do it in the village, I\l"
 	.string "can do it in there.\p"
@@ -2408,35 +2392,35 @@ Simlipal_Text_128:
 	.string "them. That, and the leaves. And the\l"
 	.string "owls. The owls are the worst.$"
 
-Simlipal_Text_129:
+Simlipal_Text_127:
 	.string "You did it in how many goes? …I’m on a\n"
 	.string "hundred and twelve. It’s not a race. He\l"
 	.string "says it’s not a race. He said it in one\l"
 	.string "word.$"
 
-Simlipal_Text_130:
+Simlipal_Text_128:
 	.string "Combee has just told the hive about\n"
 	.string "you. It took eleven seconds, and some\l"
 	.string "of it was dancing.$"
 
-Simlipal_Text_131:
+Simlipal_Text_129:
 	.string "Three faces, and all three are covered\n"
 	.string "in pollen. It’s very proud of the middle\l"
 	.string "one.$"
 
-Simlipal_Text_132:
+Simlipal_Text_130:
 	.string "A hive with a thatched roof. The door’s\n"
 	.string "eleven Combee wide. “ONE COMB IN FOUR”,\l"
 	.string "says a card, and somebody’s signed it\l"
 	.string "with a paw.$"
 
-Simlipal_Text_133:
+Simlipal_Text_131:
 	.string "Growlithe sleeps in front of the\n"
 	.string "rangers’ post, and opens one eye for\l"
 	.string "smoke. Just the one. It’s never needed\l"
 	.string "the other.$"
 
-Simlipal_Text_134:
+Simlipal_Text_132:
 	.string "The road to Rourkela? It’s shut. There’s\n"
 	.string "a Donphan herd crossing, with calves.\l"
 	.string "Two hundred of them, and they stop for\l"
@@ -2445,7 +2429,7 @@ Simlipal_Text_134:
 	.string "We were very polite about it, and it\l"
 	.string "STILL took nine days.$"
 
-Simlipal_Text_135:
+Simlipal_Text_133:
 	.string "They’re over! Nine days, and then this\n"
 	.string "morning, all at once, as if somebody’d\l"
 	.string "told them. The road’s open. Mind the\l"
@@ -2456,388 +2440,388 @@ Simlipal_Text_135:
 	.string "night, you just walk towards the\l"
 	.string "orange.$"
 
-Simlipal_Text_136:
+Simlipal_Text_134:
 	.string "It’s pecked a very neat row of holes in\n"
 	.string "the bridge. They’re all the same size.\l"
 	.string "It’s a professional.$"
+
+Simlipal_Text_135:
+	.string "It blinks twice. Over the stream,\n"
+	.string "somebody blinks back.$"
+
+Simlipal_Text_136:
+	.string "It blinks twice. Over the stream,\n"
+	.string "somebody blinks back.$"
 
 Simlipal_Text_137:
 	.string "It blinks twice. Over the stream,\n"
 	.string "somebody blinks back.$"
 
 Simlipal_Text_138:
-	.string "It blinks twice. Over the stream,\n"
-	.string "somebody blinks back.$"
-
-Simlipal_Text_139:
-	.string "It blinks twice. Over the stream,\n"
-	.string "somebody blinks back.$"
-
-Simlipal_Text_140:
 	.string "You’re UP! Visitors are never up. Listen.\n"
 	.string "…There. That was one. They come down all\l"
 	.string "night, like somebody dropping very small\l"
 	.string "slippers.$"
 
-Simlipal_Text_141:
+Simlipal_Text_139:
 	.string "You don’t climb, you don’t shake the\n"
 	.string "branch, and you don’t pull. You take\l"
 	.string "what it’s put down.$"
 
-Simlipal_Text_142:
+Simlipal_Text_140:
 	.string "“Here’s a basket. How many? You’ll know\n"
 	.string "how many. Off you go.”$"
 
-Simlipal_Text_143:
+Simlipal_Text_141:
 	.string "Then hold the basket, and look pretty.\n"
 	.string "Somebody has to.$"
 
-Simlipal_Text_144:
+Simlipal_Text_142:
 	.string "That’s a taste. Go on, there’s a bit more\n"
 	.string "than that in it for you. The Teddiursa\l"
 	.string "won’t mind. She’s had hers.$"
 
-Simlipal_Text_145:
+Simlipal_Text_143:
 	.string "They’re the pale ones, on the ground.\n"
 	.string "You press them, and they’re soft. If it\l"
 	.string "bites you, it’s something else.$"
 
-Simlipal_Text_146:
+Simlipal_Text_144:
 	.string "Oh, that’s a lovely lot. Come here. Hold\n"
 	.string "the basket.$"
 
-Simlipal_Movement_147:
+Simlipal_Movement_145:
 	walk_in_place_faster_down
 	step_end
 
-Simlipal_Text_148:
+Simlipal_Text_146:
 	.string "She takes out a handful, and puts it\n"
 	.string "down under the tree. Then another. She\l"
 	.string "doesn’t say anything. She’s humming.$"
 
-Simlipal_Text_149:
+Simlipal_Text_147:
 	.string "That’s the Teddiursa’s. That’s the\n"
 	.string "Combee’s. That’s for whoever’s coming\l"
 	.string "along behind you, and that one’s for the\l"
 	.string "tree, because it asked nicely.$"
 
-Simlipal_Text_150:
+Simlipal_Text_148:
 	.string "And THIS is yours. There. That isn’t\n"
 	.string "less. That’s exactly how many there\l"
 	.string "were.$"
 
-Simlipal_Text_151:
+Simlipal_Text_149:
 	.string "Let me see. …You stopped. There’s a\n"
 	.string "whole grove down there, nobody was\l"
 	.string "looking, and you stopped.$"
 
-Simlipal_Text_152:
+Simlipal_Text_150:
 	.string "Most people come back with the basket\n"
 	.string "falling over, and I’ve got to put half of\l"
 	.string "it back, and not say anything. It’s the\l"
 	.string "not saying anything that’s tiring.$"
 
-Simlipal_Text_153:
+Simlipal_Text_151:
 	.string "Now, you have this. It’s what’s left\n"
 	.string "over, when everybody’s had their share.\l"
 	.string "It’s funny. There’s always some.$"
 
-Simlipal_Text_154:
+Simlipal_Text_152:
 	.string "Here. One for the road, and one for\n"
 	.string "whoever you meet on it.$"
 
-Simlipal_Text_155:
+Simlipal_Text_153:
 	.string "There’s no room in there. What’ve you\n"
 	.string "GOT? …Is that a ROCK?$"
 
-Simlipal_Text_156:
+Simlipal_Text_154:
 	.string "That’s today’s. There’ll be more\n"
 	.string "tomorrow. There’ve been more tomorrow\l"
 	.string "since before my grandmother.$"
 
-Simlipal_Text_157:
+Simlipal_Text_155:
 	.string "You press one. It’s soft, and cool, and\n"
 	.string "it smells of rain and raisins.\l"
 	.string "{STR_VAR_1} so far.$"
+
+Simlipal_Text_156:
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
+
+Simlipal_Text_157:
+	.string "Take some more anyway?$"
 
 Simlipal_Text_158:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
+	.string "You leave it where it is. Something\n"
+	.string "behind the tree breathes out.$"
 
 Simlipal_Text_159:
-	.string "Take some more anyway?$"
+	.string "You’ve had these ones.$"
 
 Simlipal_Text_160:
-	.string "You leave it where it is. Something\n"
-	.string "behind the tree breathes out.$"
+	.string "Fallen mahua flowers, pale and round.\n"
+	.string "Something’s already been along here,\l"
+	.string "and it had very good manners. It left\l"
+	.string "half.$"
 
 Simlipal_Text_161:
-	.string "You’ve had these ones.$"
+	.string "You press one. It’s soft, and cool, and\n"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_162:
-	.string "Fallen mahua flowers, pale and round.\n"
-	.string "Something’s already been along here,\l"
-	.string "and it had very good manners. It left\l"
-	.string "half.$"
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
 
 Simlipal_Text_163:
-	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins.\l"
-	.string "{STR_VAR_1} so far.$"
+	.string "Take some more anyway?$"
 
 Simlipal_Text_164:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
+	.string "You leave it where it is. Something\n"
+	.string "behind the tree breathes out.$"
 
 Simlipal_Text_165:
-	.string "Take some more anyway?$"
+	.string "You’ve had these ones.$"
 
 Simlipal_Text_166:
-	.string "You leave it where it is. Something\n"
-	.string "behind the tree breathes out.$"
+	.string "Fallen mahua flowers, pale and round.\n"
+	.string "Something’s already been along here,\l"
+	.string "and it had very good manners. It left\l"
+	.string "half.$"
 
 Simlipal_Text_167:
-	.string "You’ve had these ones.$"
+	.string "You press one. It’s soft, and cool, and\n"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_168:
-	.string "Fallen mahua flowers, pale and round.\n"
-	.string "Something’s already been along here,\l"
-	.string "and it had very good manners. It left\l"
-	.string "half.$"
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
 
 Simlipal_Text_169:
-	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins.\l"
-	.string "{STR_VAR_1} so far.$"
+	.string "Take some more anyway?$"
 
 Simlipal_Text_170:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
+	.string "You leave it where it is. Something\n"
+	.string "behind the tree breathes out.$"
 
 Simlipal_Text_171:
-	.string "Take some more anyway?$"
+	.string "You’ve had these ones.$"
 
 Simlipal_Text_172:
-	.string "You leave it where it is. Something\n"
-	.string "behind the tree breathes out.$"
+	.string "Fallen mahua flowers, pale and round.\n"
+	.string "Something’s already been along here,\l"
+	.string "and it had very good manners. It left\l"
+	.string "half.$"
 
 Simlipal_Text_173:
-	.string "You’ve had these ones.$"
+	.string "You press one. It’s soft, and cool, and\n"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_174:
-	.string "Fallen mahua flowers, pale and round.\n"
-	.string "Something’s already been along here,\l"
-	.string "and it had very good manners. It left\l"
-	.string "half.$"
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
 
 Simlipal_Text_175:
-	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins.\l"
-	.string "{STR_VAR_1} so far.$"
+	.string "Take some more anyway?$"
 
 Simlipal_Text_176:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
+	.string "You leave it where it is. Something\n"
+	.string "behind the tree breathes out.$"
 
 Simlipal_Text_177:
-	.string "Take some more anyway?$"
+	.string "You’ve had these ones.$"
 
 Simlipal_Text_178:
-	.string "You leave it where it is. Something\n"
-	.string "behind the tree breathes out.$"
+	.string "Fallen mahua flowers, pale and round.\n"
+	.string "Something’s already been along here,\l"
+	.string "and it had very good manners. It left\l"
+	.string "half.$"
 
 Simlipal_Text_179:
-	.string "You’ve had these ones.$"
+	.string "You press one. It’s soft, and cool, and\n"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_180:
-	.string "Fallen mahua flowers, pale and round.\n"
-	.string "Something’s already been along here,\l"
-	.string "and it had very good manners. It left\l"
-	.string "half.$"
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
 
 Simlipal_Text_181:
-	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins.\l"
-	.string "{STR_VAR_1} so far.$"
+	.string "Take some more anyway?$"
 
 Simlipal_Text_182:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
+	.string "You leave it where it is. Something\n"
+	.string "behind the tree breathes out.$"
 
 Simlipal_Text_183:
-	.string "Take some more anyway?$"
+	.string "You’ve had these ones.$"
 
 Simlipal_Text_184:
-	.string "You leave it where it is. Something\n"
-	.string "behind the tree breathes out.$"
+	.string "Fallen mahua flowers, pale and round.\n"
+	.string "Something’s already been along here,\l"
+	.string "and it had very good manners. It left\l"
+	.string "half.$"
 
 Simlipal_Text_185:
-	.string "You’ve had these ones.$"
+	.string "You press one. It’s soft, and cool, and\n"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_186:
-	.string "Fallen mahua flowers, pale and round.\n"
-	.string "Something’s already been along here,\l"
-	.string "and it had very good manners. It left\l"
-	.string "half.$"
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
 
 Simlipal_Text_187:
-	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins.\l"
-	.string "{STR_VAR_1} so far.$"
+	.string "Take some more anyway?$"
 
 Simlipal_Text_188:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
+	.string "You leave it where it is. Something\n"
+	.string "behind the tree breathes out.$"
 
 Simlipal_Text_189:
-	.string "Take some more anyway?$"
+	.string "You’ve had these ones.$"
 
 Simlipal_Text_190:
-	.string "You leave it where it is. Something\n"
-	.string "behind the tree breathes out.$"
+	.string "Fallen mahua flowers, pale and round.\n"
+	.string "Something’s already been along here,\l"
+	.string "and it had very good manners. It left\l"
+	.string "half.$"
 
 Simlipal_Text_191:
-	.string "You’ve had these ones.$"
+	.string "You press one. It’s soft, and cool, and\n"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_192:
-	.string "Fallen mahua flowers, pale and round.\n"
-	.string "Something’s already been along here,\l"
-	.string "and it had very good manners. It left\l"
-	.string "half.$"
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
 
 Simlipal_Text_193:
-	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins.\l"
-	.string "{STR_VAR_1} so far.$"
+	.string "Take some more anyway?$"
 
 Simlipal_Text_194:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
+	.string "You leave it where it is. Something\n"
+	.string "behind the tree breathes out.$"
 
 Simlipal_Text_195:
-	.string "Take some more anyway?$"
+	.string "You’ve had these ones.$"
 
 Simlipal_Text_196:
-	.string "You leave it where it is. Something\n"
-	.string "behind the tree breathes out.$"
+	.string "Fallen mahua flowers, pale and round.\n"
+	.string "Something’s already been along here,\l"
+	.string "and it had very good manners. It left\l"
+	.string "half.$"
 
 Simlipal_Text_197:
-	.string "You’ve had these ones.$"
+	.string "You press one. It’s soft, and cool, and\n"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_198:
-	.string "Fallen mahua flowers, pale and round.\n"
-	.string "Something’s already been along here,\l"
-	.string "and it had very good manners. It left\l"
-	.string "half.$"
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
 
 Simlipal_Text_199:
-	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins.\l"
-	.string "{STR_VAR_1} so far.$"
+	.string "Take some more anyway?$"
 
 Simlipal_Text_200:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
+	.string "You leave it where it is. Something\n"
+	.string "behind the tree breathes out.$"
 
 Simlipal_Text_201:
-	.string "Take some more anyway?$"
+	.string "You’ve had these ones.$"
 
 Simlipal_Text_202:
-	.string "You leave it where it is. Something\n"
-	.string "behind the tree breathes out.$"
+	.string "Fallen mahua flowers, pale and round.\n"
+	.string "Something’s already been along here,\l"
+	.string "and it had very good manners. It left\l"
+	.string "half.$"
 
 Simlipal_Text_203:
-	.string "You’ve had these ones.$"
+	.string "You press one. It’s soft, and cool, and\n"
+	.string "it smells of rain and raisins.\l"
+	.string "{STR_VAR_1} so far.$"
 
 Simlipal_Text_204:
-	.string "Fallen mahua flowers, pale and round.\n"
-	.string "Something’s already been along here,\l"
-	.string "and it had very good manners. It left\l"
-	.string "half.$"
+	.string "You’ve got five handfuls. The basket\n"
+	.string "feels about right.$"
 
 Simlipal_Text_205:
-	.string "You press one. It’s soft, and cool, and\n"
-	.string "it smells of rain and raisins.\l"
-	.string "{STR_VAR_1} so far.$"
+	.string "Take some more anyway?$"
 
 Simlipal_Text_206:
-	.string "You’ve got five handfuls. The basket\n"
-	.string "feels about right.$"
-
-Simlipal_Text_207:
-	.string "Take some more anyway?$"
-
-Simlipal_Text_208:
 	.string "You leave it where it is. Something\n"
 	.string "behind the tree breathes out.$"
 
-Simlipal_Text_209:
+Simlipal_Text_207:
 	.string "You’ve had these ones.$"
 
-Simlipal_Text_210:
+Simlipal_Text_208:
 	.string "Fallen mahua flowers, pale and round.\n"
 	.string "Something’s already been along here,\l"
 	.string "and it had very good manners. It left\l"
 	.string "half.$"
 
-Simlipal_Text_211:
+Simlipal_Text_209:
 	.string "You press one. It’s soft, and cool, and\n"
 	.string "it smells of rain and raisins.\l"
 	.string "{STR_VAR_1} so far.$"
 
-Simlipal_Text_212:
+Simlipal_Text_210:
 	.string "You’ve got five handfuls. The basket\n"
 	.string "feels about right.$"
 
-Simlipal_Text_213:
+Simlipal_Text_211:
 	.string "Take some more anyway?$"
 
-Simlipal_Text_214:
+Simlipal_Text_212:
 	.string "You leave it where it is. Something\n"
 	.string "behind the tree breathes out.$"
 
-Simlipal_Text_215:
+Simlipal_Text_213:
 	.string "You’ve had these ones.$"
 
-Simlipal_Text_216:
+Simlipal_Text_214:
 	.string "Fallen mahua flowers, pale and round.\n"
 	.string "Something’s already been along here,\l"
 	.string "and it had very good manners. It left\l"
 	.string "half.$"
 
-Simlipal_Text_217:
+Simlipal_Text_215:
 	.string "I only eat the ones that fall on my\n"
 	.string "HEAD. That’s not picking. That’s\l"
 	.string "weather.$"
 
-Simlipal_Text_218:
+Simlipal_Text_216:
 	.string "Teddiursa’s paws are pink to the elbow.\n"
 	.string "It moves over, to make room for you.$"
 
-Simlipal_Text_219:
+Simlipal_Text_217:
 	.string "My grandmother picked under this one.\n"
 	.string "That one there’s younger. That one’s\l"
 	.string "only two hundred.$"
 
-Simlipal_Text_220:
+Simlipal_Text_218:
 	.string "Sal leaves, stitched together with sal\n"
 	.string "twigs, as wide as a hut. You put your ear\l"
 	.string "to the stalk. It’s the whole forest at\l"
 	.string "once, and it’s quite rude.$"
 
-Simlipal_Text_221:
+Simlipal_Text_219:
 	.string "Say something back?$"
 
-Simlipal_Text_222:
+Simlipal_Text_220:
 	.string "…Somebody’s coming to see who said\n"
 	.string "that.$"
 
-Simlipal_Text_223:
+Simlipal_Text_221:
 	.string "Far off, on the other side of the river,\n"
 	.string "somebody’s telling somebody else about\l"
 	.string "you.$"
 
-Simlipal_Text_224:
+Simlipal_Text_222:
 	.string "My daughter’s at college, in Baripada.\n"
 	.string "She rings on Sundays. It’s a very small\l"
 	.string "telephone. She sounds as if she’s in a\l"
@@ -2846,90 +2830,90 @@ Simlipal_Text_224:
 	.string "could make? …It doesn’t reach Baripada.\l"
 	.string "It gets as far as the bus stop.$"
 
-Simlipal_Text_225:
+Simlipal_Text_223:
 	.string "She’s coming home for the holidays! She\n"
 	.string "rang to say so. I’d already heard the\l"
 	.string "bus.$"
 
-Simlipal_Text_226:
+Simlipal_Text_224:
 	.string "One of the rangers’ cameras. It takes a\n"
 	.string "picture whenever something goes by.\l"
 	.string "You press the button to see the last\l"
 	.string "ones.$"
 
-Simlipal_Text_227:
+Simlipal_Text_225:
 	.string "A Stantler. A Stantler’s nose. Rain. A\n"
 	.string "Teddiursa, waving.$"
 
-Simlipal_Text_228:
+Simlipal_Text_226:
 	.string "The last one’s at 3.12 in the morning.\n"
 	.string "It’s this clearing. There’s somebody\l"
 	.string "asleep on the grass, on their side, with\l"
 	.string "one arm under their head. It’s you.$"
 
-Simlipal_Text_229:
+Simlipal_Text_227:
 	.string "You’ve never slept here. Somebody’s put\n"
 	.string "a big leaf over you, and tucked it in.$"
 
-Simlipal_Text_230:
+Simlipal_Text_228:
 	.string "The old sal lets go of its leaves, only a\n"
 	.string "few, in a ring. Up on the hill, one after\l"
 	.string "another, the elephants stand still with\l"
 	.string "one foot off the ground.$"
 
-Simlipal_Text_231:
+Simlipal_Text_229:
 	.string "It fits on to the end of what you’ve\n"
 	.string "already got. Pieces of the song:\l"
 	.string "{STR_VAR_1}.$"
 
-Simlipal_Text_232:
+Simlipal_Text_230:
 	.string "It’s a scrap of a tune. It begins in the\n"
 	.string "middle, and it stops before the end.$"
 
-Simlipal_Text_233:
+Simlipal_Text_231:
 	.string "It hums the piece it gave you. It seems\n"
 	.string "glad to have told somebody.$"
 
-Simlipal_Text_234:
+Simlipal_Text_232:
 	.string "The elephants hear it before us. It\n"
 	.string "comes up through their feet. So we call\l"
 	.string "it the Elephant With No Feet.\p"
 	.string "I’ve never seen the sea. I know what\n"
 	.string "day it is, though.$"
 
-Simlipal_Text_235:
+Simlipal_Text_233:
 	.string "There. They’ve put their feet down\n"
 	.string "again. They only wanted to know that\l"
 	.string "somebody else had noticed.$"
 
-Simlipal_Text_236:
+Simlipal_Text_234:
 	.string "Dad’s on the ground! He came down in the\n"
 	.string "basket. He’s never come down in the\l"
 	.string "basket. I checked it FIVE times.$"
 
-Simlipal_Text_237:
+Simlipal_Text_235:
 	.string "It’s the lamps, tonight. And there’s an\n"
 	.string "old lady who’s asked for something.\l"
 	.string "She’s eighty-eight. She’s asked for it\l"
 	.string "very politely.$"
 
-Simlipal_Text_238:
+Simlipal_Text_236:
 	.string "Stay till it’s dark?$"
 
-Simlipal_Text_239:
+Simlipal_Text_237:
 	.string "We can’t start without you. Well. We can.\n"
 	.string "But I’ll say that we can’t.$"
 
-Simlipal_Text_240:
+Simlipal_Text_238:
 	.string "You’re back! They’ve kept your place.\n"
 	.string "Baha’s been standing in it, so nobody’d\l"
 	.string "sit down.$"
 
-Simlipal_Text_241:
+Simlipal_Text_239:
 	.string "The same nine. I only asked one of them.\n"
 	.string "I turned round, and there they all were.$"
 
-Simlipal_Movement_242:
+Simlipal_Movement_240:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
@@ -2937,30 +2921,30 @@ Simlipal_Movement_242:
 	walk_slow_up
 	step_end
 
-Simlipal_Text_243:
+Simlipal_Text_241:
 	.string "Something calls, a long way in. After a\n"
 	.string "time, something else says yes.$"
 
+Simlipal_Movement_242:
+	walk_slow_down
+	step_end
+
+Simlipal_Text_243:
+	.string "Goomy. It hasn’t seen you. Move?$"
+
 Simlipal_Movement_244:
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
 	walk_slow_down
 	step_end
 
 Simlipal_Text_245:
-	.string "Goomy. It hasn’t seen you. Move?$"
-
-Simlipal_Movement_246:
-	walk_slow_down
-	walk_slow_down
-	walk_slow_down
-	walk_slow_down
-	walk_slow_down
-	step_end
-
-Simlipal_Text_247:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Simlipal_Movement_248:
+Simlipal_Movement_246:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down

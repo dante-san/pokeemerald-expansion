@@ -538,10 +538,16 @@ CuttackRupa_EventScript_Dhiren::
 CuttackRupa_EventScript_Jhili::
 	lock
 	faceplayer
+	goto_if_set FLAG_CH_PAPA, CuttackRupa_EventScript_Jhili_plays
 	setspeaker Name_Jhili
 	msgbox CuttackRupa_Text_69, MSGBOX_DEFAULT
 	setspeaker Name_Jhili
 	msgbox CuttackRupa_Text_70, MSGBOX_DEFAULT
+	release
+	end
+CuttackRupa_EventScript_Jhili_plays::
+	setspeaker Name_Jhili
+	msgbox CuttackRupa_Text_71, MSGBOX_DEFAULT
 	release
 	end
 
@@ -549,7 +555,7 @@ CuttackRupa_EventScript_Batsman::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox CuttackRupa_Text_71, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_72, MSGBOX_DEFAULT
 	release
 	end
 
@@ -560,7 +566,7 @@ CuttackRupa_EventScript_Fielder::
 	playmoncry SPECIES_YAMPER, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CuttackRupa_Text_72, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_73, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -568,8 +574,30 @@ CuttackRupa_EventScript_Fielder::
 CuttackRupa_EventScript_Papa::
 	lock
 	faceplayer
+	goto_if_set FLAG_CH_PAPA, CuttackRupa_EventScript_Papa_after
 	setspeaker Name_Papa
-	msgbox CuttackRupa_Text_73, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_74, MSGBOX_DEFAULT
+	goto_if_unset FLAG_CH_LASTOVER, CuttackRupa_EventScript_Papa_end
+	setspeaker NULL
+	msgbox CuttackRupa_Text_75, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CuttackRupa_EventScript_Papa_end
+	setspeaker NULL
+	msgbox CuttackRupa_Text_76, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Papa
+	msgbox CuttackRupa_Text_77, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox CuttackRupa_Text_78, MSGBOX_DEFAULT
+	delay 40
+	setspeaker Name_Papa
+	msgbox CuttackRupa_Text_79, MSGBOX_DEFAULT
+	setflag FLAG_CH_PAPA
+CuttackRupa_EventScript_Papa_end::
+	release
+	end
+CuttackRupa_EventScript_Papa_after::
+	setspeaker Name_Papa
+	msgbox CuttackRupa_Text_80, MSGBOX_DEFAULT
 	release
 	end
 
@@ -580,7 +608,7 @@ CuttackRupa_EventScript_Moat::
 	playmoncry SPECIES_LOTAD, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox CuttackRupa_Text_74, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_81, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -589,21 +617,21 @@ CuttackRupa_EventScript_Bapuni::
 	lock
 	faceplayer
 	setspeaker Name_Bapuni
-	msgbox CuttackRupa_Text_75, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_82, MSGBOX_DEFAULT
 	release
 	end
 
 CuttackRupa_EventScript_Mehrun::
-	trainerbattle_single TRAINER_CH_MEHRUN, CuttackRupa_Text_76, CuttackRupa_Text_77
+	trainerbattle_single TRAINER_CH_MEHRUN, CuttackRupa_Text_83, CuttackRupa_Text_84
 	setspeaker Name_Mehrun
-	msgbox CuttackRupa_Text_78, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_85, MSGBOX_DEFAULT
 	release
 	end
 
 CuttackRupa_EventScript_Niranjan::
-	trainerbattle_single TRAINER_CH_NIRANJAN, CuttackRupa_Text_79, CuttackRupa_Text_80
+	trainerbattle_single TRAINER_CH_NIRANJAN, CuttackRupa_Text_86, CuttackRupa_Text_87
 	setspeaker Name_Niranjan
-	msgbox CuttackRupa_Text_81, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_88, MSGBOX_DEFAULT
 	release
 	end
 
@@ -611,56 +639,44 @@ CuttackRupa_EventScript_NightSit::
 	lock
 	faceplayer
 	setspeaker NULL
-	msgbox CuttackRupa_Text_82, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_89, MSGBOX_DEFAULT
 	release
 	end
 
 CuttackRupa_EventScript_Sign33::
-	msgbox CuttackRupa_Text_83, MSGBOX_SIGN
-	end
-
-CuttackRupa_EventScript_Sign34::
-	msgbox CuttackRupa_Text_84, MSGBOX_SIGN
-	end
-
-CuttackRupa_EventScript_Sign35::
-	msgbox CuttackRupa_Text_85, MSGBOX_SIGN
-	end
-
-CuttackRupa_EventScript_Sign36::
-	msgbox CuttackRupa_Text_86, MSGBOX_SIGN
-	end
-
-CuttackRupa_EventScript_Sign37::
-	msgbox CuttackRupa_Text_87, MSGBOX_SIGN
-	end
-
-CuttackRupa_EventScript_Sign38::
-	msgbox CuttackRupa_Text_88, MSGBOX_SIGN
-	end
-
-CuttackRupa_EventScript_Sign39::
-	msgbox CuttackRupa_Text_89, MSGBOX_SIGN
-	end
-
-CuttackRupa_EventScript_Sign40::
 	msgbox CuttackRupa_Text_90, MSGBOX_SIGN
 	end
 
-CuttackRupa_EventScript_Sign41::
+CuttackRupa_EventScript_Sign34::
 	msgbox CuttackRupa_Text_91, MSGBOX_SIGN
 	end
 
-CuttackRupa_EventScript_Sign42::
+CuttackRupa_EventScript_Sign35::
 	msgbox CuttackRupa_Text_92, MSGBOX_SIGN
 	end
 
-CuttackRupa_EventScript_Sign43::
+CuttackRupa_EventScript_Sign36::
 	msgbox CuttackRupa_Text_93, MSGBOX_SIGN
 	end
 
-CuttackRupa_EventScript_Sign44::
+CuttackRupa_EventScript_Sign37::
 	msgbox CuttackRupa_Text_94, MSGBOX_SIGN
+	end
+
+CuttackRupa_EventScript_Sign38::
+	msgbox CuttackRupa_Text_95, MSGBOX_SIGN
+	end
+
+CuttackRupa_EventScript_Sign39::
+	msgbox CuttackRupa_Text_96, MSGBOX_SIGN
+	end
+
+CuttackRupa_EventScript_Sign40::
+	msgbox CuttackRupa_Text_97, MSGBOX_SIGN
+	end
+
+CuttackRupa_EventScript_Sign41::
+	msgbox CuttackRupa_Text_98, MSGBOX_SIGN
 	end
 
 CuttackRupa_EventScript_Tink::
@@ -669,18 +685,18 @@ CuttackRupa_EventScript_Tink::
 	goto_if_eq VAR_0x8000, TIME_NIGHT, CuttackRupa_EventScript_Tink_lit
 	goto_if_eq VAR_0x8000, TIME_EVENING, CuttackRupa_EventScript_Tink_lit
 	setspeaker NULL
-	msgbox CuttackRupa_Text_95, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_99, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox CuttackRupa_Text_96, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_100, MSGBOX_DEFAULT
 	releaseall
 	end
 CuttackRupa_EventScript_Tink_lit::
 	setspeaker NULL
-	msgbox CuttackRupa_Text_97, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_101, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox CuttackRupa_Text_98, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_102, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox CuttackRupa_Text_99, MSGBOX_YESNO
+	msgbox CuttackRupa_Text_103, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CuttackRupa_EventScript_Tink_no
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -691,7 +707,7 @@ CuttackRupa_EventScript_Tink_lit::
 	end
 CuttackRupa_EventScript_Tink_no::
 	setspeaker NULL
-	msgbox CuttackRupa_Text_100, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_104, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -702,7 +718,7 @@ CuttackRupa_EventScript_SetF::
 CuttackRupa_EventScript_Four::
 	lockall
 	setvar VAR_0x8009, 0
-	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_101
+	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_105
 	waitmovement 0
 	delay 30
 	playse SE_NOTE_G
@@ -712,57 +728,57 @@ CuttackRupa_EventScript_Four::
 	playse SE_NOTE_G
 	delay 32
 	playse SE_NOTE_C_HIGH
-	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_102
+	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_106
 	waitmovement 0
 	delay 60
 	setspeaker NULL
-	msgbox CuttackRupa_Text_103, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox CuttackRupa_Text_104, MSGBOX_DEFAULT
-	setspeaker Name_Kanhei
-	msgbox CuttackRupa_Text_105, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox CuttackRupa_Text_106, MSGBOX_DEFAULT
-	setspeaker Name_Kanhei
 	msgbox CuttackRupa_Text_107, MSGBOX_DEFAULT
-	setspeaker Name_Kanhei
+	setspeaker NULL
 	msgbox CuttackRupa_Text_108, MSGBOX_DEFAULT
-	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_109
+	setspeaker Name_Kanhei
+	msgbox CuttackRupa_Text_109, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox CuttackRupa_Text_110, MSGBOX_DEFAULT
+	setspeaker Name_Kanhei
+	msgbox CuttackRupa_Text_111, MSGBOX_DEFAULT
+	setspeaker Name_Kanhei
+	msgbox CuttackRupa_Text_112, MSGBOX_DEFAULT
+	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_113
 	waitmovement 0
-	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_110
+	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_114
 	waitmovement 0
-	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_111
+	applymovement LOCALID_CUTTACK_RUPA_TINK, CuttackRupa_Movement_115
 	waitmovement 0
 	delay 20
 	setspeaker NULL
-	msgbox CuttackRupa_Text_112, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox CuttackRupa_Text_113, MSGBOX_DEFAULT
-	setspeaker Name_Kanhei
-	msgbox CuttackRupa_Text_114, MSGBOX_DEFAULT
-	setspeaker Name_Kanhei
-	msgbox CuttackRupa_Text_115, MSGBOX_DEFAULT
-	setspeaker Name_Kanhei
 	msgbox CuttackRupa_Text_116, MSGBOX_DEFAULT
-	goto_if_set FLAG_CH_TOLD, CuttackRupa_EventScript_Four_told
 	setspeaker NULL
 	msgbox CuttackRupa_Text_117, MSGBOX_DEFAULT
+	setspeaker Name_Kanhei
+	msgbox CuttackRupa_Text_118, MSGBOX_DEFAULT
+	setspeaker Name_Kanhei
+	msgbox CuttackRupa_Text_119, MSGBOX_DEFAULT
+	setspeaker Name_Kanhei
+	msgbox CuttackRupa_Text_120, MSGBOX_DEFAULT
+	goto_if_set FLAG_CH_TOLD, CuttackRupa_EventScript_Four_told
+	setspeaker NULL
+	msgbox CuttackRupa_Text_121, MSGBOX_DEFAULT
 	goto CuttackRupa_EventScript_Four_go
 CuttackRupa_EventScript_Four_told::
 	setspeaker NULL
-	msgbox CuttackRupa_Text_118, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_122, MSGBOX_DEFAULT
 CuttackRupa_EventScript_Four_go::
 	setspeaker NULL
-	msgbox CuttackRupa_Text_119, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_123, MSGBOX_DEFAULT
 	delay 40
 	setspeaker Name_Kanhei
-	msgbox CuttackRupa_Text_120, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_124, MSGBOX_DEFAULT
 	setspeaker Name_Kanhei
-	msgbox CuttackRupa_Text_121, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_125, MSGBOX_DEFAULT
 	setspeaker Name_Rupali
-	msgbox CuttackRupa_Text_122, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_126, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox CuttackRupa_Text_123, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_127, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playse SE_WALL_HIT
@@ -772,7 +788,7 @@ CuttackRupa_EventScript_Four_go::
 	playse SE_WALL_HIT
 	delay 110
 	setspeaker NULL
-	msgbox CuttackRupa_Text_124, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_128, MSGBOX_DEFAULT
 	closemessage
 	delay 30
 	playse SE_NOTE_C_HIGH
@@ -785,13 +801,13 @@ CuttackRupa_EventScript_Four_go::
 	addobject LOCALID_CUTTACK_RUPA_TINK2
 	fadescreenswapbuffers FADE_FROM_BLACK
 	setspeaker NULL
-	msgbox CuttackRupa_Text_125, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_129, MSGBOX_DEFAULT
 	setspeaker Name_Kanhei
-	msgbox CuttackRupa_Text_126, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_130, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_METAL_COAT
 	setspeaker NULL
-	msgbox CuttackRupa_Text_127, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_131, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -801,38 +817,38 @@ CuttackRupa_EventScript_Tink2::
 	waitse
 	playmoncry SPECIES_TINKATINK, CRY_MODE_NORMAL
 	setspeaker NULL
-	msgbox CuttackRupa_Text_128, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_132, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox CuttackRupa_Text_129, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_133, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox CuttackRupa_Text_130, MSGBOX_YESNO
+	msgbox CuttackRupa_Text_134, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CuttackRupa_EventScript_Tink2_no
 	setspeaker NULL
-	msgbox CuttackRupa_Text_131, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_135, MSGBOX_DEFAULT
 	setvar VAR_TEMP_1, SPECIES_TINKATINK
 	givemon SPECIES_TINKATINK, 20, ITEM_NONE
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, CuttackRupa_EventScript_Tink2_full
 	setflag FLAG_CH_TINKMINE
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_ITEM
-	message CuttackRupa_Text_132
+	message CuttackRupa_Text_136
 	waitfanfare
 	waitmessage
 	waitbuttonpress
 	closemessage
 	removeobject LOCALID_CUTTACK_RUPA_TINK2
 	setspeaker NULL
-	msgbox CuttackRupa_Text_133, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_137, MSGBOX_DEFAULT
 	release
 	end
 CuttackRupa_EventScript_Tink2_full::
 	setspeaker NULL
-	msgbox CuttackRupa_Text_134, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_138, MSGBOX_DEFAULT
 	release
 	end
 CuttackRupa_EventScript_Tink2_no::
 	setspeaker NULL
-	msgbox CuttackRupa_Text_135, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_139, MSGBOX_DEFAULT
 	release
 	end
 
@@ -841,18 +857,18 @@ CuttackRupa_EventScript_Sarat::
 	faceplayer
 	goto_if_set FLAG_CH_HALL, CuttackRupa_EventScript_Sarat_after
 	setspeaker Name_Sarat
-	msgbox CuttackRupa_Text_136, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_140, MSGBOX_DEFAULT
 	setspeaker Name_Sarat
-	msgbox CuttackRupa_Text_137, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_141, MSGBOX_DEFAULT
 	setspeaker Name_Sarat
-	msgbox CuttackRupa_Text_138, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_142, MSGBOX_DEFAULT
 	setspeaker Name_Sarat
-	msgbox CuttackRupa_Text_139, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_143, MSGBOX_DEFAULT
 	release
 	end
 CuttackRupa_EventScript_Sarat_after::
 	setspeaker Name_Sarat
-	msgbox CuttackRupa_Text_140, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_144, MSGBOX_DEFAULT
 	release
 	end
 
@@ -863,158 +879,158 @@ CuttackRupa_EventScript_Prasanta::
 	goto_if_set FLAG_CH_PRAS_RUPA, CuttackRupa_EventScript_Prasanta_ask
 	setflag FLAG_CH_PRAS_RUPA
 	setspeaker Name_Prasanta
-	msgbox CuttackRupa_Text_141, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox CuttackRupa_Text_142, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
-	msgbox CuttackRupa_Text_143, MSGBOX_DEFAULT
-CuttackRupa_EventScript_Prasanta_ask::
-	setspeaker NULL
-	msgbox CuttackRupa_Text_144, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CuttackRupa_EventScript_Prasanta_no
-	setspeaker NULL
 	msgbox CuttackRupa_Text_145, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox CuttackRupa_Text_146, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox CuttackRupa_Text_147, MSGBOX_DEFAULT
+CuttackRupa_EventScript_Prasanta_ask::
 	setspeaker NULL
-	msgbox CuttackRupa_Text_148, MSGBOX_DEFAULT
-	setspeaker Name_Prasanta
+	msgbox CuttackRupa_Text_148, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CuttackRupa_EventScript_Prasanta_no
+	setspeaker NULL
 	msgbox CuttackRupa_Text_149, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox CuttackRupa_Text_150, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_CUTTACK_RUPA_PRASANTA, CuttackRupa_Movement_151
-	waitmovement 0
-	delay 90
 	setspeaker Name_Prasanta
+	msgbox CuttackRupa_Text_150, MSGBOX_DEFAULT
+	setspeaker Name_Prasanta
+	msgbox CuttackRupa_Text_151, MSGBOX_DEFAULT
+	setspeaker NULL
 	msgbox CuttackRupa_Text_152, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
 	msgbox CuttackRupa_Text_153, MSGBOX_DEFAULT
-	delay 60
-	setspeaker Name_Prasanta
+	setspeaker NULL
 	msgbox CuttackRupa_Text_154, MSGBOX_DEFAULT
+	closemessage
 	applymovement LOCALID_CUTTACK_RUPA_PRASANTA, CuttackRupa_Movement_155
 	waitmovement 0
+	delay 90
 	setspeaker Name_Prasanta
 	msgbox CuttackRupa_Text_156, MSGBOX_DEFAULT
+	setspeaker Name_Prasanta
+	msgbox CuttackRupa_Text_157, MSGBOX_DEFAULT
+	delay 60
+	setspeaker Name_Prasanta
+	msgbox CuttackRupa_Text_158, MSGBOX_DEFAULT
+	applymovement LOCALID_CUTTACK_RUPA_PRASANTA, CuttackRupa_Movement_159
+	waitmovement 0
+	setspeaker Name_Prasanta
+	msgbox CuttackRupa_Text_160, MSGBOX_DEFAULT
 	setflag FLAG_CH_PTOLD
 	release
 	end
 CuttackRupa_EventScript_Prasanta_no::
 	setspeaker NULL
-	msgbox CuttackRupa_Text_157, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_161, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox CuttackRupa_Text_158, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_162, MSGBOX_DEFAULT
 	setspeaker Name_Prasanta
-	msgbox CuttackRupa_Text_159, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_163, MSGBOX_DEFAULT
 	release
 	end
 CuttackRupa_EventScript_Prasanta_done::
 	setspeaker Name_Prasanta
-	msgbox CuttackRupa_Text_160, MSGBOX_DEFAULT
+	msgbox CuttackRupa_Text_164, MSGBOX_DEFAULT
 	release
 	end
 
 CuttackRupa_EventScript_Alt_night::
-	setmetatile 37, 26, 639, 0
-	setmetatile 38, 26, 640, 0
-	setmetatile 39, 26, 641, 0
-	setmetatile 41, 26, 642, 0
-	setmetatile 42, 26, 643, 0
-	setmetatile 43, 26, 644, 0
-	setmetatile 53, 26, 645, 0
-	setmetatile 54, 26, 646, 0
-	setmetatile 55, 26, 647, 0
-	setmetatile 57, 26, 639, 0
-	setmetatile 58, 26, 640, 0
-	setmetatile 59, 26, 641, 0
-	setmetatile 61, 26, 642, 0
-	setmetatile 62, 26, 643, 0
-	setmetatile 63, 26, 644, 0
-	setmetatile 37, 27, 648, 1
-	setmetatile 38, 27, 649, 1
-	setmetatile 39, 27, 650, 1
-	setmetatile 41, 27, 651, 1
-	setmetatile 42, 27, 652, 1
-	setmetatile 43, 27, 653, 1
-	setmetatile 53, 27, 654, 1
-	setmetatile 54, 27, 655, 1
-	setmetatile 55, 27, 656, 1
-	setmetatile 57, 27, 657, 1
-	setmetatile 58, 27, 658, 1
-	setmetatile 59, 27, 659, 1
-	setmetatile 61, 27, 654, 1
-	setmetatile 62, 27, 655, 1
-	setmetatile 63, 27, 656, 1
-	setmetatile 37, 28, 660, 1
-	setmetatile 38, 28, 661, 1
-	setmetatile 39, 28, 662, 1
-	setmetatile 41, 28, 663, 1
-	setmetatile 42, 28, 664, 1
-	setmetatile 43, 28, 665, 1
-	setmetatile 53, 28, 666, 1
-	setmetatile 54, 28, 661, 1
-	setmetatile 55, 28, 667, 1
-	setmetatile 57, 28, 668, 1
-	setmetatile 58, 28, 669, 1
-	setmetatile 59, 28, 670, 1
-	setmetatile 61, 28, 671, 1
-	setmetatile 62, 28, 672, 1
-	setmetatile 63, 28, 673, 1
-	setmetatile 39, 32, 645, 0
-	setmetatile 40, 32, 646, 0
-	setmetatile 41, 32, 647, 0
-	setmetatile 43, 32, 639, 0
-	setmetatile 44, 32, 640, 0
-	setmetatile 45, 32, 641, 0
-	setmetatile 51, 32, 642, 0
-	setmetatile 52, 32, 643, 0
-	setmetatile 53, 32, 644, 0
-	setmetatile 55, 32, 645, 0
-	setmetatile 56, 32, 646, 0
-	setmetatile 57, 32, 647, 0
-	setmetatile 60, 32, 674, 0
-	setmetatile 61, 32, 675, 0
-	setmetatile 62, 32, 676, 0
-	setmetatile 39, 33, 651, 1
-	setmetatile 40, 33, 652, 1
-	setmetatile 41, 33, 653, 1
-	setmetatile 43, 33, 654, 1
-	setmetatile 44, 33, 655, 1
-	setmetatile 45, 33, 656, 1
-	setmetatile 51, 33, 657, 1
-	setmetatile 52, 33, 658, 1
-	setmetatile 53, 33, 659, 1
-	setmetatile 55, 33, 648, 1
-	setmetatile 56, 33, 649, 1
-	setmetatile 57, 33, 650, 1
-	setmetatile 60, 33, 677, 1
-	setmetatile 61, 33, 678, 1
-	setmetatile 62, 33, 679, 1
-	setmetatile 39, 34, 680, 1
-	setmetatile 40, 34, 681, 1
-	setmetatile 41, 34, 682, 1
-	setmetatile 43, 34, 683, 1
-	setmetatile 44, 34, 684, 1
-	setmetatile 45, 34, 685, 1
-	setmetatile 51, 34, 686, 1
-	setmetatile 52, 34, 687, 1
-	setmetatile 53, 34, 688, 1
-	setmetatile 55, 34, 689, 1
-	setmetatile 56, 34, 690, 1
-	setmetatile 57, 34, 691, 1
-	setmetatile 60, 34, 692, 1
-	setmetatile 61, 34, 693, 1
-	setmetatile 62, 34, 694, 1
+	setmetatile 37, 26, 640, 0
+	setmetatile 38, 26, 641, 0
+	setmetatile 39, 26, 642, 0
+	setmetatile 41, 26, 643, 0
+	setmetatile 42, 26, 644, 0
+	setmetatile 43, 26, 645, 0
+	setmetatile 53, 26, 646, 0
+	setmetatile 54, 26, 647, 0
+	setmetatile 55, 26, 648, 0
+	setmetatile 57, 26, 640, 0
+	setmetatile 58, 26, 641, 0
+	setmetatile 59, 26, 642, 0
+	setmetatile 61, 26, 643, 0
+	setmetatile 62, 26, 644, 0
+	setmetatile 63, 26, 645, 0
+	setmetatile 37, 27, 649, 1
+	setmetatile 38, 27, 650, 1
+	setmetatile 39, 27, 651, 1
+	setmetatile 41, 27, 652, 1
+	setmetatile 42, 27, 653, 1
+	setmetatile 43, 27, 654, 1
+	setmetatile 53, 27, 655, 1
+	setmetatile 54, 27, 656, 1
+	setmetatile 55, 27, 657, 1
+	setmetatile 57, 27, 658, 1
+	setmetatile 58, 27, 659, 1
+	setmetatile 59, 27, 660, 1
+	setmetatile 61, 27, 655, 1
+	setmetatile 62, 27, 656, 1
+	setmetatile 63, 27, 657, 1
+	setmetatile 37, 28, 661, 1
+	setmetatile 38, 28, 662, 1
+	setmetatile 39, 28, 663, 1
+	setmetatile 41, 28, 664, 1
+	setmetatile 42, 28, 665, 1
+	setmetatile 43, 28, 666, 1
+	setmetatile 53, 28, 667, 1
+	setmetatile 54, 28, 662, 1
+	setmetatile 55, 28, 668, 1
+	setmetatile 57, 28, 669, 1
+	setmetatile 58, 28, 670, 1
+	setmetatile 59, 28, 671, 1
+	setmetatile 61, 28, 672, 1
+	setmetatile 62, 28, 673, 1
+	setmetatile 63, 28, 674, 1
+	setmetatile 39, 32, 646, 0
+	setmetatile 40, 32, 647, 0
+	setmetatile 41, 32, 648, 0
+	setmetatile 43, 32, 640, 0
+	setmetatile 44, 32, 641, 0
+	setmetatile 45, 32, 642, 0
+	setmetatile 51, 32, 643, 0
+	setmetatile 52, 32, 644, 0
+	setmetatile 53, 32, 645, 0
+	setmetatile 55, 32, 646, 0
+	setmetatile 56, 32, 647, 0
+	setmetatile 57, 32, 648, 0
+	setmetatile 60, 32, 675, 0
+	setmetatile 61, 32, 676, 0
+	setmetatile 62, 32, 677, 0
+	setmetatile 39, 33, 652, 1
+	setmetatile 40, 33, 653, 1
+	setmetatile 41, 33, 654, 1
+	setmetatile 43, 33, 655, 1
+	setmetatile 44, 33, 656, 1
+	setmetatile 45, 33, 657, 1
+	setmetatile 51, 33, 658, 1
+	setmetatile 52, 33, 659, 1
+	setmetatile 53, 33, 660, 1
+	setmetatile 55, 33, 649, 1
+	setmetatile 56, 33, 650, 1
+	setmetatile 57, 33, 651, 1
+	setmetatile 60, 33, 678, 1
+	setmetatile 61, 33, 679, 1
+	setmetatile 62, 33, 680, 1
+	setmetatile 39, 34, 681, 1
+	setmetatile 40, 34, 682, 1
+	setmetatile 41, 34, 683, 1
+	setmetatile 43, 34, 684, 1
+	setmetatile 44, 34, 685, 1
+	setmetatile 45, 34, 686, 1
+	setmetatile 51, 34, 687, 1
+	setmetatile 52, 34, 688, 1
+	setmetatile 53, 34, 689, 1
+	setmetatile 55, 34, 690, 1
+	setmetatile 56, 34, 691, 1
+	setmetatile 57, 34, 692, 1
+	setmetatile 60, 34, 693, 1
+	setmetatile 61, 34, 694, 1
+	setmetatile 62, 34, 695, 1
 	return
 
 CuttackRupa_EventScript_Alt_postern::
-	setmetatile 24, 15, 695, 1
-	setmetatile 25, 15, 696, 1
-	setmetatile 24, 16, 697, 0
-	setmetatile 25, 16, 698, 0
+	setmetatile 24, 15, 696, 1
+	setmetatile 25, 15, 697, 1
+	setmetatile 24, 16, 698, 0
+	setmetatile 25, 16, 699, 0
 	return
 
 CuttackRupa_Text_1:
@@ -1397,26 +1413,55 @@ CuttackRupa_Text_70:
 	.string "he’s looking at the fish.$"
 
 CuttackRupa_Text_71:
+	.string "He came down off the BRIDGE! He’s\n"
+	.string "bowling to me on Saturdays. He’s\l"
+	.string "rubbish! He’s all out of practice! It’s\l"
+	.string "the best day there is.$"
+
+CuttackRupa_Text_72:
 	.string "She’s bowled me out eleven times. I\n"
 	.string "think the eleventh one was a guava.$"
 
-CuttackRupa_Text_72:
+CuttackRupa_Text_73:
 	.string "Yamper has fetched every ball since\n"
 	.string "Tuesday, including three from other\l"
 	.string "games.$"
 
-CuttackRupa_Text_73:
+CuttackRupa_Text_74:
 	.string "I’m only passing. I pass every day.\p"
 	.string "…She drops her shoulder. Just before\n"
 	.string "she lets go. Somebody ought to tell her\l"
 	.string "that.$"
 
-CuttackRupa_Text_74:
+CuttackRupa_Text_75:
+	.string "Tell him about the old man in Neem Sahi?$"
+
+CuttackRupa_Text_76:
+	.string "You tell him that every day, at five,\n"
+	.string "somebody sees number seven hit it for\l"
+	.string "the very first time.$"
+
+CuttackRupa_Text_77:
+	.string "…What does he do? When it goes over?$"
+
+CuttackRupa_Text_78:
+	.string "He jumps.$"
+
+CuttackRupa_Text_79:
+	.string "I walk over this bridge at four. …I could\n"
+	.string "be there by five.$"
+
+CuttackRupa_Text_80:
+	.string "I went down there and told her about\n"
+	.string "the shoulder. She said, “I KNOW, Papa. I\l"
+	.string "do it so you’ll come and tell me.”$"
+
+CuttackRupa_Text_81:
 	.string "Lotad’s got a cricket ball on its leaf.\n"
 	.string "It’s bringing it back. It’ll be here by\l"
 	.string "the second innings.$"
 
-CuttackRupa_Text_75:
+CuttackRupa_Text_82:
 	.string "This was somebody’s front step. Look,\n"
 	.string "it’s worn in the middle. A thousand\l"
 	.string "years of people going out and coming\l"
@@ -1426,15 +1471,15 @@ CuttackRupa_Text_75:
 	.string "a step like that. It knows you’re going\l"
 	.string "back in.$"
 
-CuttackRupa_Text_76:
+CuttackRupa_Text_83:
 	.string "{SPEAKER SP_NAME_MEHRUN}Careful! There’s wire across here, you\n"
 	.string "can’t see it, I’ve lost it. Stand still! Or\l"
 	.string "battle me, but stand still.$"
 
-CuttackRupa_Text_77:
+CuttackRupa_Text_84:
 	.string "Found it. It’s round your ankle.$"
 
-CuttackRupa_Text_78:
+CuttackRupa_Text_85:
 	.string "It’s a hair and a half thick. It’s for the\n"
 	.string "canopy over the market. Every smith\l"
 	.string "does a yard. It’s three hundred years\l"
@@ -1444,23 +1489,23 @@ CuttackRupa_Text_78:
 	.string "stall. I go and stand under it. Nobody\l"
 	.string "asks why.$"
 
-CuttackRupa_Text_79:
+CuttackRupa_Text_86:
 	.string "{SPEAKER SP_NAME_NIRANJAN}I had a boat till last week. I’ve lent it\n"
 	.string "to a girl for her wedding. Now I just\l"
 	.string "walk up and down where it would be.\l"
 	.string "Battle?$"
 
-CuttackRupa_Text_80:
+CuttackRupa_Text_87:
 	.string "That’s the most I’ve moved since\n"
 	.string "Thursday.$"
 
-CuttackRupa_Text_81:
+CuttackRupa_Text_88:
 	.string "It’s not her first wedding. The first\n"
 	.string "one, the groom’s boat was late, and it\l"
 	.string "stayed late. So this time I said, take\l"
 	.string "mine. It’s slow, but it’s never not come.$"
 
-CuttackRupa_Text_82:
+CuttackRupa_Text_89:
 	.string "You can hear them from here. I don’t go\n"
 	.string "up. I shut my eyes, and I think, there’s\l"
 	.string "Father on the end, and Uncle, he’s\l"
@@ -1468,139 +1513,125 @@ CuttackRupa_Text_82:
 	.string "They’ve been gone years. The beat’s the\n"
 	.string "same, though. It doesn’t know.$"
 
-CuttackRupa_Text_83:
+CuttackRupa_Text_90:
 	.string "Somebody asleep, and somebody else\n"
 	.string "telling them to turn over.$"
 
-CuttackRupa_Text_84:
+CuttackRupa_Text_91:
 	.string "Silver wire, wound on a sewing machine\n"
 	.string "bobbin. It’s on its own on the step, and\l"
 	.string "nobody’s taken it.$"
 
-CuttackRupa_Text_85:
+CuttackRupa_Text_92:
 	.string "“BACK AT DUSK. IF IT’S URGENT, IT\n"
 	.string "ISN’T.”$"
 
-CuttackRupa_Text_86:
+CuttackRupa_Text_93:
 	.string "A tray of tiny silver petals, set out to\n"
 	.string "cool. A cat’s been told about them. You\l"
 	.string "can see that it’s been told.$"
 
-CuttackRupa_Text_87:
+CuttackRupa_Text_94:
 	.string "You can smell fish, and mustard, and\n"
 	.string "somebody’s exam.$"
 
-CuttackRupa_Text_88:
+CuttackRupa_Text_95:
 	.string "Two pairs of slippers, one enormous, one\n"
 	.string "very small, set down exactly side by\l"
 	.string "side.$"
 
-CuttackRupa_Text_89:
+CuttackRupa_Text_96:
 	.string "A radio, a sewing machine, and a long,\n"
 	.string "long story about somebody called Pinky.$"
 
-CuttackRupa_Text_90:
+CuttackRupa_Text_97:
 	.string "“NO HAWKERS. (Except the pickle lady.)”$"
 
-CuttackRupa_Text_91:
-	.string "A row of marks up the door frame, with\n"
-	.string "dates. The top one says “STOP GROWING,\l"
-	.string "WE CAN’T AFFORD SHOES.”$"
-
-CuttackRupa_Text_92:
-	.string "Somebody’s practising a speech.\n"
-	.string "“Ladies and gentlemen. …Ladies.\l"
-	.string "…Hello.”$"
-
-CuttackRupa_Text_93:
-	.string "The step’s been scrubbed so often it\n"
-	.string "dips.$"
-
-CuttackRupa_Text_94:
+CuttackRupa_Text_98:
 	.string "A note: “Milk, two. Curd, one. And come in\n"
 	.string "for a minute, if you’ve got a minute.”$"
 
-CuttackRupa_Text_95:
+CuttackRupa_Text_99:
 	.string "She’s behind the leg of the silver gate,\n"
 	.string "with her hammer behind her back. It\l"
 	.string "doesn’t fit behind her back.$"
 
-CuttackRupa_Text_96:
+CuttackRupa_Text_100:
 	.string "She’s looking at the empty stalls. She’ll\n"
 	.string "wait. It’s not dark yet.$"
 
-CuttackRupa_Text_97:
+CuttackRupa_Text_101:
 	.string "She’s behind the leg of the silver gate.\n"
 	.string "She’s got the hammer behind her back,\l"
 	.string "and she’s counting on her toes.$"
 
-CuttackRupa_Text_98:
+CuttackRupa_Text_102:
 	.string "She’s known this tune all her life. She’d\n"
 	.string "never seen that it had PEOPLE in it.$"
 
-CuttackRupa_Text_99:
+CuttackRupa_Text_103:
 	.string "Take her over there?$"
 
-CuttackRupa_Text_100:
+CuttackRupa_Text_104:
 	.string "She nods. She’s not ready either.$"
 
-CuttackRupa_Movement_101:
+CuttackRupa_Movement_105:
 	walk_in_place_faster_up
 	step_end
 
-CuttackRupa_Movement_102:
+CuttackRupa_Movement_106:
 	jump_up
 	step_end
 
-CuttackRupa_Text_103:
+CuttackRupa_Text_107:
 	.string "Nobody in the whole market moves.$"
 
-CuttackRupa_Text_104:
+CuttackRupa_Text_108:
 	.string "Kanhei hasn’t heard it. He can’t have.\n"
 	.string "But he’s put his hand down flat on the\l"
 	.string "stone.$"
 
-CuttackRupa_Text_105:
+CuttackRupa_Text_109:
 	.string "Who nodded?$"
 
-CuttackRupa_Text_106:
+CuttackRupa_Text_110:
 	.string "He looks round at them, one at a time.$"
 
-CuttackRupa_Text_107:
+CuttackRupa_Text_111:
 	.string "Nobody nodded.$"
 
-CuttackRupa_Text_108:
+CuttackRupa_Text_112:
 	.string "That came up through the FLOOR.$"
 
-CuttackRupa_Movement_109:
+CuttackRupa_Movement_113:
 	walk_left
 	step_end
 
-CuttackRupa_Movement_110:
+CuttackRupa_Movement_114:
 	walk_up
 	step_end
 
-CuttackRupa_Movement_111:
+CuttackRupa_Movement_115:
 	walk_in_place_faster_right
 	step_end
 
-CuttackRupa_Text_112:
+CuttackRupa_Text_116:
 	.string "She holds her hammer out to him. Spoons,\n"
 	.string "a hinge, half a tap. And in the middle, a\l"
 	.string "small plain one, with the handle worn\l"
 	.string "thin.$"
 
-CuttackRupa_Text_113:
+CuttackRupa_Text_117:
 	.string "He turns it over. He doesn’t need to\n"
 	.string "turn it over.$"
 
-CuttackRupa_Text_114:
+CuttackRupa_Text_118:
 	.string "This is mine. That’s my thumb, there. I\n"
 	.string "gave it to Sarat, to take down. I said,\l"
 	.string "you knock, and we’ll knock back, and you\l"
 	.string "walk to where we are.$"
 
-CuttackRupa_Text_115:
+CuttackRupa_Text_119:
 	.string "He came out at twenty to three with his\n"
 	.string "hands in ribbons. He said, you STOPPED.\l"
 	.string "You stopped, and I was in the dark. And\l"
@@ -1608,200 +1639,200 @@ CuttackRupa_Text_115:
 	.string "stopped. I said, you were frightened,\l"
 	.string "that’s all, you weren’t listening.$"
 
-CuttackRupa_Text_116:
+CuttackRupa_Text_120:
 	.string "…I said that. To him.$"
 
-CuttackRupa_Text_117:
+CuttackRupa_Text_121:
 	.string "Twenty to three. You’ve seen that\n"
 	.string "written down somewhere, in the night\l"
 	.string "book at the river wall. “2.40. Breach\l"
 	.string "closed.”$"
 
-CuttackRupa_Text_118:
+CuttackRupa_Text_122:
 	.string "Twenty to three. That’s when they sank\n"
 	.string "the blue boat. It filled the whole of\l"
 	.string "the hole. After that you could have\l"
 	.string "hammered on the sky.$"
 
-CuttackRupa_Text_119:
+CuttackRupa_Text_123:
 	.string "You tell Rupali. Rupali says it to him\n"
 	.string "slowly, twice, with her hands on both\l"
 	.string "sides of his face.$"
 
-CuttackRupa_Text_120:
+CuttackRupa_Text_124:
 	.string "Then he was right. And I was right.$"
 
-CuttackRupa_Text_121:
+CuttackRupa_Text_125:
 	.string "Nine YEARS.$"
 
-CuttackRupa_Text_122:
+CuttackRupa_Text_126:
 	.string "Mausa. It isn’t a fault on the line, is\n"
 	.string "it? On Sundays.$"
 
-CuttackRupa_Text_123:
+CuttackRupa_Text_127:
 	.string "She’s already ringing. She doesn’t give\n"
 	.string "it to him. She lays it down on the anvil,\l"
 	.string "and puts his palm on the iron beside it.$"
 
-CuttackRupa_Text_124:
+CuttackRupa_Text_128:
 	.string "He picks up the little hammer.$"
 
-CuttackRupa_Text_125:
+CuttackRupa_Text_129:
 	.string "They were still at it when the tea came\n"
 	.string "round. Nobody said one word, at either\l"
 	.string "end.$"
 
-CuttackRupa_Text_126:
+CuttackRupa_Text_130:
 	.string "I’ve got nothing to give you that’s\n"
 	.string "worth… no. Wait. I have.$"
 
-CuttackRupa_Text_127:
+CuttackRupa_Text_131:
 	.string "It’s wrapped in a page of an old\n"
 	.string "exercise book. “SARAT, CLASS 3. MY\l"
 	.string "FATHER IS A SMITH. HE IS THE LOWDEST\l"
 	.string "MAN IN CUTTACK.”$"
 
-CuttackRupa_Text_128:
+CuttackRupa_Text_132:
 	.string "She’s got a mat of her own now, next to\n"
 	.string "the big anvil. Somebody’s found her a\l"
 	.string "very small apron.$"
 
-CuttackRupa_Text_129:
+CuttackRupa_Text_133:
 	.string "She looks at the mat. She looks at you.\n"
 	.string "She looks at the road.$"
 
-CuttackRupa_Text_130:
+CuttackRupa_Text_134:
 	.string "Ask her to come with you?$"
 
-CuttackRupa_Text_131:
+CuttackRupa_Text_135:
 	.string "She takes the apron off, and folds it,\n"
 	.string "and gives it to Rupali to mind.$"
 
-CuttackRupa_Text_132:
+CuttackRupa_Text_136:
 	.string "Tinkatink’s coming with you!$"
 
-CuttackRupa_Text_133:
+CuttackRupa_Text_137:
 	.string "They go on with the beat. One, two,\n"
 	.string "three. They leave the last one for her.\l"
 	.string "They always will.$"
 
-CuttackRupa_Text_134:
+CuttackRupa_Text_138:
 	.string "She looks in your bag, and shakes her\n"
 	.string "head. There’s nowhere for her to stand.$"
 
-CuttackRupa_Text_135:
+CuttackRupa_Text_139:
 	.string "She’s pleased. She’s pleased about the\n"
 	.string "road, too. She’ll think about it.$"
 
-CuttackRupa_Text_136:
+CuttackRupa_Text_140:
 	.string "You’re the one who sent her up. He won’t\n"
 	.string "talk about it. He’s told me eleven times\l"
 	.string "how he won’t talk about it.$"
 
-CuttackRupa_Text_137:
+CuttackRupa_Text_141:
 	.string "I was the last of them, you know. The\n"
 	.string "Listeners. You walked along inside that\l"
 	.string "wall at night and knocked, and if it\l"
 	.string "didn’t sound right, you ran.$"
 
-CuttackRupa_Text_138:
+CuttackRupa_Text_142:
 	.string "There were some people at the port\n"
 	.string "asking about it. Blue capes. Ever so\l"
 	.string "polite. They wanted to know what’s\l"
 	.string "behind the door at the end. I said, I’ve\l"
 	.string "never seen it open.$"
 
-CuttackRupa_Text_139:
+CuttackRupa_Text_143:
 	.string "They said, “No. But where IS it?” And I\n"
 	.string "told them. …They’d made me tea.$"
 
-CuttackRupa_Text_140:
+CuttackRupa_Text_144:
 	.string "Is it shut again, the door? No? …Good.\n"
 	.string "No, I think that’s good. Somebody ought\l"
 	.string "to look in, now and then.$"
 
-CuttackRupa_Text_141:
+CuttackRupa_Text_145:
 	.string "{PLAYER}! You as well? I had a letter.\n"
 	.string "“Come to Cuttack, I’ve got something to\l"
 	.string "show you.” Lovely handwriting. No name\l"
 	.string "on it.$"
 
-CuttackRupa_Text_142:
+CuttackRupa_Text_146:
 	.string "I’ve been here since six. I don’t mind.\n"
 	.string "I’ve been watching them play. That\l"
 	.string "little one drops her shoulder.$"
 
-CuttackRupa_Text_143:
+CuttackRupa_Text_147:
 	.string "Your shoes are wet.$"
 
-CuttackRupa_Text_144:
+CuttackRupa_Text_148:
 	.string "Tell him what’s under the hill?$"
 
-CuttackRupa_Text_145:
+CuttackRupa_Text_149:
 	.string "You tell him all of it. The desk, and the\n"
 	.string "tracing paper, and the four rings in the\l"
 	.string "floor, and what they were for.$"
 
-CuttackRupa_Text_146:
+CuttackRupa_Text_150:
 	.string "With a CHAIN?$"
 
-CuttackRupa_Text_147:
+CuttackRupa_Text_151:
 	.string "No. That’ll be somebody else. People use\n"
 	.string "my name. There’s a tea stall at\l"
 	.string "Kendrapara with my face on the cups.$"
 
-CuttackRupa_Text_148:
+CuttackRupa_Text_152:
 	.string "He laughs. You don’t. He stops.$"
 
-CuttackRupa_Text_149:
+CuttackRupa_Text_153:
 	.string "What was he like?$"
 
-CuttackRupa_Text_150:
+CuttackRupa_Text_154:
 	.string "You tell him about the hat, and the\n"
 	.string "front door. And that he always makes\l"
 	.string "one cup more than there are people.$"
 
-CuttackRupa_Movement_151:
+CuttackRupa_Movement_155:
 	walk_in_place_faster_up
 	step_end
 
-CuttackRupa_Text_152:
+CuttackRupa_Text_156:
 	.string "Nilim writes to me. Every week. He asked\n"
 	.string "me, was the left side of your wall always\l"
 	.string "low, as well?$"
 
-CuttackRupa_Text_153:
+CuttackRupa_Text_157:
 	.string "He wouldn’t. He’s KIND, {PLAYER}. He’s\n"
 	.string "about the kindest man I…$"
 
-CuttackRupa_Text_154:
+CuttackRupa_Text_158:
 	.string "I’ll ask him. That’s all. I’ll say, Nilim,\n"
 	.string "somebody’s got hold of the wrong end of\l"
 	.string "something. And he’ll say, “What? No!”\l"
 	.string "And we’ll laugh.$"
 
-CuttackRupa_Movement_155:
+CuttackRupa_Movement_159:
 	emote_exclamation_mark
 	step_end
 
-CuttackRupa_Text_156:
+CuttackRupa_Text_160:
 	.string "You will come, won’t you? When I ask him.\n"
 	.string "…No. No, you’ve got your own road. Go on.\l"
 	.string "I’m all right. I’m only sitting.$"
 
-CuttackRupa_Text_157:
+CuttackRupa_Text_161:
 	.string "You say it’s a sort of cellar. With\n"
 	.string "puddles.$"
 
-CuttackRupa_Text_158:
+CuttackRupa_Text_162:
 	.string "It’s a long time to be in a cellar.$"
 
-CuttackRupa_Text_159:
+CuttackRupa_Text_163:
 	.string "It’s all right. You’ll tell me when you’ve\n"
 	.string "found the right end of it to pick up. I\l"
 	.string "do that.$"
 
-CuttackRupa_Text_160:
+CuttackRupa_Text_164:
 	.string "I’ve written it four times. “Dear Nilim.”\n"
 	.string "It’s a good start. I can’t seem to get\l"
 	.string "past it.$"

@@ -769,55 +769,39 @@ Rourkela_EventScript_Sign21::
 	msgbox Rourkela_Text_137, MSGBOX_SIGN
 	end
 
-Rourkela_EventScript_Sign22::
-	msgbox Rourkela_Text_138, MSGBOX_SIGN
-	end
-
-Rourkela_EventScript_Sign23::
-	msgbox Rourkela_Text_139, MSGBOX_SIGN
-	end
-
-Rourkela_EventScript_Sign24::
-	msgbox Rourkela_Text_140, MSGBOX_SIGN
-	end
-
-Rourkela_EventScript_Sign25::
-	msgbox Rourkela_Text_141, MSGBOX_SIGN
-	end
-
 Rourkela_EventScript_Tara::
 	lock
 	faceplayer
 	goto_if_set FLAG_CH_STARRY, Rourkela_EventScript_Tara_after
 	goto_if_set FLAG_CH_STARS, Rourkela_EventScript_Tara_asked
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_142, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_138, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_143, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_139, MSGBOX_DEFAULT
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_144, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_140, MSGBOX_DEFAULT
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_145, MSGBOX_DEFAULT
-	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_146
+	msgbox Rourkela_Text_141, MSGBOX_DEFAULT
+	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_142
 	waitmovement 0
 	delay 30
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_147, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_143, MSGBOX_DEFAULT
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_148, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_144, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_149, MSGBOX_YESNO
+	msgbox Rourkela_Text_145, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Rourkela_EventScript_Tara_no
 	setflag FLAG_CH_STARS
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_150, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_146, MSGBOX_DEFAULT
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_151, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_147, MSGBOX_DEFAULT
 	release
 	end
 Rourkela_EventScript_Tara_no::
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_152, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_148, MSGBOX_DEFAULT
 	release
 	end
 Rourkela_EventScript_Tara_asked::
@@ -826,21 +810,21 @@ Rourkela_EventScript_Tara_asked::
 	goto_if_unset FLAG_CH_L_RAIL, Rourkela_EventScript_Tara_more
 	goto_if_unset FLAG_CH_L_WORKS, Rourkela_EventScript_Tara_more
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_153, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_149, MSGBOX_DEFAULT
 	closemessage
 	delay 40
-	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_154
+	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_150
 	waitmovement 0
 	delay 40
-	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_155
+	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_151
 	waitmovement 0
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_156, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_152, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_157, MSGBOX_YESNO
+	msgbox Rourkela_Text_153, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Rourkela_EventScript_Tara_later
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_158, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_154, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	delay 50
@@ -853,12 +837,12 @@ Rourkela_EventScript_Tara_asked::
 	end
 Rourkela_EventScript_Tara_later::
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_159, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_155, MSGBOX_DEFAULT
 	release
 	end
 Rourkela_EventScript_Tara_more::
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_160, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_156, MSGBOX_DEFAULT
 	release
 	end
 Rourkela_EventScript_Tara_after::
@@ -866,17 +850,17 @@ Rourkela_EventScript_Tara_after::
 	goto_if_eq VAR_RESULT, 0, Rourkela_EventScript_Tara_a
 	goto_if_eq VAR_RESULT, 1, Rourkela_EventScript_Tara_b
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_161, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_157, MSGBOX_DEFAULT
 	release
 	end
 Rourkela_EventScript_Tara_a::
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_162, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_158, MSGBOX_DEFAULT
 	release
 	end
 Rourkela_EventScript_Tara_b::
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_163, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_159, MSGBOX_DEFAULT
 	release
 	end
 
@@ -885,12 +869,12 @@ Rourkela_EventScript_Scope::
 	gettimeofday
 	goto_if_ne VAR_0x8000, TIME_NIGHT, Rourkela_EventScript_Scope_day
 	setspeaker NULL
-	msgbox Rourkela_Text_164, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_160, MSGBOX_DEFAULT
 	releaseall
 	end
 Rourkela_EventScript_Scope_day::
 	setspeaker NULL
-	msgbox Rourkela_Text_165, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_161, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -908,34 +892,34 @@ Rourkela_EventScript_Night::
 	waitmovement 0
 	delay 40
 	setspeaker NULL
-	msgbox Rourkela_Text_166, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_162, MSGBOX_DEFAULT
 	setspeaker Name_Sushila
-	msgbox Rourkela_Text_167, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_163, MSGBOX_DEFAULT
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_168, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_164, MSGBOX_DEFAULT
 	setspeaker Name_Sushila
-	msgbox Rourkela_Text_169, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_165, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playse SE_CLICK
 	setvar VAR_0x8004, 1
 	callnative ChakraLights
 	delay 20
-	applymovement LOCALID_ROURKELA_WATCH1, Rourkela_Movement_170
+	applymovement LOCALID_ROURKELA_WATCH1, Rourkela_Movement_166
 	waitmovement 0
 	setspeaker NULL
-	msgbox Rourkela_Text_171, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_167, MSGBOX_DEFAULT
 	closemessage
 	playse SE_CLICK
 	setvar VAR_0x8004, 2
 	callnative ChakraLights
 	delay 30
 	setspeaker NULL
-	msgbox Rourkela_Text_172, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_168, MSGBOX_DEFAULT
 	closemessage
 	delay 50
 	setspeaker NULL
-	msgbox Rourkela_Text_173, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_169, MSGBOX_DEFAULT
 	closemessage
 	playse SE_CLICK
 	setvar VAR_0x8004, 3
@@ -949,21 +933,21 @@ Rourkela_EventScript_Night::
 	fadescreenswapbuffers FADE_FROM_BLACK
 	delay 40
 	setspeaker NULL
-	msgbox Rourkela_Text_174, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_170, MSGBOX_DEFAULT
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_175, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_171, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_176, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_172, MSGBOX_DEFAULT
 	setspeaker Name_Sushila
-	msgbox Rourkela_Text_177, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_173, MSGBOX_DEFAULT
 	closemessage
 	delay 50
-	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_178
+	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_174
 	waitmovement 0
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_179, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_175, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playse SE_M_HYPER_BEAM2
@@ -974,25 +958,25 @@ Rourkela_EventScript_Night::
 	callnative ChakraLights
 	delay 10
 	fadedefaultbgm
-	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_180
-	applymovement LOCALID_ROURKELA_WATCH3, Rourkela_Movement_181
-	applymovement LOCALID_ROURKELA_WATCH4, Rourkela_Movement_182
+	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_176
+	applymovement LOCALID_ROURKELA_WATCH3, Rourkela_Movement_177
+	applymovement LOCALID_ROURKELA_WATCH4, Rourkela_Movement_178
 	waitmovement 0
 	setspeaker NULL
-	msgbox Rourkela_Text_183, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_179, MSGBOX_DEFAULT
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_184, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_180, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_0x8004, 0
 	callnative ChakraLights
-	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_185
-	applymovement LOCALID_ROURKELA_WATCH5, Rourkela_Movement_186
-	applymovement LOCALID_ROURKELA_WATCH1, Rourkela_Movement_187
+	applymovement LOCALID_ROURKELA_TARA, Rourkela_Movement_181
+	applymovement LOCALID_ROURKELA_WATCH5, Rourkela_Movement_182
+	applymovement LOCALID_ROURKELA_WATCH1, Rourkela_Movement_183
 	waitmovement 0
 	playse SE_APPLAUSE
 	delay 60
 	setspeaker Name_Tara
-	msgbox Rourkela_Text_188, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_184, MSGBOX_DEFAULT
 	setflag FLAG_CH_STARRY
 Rourkela_EventScript_Night_prize::
 	setspeaker NULL
@@ -1019,19 +1003,19 @@ Rourkela_EventScript_Master::
 Rourkela_EventScript_Master_train::
 	goto_if_set FLAG_CH_NIGHTMAIL, Rourkela_EventScript_Master_again
 	setspeaker Name_Master
-	msgbox Rourkela_Text_189, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_185, MSGBOX_DEFAULT
 	playse SE_RG_SS_ANNE_HORN
 	delay 60
 	setspeaker Name_Master
-	msgbox Rourkela_Text_190, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_186, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_191, MSGBOX_YESNO
+	msgbox Rourkela_Text_187, MSGBOX_YESNO
 	goto Rourkela_EventScript_Master_ask
 Rourkela_EventScript_Master_again::
 	setspeaker Name_Master
-	msgbox Rourkela_Text_192, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_188, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_193, MSGBOX_YESNO
+	msgbox Rourkela_Text_189, MSGBOX_YESNO
 Rourkela_EventScript_Master_ask::
 	goto_if_eq VAR_RESULT, NO, Rourkela_EventScript_Master_no
 	closemessage
@@ -1044,14 +1028,14 @@ Rourkela_EventScript_Master_ask::
 	end
 Rourkela_EventScript_Master_no::
 	setspeaker Name_Master
-	msgbox Rourkela_Text_194, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_190, MSGBOX_DEFAULT
 	release
 	end
 Rourkela_EventScript_Master_lamps::
 	setspeaker Name_Master
-	msgbox Rourkela_Text_195, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_191, MSGBOX_DEFAULT
 	setspeaker Name_Master
-	msgbox Rourkela_Text_196, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_192, MSGBOX_DEFAULT
 	setflag FLAG_CH_L_RAIL
 	release
 	end
@@ -1063,7 +1047,7 @@ Rourkela_EventScript_Boards::
 	waitmovement 0
 	delay 50
 	setspeaker NULL
-	msgbox Rourkela_Text_197, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_193, MSGBOX_DEFAULT
 	closemessage
 	delay 50
 	playse SE_RG_SS_ANNE_HORN
@@ -1074,33 +1058,33 @@ Rourkela_EventScript_Boards::
 	addobject LOCALID_ROURKELA_MAIL2
 	addobject LOCALID_ROURKELA_MAIL3
 	playse SE_TRUCK_MOVE
-	applymovement LOCALID_ROURKELA_ENGINE, Rourkela_Movement_198
+	applymovement LOCALID_ROURKELA_ENGINE, Rourkela_Movement_194
 	delay 32
-	applymovement LOCALID_ROURKELA_MAIL1, Rourkela_Movement_199
+	applymovement LOCALID_ROURKELA_MAIL1, Rourkela_Movement_195
 	delay 32
-	applymovement LOCALID_ROURKELA_MAIL2, Rourkela_Movement_200
+	applymovement LOCALID_ROURKELA_MAIL2, Rourkela_Movement_196
 	delay 32
-	applymovement LOCALID_ROURKELA_MAIL3, Rourkela_Movement_201
+	applymovement LOCALID_ROURKELA_MAIL3, Rourkela_Movement_197
 	waitmovement 0
 	waitmovement 0
 	playse SE_TRUCK_STOP
 	delay 40
 	goto_if_set FLAG_CH_NIGHTMAIL, Rourkela_EventScript_Boards_known
 	setspeaker NULL
-	msgbox Rourkela_Text_202, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_198, MSGBOX_DEFAULT
 	setspeaker Name_Master
-	msgbox Rourkela_Text_203, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_199, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_204, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_200, MSGBOX_DEFAULT
 	setspeaker Name_Master
-	msgbox Rourkela_Text_205, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_201, MSGBOX_DEFAULT
 	goto Rourkela_EventScript_Boards_on
 Rourkela_EventScript_Boards_known::
 	setspeaker NULL
-	msgbox Rourkela_Text_206, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_202, MSGBOX_DEFAULT
 Rourkela_EventScript_Boards_on::
 	closemessage
-	applymovement LOCALID_PLAYER, Rourkela_Movement_207
+	applymovement LOCALID_PLAYER, Rourkela_Movement_203
 	waitmovement 0
 	delay 20
 	playse SE_TRUCK_DOOR
@@ -1123,48 +1107,48 @@ Rourkela_EventScript_Back::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
 	setspeaker Name_Master
-	msgbox Rourkela_Text_208, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_204, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_209, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_205, MSGBOX_DEFAULT
 	closemessage
 	releaseall
 	end
 
 Rourkela_EventScript_Mini::
 	lockall
-	applymovement LOCALID_ROURKELA_MINI, Rourkela_Movement_210
+	applymovement LOCALID_ROURKELA_MINI, Rourkela_Movement_206
 	waitmovement 0
+	setspeaker Name_Mini
+	msgbox Rourkela_Text_207, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox Rourkela_Text_208, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox Rourkela_Text_209, MSGBOX_DEFAULT
+	setspeaker Name_Mini
+	msgbox Rourkela_Text_210, MSGBOX_DEFAULT
 	setspeaker Name_Mini
 	msgbox Rourkela_Text_211, MSGBOX_DEFAULT
 	setspeaker Name_Mini
 	msgbox Rourkela_Text_212, MSGBOX_DEFAULT
+	closemessage
 	setspeaker NULL
-	msgbox Rourkela_Text_213, MSGBOX_DEFAULT
+	setvar VAR_LAST_TALKED, LOCALID_ROURKELA_MINI
+	trainerbattle_no_intro TRAINER_CH_MINI6, Rourkela_Text_213
 	setspeaker Name_Mini
 	msgbox Rourkela_Text_214, MSGBOX_DEFAULT
 	setspeaker Name_Mini
 	msgbox Rourkela_Text_215, MSGBOX_DEFAULT
-	setspeaker Name_Mini
-	msgbox Rourkela_Text_216, MSGBOX_DEFAULT
-	closemessage
-	setspeaker NULL
-	setvar VAR_LAST_TALKED, LOCALID_ROURKELA_MINI
-	trainerbattle_no_intro TRAINER_CH_MINI6, Rourkela_Text_217
-	setspeaker Name_Mini
-	msgbox Rourkela_Text_218, MSGBOX_DEFAULT
-	setspeaker Name_Mini
-	msgbox Rourkela_Text_219, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	setspeaker Name_Mini
-	msgbox Rourkela_Text_220, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_216, MSGBOX_DEFAULT
 	setspeaker Name_Mini
-	msgbox Rourkela_Text_221, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_217, MSGBOX_DEFAULT
 	setspeaker Name_Mini
-	msgbox Rourkela_Text_222, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_218, MSGBOX_DEFAULT
 	setvar VAR_ACT1_STATE, ACT1_MINI6
 	closemessage
-	applymovement LOCALID_ROURKELA_MINI, Rourkela_Movement_223
+	applymovement LOCALID_ROURKELA_MINI, Rourkela_Movement_219
 	delay 90
 	removeobject LOCALID_ROURKELA_MINI
 	releaseall
@@ -1175,16 +1159,16 @@ Rourkela_EventScript_Clock::
 	gettimeofday
 	goto_if_eq VAR_0x8000, TIME_NIGHT, Rourkela_EventScript_Clock_night
 	setspeaker NULL
-	msgbox Rourkela_Text_224, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_220, MSGBOX_DEFAULT
 	releaseall
 	end
 Rourkela_EventScript_Clock_night::
 	playse SE_M_HYPER_BEAM2
 	delay 90
 	setspeaker NULL
-	msgbox Rourkela_Text_225, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_221, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_226, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_222, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1196,7 +1180,7 @@ Rourkela_EventScript_Song::
 	playmoncry SPECIES_WAILORD, CRY_MODE_FAINT
 	waitmoncry
 	setspeaker NULL
-	msgbox Rourkela_Text_227, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_223, MSGBOX_DEFAULT
 	setvar VAR_0x8004, 0
 	call_if_set FLAG_CH_SONG_KHORDHA, Rourkela_EventScript_Song_one
 	call_if_set FLAG_CH_SONG_BBSR, Rourkela_EventScript_Song_one
@@ -1209,18 +1193,18 @@ Rourkela_EventScript_Song::
 	buffernumberstring STR_VAR_1, VAR_0x8004
 	goto_if_eq VAR_0x8004, 1, Rourkela_EventScript_Song_first
 	setspeaker NULL
-	msgbox Rourkela_Text_228, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_224, MSGBOX_DEFAULT
 	return
 Rourkela_EventScript_Song_first::
 	setspeaker NULL
-	msgbox Rourkela_Text_229, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_225, MSGBOX_DEFAULT
 	return
 Rourkela_EventScript_Song_one::
 	addvar VAR_0x8004, 1
 	return
 Rourkela_EventScript_Song_had::
 	setspeaker NULL
-	msgbox Rourkela_Text_230, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_226, MSGBOX_DEFAULT
 	return
 
 Rourkela_EventScript_Birsa::
@@ -1228,20 +1212,20 @@ Rourkela_EventScript_Birsa::
 	faceplayer
 	goto_if_set FLAG_CH_SONG_ROURKELA, Rourkela_EventScript_Birsa_c0
 	setspeaker Name_Birsa
-	msgbox Rourkela_Text_231, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_227, MSGBOX_DEFAULT
 	release
 	end
 Rourkela_EventScript_Birsa_c0::
 	setspeaker Name_Birsa
-	msgbox Rourkela_Text_232, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_228, MSGBOX_DEFAULT
 	release
 	end
 
 Rourkela_EventScript_Plates::
 	setspeaker Name_Agnes
-	msgbox Rourkela_Text_233, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_229, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Rourkela_Text_234, MSGBOX_YESNO
+	msgbox Rourkela_Text_230, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Rourkela_EventScript_Agnes_no_Plates
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -1254,7 +1238,7 @@ Rourkela_EventScript_Plates::
 
 Rourkela_EventScript_PlatesAfter::
 	setspeaker Name_Agnes
-	msgbox Rourkela_Text_235, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_231, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1262,28 +1246,28 @@ Rourkela_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Rourkela_Movement_236
+	applymovement LOCALID_CAMERA, Rourkela_Movement_232
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Rourkela_Text_237, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_233, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Rourkela_EventScript_Sit_alone
 	addobject LOCALID_ROURKELA_GUEST
-	applymovement LOCALID_ROURKELA_GUEST, Rourkela_Movement_238
+	applymovement LOCALID_ROURKELA_GUEST, Rourkela_Movement_234
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_BELDUM, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Rourkela_Text_239, MSGBOX_YESNO
+	msgbox Rourkela_Text_235, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Rourkela_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_ROURKELA_GUEST
-	applymovement LOCALID_CAMERA, Rourkela_Movement_240
+	applymovement LOCALID_CAMERA, Rourkela_Movement_236
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -1293,12 +1277,12 @@ Rourkela_EventScript_Sit::
 	end
 Rourkela_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Rourkela_Text_241, MSGBOX_DEFAULT
+	msgbox Rourkela_Text_237, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_ROURKELA_GUEST
 Rourkela_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Rourkela_Movement_242
+	applymovement LOCALID_CAMERA, Rourkela_Movement_238
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -1932,291 +1916,273 @@ Rourkela_Text_130:
 	.string "SCIENCE!$"
 
 Rourkela_Text_131:
-	.string "Somebody’s asleep. On the door: “C\n"
-	.string "SHIFT. If you’re the postman, WHISPER.”$"
-
-Rourkela_Text_132:
 	.string "“Left! LEFT! Shoot! …Oh, you BANANA!”\n"
 	.string "It’s the television. It’s a repeat. From\l"
 	.string "1998.$"
 
-Rourkela_Text_133:
+Rourkela_Text_132:
 	.string "A row of boots, in order of size. The\n"
 	.string "last pair’s as long as your thumb.$"
 
-Rourkela_Text_134:
+Rourkela_Text_133:
 	.string "It smells of rice, and floor polish, and\n"
 	.string "somebody’s big day.$"
 
-Rourkela_Text_135:
+Rourkela_Text_134:
 	.string "A brass plate: “1964 to 2004. FORTY\n"
 	.string "YEARS, NO ACCIDENTS.” Under it: “(ONE\l"
 	.string "BUCKET.)”$"
 
-Rourkela_Text_136:
-	.string "Three alarm clocks go off, one after\n"
-	.string "another. Nobody gets up. They’re only\l"
-	.string "checking.$"
-
-Rourkela_Text_137:
+Rourkela_Text_135:
 	.string "“Is it the ladder?” says somebody, very\n"
 	.string "hopefully. “Is it FRIDAY?”$"
 
-Rourkela_Text_138:
-	.string "Somebody’s learning the tuba. They’ve\n"
-	.string "got to the second note.$"
-
-Rourkela_Text_139:
+Rourkela_Text_136:
 	.string "A stick by the door, with the grip worn\n"
 	.string "through, and a new one next to it, half\l"
 	.string "the size.$"
 
-Rourkela_Text_140:
+Rourkela_Text_137:
 	.string "A note: “BACK AT 6.” It doesn’t say\n"
 	.string "which 6. In Rourkela you’ve got to ask.$"
 
-Rourkela_Text_141:
-	.string "Two people are saying goodnight and\n"
-	.string "good morning to each other, at the same\l"
-	.string "time.$"
-
-Rourkela_Text_142:
+Rourkela_Text_138:
 	.string "You’re standing in Saturn.$"
 
-Rourkela_Text_143:
+Rourkela_Text_139:
 	.string "You step to one side.$"
 
-Rourkela_Text_144:
+Rourkela_Text_140:
 	.string "Thank you. Well, you’re standing where\n"
 	.string "Saturn WOULD be.$"
 
-Rourkela_Text_145:
+Rourkela_Text_141:
 	.string "It’s a good telescope. It was for my\n"
 	.string "birthday. I’ve seen the top of chimney\l"
 	.string "four. I’ve seen right up a Pidove. I’ve\l"
 	.string "never seen a star.$"
 
-Rourkela_Movement_146:
+Rourkela_Movement_142:
 	walk_in_place_faster_up
 	step_end
 
-Rourkela_Text_147:
+Rourkela_Text_143:
 	.string "It’s the orange. It goes all the way up.\n"
 	.string "That’s my Papa. He’s C shift, he does the\l"
 	.string "pour, and the whole sky goes WHOOSH.\l"
 	.string "Everybody says it’s the best orange in\l"
 	.string "India.$"
 
-Rourkela_Text_148:
+Rourkela_Text_144:
 	.string "I don’t want it off. I only want it off\n"
 	.string "for a MINUTE.$"
 
-Rourkela_Text_149:
+Rourkela_Text_145:
 	.string "“Would you ask them? You’re from\n"
 	.string "somewhere else. People from somewhere\l"
 	.string "else are allowed to ask for things.”$"
 
-Rourkela_Text_150:
+Rourkela_Text_146:
 	.string "There’s four that do it. I’ve drawn a\n"
 	.string "map. There’s the floodlights, at the\l"
 	.string "turf. There’s the hostel sign. There’s\l"
 	.string "the railway yard. And there’s the works.$"
 
-Rourkela_Text_151:
+Rourkela_Text_147:
 	.string "The works is the hard one. It’s two\n"
 	.string "hundred tons.$"
 
-Rourkela_Text_152:
+Rourkela_Text_148:
 	.string "That’s what I’d say, too. It’s all right.\n"
 	.string "I’m doing the chimneys. I’ve got to four.$"
 
-Rourkela_Text_153:
+Rourkela_Text_149:
 	.string "All four. ALL FOUR? The WORKS said yes?$"
 
-Rourkela_Movement_154:
+Rourkela_Movement_150:
 	walk_in_place_faster_up
 	step_end
 
-Rourkela_Movement_155:
+Rourkela_Movement_151:
 	walk_in_place_faster_down
 	step_end
 
-Rourkela_Text_156:
+Rourkela_Text_152:
 	.string "What if I look, and there’s nothing\n"
 	.string "there?$"
 
-Rourkela_Text_157:
+Rourkela_Text_153:
 	.string "“Will you stay? It’s tonight. It’s ten\n"
 	.string "o’clock. It’s only a minute.”$"
 
-Rourkela_Text_158:
+Rourkela_Text_154:
 	.string "You have to stand THERE. Not in Saturn.$"
 
-Rourkela_Text_159:
+Rourkela_Text_155:
 	.string "That’s all right. They’ve been there\n"
 	.string "four billion years. They can do\l"
 	.string "Thursday.$"
 
-Rourkela_Text_160:
+Rourkela_Text_156:
 	.string "The floodlights, the hostel, the\n"
 	.string "railway, the works. I tick them off when\l"
 	.string "they say yes. I’ve got a special pencil.$"
 
-Rourkela_Text_161:
+Rourkela_Text_157:
 	.string "I counted four hundred and eleven. In a\n"
 	.string "MINUTE. So there’s more than that.\l"
 	.string "That’s how it works.$"
 
-Rourkela_Text_162:
+Rourkela_Text_158:
 	.string "I can see orange, and I know what’s\n"
 	.string "behind it now. It’s like when somebody’s\l"
 	.string "put a cloth over a cage. They’re still in\l"
 	.string "there. They’re only asleep.$"
 
-Rourkela_Text_163:
+Rourkela_Text_159:
 	.string "Everybody comes and asks when the\n"
 	.string "next one is. I’ve had to put the club up\l"
 	.string "to two hundred and six members. I’m the\l"
 	.string "TREASURER.$"
 
-Rourkela_Text_164:
+Rourkela_Text_160:
 	.string "You look. It’s orange. It’s extremely\n"
 	.string "well-focused orange.$"
 
-Rourkela_Text_165:
+Rourkela_Text_161:
 	.string "You look. A Pidove, enormous, looks\n"
 	.string "back.$"
 
-Rourkela_Text_166:
+Rourkela_Text_162:
 	.string "It’s nine fifty-nine. It’s orange.$"
 
-Rourkela_Text_167:
+Rourkela_Text_163:
 	.string "Papa’s got his hand on it. He’s been\n"
 	.string "practising all day with a spoon.$"
 
-Rourkela_Text_168:
+Rourkela_Text_164:
 	.string "What if they forget?$"
 
-Rourkela_Text_169:
+Rourkela_Text_165:
 	.string "It’s Rourkela, baby. Nobody here’s ever\n"
 	.string "been late for a shift in their life.$"
 
-Rourkela_Movement_170:
+Rourkela_Movement_166:
 	emote_exclamation_mark
 	step_end
 
-Rourkela_Text_171:
+Rourkela_Text_167:
 	.string "Far off, behind the houses, the turf\n"
 	.string "goes out. You’d stopped noticing that\l"
 	.string "it hummed.$"
 
-Rourkela_Text_172:
+Rourkela_Text_168:
 	.string "The hostel sign. The yard lamps, one\n"
 	.string "after another, all the way down the\l"
 	.string "line, like somebody blowing out a very\l"
 	.string "long cake.$"
 
-Rourkela_Text_173:
+Rourkela_Text_169:
 	.string "And then the sky.$"
 
-Rourkela_Text_174:
+Rourkela_Text_170:
 	.string "Nobody says anything. Somebody’s\n"
 	.string "Growlithe sits down.$"
 
-Rourkela_Text_175:
+Rourkela_Text_171:
 	.string "…There’s so MANY.$"
 
-Rourkela_Text_176:
+Rourkela_Text_172:
 	.string "Where do they go in the day?$"
 
-Rourkela_Text_177:
+Rourkela_Text_173:
 	.string "Same as your father. They’re on nights.$"
 
-Rourkela_Movement_178:
+Rourkela_Movement_174:
 	walk_in_place_faster_down
 	step_end
 
-Rourkela_Text_179:
+Rourkela_Text_175:
 	.string "They’re on C SHIFT!$"
 
-Rourkela_Movement_180:
+Rourkela_Movement_176:
 	jump_in_place_up
 	step_end
 
-Rourkela_Movement_181:
+Rourkela_Movement_177:
 	emote_exclamation_mark
 	step_end
 
-Rourkela_Movement_182:
+Rourkela_Movement_178:
 	emote_exclamation_mark
 	step_end
 
-Rourkela_Text_183:
+Rourkela_Text_179:
 	.string "And up it goes, orange, from one end of\n"
 	.string "the city to the other. And from every\l"
 	.string "roof, all at once, people cheer.$"
 
-Rourkela_Text_184:
+Rourkela_Text_180:
 	.string "THAT’S MY PAPA!$"
 
-Rourkela_Movement_185:
+Rourkela_Movement_181:
 	jump_up
 	jump_in_place_up
 	jump_up
 	step_end
 
-Rourkela_Movement_186:
+Rourkela_Movement_182:
 	jump_in_place_up
 	step_end
 
-Rourkela_Movement_187:
+Rourkela_Movement_183:
 	jump_in_place_up
 	step_end
 
-Rourkela_Text_188:
+Rourkela_Text_184:
 	.string "You can have this. It’s the spare eye.\n"
 	.string "It goes on the end. You just look at\l"
 	.string "something, and it’s MORE.$"
 
-Rourkela_Text_189:
+Rourkela_Text_185:
 	.string "There’s no train now. There’s one a day,\n"
 	.string "and it’s gone. You can look at the board.\l"
 	.string "I’ve got it up in brass.$"
 
-Rourkela_Text_190:
+Rourkela_Text_186:
 	.string "That’s the wind.$"
 
-Rourkela_Text_191:
+Rourkela_Text_187:
 	.string "“…You could sit down for a minute, if\n"
 	.string "you like. While there’s no train.”$"
 
-Rourkela_Text_192:
+Rourkela_Text_188:
 	.string "No trains tonight. None at all. I’ve just\n"
 	.string "put the signal to green, so that\l"
 	.string "nothing can get by safely.$"
 
-Rourkela_Text_193:
+Rourkela_Text_189:
 	.string "“Would you like to sit down, while it\n"
 	.string "doesn’t come?”$"
 
-Rourkela_Text_194:
+Rourkela_Text_190:
 	.string "Very wise. You’d only have been on time.$"
 
-Rourkela_Text_195:
+Rourkela_Text_191:
 	.string "The yard lamps? For a child to see a\n"
 	.string "star?$"
 
-Rourkela_Text_196:
+Rourkela_Text_192:
 	.string "I can’t touch the signals. Signals are\n"
 	.string "signals. But a yard lamp is only a lamp. I\l"
 	.string "shall have to put a reason in the log.\l"
 	.string "I’ll put “moth”.$"
 
-Rourkela_Text_197:
+Rourkela_Text_193:
 	.string "You sit. The lamps hum. There’s nothing\n"
 	.string "on the board after 22:40.$"
 
-Rourkela_Movement_198:
+Rourkela_Movement_194:
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
@@ -2238,7 +2204,7 @@ Rourkela_Movement_198:
 	walk_slow_right
 	step_end
 
-Rourkela_Movement_199:
+Rourkela_Movement_195:
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
@@ -2256,7 +2222,7 @@ Rourkela_Movement_199:
 	walk_slow_right
 	step_end
 
-Rourkela_Movement_200:
+Rourkela_Movement_196:
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
@@ -2270,7 +2236,7 @@ Rourkela_Movement_200:
 	walk_slow_right
 	step_end
 
-Rourkela_Movement_201:
+Rourkela_Movement_197:
 	walk_fast_right
 	walk_fast_right
 	walk_right
@@ -2280,95 +2246,95 @@ Rourkela_Movement_201:
 	walk_slow_right
 	step_end
 
-Rourkela_Text_202:
+Rourkela_Text_198:
 	.string "There aren’t any people in it. There’s a\n"
 	.string "light in every window, and in every\l"
 	.string "window there’s somebody. Two round\l"
 	.string "eyes. A tail. An acorn, held up to the\l"
 	.string "glass, so that you can see it.$"
 
-Rourkela_Text_203:
+Rourkela_Text_199:
 	.string "I don’t see a train. Do you see a train?$"
 
-Rourkela_Text_204:
+Rourkela_Text_200:
 	.string "A door opens, right in front of you. A\n"
 	.string "Sentret in the doorway moves its\l"
 	.string "suitcase over. It’s a leaf.$"
 
-Rourkela_Text_205:
+Rourkela_Text_201:
 	.string "Mind the gap. There isn’t one.$"
 
-Rourkela_Text_206:
+Rourkela_Text_202:
 	.string "It’s in. They’ve kept you a seat. There’s\n"
 	.string "a leaf on it.$"
 
-Rourkela_Movement_207:
+Rourkela_Movement_203:
 	walk_down
 	walk_down
 	set_invisible
 	step_end
 
-Rourkela_Text_208:
+Rourkela_Text_204:
 	.string "Still nothing. It’s been a very quiet\n"
 	.string "night.$"
 
-Rourkela_Text_209:
+Rourkela_Text_205:
 	.string "He’s got a seed stuck to his sleeve. He\n"
 	.string "sees you looking at it, and he puts it in\l"
 	.string "his pocket, and buttons it.$"
 
-Rourkela_Movement_210:
+Rourkela_Movement_206:
 	emote_exclamation_mark
 	step_end
 
-Rourkela_Text_211:
+Rourkela_Text_207:
 	.string "{PLAYER}! I heard them! I was at the\n"
 	.string "STATION, and I heard eleven thousand\l"
 	.string "people shouting your name! I told the\l"
 	.string "man, “I know that name!” He said\l"
 	.string "everybody did, NOW.$"
 
-Rourkela_Text_212:
+Rourkela_Text_208:
 	.string "I came on the train. The one that’s on\n"
 	.string "the board. I’ve been to the forest, and\l"
 	.string "the red hill, and I’ve been writing it\l"
 	.string "down. Look. Two columns.$"
 
-Rourkela_Text_213:
+Rourkela_Text_209:
 	.string "She holds out a school book. On the\n"
 	.string "left: places that got hurt. On the right:\l"
 	.string "places that need the rain.$"
 
-Rourkela_Text_214:
+Rourkela_Text_210:
 	.string "There’s a man at Gopalpur who lost his\n"
 	.string "boat, and his brother. And there’s a\l"
 	.string "lady up the hill with eleven hundred\l"
 	.string "little trees, and she looks at the sky\l"
 	.string "every morning like it’s a LETTER.$"
 
-Rourkela_Text_215:
+Rourkela_Text_211:
 	.string "They’re the same length. The columns. I\n"
 	.string "kept thinking one’d get longer.$"
 
-Rourkela_Text_216:
+Rourkela_Text_212:
 	.string "It’s too much thinking. I’ve got four of\n"
 	.string "us now. Battle me, quick, before I add it\l"
 	.string "up again.$"
 
-Rourkela_Text_217:
+Rourkela_Text_213:
 	.string "Four of us, and you STILL…! That was SO\n"
 	.string "good!$"
 
-Rourkela_Text_218:
+Rourkela_Text_214:
 	.string "I nearly had you on the third one. You\n"
 	.string "saw. You went like THAT with your mouth.$"
 
-Rourkela_Text_219:
+Rourkela_Text_215:
 	.string "I still had my hand up, you know. After\n"
 	.string "Balugaon. In my head. Every night I’d\l"
 	.string "check, and it’d still be up.$"
 
-Rourkela_Text_220:
+Rourkela_Text_216:
 	.string "It’s got a bit tired. That’s all. It isn’t\n"
 	.string "down.\p"
 	.string "I phoned him. Mister Prasanta. He picked\n"
@@ -2376,17 +2342,17 @@ Rourkela_Text_220:
 	.string "what to say after that. He sounded so\l"
 	.string "NORMAL.$"
 
-Rourkela_Text_221:
+Rourkela_Text_217:
 	.string "I’m going to see the big dam. They say\n"
 	.string "there’s a wheel there, and if you turn it\l"
 	.string "one way somebody gets water, and\l"
 	.string "somebody else doesn’t. I want to see\l"
 	.string "who turns it.$"
 
-Rourkela_Text_222:
+Rourkela_Text_218:
 	.string "Tiger, come ON. He’s found the lunch.$"
 
-Rourkela_Movement_223:
+Rourkela_Movement_219:
 	walk_down
 	walk_down
 	walk_left
@@ -2403,42 +2369,42 @@ Rourkela_Movement_223:
 	walk_left
 	step_end
 
-Rourkela_Text_224:
+Rourkela_Text_220:
 	.string "A clock with three little windows under\n"
 	.string "it: A, B, C. All three say NOW. There’s a\l"
 	.string "fourth window. It’s been painted over.$"
 
-Rourkela_Text_225:
+Rourkela_Text_221:
 	.string "A siren. Everybody on the road stops\n"
 	.string "where they are, until it’s finished. Then\l"
 	.string "they go on again.$"
 
-Rourkela_Text_226:
+Rourkela_Text_222:
 	.string "It isn’t six, and it isn’t two, and it\n"
 	.string "isn’t ten. You look up at the clock.\l"
 	.string "Behind the paint, in the fourth window,\l"
 	.string "there’s a light on.$"
 
-Rourkela_Text_227:
+Rourkela_Text_223:
 	.string "Every hooter in the works goes off,\n"
 	.string "very softly, all on one note. Nobody’s\l"
 	.string "touched them. In the window under the\l"
 	.string "clock, where it says A, B, C, there’s a D.$"
 
-Rourkela_Text_228:
+Rourkela_Text_224:
 	.string "It fits on to the end of what you’ve\n"
 	.string "already got. Pieces of the song:\l"
 	.string "{STR_VAR_1}.$"
 
-Rourkela_Text_229:
+Rourkela_Text_225:
 	.string "It’s a scrap of a tune. It begins in the\n"
 	.string "middle, and it stops before the end.$"
 
-Rourkela_Text_230:
+Rourkela_Text_226:
 	.string "It hums the piece it gave you. It seems\n"
 	.string "glad to have told somebody.$"
 
-Rourkela_Text_231:
+Rourkela_Text_227:
 	.string "Every twelfth night there’s a fourth\n"
 	.string "hooter. Four hundred kilometres from\l"
 	.string "the sea, and it sounds like the sea. We\l"
@@ -2447,27 +2413,27 @@ Rourkela_Text_231:
 	.string "just don’t like to think of it working\l"
 	.string "alone.$"
 
-Rourkela_Text_232:
+Rourkela_Text_228:
 	.string "There’s a D shift. I TOLD them there was\n"
 	.string "a D shift. …Who’s ON it?$"
 
-Rourkela_Text_233:
+Rourkela_Text_229:
 	.string "We’re a hundred and ninety, tonight, and\n"
 	.string "I’ve put out two hundred and nine. You\l"
 	.string "were down there. You know who the rest\l"
 	.string "are for.$"
 
-Rourkela_Text_234:
+Rourkela_Text_230:
 	.string "Stay for dinner?$"
 
-Rourkela_Text_235:
+Rourkela_Text_231:
 	.string "I tried to give the railway its plates\n"
 	.string "back. The Station Master says they’re\l"
 	.string "not his. He says he’s never seen them\l"
 	.string "before in his life. He was CRYING, the\l"
 	.string "silly man.$"
 
-Rourkela_Movement_236:
+Rourkela_Movement_232:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
@@ -2475,18 +2441,18 @@ Rourkela_Movement_236:
 	walk_slow_up
 	step_end
 
-Rourkela_Text_237:
+Rourkela_Text_233:
 	.string "The hum’s so big you’d stopped hearing\n"
 	.string "it. Now you can hear it, it’s got a tune.$"
 
-Rourkela_Movement_238:
+Rourkela_Movement_234:
 	walk_slow_left
 	step_end
 
-Rourkela_Text_239:
+Rourkela_Text_235:
 	.string "Beldum. It hasn’t seen you. Move?$"
 
-Rourkela_Movement_240:
+Rourkela_Movement_236:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
@@ -2494,11 +2460,11 @@ Rourkela_Movement_240:
 	walk_slow_down
 	step_end
 
-Rourkela_Text_241:
+Rourkela_Text_237:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Rourkela_Movement_242:
+Rourkela_Movement_238:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down

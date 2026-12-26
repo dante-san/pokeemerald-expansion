@@ -556,19 +556,11 @@ Koraput_EventScript_Sign14::
 	msgbox Koraput_Text_61, MSGBOX_SIGN
 	end
 
-Koraput_EventScript_Sign15::
-	msgbox Koraput_Text_62, MSGBOX_SIGN
-	end
-
-Koraput_EventScript_Sign16::
-	msgbox Koraput_Text_63, MSGBOX_SIGN
-	end
-
 Koraput_EventScript_Kelu::
 	lock
 	faceplayer
 	setspeaker Name_Kelu
-	msgbox Koraput_Text_64, MSGBOX_DEFAULT
+	msgbox Koraput_Text_62, MSGBOX_DEFAULT
 	release
 	end
 
@@ -579,7 +571,7 @@ Koraput_EventScript_Ropey::
 	playmoncry SPECIES_GOGOAT, CRY_MODE_NORMAL
 	setspeaker NULL
 	setspeaker NULL
-	msgbox Koraput_Text_65, MSGBOX_DEFAULT
+	msgbox Koraput_Text_63, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
@@ -899,35 +891,25 @@ Koraput_Text_57:
 	.string "come up at sunrise, everybody says so.$"
 
 Koraput_Text_58:
-	.string "Somebody’s teaching a very young voice\n"
-	.string "to whistle. It isn’t working. They’re\l"
-	.string "both having a lovely time.$"
-
-Koraput_Text_59:
 	.string "“If it’s about the goat, he’s in the\n"
 	.string "school!”$"
 
-Koraput_Text_60:
+Koraput_Text_59:
 	.string "A radio, saying it’s thirty-four degrees\n"
 	.string "in Cuttack. Somebody inside is putting\l"
 	.string "on another blanket.$"
 
-Koraput_Text_61:
+Koraput_Text_60:
 	.string "It smells of ginger. There’s a note on\n"
 	.string "the door with a drawing of a hand. It’s\l"
 	.string "holding up two fingers. Back in two…\l"
 	.string "somethings.$"
 
-Koraput_Text_62:
+Koraput_Text_61:
 	.string "A row of boots, small to large. The\n"
 	.string "largest have got flowers in.$"
 
-Koraput_Text_63:
-	.string "Eleven chairs, all along the wall.\n"
-	.string "There’s a cloth over them, and it’s\l"
-	.string "clean.$"
-
-Koraput_Text_64:
+Koraput_Text_62:
 	.string "That’s the way to the sea. You can’t see\n"
 	.string "it, but it’s two days, and then it’s the\l"
 	.string "sea.\p"
@@ -937,7 +919,7 @@ Koraput_Text_64:
 	.string "the ones who did, she had to go and\l"
 	.string "find.$"
 
-Koraput_Text_65:
+Koraput_Text_63:
 	.string "Gogoat’s lying across the road, and\n"
 	.string "chewing. It isn’t a gate. It’s just never\l"
 	.string "seen a reason to be anywhere else.$"

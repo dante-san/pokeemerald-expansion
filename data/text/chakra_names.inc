@@ -1571,6 +1571,76 @@ Name_Nilakantha::
 	.string "Nilakantha$"
 Name_Charulata::
 	.string "Charulata$"
+Name_Upendra::
+	.string "Upendra$"
+Name_Kanakalata::
+	.string "Kanakalata$"
+Name_Chanchala::
+	.string "Chanchala$"
+Name_Chuni::
+	.string "Chuni$"
+Name_Kailash::
+	.string "Kailash$"
+Name_Nalini::
+	.string "Nalini$"
+Name_Chaitan::
+	.string "Chaitan$"
+Name_Pratima::
+	.string "Pratima$"
+Name_Banku::
+	.string "Banku$"
+Name_Hiramani::
+	.string "Hiramani$"
+Name_Lipi::
+	.string "Lipi$"
+Name_Sunanda::
+	.string "Sunanda$"
+Name_Tulu::
+	.string "Tulu$"
+Name_Gajendra::
+	.string "Gajendra$"
+Name_Babla::
+	.string "Babla$"
+Name_Sanjukta::
+	.string "Sanjukta$"
+Name_Tunu::
+	.string "Tunu$"
+Name_Birsing::
+	.string "Birsing$"
+Name_Maino::
+	.string "Maino$"
+Name_Rathia::
+	.string "Rathia$"
+Name_Suna::
+	.string "Suna$"
+Name_Sanu::
+	.string "Sanu$"
+Name_Nirupa::
+	.string "Nirupa$"
+Name_Renuka::
+	.string "Renuka$"
+Name_Sahadeb::
+	.string "Sahadeb$"
+Name_Sarala::
+	.string "Sarala$"
+Name_Fulkumari::
+	.string "Fulkumari$"
+Name_Gokula::
+	.string "Gokula$"
+Name_Sukri::
+	.string "Sukri$"
+Name_Buli::
+	.string "Buli$"
+Name_Brundaban::
+	.string "Brundaban$"
+Name_Mamata::
+	.string "Mamata$"
+Name_Debendra::
+	.string "Debendra$"
+Name_Sulata::
+	.string "Sulata$"
+Name_Stranger::
+	.string "Babu$"
 Name_Godbole::
 	.string "Mr. Godbole$"
 Name_Nilim2::

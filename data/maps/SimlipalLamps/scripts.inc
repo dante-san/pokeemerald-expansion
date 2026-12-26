@@ -324,7 +324,7 @@ SimlipalLamps_EventScript_Scene_la::
 SimlipalLamps_EventScript_Alt_p5::
 	setmetatile 9, 35, 895, 1
 	setmetatile 11, 35, 896, 1
-	setmetatile 12, 35, 677, 1
+	setmetatile 12, 35, 678, 1
 	setmetatile 9, 36, 897, 1
 	setmetatile 11, 36, 898, 1
 	setmetatile 12, 36, 899, 1
@@ -340,7 +340,7 @@ SimlipalLamps_EventScript_Alt_p6::
 	setmetatile 17, 56, 906, 1
 	setmetatile 19, 56, 907, 1
 	setmetatile 20, 56, 908, 1
-	setmetatile 17, 57, 724, 1
+	setmetatile 17, 57, 725, 1
 	setmetatile 19, 57, 909, 1
 	setmetatile 20, 57, 910, 1
 	return
@@ -379,7 +379,7 @@ SimlipalLamps_EventScript_Alt_myblue::
 	setmetatile 50, 47, 598, 1
 	setmetatile 51, 47, 599, 0
 	setmetatile 52, 47, 591, 1
-	setmetatile 53, 47, 720, 1
+	setmetatile 53, 47, 721, 1
 	return
 
 SimlipalLamps_EventScript_Alt_mygold::

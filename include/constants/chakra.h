@@ -22,7 +22,7 @@
 #define ACT1_REFUSED     8  // The League has refused Prasanta
 #define ACT1_REGISTERED  9  // First of eight in the League's book
 // [chakra states] written by world/build.py
-#define CHAKRA_MAP_ART 0x6919      // changes whenever a map is drawn again
+#define CHAKRA_MAP_ART 0x0C43      // changes whenever a map is drawn again
 
 #define ACT1_BBSR         10
 #define ACT1_SEAL2        11
@@ -846,6 +846,31 @@
 #define FLAG_CH_SHOPSODA                         0x3037
 #define FLAG_CH_LASTOVER                         0x3038
 #define FLAG_CH_FLUTE                            0x3039
+#define FLAG_CH_PAPA                             0x303A
+#define FLAG_CH_FATHER                           0x303B
+#define FLAG_CH_GOLU                             0x303C
+#define FLAG_CH_SEVEN                            0x303D
+#define FLAG_CH_OILED                            0x303E
+#define FLAG_CH_OIL                              0x303F
+#define FLAG_CH_DRAWN                            0x3040
+#define FLAG_CH_DROWNED                          0x3041
+#define FLAG_CH_SIXOCLOCK                        0x3042
+#define FLAG_CH_GREENDONE                        0x3043
+#define FLAG_CH_GREEN                            0x3044
+#define FLAG_CH_BANGLE                           0x3045
+#define FLAG_CH_TENS                             0x3046
+#define FLAG_CH_BANKU                            0x3047
+#define FLAG_CH_WHITES                           0x3048
+#define FLAG_CH_SANHOME                          0x3049
+#define FLAG_CH_CHAIR                            0x304A
+#define FLAG_CH_SANATAN                          0x304B
+#define FLAG_CH_MAPDONE                          0x304C
+#define FLAG_CH_KEYGIVEN                         0x304D
+#define FLAG_CH_DOORFOUND                        0x304E
+#define FLAG_CH_BLUEKEY                          0x304F
+#define FLAG_CH_KEYHUNG                          0x3050
+#define FLAG_CH_BELLNO                           0x3051
+#define FLAG_CH_SIXAGAIN                         0x3052
 // [/chakra states]
 
 // Moving pictures, for VAR_0x8004 and ChakraPicture_Show. Add at the end.

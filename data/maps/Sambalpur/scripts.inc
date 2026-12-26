@@ -411,66 +411,58 @@ Sambalpur_EventScript_Sign22::
 	msgbox Sambalpur_Text_64, MSGBOX_SIGN
 	end
 
-Sambalpur_EventScript_Sign23::
-	msgbox Sambalpur_Text_65, MSGBOX_SIGN
-	end
-
-Sambalpur_EventScript_Sign24::
-	msgbox Sambalpur_Text_66, MSGBOX_SIGN
-	end
-
 Sambalpur_EventScript_Seed::
 	setspeaker Name_Kanchan
-	msgbox Sambalpur_Text_67, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_65, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	setspeaker NULL
-	msgbox Sambalpur_Text_68, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_66, MSGBOX_DEFAULT
 	closemessage
 	fadeoutbgm 3
 	delay 130
 	setspeaker NULL
-	msgbox Sambalpur_Text_69, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_67, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	setspeaker Name_Kanchan
-	msgbox Sambalpur_Text_70, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_68, MSGBOX_DEFAULT
 	setspeaker Name_Kanchan
-	msgbox Sambalpur_Text_71, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_69, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Kanchan
-	msgbox Sambalpur_Text_72, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_70, MSGBOX_DEFAULT
 	closemessage
 	delay 70
 	setspeaker Name_Kanchan
-	msgbox Sambalpur_Text_73, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_71, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Sambalpur_Text_74, MSGBOX_YESNO
+	msgbox Sambalpur_Text_72, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Sambalpur_EventScript_Seed_blue
 	setspeaker NULL
-	msgbox Sambalpur_Text_75, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_73, MSGBOX_DEFAULT
 	goto Sambalpur_EventScript_Seed_both
 Sambalpur_EventScript_Seed_blue::
 	setspeaker NULL
-	msgbox Sambalpur_Text_76, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_74, MSGBOX_DEFAULT
 Sambalpur_EventScript_Seed_both::
 	closemessage
 	delay 60
 	setspeaker Name_Kanchan
-	msgbox Sambalpur_Text_77, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_75, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setflag FLAG_CH_BLUENAME
 	fadedefaultbgm
 	setspeaker Name_Kanchan
-	msgbox Sambalpur_Text_78, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_76, MSGBOX_DEFAULT
 	release
 	end
 
 Sambalpur_EventScript_SeedAfter::
 	setspeaker Name_Kanchan
-	msgbox Sambalpur_Text_79, MSGBOX_DEFAULT
+	msgbox Sambalpur_Text_77, MSGBOX_DEFAULT
 	goto Sambalpur_EventScript_Kanchan_no_SeedAfter
 
 Sambalpur_EventScript_Alt_west::
@@ -1567,106 +1559,96 @@ Sambalpur_Text_54:
 	.string "bit.$"
 
 Sambalpur_Text_55:
-	.string "“Is it them? Is it the uncles? Tell them\n"
-	.string "we’ve only got ONE good chair!”$"
-
-Sambalpur_Text_56:
 	.string "Somebody’s singing to a Pokémon that\n"
 	.string "won’t eat. The Pokémon joins in.$"
 
-Sambalpur_Text_57:
+Sambalpur_Text_56:
 	.string "A note: “AT THE TENT. If you’re here\n"
 	.string "about the money, so is everybody.”$"
 
-Sambalpur_Text_58:
-	.string "“…and THAT was our school, and THAT was\n"
-	.string "the pond, and I fell in it, there.”\l"
-	.string "There’s nobody else in the room. He’s\l"
-	.string "got a map.$"
-
-Sambalpur_Text_59:
+Sambalpur_Text_57:
 	.string "Clack, clack, clack. Then a word you\n"
 	.string "didn’t know. Then clack, clack, clack,\l"
 	.string "backwards.$"
 
-Sambalpur_Text_60:
+Sambalpur_Text_58:
 	.string "Somebody’s counting under their\n"
 	.string "breath. If you knock, they’ll have to\l"
 	.string "start again. You don’t knock.$"
 
-Sambalpur_Text_61:
+Sambalpur_Text_59:
 	.string "“Which blue?” “The blue.” “That’s\n"
 	.string "GREEN.” “Then why did you ask?”$"
 
-Sambalpur_Text_62:
+Sambalpur_Text_60:
 	.string "A radio, and two people not agreeing\n"
 	.string "with it.$"
 
-Sambalpur_Text_63:
+Sambalpur_Text_61:
 	.string "A baby’s laughing at a shuttle.$"
 
-Sambalpur_Text_64:
+Sambalpur_Text_62:
 	.string "It smells of indigo, and burnt rice.$"
 
-Sambalpur_Text_65:
+Sambalpur_Text_63:
 	.string "A card: “KNOTS UNTIED. Fair prices. No\n"
 	.string "questions.”$"
 
-Sambalpur_Text_66:
+Sambalpur_Text_64:
 	.string "Through the window there’s a sari with\n"
 	.string "one corner missing. There’s a chair in\l"
 	.string "front of it. Somebody comes and looks\l"
 	.string "at it every day.$"
 
-Sambalpur_Text_67:
+Sambalpur_Text_65:
 	.string "That’s you. You’ve got something in your\n"
 	.string "hand. No, don’t tell me. Give it here.$"
 
-Sambalpur_Text_68:
+Sambalpur_Text_66:
 	.string "You put three blue grains in her palm.\n"
 	.string "She rolls one of them, with her thumb.$"
 
-Sambalpur_Text_69:
+Sambalpur_Text_67:
 	.string "Her face changes.$"
 
-Sambalpur_Text_70:
+Sambalpur_Text_68:
 	.string "…It used to be in her hair. My gran. When\n"
 	.string "she came in from the top field. I used\l"
 	.string "to pick it out, and eat it.$"
 
-Sambalpur_Text_71:
+Sambalpur_Text_69:
 	.string "It’s under the lake. The field, and the\n"
 	.string "house, and the whole lot of it. Who’s\l"
 	.string "still GOT this?$"
 
-Sambalpur_Text_72:
+Sambalpur_Text_70:
 	.string "MEGHA MANDIA. Cloud millet. “Get OUT of\n"
 	.string "the megha mandia!” You could hear her\l"
 	.string "on the other bank.$"
 
-Sambalpur_Text_73:
+Sambalpur_Text_71:
 	.string "What colour is it, now?$"
 
-Sambalpur_Text_74:
+Sambalpur_Text_72:
 	.string "Say that it’s blue?$"
 
-Sambalpur_Text_75:
+Sambalpur_Text_73:
 	.string "You think about it. You tell her it’s like\n"
 	.string "the sky, just before it rains.$"
 
-Sambalpur_Text_76:
+Sambalpur_Text_74:
 	.string "“Blue,” you say.$"
 
-Sambalpur_Text_77:
+Sambalpur_Text_75:
 	.string "Blue. I had that one. I had it till I was\n"
 	.string "nine. I’ve kept it very carefully.$"
 
-Sambalpur_Text_78:
+Sambalpur_Text_76:
 	.string "Go and tell whoever’s got it. Tell her it\n"
 	.string "wants the TOP field. It never liked\l"
 	.string "getting its feet wet.$"
 
-Sambalpur_Text_79:
+Sambalpur_Text_77:
 	.string "That’s you. There’s a row of it, by the\n"
 	.string "landing. She sent me a pot. It’s got in\l"
 	.string "my HAIR.$"

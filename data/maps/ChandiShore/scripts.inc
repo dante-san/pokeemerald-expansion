@@ -308,10 +308,6 @@ ChandiShore_EventScript_Psy_c0::
 	release
 	end
 
-ChandiShore_EventScript_Sign8::
-	msgbox ChandiShore_Text_31, MSGBOX_SIGN
-	end
-
 ChandiShore_EventScript_In::
 	clearflag FLAG_CH_NOSHORE
 	return
@@ -323,31 +319,31 @@ ChandiShore_EventScript_Safe::
 	waitmovement 0
 	delay 40
 	setspeaker NULL
-	msgbox ChandiShore_Text_32, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_31, MSGBOX_DEFAULT
 	closemessage
 	delay 30
-	applymovement LOCALID_CHANDI_SHORE_KAN, ChandiShore_Movement_33
+	applymovement LOCALID_CHANDI_SHORE_KAN, ChandiShore_Movement_32
 	waitmovement 0
 	setspeaker Name_Kanha
-	msgbox ChandiShore_Text_34, MSGBOX_DEFAULT
-	applymovement LOCALID_CHANDI_SHORE_SUD, ChandiShore_Movement_35
+	msgbox ChandiShore_Text_33, MSGBOX_DEFAULT
+	applymovement LOCALID_CHANDI_SHORE_SUD, ChandiShore_Movement_34
 	waitmovement 0
 	setspeaker Name_Sudam
-	msgbox ChandiShore_Text_36, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_35, MSGBOX_DEFAULT
 	closemessage
 	delay 40
 	setspeaker NULL
-	msgbox ChandiShore_Text_37, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_36, MSGBOX_DEFAULT
 	setspeaker Name_Sudam
-	msgbox ChandiShore_Text_38, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_37, MSGBOX_DEFAULT
 	closemessage
 	delay 70
 	setspeaker Name_Kanha
+	msgbox ChandiShore_Text_38, MSGBOX_DEFAULT
+	setspeaker Name_Sudam
 	msgbox ChandiShore_Text_39, MSGBOX_DEFAULT
 	setspeaker Name_Sudam
 	msgbox ChandiShore_Text_40, MSGBOX_DEFAULT
-	setspeaker Name_Sudam
-	msgbox ChandiShore_Text_41, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	playse SE_CLICK
@@ -357,15 +353,15 @@ ChandiShore_EventScript_Safe::
 	playse SE_CLICK
 	delay 60
 	setspeaker NULL
-	msgbox ChandiShore_Text_42, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_41, MSGBOX_DEFAULT
 	closemessage
 	delay 80
-	applymovement LOCALID_CHANDI_SHORE_SUD, ChandiShore_Movement_43
+	applymovement LOCALID_CHANDI_SHORE_SUD, ChandiShore_Movement_42
 	waitmovement 0
 	setspeaker NULL
-	msgbox ChandiShore_Text_44, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_43, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox ChandiShore_Text_45, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_44, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	setflag FLAG_CH_NOSHORE
@@ -383,26 +379,26 @@ ChandiShore_EventScript_Saji::
 	faceplayer
 	goto_if_set FLAG_CH_SAJI_BOAT, ChandiShore_EventScript_Saji_again
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_46, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_45, MSGBOX_DEFAULT
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_47, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_46, MSGBOX_DEFAULT
 	closemessage
 	delay 50
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_48, MSGBOX_DEFAULT
-	applymovement LOCALID_CHANDI_SHORE_SAJI, ChandiShore_Movement_49
+	msgbox ChandiShore_Text_47, MSGBOX_DEFAULT
+	applymovement LOCALID_CHANDI_SHORE_SAJI, ChandiShore_Movement_48
 	waitmovement 0
 	delay 50
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_50, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_49, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_51, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_50, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox ChandiShore_Text_52, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_51, MSGBOX_DEFAULT
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_53, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_52, MSGBOX_DEFAULT
 	setspeaker NULL
 	giveitem ITEM_MYSTIC_WATER
 	goto_if_eq VAR_RESULT, FALSE, ChandiShore_EventScript_Saji_bagfull
@@ -411,14 +407,14 @@ ChandiShore_EventScript_Saji::
 	end
 ChandiShore_EventScript_Saji_again::
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_54, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_53, MSGBOX_DEFAULT
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_55, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_54, MSGBOX_DEFAULT
 	release
 	end
 ChandiShore_EventScript_Saji_bagfull::
 	setspeaker Name_Saji
-	msgbox ChandiShore_Text_56, MSGBOX_DEFAULT
+	msgbox ChandiShore_Text_55, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1053,108 +1049,103 @@ ChandiShore_Text_30:
 	.string "had a hand in it.$"
 
 ChandiShore_Text_31:
-	.string "Through the shutter: four hundred\n"
-	.string "bicycle bells, on nails, in rows. Forty of\l"
-	.string "them have bicycles.$"
-
-ChandiShore_Text_32:
 	.string "Everybody’s got somebody else’s towel.\n"
 	.string "There’s tea. Nobody’s asked for the\l"
 	.string "money.$"
 
-ChandiShore_Movement_33:
+ChandiShore_Movement_32:
 	walk_in_place_faster_left
 	step_end
 
-ChandiShore_Text_34:
+ChandiShore_Text_33:
 	.string "I lost your bicycle. I mean, I lost\n"
 	.string "Ghanu’s. I’ll pay for it. I’ve got eleven\l"
 	.string "rupees.$"
 
-ChandiShore_Movement_35:
+ChandiShore_Movement_34:
 	walk_in_place_faster_right
 	step_end
 
-ChandiShore_Text_36:
+ChandiShore_Text_35:
 	.string "Hold out your arm.$"
 
-ChandiShore_Text_37:
+ChandiShore_Text_36:
 	.string "He’s taking off one of his watches. It\n"
 	.string "isn’t the one that goes. The strap’s\l"
 	.string "worn right through in one place, and\l"
 	.string "mended.$"
 
-ChandiShore_Text_38:
+ChandiShore_Text_37:
 	.string "It was my brother’s. He was about as big\n"
 	.string "as you. No. A bit bigger. He’d got a\l"
 	.string "bucket.$"
 
-ChandiShore_Text_39:
+ChandiShore_Text_38:
 	.string "It doesn’t work.$"
 
-ChandiShore_Text_40:
+ChandiShore_Text_39:
 	.string "No. It’s had a long rest.$"
 
-ChandiShore_Text_41:
+ChandiShore_Text_40:
 	.string "You’ll need to wind it.$"
 
-ChandiShore_Text_42:
+ChandiShore_Text_41:
 	.string "Everybody on the steps has gone quiet.\n"
 	.string "It’s a very small noise. You wouldn’t\l"
 	.string "have thought you could hear it over the\l"
 	.string "sea.$"
 
-ChandiShore_Movement_43:
+ChandiShore_Movement_42:
 	walk_in_place_faster_up
 	step_end
 
-ChandiShore_Text_44:
+ChandiShore_Text_43:
 	.string "He goes over to the board, and he picks\n"
 	.string "up the chalk. He’s got to try twice.$"
 
-ChandiShore_Text_45:
+ChandiShore_Text_44:
 	.string "GONE OUT, 66. COME IN, 66.$"
 
-ChandiShore_Text_46:
+ChandiShore_Text_45:
 	.string "I was only here for the train. It was\n"
 	.string "cancelled. That’s all it was.$"
 
-ChandiShore_Text_47:
+ChandiShore_Text_46:
 	.string "The boat was just LYING there.$"
 
-ChandiShore_Text_48:
+ChandiShore_Text_47:
 	.string "You saw it. What went past. That’s him.\n"
 	.string "That’s what we’ve all been getting\l"
 	.string "ready for. That’s what took…$"
 
-ChandiShore_Movement_49:
+ChandiShore_Movement_48:
 	walk_in_place_faster_down
 	step_end
 
-ChandiShore_Text_50:
+ChandiShore_Text_49:
 	.string "It didn’t even look round. It wasn’t\n"
 	.string "after anybody. It just went BY.$"
 
-ChandiShore_Text_51:
+ChandiShore_Text_50:
 	.string "I told them I’d got a chest. I have got a\n"
 	.string "chest. They said to come back when it’s\l"
 	.string "better.$"
 
-ChandiShore_Text_52:
+ChandiShore_Text_51:
 	.string "He’s painting something on the side of\n"
 	.string "the boat. He’s done an M, and an A. It’s\l"
 	.string "going to be a long name for a small boat.$"
 
-ChandiShore_Text_53:
+ChandiShore_Text_52:
 	.string "Here. It was in the net. I don’t need it.\n"
 	.string "I’m not going anywhere.$"
 
-ChandiShore_Text_54:
+ChandiShore_Text_53:
 	.string "Six people. That’s what it’s for. I’m\n"
 	.string "never going to put in more than six.$"
 
-ChandiShore_Text_55:
+ChandiShore_Text_54:
 	.string "…I’d put in seven.$"
 
-ChandiShore_Text_56:
+ChandiShore_Text_55:
 	.string "You’re full up. I’ll keep it dry for you.$"
