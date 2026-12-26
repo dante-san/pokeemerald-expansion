@@ -1194,33 +1194,33 @@ NuaDipajala_EventScript_Lights_night::
 	end
 
 NuaDipajala_EventScript_Alt_lamp1::
-	setmetatile 30, 77, 735, 0
+	setmetatile 30, 77, 736, 0
 	return
 
 NuaDipajala_EventScript_Alt_lamp2::
-	setmetatile 18, 70, 735, 0
-	setmetatile 30, 77, 735, 0
+	setmetatile 18, 70, 736, 0
+	setmetatile 30, 77, 736, 0
 	return
 
 NuaDipajala_EventScript_Alt_lamp3::
-	setmetatile 30, 65, 736, 0
-	setmetatile 18, 70, 735, 0
-	setmetatile 30, 77, 735, 0
+	setmetatile 30, 65, 737, 0
+	setmetatile 18, 70, 736, 0
+	setmetatile 30, 77, 736, 0
 	return
 
 NuaDipajala_EventScript_Alt_lamp4::
-	setmetatile 40, 56, 735, 0
-	setmetatile 30, 65, 736, 0
-	setmetatile 18, 70, 735, 0
-	setmetatile 30, 77, 735, 0
+	setmetatile 40, 56, 736, 0
+	setmetatile 30, 65, 737, 0
+	setmetatile 18, 70, 736, 0
+	setmetatile 30, 77, 736, 0
 	return
 
 NuaDipajala_EventScript_Alt_lamp5::
-	setmetatile 29, 45, 735, 0
-	setmetatile 40, 56, 735, 0
-	setmetatile 30, 65, 736, 0
-	setmetatile 18, 70, 735, 0
-	setmetatile 30, 77, 735, 0
+	setmetatile 29, 45, 736, 0
+	setmetatile 40, 56, 736, 0
+	setmetatile 30, 65, 737, 0
+	setmetatile 18, 70, 736, 0
+	setmetatile 30, 77, 736, 0
 	return
 
 NuaDipajala_Text_1:

@@ -1672,89 +1672,89 @@ Simlipal_EventScript_Sit_alone::
 	end
 
 Simlipal_EventScript_Alt_p5::
-	setmetatile 9, 35, 894, 1
-	setmetatile 11, 35, 895, 1
-	setmetatile 12, 35, 676, 1
-	setmetatile 9, 36, 896, 1
-	setmetatile 11, 36, 897, 1
-	setmetatile 12, 36, 898, 1
-	setmetatile 9, 37, 899, 1
-	setmetatile 11, 37, 900, 1
-	setmetatile 12, 37, 901, 1
+	setmetatile 9, 35, 895, 1
+	setmetatile 11, 35, 896, 1
+	setmetatile 12, 35, 677, 1
+	setmetatile 9, 36, 897, 1
+	setmetatile 11, 36, 898, 1
+	setmetatile 12, 36, 899, 1
+	setmetatile 9, 37, 900, 1
+	setmetatile 11, 37, 901, 1
+	setmetatile 12, 37, 902, 1
 	return
 
 Simlipal_EventScript_Alt_p6::
-	setmetatile 17, 55, 902, 1
-	setmetatile 19, 55, 903, 1
-	setmetatile 20, 55, 904, 1
-	setmetatile 17, 56, 905, 1
-	setmetatile 19, 56, 906, 1
-	setmetatile 20, 56, 907, 1
-	setmetatile 17, 57, 723, 1
-	setmetatile 19, 57, 908, 1
-	setmetatile 20, 57, 909, 1
+	setmetatile 17, 55, 903, 1
+	setmetatile 19, 55, 904, 1
+	setmetatile 20, 55, 905, 1
+	setmetatile 17, 56, 906, 1
+	setmetatile 19, 56, 907, 1
+	setmetatile 20, 56, 908, 1
+	setmetatile 17, 57, 724, 1
+	setmetatile 19, 57, 909, 1
+	setmetatile 20, 57, 910, 1
 	return
 
 Simlipal_EventScript_Alt_p7::
-	setmetatile 43, 45, 910, 1
-	setmetatile 45, 45, 911, 1
-	setmetatile 46, 45, 912, 1
-	setmetatile 43, 46, 913, 1
-	setmetatile 45, 46, 914, 1
-	setmetatile 46, 46, 915, 1
-	setmetatile 43, 47, 916, 1
-	setmetatile 45, 47, 917, 1
-	setmetatile 46, 47, 918, 1
+	setmetatile 43, 45, 911, 1
+	setmetatile 45, 45, 912, 1
+	setmetatile 46, 45, 913, 1
+	setmetatile 43, 46, 914, 1
+	setmetatile 45, 46, 915, 1
+	setmetatile 46, 46, 916, 1
+	setmetatile 43, 47, 917, 1
+	setmetatile 45, 47, 918, 1
+	setmetatile 46, 47, 919, 1
 	return
 
 Simlipal_EventScript_Alt_p8::
-	setmetatile 50, 35, 919, 1
-	setmetatile 52, 35, 920, 1
-	setmetatile 53, 35, 921, 1
-	setmetatile 50, 36, 922, 1
-	setmetatile 52, 36, 923, 1
-	setmetatile 53, 36, 924, 1
-	setmetatile 50, 37, 925, 1
-	setmetatile 52, 37, 926, 1
-	setmetatile 53, 37, 927, 1
+	setmetatile 50, 35, 920, 1
+	setmetatile 52, 35, 921, 1
+	setmetatile 53, 35, 922, 1
+	setmetatile 50, 36, 923, 1
+	setmetatile 52, 36, 924, 1
+	setmetatile 53, 36, 925, 1
+	setmetatile 50, 37, 926, 1
+	setmetatile 52, 37, 927, 1
+	setmetatile 53, 37, 928, 1
 	return
 
 Simlipal_EventScript_Alt_myblue::
-	setmetatile 50, 45, 928, 1
-	setmetatile 52, 45, 929, 1
+	setmetatile 50, 45, 929, 1
+	setmetatile 52, 45, 930, 1
 	setmetatile 53, 45, 535, 1
-	setmetatile 50, 46, 930, 1
-	setmetatile 52, 46, 931, 1
-	setmetatile 53, 46, 932, 1
-	setmetatile 50, 47, 933, 1
-	setmetatile 51, 47, 598, 0
-	setmetatile 52, 47, 934, 1
-	setmetatile 53, 47, 935, 1
+	setmetatile 50, 46, 931, 1
+	setmetatile 52, 46, 932, 1
+	setmetatile 53, 46, 933, 1
+	setmetatile 50, 47, 598, 1
+	setmetatile 51, 47, 599, 0
+	setmetatile 52, 47, 591, 1
+	setmetatile 53, 47, 720, 1
 	return
 
 Simlipal_EventScript_Alt_mygold::
-	setmetatile 50, 45, 928, 1
-	setmetatile 52, 45, 929, 1
+	setmetatile 50, 45, 929, 1
+	setmetatile 52, 45, 930, 1
 	setmetatile 53, 45, 535, 1
-	setmetatile 50, 46, 936, 1
-	setmetatile 52, 46, 937, 1
-	setmetatile 53, 46, 938, 1
-	setmetatile 50, 47, 939, 1
-	setmetatile 51, 47, 598, 0
-	setmetatile 52, 47, 940, 1
-	setmetatile 53, 47, 941, 1
+	setmetatile 50, 46, 934, 1
+	setmetatile 52, 46, 935, 1
+	setmetatile 53, 46, 936, 1
+	setmetatile 50, 47, 937, 1
+	setmetatile 51, 47, 599, 0
+	setmetatile 52, 47, 938, 1
+	setmetatile 53, 47, 939, 1
 	return
 
 Simlipal_EventScript_Alt_mywhite::
-	setmetatile 50, 45, 928, 1
-	setmetatile 52, 45, 929, 1
+	setmetatile 50, 45, 929, 1
+	setmetatile 52, 45, 930, 1
 	setmetatile 53, 45, 535, 1
-	setmetatile 50, 46, 942, 1
-	setmetatile 52, 46, 943, 1
-	setmetatile 53, 46, 944, 1
-	setmetatile 50, 47, 945, 1
-	setmetatile 51, 47, 598, 0
-	setmetatile 53, 47, 946, 1
+	setmetatile 50, 46, 940, 1
+	setmetatile 52, 46, 941, 1
+	setmetatile 53, 46, 942, 1
+	setmetatile 50, 47, 943, 1
+	setmetatile 51, 47, 599, 0
+	setmetatile 53, 47, 944, 1
 	return
 
 Simlipal_Text_1:

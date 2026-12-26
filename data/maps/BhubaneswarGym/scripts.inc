@@ -259,15 +259,15 @@ BhubaneswarGym_EventScript_Usher_no::
 	end
 
 BhubaneswarGym_EventScript_Alt_open::
-	setmetatile 7, 9, 262, 0
-	setmetatile 8, 9, 263, 0
-	setmetatile 9, 9, 131, 0
-	setmetatile 3, 11, 264, 0
-	setmetatile 3, 12, 265, 1
-	setmetatile 13, 14, 266, 0
-	setmetatile 13, 15, 267, 1
-	setmetatile 3, 17, 268, 0
-	setmetatile 3, 18, 269, 1
+	setmetatile 7, 9, 261, 0
+	setmetatile 8, 9, 262, 0
+	setmetatile 9, 9, 130, 0
+	setmetatile 3, 11, 263, 0
+	setmetatile 3, 12, 264, 1
+	setmetatile 13, 14, 265, 0
+	setmetatile 13, 15, 266, 1
+	setmetatile 3, 17, 267, 0
+	setmetatile 3, 18, 268, 1
 	return
 
 BhubaneswarGym_Text_1:

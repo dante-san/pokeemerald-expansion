@@ -1484,6 +1484,7 @@ static const u16 gTilesetAnims_DipajalaThen_Wind[] = INCBIN_U16("data/tilesets/p
 static const u16 gTilesetAnims_DipajalaLow_Wind[] = INCBIN_U16("data/tilesets/primary/dipajala_low/anim/wind.bin");
 static const u16 gTilesetAnims_NuaDipajalaWater_Wind[] = INCBIN_U16("data/tilesets/primary/pheriba_water/anim/wind.bin");
 static const u16 gTilesetAnims_NuaDipajalaWood_Wind[] = INCBIN_U16("data/tilesets/primary/pheriba_wood/anim/wind.bin");
+static const u16 gTilesetAnims_SimlipalThen_Falls[] = INCBIN_U16("data/tilesets/primary/simlipal_then/anim/falls.bin");
 static const u16 gTilesetAnims_SimlipalThen_Wind[] = INCBIN_U16("data/tilesets/primary/simlipal_then/anim/wind.bin");
 static const u16 gTilesetAnims_LastHalt_Wind[] = INCBIN_U16("data/tilesets/primary/last_halt/anim/wind.bin");
 static const u16 gTilesetAnims_RourkelaRoof_Wind[] = INCBIN_U16("data/tilesets/primary/rourkela_roof/anim/wind.bin");
@@ -1649,7 +1650,7 @@ WIND_ANIM_WALK(DipajalaThen, WIND_BREEZE)
 WIND_ANIM_WALK(DipajalaLow, WIND_BREEZE)
 WIND_ANIM_WALK(NuaDipajalaWater, WIND_BREEZE)
 WIND_ANIM_WALK(NuaDipajalaWood, WIND_BREEZE)
-WIND_ANIM_WALK(SimlipalThen, WIND_BREEZE)
+WIND_ANIM_FALLS(SimlipalThen, WIND_BREEZE)
 WIND_ANIM_WALK(LastHalt, WIND_BREEZE)
 WIND_ANIM(RourkelaRoof, WIND_BREEZE)
 WIND_ANIM_WALK(MineHead, WIND_BREEZE)

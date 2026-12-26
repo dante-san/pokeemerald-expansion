@@ -385,17 +385,17 @@ DipajalaLow_EventScript_Back_alone::
 	goto DipajalaLow_EventScript_Gift
 
 DipajalaLow_EventScript_Alt_short::
-	setmetatile 48, 29, 475, 0
-	setmetatile 49, 29, 474, 0
-	setmetatile 50, 29, 475, 0
-	setmetatile 38, 32, 541, 0
-	setmetatile 39, 32, 522, 0
-	setmetatile 40, 32, 523, 0
-	setmetatile 41, 32, 941, 2
-	setmetatile 42, 32, 220, 2
-	setmetatile 43, 32, 223, 2
-	setmetatile 44, 32, 222, 2
-	setmetatile 45, 32, 942, 2
+	setmetatile 48, 29, 473, 0
+	setmetatile 49, 29, 472, 0
+	setmetatile 50, 29, 473, 0
+	setmetatile 38, 32, 539, 0
+	setmetatile 39, 32, 520, 0
+	setmetatile 40, 32, 521, 0
+	setmetatile 41, 32, 940, 2
+	setmetatile 42, 32, 219, 2
+	setmetatile 43, 32, 222, 2
+	setmetatile 44, 32, 221, 2
+	setmetatile 45, 32, 941, 2
 	return
 
 DipajalaLow_Text_1:

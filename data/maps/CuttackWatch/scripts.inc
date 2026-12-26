@@ -120,8 +120,8 @@ CuttackWatch_Text_5:
 	.string "You’d want a drum. The old ones never\n"
 	.string "went without. You knock, and the wall\l"
 	.string "tells you which way. There’s a widow up\l"
-	.string "in Rupa Sahi, the yellow door by the\l"
-	.string "silver gate. Her husband had one.$"
+	.string "in Rupa Sahi, the door by the silver\l"
+	.string "gate. Her husband had one.$"
 
 CuttackWatch_Text_6:
 	.string "That’s a listener’s drum. You’ve got a\n"

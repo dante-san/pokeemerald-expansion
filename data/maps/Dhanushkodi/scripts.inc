@@ -89,11 +89,11 @@ Dhanushkodi_EventScript_Hen::
 	end
 
 Dhanushkodi_EventScript_Alt_green::
-	setmetatile 26, 33, 463, 0
-	setmetatile 27, 33, 464, 0
-	setmetatile 26, 34, 465, 0
-	setmetatile 27, 34, 466, 0
-	setmetatile 27, 35, 467, 0
+	setmetatile 26, 33, 460, 0
+	setmetatile 27, 33, 461, 0
+	setmetatile 26, 34, 462, 0
+	setmetatile 27, 34, 463, 0
+	setmetatile 27, 35, 464, 0
 	return
 
 Dhanushkodi_Text_1:

@@ -274,13 +274,13 @@ LastHalt_EventScript_Prasanta::
 	end
 
 LastHalt_EventScript_Alt_chalk::
-	setmetatile 23, 21, 304, 0
-	setmetatile 24, 21, 305, 0
-	setmetatile 25, 21, 306, 0
-	setmetatile 26, 21, 307, 0
-	setmetatile 27, 21, 308, 0
-	setmetatile 24, 22, 309, 0
-	setmetatile 25, 22, 309, 0
+	setmetatile 23, 21, 297, 0
+	setmetatile 24, 21, 298, 0
+	setmetatile 25, 21, 299, 0
+	setmetatile 26, 21, 300, 0
+	setmetatile 27, 21, 301, 0
+	setmetatile 24, 22, 302, 0
+	setmetatile 25, 22, 302, 0
 	return
 
 LastHalt_Text_1:
