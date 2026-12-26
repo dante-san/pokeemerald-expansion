@@ -1,0 +1,81 @@
+{
+  "id": "MAP_KHORDHA_ROAD_SEEDS",
+  "name": "KhordhaRoadSeeds",
+  "layout": "LAYOUT_KHORDHA_ROAD_SEEDS",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_KHORDHA_ROAD",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_KHORDHA_ROAD_SEEDS_RASHMI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_KID_GIRL",
+      "x": 5,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KhordhaRoadSeeds_EventScript_Rashmi",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_ROAD_SEEDS_KADAMBINI",
+      "graphics_id": "OBJ_EVENT_GFX_CH_LOOM_F",
+      "x": 7,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KhordhaRoadSeeds_EventScript_Kadambini",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KHORDHA_ROAD_SEEDS_SEEDOT",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SEEDOT)",
+      "x": 3,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "KhordhaRoadSeeds_EventScript_Seedot",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 5,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_KHORDHA_ROAD",
+      "dest_warp_id": "15"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 8,
+      "y": 3,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "KhordhaRoadSeeds_EventScript_Sign1"
+    }
+  ]
+}

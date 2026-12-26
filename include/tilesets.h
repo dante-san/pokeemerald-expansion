@@ -234,6 +234,8 @@ extern const struct Tileset gTileset_ChakraUp;
 extern const struct Tileset gTileset_ChakraUpB;
 extern const struct Tileset gTileset_HillHouseIn;
 extern const struct Tileset gTileset_HillHouseInB;
+extern const struct Tileset gTileset_KhordhaHomes;
+extern const struct Tileset gTileset_KhordhaHomesB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

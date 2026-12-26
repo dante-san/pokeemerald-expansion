@@ -4303,5 +4303,29 @@ const struct Tileset gTileset_HillHouseInB =
     .metatileAttributes = gMetatileAttributes_HillHouseInB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_KhordhaHomes =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KhordhaHomes,
+    .palettes = gTilesetPalettes_KhordhaHomes,
+    .metatiles = gMetatiles_KhordhaHomes,
+    .metatileAttributes = gMetatileAttributes_KhordhaHomes,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_KhordhaHomesB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_KhordhaHomesB,
+    .palettes = gTilesetPalettes_KhordhaHomes,
+    .metatiles = gMetatiles_KhordhaHomesB,
+    .metatileAttributes = gMetatileAttributes_KhordhaHomesB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

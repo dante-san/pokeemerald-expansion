@@ -81,6 +81,28 @@ Name_Maker::
 	.string "???$"
 Name_Maker2::
 	.string "???$"
+Name_Paltu::
+	.string "Paltu$"
+Name_Bilasini::
+	.string "Bilasini$"
+Name_Renu::
+	.string "Renu$"
+Name_Munu::
+	.string "Munu$"
+Name_Golu::
+	.string "Golu$"
+Name_Sarojini::
+	.string "Sarojini$"
+Name_Khusi::
+	.string "Khusi$"
+Name_Bhagirathi::
+	.string "Bhagirathi$"
+Name_Ranju::
+	.string "Ranju$"
+Name_Rashmi::
+	.string "Rashmi$"
+Name_Kadambini::
+	.string "Kadambini$"
 Name_Sabita::
 	.string "Sabita$"
 Name_Barsha::

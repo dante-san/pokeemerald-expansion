@@ -5453,5 +5453,26 @@ const u16 gTilesetPalettes_HillHouseIn[][16] =
     INCGFX_U16("data/tilesets/primary/hillhouse_in/palettes_day/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/primary/hillhouse_in/palettes_day/15.pal", ".gbapal"),
 };
+const u32 gTilesetTiles_KhordhaHomes[] = INCGFX_U32("data/tilesets/primary/khordha_homes/tiles.png", ".4bpp");
+const u32 gTilesetTiles_KhordhaHomesB[] = INCGFX_U32("data/tilesets/secondary/khordha_homes_b/tiles.png", ".4bpp");
+const u16 gTilesetPalettes_KhordhaHomes[][16] =
+{
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/khordha_homes/palettes_day/15.pal", ".gbapal"),
+};
 // [/chakra graphics]
 // [chakra-end]

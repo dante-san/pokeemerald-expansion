@@ -864,5 +864,9 @@ const u16 gMetatiles_HillHouseIn[] = INCBIN_U16("data/tilesets/primary/hillhouse
 const u16 gMetatileAttributes_HillHouseIn[] = INCBIN_U16("data/tilesets/primary/hillhouse_in/metatile_attributes.bin");
 const u16 gMetatiles_HillHouseInB[] = INCBIN_U16("data/tilesets/secondary/hillhouse_in_b/metatiles.bin");
 const u16 gMetatileAttributes_HillHouseInB[] = INCBIN_U16("data/tilesets/secondary/hillhouse_in_b/metatile_attributes.bin");
+const u16 gMetatiles_KhordhaHomes[] = INCBIN_U16("data/tilesets/primary/khordha_homes/metatiles.bin");
+const u16 gMetatileAttributes_KhordhaHomes[] = INCBIN_U16("data/tilesets/primary/khordha_homes/metatile_attributes.bin");
+const u16 gMetatiles_KhordhaHomesB[] = INCBIN_U16("data/tilesets/secondary/khordha_homes_b/metatiles.bin");
+const u16 gMetatileAttributes_KhordhaHomesB[] = INCBIN_U16("data/tilesets/secondary/khordha_homes_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

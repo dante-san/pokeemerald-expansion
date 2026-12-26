@@ -11512,6 +11512,61 @@
       "border_filepath": "data/layouts/HillHouse/border.bin",
       "blockdata_filepath": "data/layouts/HillHouse/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_DRUM",
+      "name": "KhordhaDrum_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/KhordhaDrum/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaDrum/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_SIX",
+      "name": "KhordhaSix_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/KhordhaSix/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaSix/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_DALMA",
+      "name": "KhordhaDalma_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/KhordhaDalma/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaDalma/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_ROAD_MILK",
+      "name": "KhordhaRoadMilk_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/KhordhaRoadMilk/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaRoadMilk/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KHORDHA_ROAD_SEEDS",
+      "name": "KhordhaRoadSeeds_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_KhordhaHomes",
+      "secondary_tileset": "gTileset_KhordhaHomesB",
+      "border_filepath": "data/layouts/KhordhaRoadSeeds/border.bin",
+      "blockdata_filepath": "data/layouts/KhordhaRoadSeeds/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
