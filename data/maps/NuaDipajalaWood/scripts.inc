@@ -1132,83 +1132,83 @@ NuaDipajalaWood_EventScript_Wall_bagfull::
 	end
 
 NuaDipajalaWood_EventScript_Alt_bloom::
-	setmetatile 11, 12, 472, 0
-	setmetatile 14, 12, 473, 0
-	setmetatile 17, 12, 474, 0
-	setmetatile 20, 12, 475, 0
-	setmetatile 23, 12, 472, 0
-	setmetatile 26, 12, 473, 0
-	setmetatile 12, 14, 476, 0
-	setmetatile 15, 14, 477, 0
-	setmetatile 18, 14, 478, 0
-	setmetatile 21, 14, 479, 0
-	setmetatile 24, 14, 480, 0
-	setmetatile 27, 14, 481, 0
-	setmetatile 11, 16, 472, 0
-	setmetatile 14, 16, 482, 0
-	setmetatile 17, 16, 483, 0
-	setmetatile 20, 16, 484, 0
-	setmetatile 23, 16, 485, 0
-	setmetatile 26, 16, 486, 0
-	setmetatile 29, 16, 474, 0
-	setmetatile 32, 16, 475, 0
-	setmetatile 12, 18, 476, 0
-	setmetatile 15, 18, 487, 0
-	setmetatile 18, 18, 488, 0
-	setmetatile 21, 18, 489, 0
-	setmetatile 24, 18, 490, 0
-	setmetatile 27, 18, 491, 0
-	setmetatile 11, 20, 472, 0
-	setmetatile 14, 20, 473, 0
-	setmetatile 17, 20, 492, 0
-	setmetatile 20, 20, 484, 0
-	setmetatile 23, 20, 493, 0
-	setmetatile 26, 20, 494, 0
-	setmetatile 12, 22, 476, 0
-	setmetatile 15, 22, 481, 0
-	setmetatile 18, 22, 495, 0
-	setmetatile 21, 22, 489, 0
-	setmetatile 24, 22, 496, 0
-	setmetatile 27, 22, 481, 0
-	setmetatile 30, 22, 497, 0
-	setmetatile 14, 24, 473, 0
-	setmetatile 17, 24, 474, 0
-	setmetatile 20, 24, 498, 0
-	setmetatile 23, 24, 499, 0
-	setmetatile 26, 24, 473, 0
-	setmetatile 29, 24, 474, 0
-	setmetatile 12, 26, 500, 1
-	setmetatile 15, 26, 481, 0
-	setmetatile 18, 26, 497, 0
-	setmetatile 21, 26, 501, 0
-	setmetatile 24, 26, 476, 0
-	setmetatile 27, 26, 502, 0
-	setmetatile 30, 26, 503, 0
-	setmetatile 33, 26, 504, 0
+	setmetatile 11, 12, 473, 0
+	setmetatile 14, 12, 474, 0
+	setmetatile 17, 12, 475, 0
+	setmetatile 20, 12, 476, 0
+	setmetatile 23, 12, 477, 0
+	setmetatile 26, 12, 474, 0
+	setmetatile 12, 14, 477, 0
+	setmetatile 15, 14, 478, 0
+	setmetatile 18, 14, 479, 0
+	setmetatile 21, 14, 480, 0
+	setmetatile 24, 14, 481, 0
+	setmetatile 27, 14, 482, 0
+	setmetatile 11, 16, 473, 0
+	setmetatile 14, 16, 483, 0
+	setmetatile 17, 16, 484, 0
+	setmetatile 20, 16, 485, 0
+	setmetatile 23, 16, 486, 0
+	setmetatile 26, 16, 487, 0
+	setmetatile 29, 16, 488, 0
+	setmetatile 32, 16, 489, 0
+	setmetatile 12, 18, 481, 0
+	setmetatile 15, 18, 490, 0
+	setmetatile 18, 18, 491, 0
+	setmetatile 21, 18, 492, 0
+	setmetatile 24, 18, 493, 0
+	setmetatile 27, 18, 494, 0
+	setmetatile 11, 20, 473, 0
+	setmetatile 14, 20, 474, 0
+	setmetatile 17, 20, 495, 0
+	setmetatile 20, 20, 485, 0
+	setmetatile 23, 20, 496, 0
+	setmetatile 26, 20, 497, 0
+	setmetatile 12, 22, 498, 0
+	setmetatile 15, 22, 499, 0
+	setmetatile 18, 22, 500, 0
+	setmetatile 21, 22, 492, 0
+	setmetatile 24, 22, 501, 0
+	setmetatile 27, 22, 482, 0
+	setmetatile 30, 22, 502, 0
+	setmetatile 14, 24, 474, 0
+	setmetatile 17, 24, 488, 0
+	setmetatile 20, 24, 489, 0
+	setmetatile 23, 24, 473, 0
+	setmetatile 26, 24, 474, 0
+	setmetatile 29, 24, 488, 0
+	setmetatile 12, 26, 503, 1
+	setmetatile 15, 26, 482, 0
+	setmetatile 18, 26, 502, 0
+	setmetatile 21, 26, 504, 0
+	setmetatile 24, 26, 481, 0
+	setmetatile 27, 26, 482, 0
+	setmetatile 30, 26, 505, 0
+	setmetatile 33, 26, 506, 0
 	return
 
 NuaDipajalaWood_EventScript_Alt_mast::
-	setmetatile 44, 40, 505, 0
-	setmetatile 44, 41, 506, 0
-	setmetatile 44, 42, 507, 1
+	setmetatile 44, 40, 507, 0
+	setmetatile 44, 41, 508, 0
+	setmetatile 44, 42, 509, 1
 	return
 
 NuaDipajalaWood_EventScript_Undo_mast::
 	setmetatile 44, 40, 252, 0
-	setmetatile 44, 41, 264, 0
+	setmetatile 44, 41, 263, 0
 	setmetatile 44, 42, 106, 0
 	return
 
 NuaDipajalaWood_EventScript_Alt_horn::
-	setmetatile 45, 20, 508, 0
-	setmetatile 45, 21, 509, 0
-	setmetatile 45, 22, 510, 1
+	setmetatile 45, 20, 510, 0
+	setmetatile 45, 21, 511, 0
+	setmetatile 45, 22, 512, 1
 	return
 
 NuaDipajalaWood_EventScript_Undo_horn::
-	setmetatile 45, 20, 107, 0
-	setmetatile 45, 21, 276, 0
-	setmetatile 45, 22, 289, 0
+	setmetatile 45, 20, 87, 0
+	setmetatile 45, 21, 275, 0
+	setmetatile 45, 22, 288, 0
 	return
 
 NuaDipajalaWood_Text_1:

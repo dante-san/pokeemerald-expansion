@@ -973,15 +973,15 @@ NuaDipajalaWater_EventScript_W3::
 	end
 
 NuaDipajalaWater_EventScript_Alt_mast::
-	setmetatile 45, 35, 609, 0
-	setmetatile 45, 36, 610, 0
-	setmetatile 45, 37, 611, 1
+	setmetatile 45, 35, 611, 0
+	setmetatile 45, 36, 612, 0
+	setmetatile 45, 37, 613, 1
 	return
 
 NuaDipajalaWater_EventScript_Undo_mast::
-	setmetatile 45, 35, 303, 0
-	setmetatile 45, 36, 145, 0
-	setmetatile 45, 37, 144, 0
+	setmetatile 45, 35, 305, 0
+	setmetatile 45, 36, 146, 0
+	setmetatile 45, 37, 145, 0
 	return
 
 NuaDipajalaWater_Text_1:

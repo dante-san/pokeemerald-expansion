@@ -918,51 +918,51 @@ NeemSahi_EventScript_LitNow::
 	return
 
 NeemSahi_EventScript_Alt_n1::
-	setmetatile 29, 31, 851, 1
-	setmetatile 29, 32, 852, 0
+	setmetatile 29, 31, 846, 1
+	setmetatile 29, 32, 847, 0
 	return
 
 NeemSahi_EventScript_Alt_n2::
-	setmetatile 26, 29, 853, 1
-	setmetatile 26, 30, 854, 1
-	setmetatile 29, 31, 851, 1
-	setmetatile 29, 32, 852, 0
+	setmetatile 26, 29, 848, 1
+	setmetatile 26, 30, 849, 1
+	setmetatile 29, 31, 846, 1
+	setmetatile 29, 32, 847, 0
 	return
 
 NeemSahi_EventScript_Alt_n3::
-	setmetatile 26, 29, 853, 1
-	setmetatile 26, 30, 854, 1
-	setmetatile 29, 31, 851, 1
-	setmetatile 35, 31, 851, 1
-	setmetatile 29, 32, 852, 0
-	setmetatile 35, 32, 852, 0
-	setmetatile 32, 35, 855, 0
+	setmetatile 26, 29, 848, 1
+	setmetatile 26, 30, 849, 1
+	setmetatile 29, 31, 846, 1
+	setmetatile 35, 31, 846, 1
+	setmetatile 29, 32, 847, 0
+	setmetatile 35, 32, 847, 0
+	setmetatile 32, 35, 850, 0
 	return
 
 NeemSahi_EventScript_Alt_n4::
-	setmetatile 26, 29, 853, 1
-	setmetatile 38, 29, 856, 1
-	setmetatile 26, 30, 854, 1
-	setmetatile 38, 30, 857, 1
-	setmetatile 29, 31, 851, 1
-	setmetatile 35, 31, 851, 1
-	setmetatile 29, 32, 852, 0
-	setmetatile 35, 32, 852, 0
-	setmetatile 32, 35, 855, 0
+	setmetatile 26, 29, 848, 1
+	setmetatile 38, 29, 851, 1
+	setmetatile 26, 30, 849, 1
+	setmetatile 38, 30, 852, 1
+	setmetatile 29, 31, 846, 1
+	setmetatile 35, 31, 846, 1
+	setmetatile 29, 32, 847, 0
+	setmetatile 35, 32, 847, 0
+	setmetatile 32, 35, 850, 0
 	return
 
 NeemSahi_EventScript_Alt_n5::
-	setmetatile 32, 27, 858, 1
-	setmetatile 32, 28, 859, 1
-	setmetatile 26, 29, 853, 1
-	setmetatile 38, 29, 856, 1
-	setmetatile 26, 30, 854, 1
-	setmetatile 38, 30, 857, 1
-	setmetatile 29, 31, 851, 1
-	setmetatile 35, 31, 851, 1
-	setmetatile 29, 32, 852, 0
-	setmetatile 35, 32, 852, 0
-	setmetatile 32, 35, 855, 0
+	setmetatile 32, 27, 853, 1
+	setmetatile 32, 28, 854, 1
+	setmetatile 26, 29, 848, 1
+	setmetatile 38, 29, 851, 1
+	setmetatile 26, 30, 849, 1
+	setmetatile 38, 30, 852, 1
+	setmetatile 29, 31, 846, 1
+	setmetatile 35, 31, 846, 1
+	setmetatile 29, 32, 847, 0
+	setmetatile 35, 32, 847, 0
+	setmetatile 32, 35, 850, 0
 	return
 
 NeemSahi_Text_1:
