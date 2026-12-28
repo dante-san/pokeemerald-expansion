@@ -5,7 +5,7 @@ AndamansHouse_MapScripts::
 AndamansHouse_EventScript_Martha::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL22, AndamansHouse_EventScript_Martha_c0
+	goto_if_set FLAG_CH_SEAL22, AndamansHouse_EventScript_Martha_c0
 	setspeaker Name_Martha
 	msgbox AndamansHouse_Text_1, MSGBOX_DEFAULT
 	release

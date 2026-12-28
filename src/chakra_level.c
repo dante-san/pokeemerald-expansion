@@ -10,8 +10,9 @@
 static const u8 sNext[][2] =
 {
     {ACT1_SEAL, 13}, {ACT1_SEAL2, 17}, {ACT1_SEAL3, 21}, {ACT1_SEAL4, 25}, {ACT1_SEAL5, 29}, {ACT1_SEAL6, 33}, {ACT1_SEAL7, 37}, {ACT1_SEAL8, 41},
-    {ACT1_SEAL9, 45}, {ACT1_SEAL10, 48}, {ACT1_SEAL11, 51}, {ACT1_SEAL12, 54}, {ACT1_SEAL13, 57}, {ACT1_SEAL14, 60}, {ACT1_SEAL15, 63}, {ACT1_SEAL16, 66},
-    {ACT1_SEAL17, 69}, {ACT1_SEAL18, 72}, {ACT1_SEAL19, 75}, {ACT1_SEAL20, 78}, {ACT1_SEAL21, 81}, {ACT1_SEAL22, 84}, {ACT1_SEAL23, 87}, {ACT1_CHAMPION, 90},
+    {ACT1_DONE, 44}, {ACT1_SEAL9, 49}, // the League's test at home; then Odisha's own League, on the train
+    {ACT1_SEAL10, 53}, {ACT1_SEAL11, 57}, {ACT1_SEAL12, 60}, {ACT1_SEAL13, 64}, {ACT1_SEAL14, 67}, {ACT1_SEAL15, 71}, {ACT1_SEAL16, 74},
+    {ACT1_SEAL19, 77}, {ACT1_SEAL20, 80}, {ACT1_SEAL23, 84}, {ACT1_CHAMPION, 90}, // Delhi, Ladakh, and the door at Ersama
 };
 
 u32 ChakraLevel_Next(u32 state)
@@ -49,7 +50,7 @@ s32 ChakraLevelExp(s32 exp, u32 level, u32 state, bool32 trainer)
         percent = under <= -2 ? 10
                 : under <= -1 ? 30
                 : under <= 0 ? 60
-                : next <= 41 ? 100 : next <= 66 ? 150 : 200;
+                : next <= 41 ? 100 : next <= 74 ? 150 : 200;
         if (under > near + 3)
             percent = percent * 3 / 2;
     }

@@ -242,6 +242,12 @@ extern const struct Tileset gTileset_KinWood;
 extern const struct Tileset gTileset_KinWoodB;
 extern const struct Tileset gTileset_KinSteel;
 extern const struct Tileset gTileset_KinSteelB;
+extern const struct Tileset gTileset_Round;
+extern const struct Tileset gTileset_RoundB;
+extern const struct Tileset gTileset_NuaKulaIn;
+extern const struct Tileset gTileset_NuaKulaInB;
+extern const struct Tileset gTileset_NuaKula;
+extern const struct Tileset gTileset_NuaKulaB;
 // [/chakra tilesets]
 extern const struct Tileset gTileset_BalugaonInDay;
 extern const struct Tileset gTileset_BalugaonInBDay;

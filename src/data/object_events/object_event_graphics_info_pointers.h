@@ -120,6 +120,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCarEngine
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCarOre;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCarCoach;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCarMail;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChCarSteam;
 // [/chakra train-extern]
 // [chakra lamp-extern] written by world/build.py
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChLamp;
@@ -263,6 +264,11 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChTrekkerF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChEngineerF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRangerM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChJeet;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChAbhiram;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChLakshman;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChSarada;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChNirupama;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChRebati;
 // [/chakra cast-extern]
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RunningTriathleteF;
@@ -688,6 +694,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_CAR_ORE] = &gObjectEventGraphicsInfo_ChCarOre,
     [OBJ_EVENT_GFX_CH_CAR_COACH] = &gObjectEventGraphicsInfo_ChCarCoach,
     [OBJ_EVENT_GFX_CH_CAR_MAIL] = &gObjectEventGraphicsInfo_ChCarMail,
+    [OBJ_EVENT_GFX_CH_CAR_STEAM] = &gObjectEventGraphicsInfo_ChCarSteam,
 // [/chakra trains]
 // [chakra lamp] written by world/build.py
     [OBJ_EVENT_GFX_CH_LAMP] = &gObjectEventGraphicsInfo_ChLamp,
@@ -831,6 +838,11 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CH_ENGINEER_F] = &gObjectEventGraphicsInfo_ChEngineerF,
     [OBJ_EVENT_GFX_CH_RANGER_M] = &gObjectEventGraphicsInfo_ChRangerM,
     [OBJ_EVENT_GFX_CH_JEET] = &gObjectEventGraphicsInfo_ChJeet,
+    [OBJ_EVENT_GFX_CH_ABHIRAM] = &gObjectEventGraphicsInfo_ChAbhiram,
+    [OBJ_EVENT_GFX_CH_LAKSHMAN] = &gObjectEventGraphicsInfo_ChLakshman,
+    [OBJ_EVENT_GFX_CH_SARADA] = &gObjectEventGraphicsInfo_ChSarada,
+    [OBJ_EVENT_GFX_CH_NIRUPAMA] = &gObjectEventGraphicsInfo_ChNirupama,
+    [OBJ_EVENT_GFX_CH_REBATI] = &gObjectEventGraphicsInfo_ChRebati,
 // [/chakra cast]
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,

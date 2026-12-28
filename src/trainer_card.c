@@ -190,9 +190,26 @@ static const u16 sTrainerCardSticker3_Pal[]      = INCGFX_U16("graphics/trainer_
 static const u16 sTrainerCardSticker4_Pal[]      = INCGFX_U16("graphics/trainer_card/frlg/stickers4.pal", ".gbapal");
 static const u32 sHoennTrainerCardBadges_Gfx[]   = INCGFX_U32("graphics/trainer_card/badges.png", ".4bpp.smol");
 static const u32 sSeals2_Gfx[] = INCGFX_U32("graphics/trainer_card/badges2.png", ".4bpp.smol"); // 9 to 16
-static const u32 sSeals3_Gfx[] = INCGFX_U32("graphics/trainer_card/badges3.png", ".4bpp.smol"); // 17 to 23
+static const u32 sSeals3_Gfx[] = INCGFX_U32("graphics/trainer_card/badges3.png", ".4bpp.smol"); // 17 and 18, the four that the League crossed off its list, and the last door
 
-// Twenty-three seals and eight places on the card: it shows those of the act you're in.
+// Eighteen seals and eight places on the card: it shows those of the act you're in.
+// In the third act there's room for the four that aren't on the League's list. They're given in Nua Kula, after the storm.
+static bool32 HasLateSeal(u32 i)
+{
+    u32 state = VarGet(VAR_ACT1_STATE);
+    switch (i)
+    {
+    case 0: return state >= ACT1_SEAL19;
+    case 1: return state >= ACT1_SEAL20;
+    case 2: return FlagGet(FLAG_CH_WELL);
+    case 3: return FlagGet(FLAG_CH_PLOUGH);
+    case 4: return FlagGet(FLAG_CH_FEATHER);
+    case 5: return FlagGet(FLAG_CH_EMBER);
+    case 6: return state >= ACT1_SEAL23;
+    }
+    return FALSE;
+}
+
 static u32 CardAct(void)
 {
     u32 state = VarGet(VAR_ACT1_STATE);
@@ -865,7 +882,7 @@ static void SetDataFromTrainerCard(void)
 
     for (i = 0, badgeFlag = FLAG_BADGE01_GET; badgeFlag < FLAG_BADGE01_GET + NUM_BADGES; badgeFlag++, i++)
     {
-        if (CardAct() == 0 ? FlagGet(badgeFlag) : CardAct() == 1 ? VarGet(VAR_ACT1_STATE) >= ACT1_SEAL9 + i : i < 7 && VarGet(VAR_ACT1_STATE) >= ACT1_SEAL17 + i)
+        if (CardAct() == 0 ? FlagGet(badgeFlag) : CardAct() == 1 ? VarGet(VAR_ACT1_STATE) >= ACT1_SEAL9 + i : HasLateSeal(i))
             sData->badgeCount[i]++;
     }
 }

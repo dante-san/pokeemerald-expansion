@@ -711,6 +711,7 @@ const u32 gObjectEventPic_ChCarEngine[] = INCGFX_U32("graphics/object_events/pic
 const u32 gObjectEventPic_ChCarOre[] = INCGFX_U32("graphics/object_events/pics/people/chakra/car_ore.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u32 gObjectEventPic_ChCarCoach[] = INCGFX_U32("graphics/object_events/pics/people/chakra/car_coach.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u32 gObjectEventPic_ChCarMail[] = INCGFX_U32("graphics/object_events/pics/people/chakra/car_mail.png", ".4bpp", "-mwidth 8 -mheight 8");
+const u32 gObjectEventPic_ChCarSteam[] = INCGFX_U32("graphics/object_events/pics/people/chakra/car_steam.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u16 gObjectEventPal_ChTrain[] = INCGFX_U16("graphics/object_events/palettes/ch_train.pal", ".gbapal");
 // [/chakra trains]
 // [chakra lamp] written by world/build.py
@@ -867,4 +868,9 @@ const u32 gObjectEventPic_ChTrekkerF[] = INCGFX_U32("graphics/object_events/pics
 const u32 gObjectEventPic_ChEngineerF[] = INCGFX_U32("graphics/object_events/pics/people/chakra/engineer_f.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChRangerM[] = INCGFX_U32("graphics/object_events/pics/people/chakra/ranger_m.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_ChJeet[] = INCGFX_U32("graphics/object_events/pics/people/chakra/jeet.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChAbhiram[] = INCGFX_U32("graphics/object_events/pics/people/chakra/abhiram.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChLakshman[] = INCGFX_U32("graphics/object_events/pics/people/chakra/lakshman.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChSarada[] = INCGFX_U32("graphics/object_events/pics/people/chakra/sarada.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChNirupama[] = INCGFX_U32("graphics/object_events/pics/people/chakra/nirupama.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_ChRebati[] = INCGFX_U32("graphics/object_events/pics/people/chakra/rebati.png", ".4bpp", "-mwidth 2 -mheight 4");
 // [/chakra cast]

@@ -1778,6 +1778,7 @@ static u32 HourPlace(void)
     case MAPSEC_PALASH_PLATEAU:
     case MAPSEC_PALASH_NO__1:
     case MAPSEC_THE_LAST_HALT:
+    case MAPSEC_ROUTE_128: // the train that goes round
         return MAPSEC_ROURKELA;
     case MAPSEC_DELTA_ROAD:
     case MAPSEC_ROUTE_126:
@@ -1795,7 +1796,7 @@ static bool32 KeepsHour(void)
     return sec == MAPSEC_SIMLIPAL || sec == MAPSEC_SIMLIPAL_HILLS || sec == MAPSEC_ROURKELA || sec == MAPSEC_PALASH_PLATEAU
      || sec == MAPSEC_PARADIP || sec == MAPSEC_DELTA_ROAD || sec == MAPSEC_PHERIBA || sec == MAPSEC_DALAGAON || sec == MAPSEC_BEHIND_THE_FALLS
      || sec == MAPSEC_PALASH_NO__1 || sec == MAPSEC_THE_LAST_HALT || sec == MAPSEC_CHANDIPUR || sec == MAPSEC_IB_VALLEY || sec == MAPSEC_SAMBALPUR || sec == MAPSEC_KORAPUT || sec == MAPSEC_COAST_ROAD
-     || sec == MAPSEC_ROUTE_126
+     || sec == MAPSEC_ROUTE_126 || sec == MAPSEC_ROUTE_128
      || (sec == MAPSEC_BALUGAON && VarGet(VAR_ACT1_STATE) >= ACT1_TEST1 && VarGet(VAR_ACT1_STATE) <= ACT1_DONE);
 }
 

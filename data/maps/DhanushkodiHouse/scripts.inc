@@ -5,7 +5,7 @@ DhanushkodiHouse_MapScripts::
 DhanushkodiHouse_EventScript_Pandian::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL21, DhanushkodiHouse_EventScript_Pandian_c0
+	goto_if_set FLAG_CH_SEAL21, DhanushkodiHouse_EventScript_Pandian_c0
 	setspeaker Name_Pandian
 	msgbox DhanushkodiHouse_Text_1, MSGBOX_DEFAULT
 	release

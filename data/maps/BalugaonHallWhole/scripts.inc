@@ -176,7 +176,7 @@ BalugaonHallWhole_EventScript_Show_TEMP_1No:
 	return
 
 BalugaonHallWhole_EventScript_Show_TEMP_2::
-	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL18, BalugaonHallWhole_EventScript_Show_TEMP_2No
+	goto_if_lt VAR_ACT1_STATE, ACT1_SEAL19, BalugaonHallWhole_EventScript_Show_TEMP_2No
 	goto_if_ge VAR_ACT1_STATE, ACT1_RAIN, BalugaonHallWhole_EventScript_Show_TEMP_2No
 	goto_if_set FLAG_CH_VISIT_JAMUNA, BalugaonHallWhole_EventScript_Show_TEMP_2No
 	goto_if_unset FLAG_CH_VISIT_PURNA, BalugaonHallWhole_EventScript_Show_TEMP_2No

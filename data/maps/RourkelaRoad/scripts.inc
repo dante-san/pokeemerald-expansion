@@ -14,11 +14,13 @@ RourkelaRoad_OnTransition:
 	call_if_unset FLAG_CH_CROSSED, RourkelaRoad_EventScript_Due
 	setflag FLAG_CH_NOPLANT
 	call_if_eq VAR_0x8009, 98, RourkelaRoad_EventScript_Planting
+	setflag FLAG_CH_NOTRAIN
 	end
 
 RourkelaRoad_OnFrame:
 	map_script_2 VAR_0x8009, 98, RourkelaRoad_EventScript_Hill
 	map_script_2 VAR_0x8009, 153, RourkelaRoad_EventScript_After
+	map_script_2 VAR_0x8009, 120, RourkelaRoad_EventScript_Stops
 	.2byte 0
 
 RourkelaRoad_EventScript_Show_TEMP_12::
@@ -400,6 +402,7 @@ RourkelaRoad_EventScript_WhiteOut::
 RourkelaRoad_EventScript_Sabitri::
 	lock
 	faceplayer
+	goto_if_ge VAR_ACT1_STATE, ACT1_DONE, RourkelaRoad_EventScript_Round
 	goto_if_set FLAG_CH_CROSSED, RourkelaRoad_EventScript_Sabitri_gate
 	setspeaker Name_Sabitri
 	msgbox RourkelaRoad_Text_77, MSGBOX_DEFAULT
@@ -631,6 +634,121 @@ RourkelaRoad_EventScript_After_bagfull::
 	setflag FLAG_CH_HERD_SEEN
 	setspeaker NULL
 	msgbox RourkelaRoad_Text_122, MSGBOX_DEFAULT
+	releaseall
+	end
+
+RourkelaRoad_EventScript_Round::
+	faceplayer
+	goto_if_set FLAG_CH_ROUND, RourkelaRoad_EventScript_Round_been
+	goto_if_set FLAG_CH_ROUNDTOLD, RourkelaRoad_EventScript_Round_more
+	setflag FLAG_CH_ROUNDTOLD
+	setflag FLAG_CH_SEEN_PALASH_HALT
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_123, MSGBOX_DEFAULT
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_124, MSGBOX_DEFAULT
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_125, MSGBOX_DEFAULT
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_126, MSGBOX_DEFAULT
+	goto RourkelaRoad_EventScript_Round_ask
+RourkelaRoad_EventScript_Round_more::
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_127, MSGBOX_DEFAULT
+	goto RourkelaRoad_EventScript_Round_ask
+RourkelaRoad_EventScript_Round_been::
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_128, MSGBOX_DEFAULT
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_129, MSGBOX_DEFAULT
+RourkelaRoad_EventScript_Round_ask::
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_130, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RourkelaRoad_EventScript_Round_no
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_131, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 60
+	setvar VAR_0x8004, 2
+	callnative ChakraLife_WaitFor
+	setvar VAR_0x8009, 120
+	warp MAP_ROURKELA_ROAD, 33, 25
+	waitstate
+RourkelaRoad_EventScript_Round_no::
+	release
+	end
+
+RourkelaRoad_EventScript_Stops::
+	lockall
+	setvar VAR_0x8009, 0
+	setvar VAR_CH_ROUND, 0
+	applymovement LOCALID_PLAYER, RourkelaRoad_Movement_132
+	waitmovement 0
+	delay 50
+	goto_if_set FLAG_CH_ROUNDSEEN, RourkelaRoad_EventScript_Stops_arm
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_133, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	playse SE_RG_SS_ANNE_HORN
+	delay 90
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_134, MSGBOX_DEFAULT
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_135, MSGBOX_DEFAULT
+RourkelaRoad_EventScript_Stops_arm::
+	closemessage
+	playse SE_RG_SS_ANNE_HORN
+	delay 60
+	clearflag FLAG_CH_NOTRAIN
+	addobject LOCALID_ROURKELA_ROAD_STEAM
+	addobject LOCALID_ROURKELA_ROAD_COACH1
+	addobject LOCALID_ROURKELA_ROAD_COACH2
+	addobject LOCALID_ROURKELA_ROAD_COACH3
+	playse SE_TRUCK_MOVE
+	applymovement LOCALID_ROURKELA_ROAD_STEAM, RourkelaRoad_Movement_136
+	delay 32
+	applymovement LOCALID_ROURKELA_ROAD_COACH1, RourkelaRoad_Movement_137
+	delay 32
+	applymovement LOCALID_ROURKELA_ROAD_COACH2, RourkelaRoad_Movement_138
+	delay 32
+	applymovement LOCALID_ROURKELA_ROAD_COACH3, RourkelaRoad_Movement_139
+	waitmovement 0
+	waitmovement 0
+	playse SE_TRUCK_STOP
+	delay 40
+	applymovement LOCALID_ROURKELA_ROAD_SABITRI, RourkelaRoad_Movement_140
+	waitmovement 0
+	goto_if_set FLAG_CH_ROUNDSEEN, RourkelaRoad_EventScript_Stops_tin
+	setflag FLAG_CH_ROUNDSEEN
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_141, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox RourkelaRoad_Text_142, MSGBOX_DEFAULT
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_143, MSGBOX_DEFAULT
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_144, MSGBOX_DEFAULT
+	goto RourkelaRoad_EventScript_Stops_in
+RourkelaRoad_EventScript_Stops_tin::
+	setspeaker Name_Sabitri
+	msgbox RourkelaRoad_Text_145, MSGBOX_DEFAULT
+RourkelaRoad_EventScript_Stops_in::
+	closemessage
+	applymovement LOCALID_PLAYER, RourkelaRoad_Movement_146
+	waitmovement 0
+	delay 20
+	playse SE_TRUCK_DOOR
+	delay 30
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_ROURKELA_ROAD_STEAM
+	removeobject LOCALID_ROURKELA_ROAD_COACH1
+	removeobject LOCALID_ROURKELA_ROAD_COACH2
+	removeobject LOCALID_ROURKELA_ROAD_COACH3
+	setvar VAR_0x8009, 121
+	warp MAP_ROUND_SEATS, 2, 6
+	waitstate
 	releaseall
 	end
 
@@ -1563,3 +1681,157 @@ RourkelaRoad_Text_121:
 RourkelaRoad_Text_122:
 	.string "You haven’t got a pocket left. He puts\n"
 	.string "it down by the milestone, and pats it.$"
+
+RourkelaRoad_Text_123:
+	.string "Eight? Turn round. …EIGHT. Then it’s\n"
+	.string "you. They rang up. They said, “Is the\l"
+	.string "platform swept?” It’s always swept.$"
+
+RourkelaRoad_Text_124:
+	.string "I told you that the 4:10 never stops.\n"
+	.string "Well, there’s one that does. It isn’t in\l"
+	.string "the timetable.$"
+
+RourkelaRoad_Text_125:
+	.string "That’s the League, that is. For Odisha.\n"
+	.string "They’ve never had a hall. They’ve got a\l"
+	.string "train, and it goes right round, in a\l"
+	.string "night. There’s four of them work on it,\l"
+	.string "and there’s the driver. And you’ve got\l"
+	.string "to get up to the front.$"
+
+RourkelaRoad_Text_126:
+	.string "It goes past everybody. It only stops\n"
+	.string "HERE. One minute, at ten past two.$"
+
+RourkelaRoad_Text_127:
+	.string "It’s round again tonight. It’s ALWAYS\n"
+	.string "round again. That’s all it does.$"
+
+RourkelaRoad_Text_128:
+	.string "TWO minutes! She got DOWN! She sat\n"
+	.string "there, and she had it off a plate!$"
+
+RourkelaRoad_Text_129:
+	.string "And the four of them got down, too, and\n"
+	.string "they stood about, and they looked at\l"
+	.string "their shoes. And I’d only done the one\l"
+	.string "fish.$"
+
+RourkelaRoad_Text_130:
+	.string "“Will you wait up for it? I’ll wake you.\n"
+	.string "I’m always up.”$"
+
+RourkelaRoad_Text_131:
+	.string "You sit down on the bench. Somebody\n"
+	.string "puts a shawl round you. It smells of\l"
+	.string "fish, and engines.$"
+
+RourkelaRoad_Movement_132:
+	walk_in_place_faster_down
+	step_end
+
+RourkelaRoad_Text_133:
+	.string "Listen. …No. There.$"
+
+RourkelaRoad_Text_134:
+	.string "A long way off, by the crossing, Machoke\n"
+	.string "puts one arm up.$"
+
+RourkelaRoad_Text_135:
+	.string "It isn’t meant to stop, you know. He\n"
+	.string "just put his arm up, one night. And it\l"
+	.string "DID. So now he does it every night.$"
+
+RourkelaRoad_Movement_136:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_slow_right
+	step_end
+
+RourkelaRoad_Movement_137:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_slow_right
+	step_end
+
+RourkelaRoad_Movement_138:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_slow_right
+	step_end
+
+RourkelaRoad_Movement_139:
+	walk_fast_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_slow_right
+	step_end
+
+RourkelaRoad_Movement_140:
+	walk_right
+	walk_right
+	walk_right
+	walk_in_place_faster_right
+	step_end
+
+RourkelaRoad_Text_141:
+	.string "Take this up to the front. It’s for the\n"
+	.string "driver. It’s rice and dalma, and there’s\l"
+	.string "a fish. Don’t TIP it.$"
+
+RourkelaRoad_Text_142:
+	.string "It’s a tin, with three layers and a clip.\n"
+	.string "It’s hot. You need both hands.$"
+
+RourkelaRoad_Text_143:
+	.string "She won’t come in. She’s only got the\n"
+	.string "minute. She’s never once been late. …I’d\l"
+	.string "just like to see her sit down to\l"
+	.string "something.$"
+
+RourkelaRoad_Text_144:
+	.string "Well, don’t stand there! GO on! GO ON!$"
+
+RourkelaRoad_Text_145:
+	.string "There’s a fish in it. Don’t TIP it! GO on!$"
+
+RourkelaRoad_Movement_146:
+	walk_down
+	set_invisible
+	step_end

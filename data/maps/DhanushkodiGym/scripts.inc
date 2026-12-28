@@ -1,13 +1,33 @@
 @ Written by world/build.py. Edit world/, not this file.
 DhanushkodiGym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, DhanushkodiGym_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, DhanushkodiGym_OnLoad
 	.byte 0
+
+DhanushkodiGym_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_ge VAR_ACT1_STATE, ACT1_HOME, DhanushkodiGym_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_ge VAR_ACT1_STATE, ACT1_SAFE, DhanushkodiGym_EventScript_Show_TEMP_13
+	end
 
 DhanushkodiGym_OnLoad:
 	setobjectsubpriority LOCALID_DHANUSHKODI_GYM_TROLLEY, MAP_DHANUSHKODI_GYM, 160
 	call DhanushkodiGym_EventScript_Points
-	call_if_ge VAR_ACT1_STATE, ACT1_SEAL21, DhanushkodiGym_EventScript_Alt_green
+	call_if_set FLAG_CH_SEAL21, DhanushkodiGym_EventScript_Alt_green
 	end
+
+DhanushkodiGym_EventScript_Show_TEMP_12::
+	goto_if_ge VAR_ACT1_STATE, ACT1_COUNT, DhanushkodiGym_EventScript_Show_TEMP_12No
+	clearflag FLAG_TEMP_12
+	return
+
+DhanushkodiGym_EventScript_Show_TEMP_12No::
+	return
+
+DhanushkodiGym_EventScript_Show_TEMP_13::
+	clearflag FLAG_TEMP_13
+	return
 
 DhanushkodiGym_EventScript_Points::
 	goto_if_set FLAG_CH_DPOINT1, DhanushkodiGym_EventScript_Points_on1
@@ -352,7 +372,7 @@ DhanushkodiGym_EventScript_Thenmozhi::
 DhanushkodiGym_EventScript_Selvi::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL21, DhanushkodiGym_EventScript_Selvi_after
+	goto_if_set FLAG_CH_SEAL21, DhanushkodiGym_EventScript_Selvi_after
 	setspeaker Name_Selvi
 	msgbox DhanushkodiGym_Text_59, MSGBOX_DEFAULT
 	setspeaker NULL
@@ -417,14 +437,9 @@ DhanushkodiGym_EventScript_Selvi::
 	delay 60
 	setspeaker Name_Selvi
 	msgbox DhanushkodiGym_Text_77, MSGBOX_DEFAULT
-	setspeaker NULL
-	playfanfare MUS_OBTAIN_BADGE
-	message DhanushkodiGym_Text_78
-	waitfanfare
-	waitmessage
-	waitbuttonpress
+	setspeaker Name_Selvi
+	msgbox DhanushkodiGym_Text_78, MSGBOX_DEFAULT
 	setflag FLAG_CH_SEAL21
-	setvar VAR_ACT1_STATE, ACT1_SEAL21
 	delay 20
 DhanushkodiGym_EventScript_Selvi_tm::
 	setspeaker NULL
@@ -459,6 +474,18 @@ DhanushkodiGym_EventScript_Selvi_rain::
 	delay 20
 	setspeaker Name_Selvi
 	msgbox DhanushkodiGym_Text_86, MSGBOX_DEFAULT
+	release
+	end
+
+DhanushkodiGym_EventScript_Note::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SWABLU, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox DhanushkodiGym_Text_87, MSGBOX_DEFAULT
+	waitmoncry
 	release
 	end
 
@@ -1250,8 +1277,10 @@ DhanushkodiGym_Text_77:
 	.string "…Right. It’s up. It can stay up.$"
 
 DhanushkodiGym_Text_78:
-	.string "{PLAYER} received the Feather Seal from\n"
-	.string "Selvi!$"
+	.string "I can’t give you a seal. They came and\n"
+	.string "unscrewed it. They said, “There’s no\l"
+	.string "station here.” I KNOW there isn’t! …I’ll\l"
+	.string "sort something out.$"
 
 DhanushkodiGym_Text_79:
 	.string "There’s a ship, off the end, some nights.\n"
@@ -1260,9 +1289,9 @@ DhanushkodiGym_Text_79:
 	.string "something else.$"
 
 DhanushkodiGym_Text_80:
-	.string "You’ll have to go all the way round. Do\n"
-	.string "you know Agnimitra? He’s in the\l"
-	.string "Andamans. He lives next to a volcano. I\l"
+	.string "Do you know Agnimitra? He’s in the\n"
+	.string "Andamans. It’s a boat, and it’s three\l"
+	.string "days. He lives next to a volcano. I\l"
 	.string "asked him, isn’t it dangerous? He said,\l"
 	.string "“It’s in the mornings she’s bad.”$"
 
@@ -1295,3 +1324,10 @@ DhanushkodiGym_Text_85:
 DhanushkodiGym_Text_86:
 	.string "Nine-One-Four’s in the cage. With the\n"
 	.string "door open. She’s asleep.$"
+
+DhanushkodiGym_Text_87:
+	.string "It’s come in under the rain, and it’s in\n"
+	.string "the cage, with the door open. There’s a\l"
+	.string "note.\p"
+	.string "“GONE TO DO SOMEBODY A GREEN. It’s near\n"
+	.string "Balugaon. Ask on the bus. S.”$"

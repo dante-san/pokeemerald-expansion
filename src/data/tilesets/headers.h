@@ -4399,5 +4399,77 @@ const struct Tileset gTileset_KinSteelB =
     .metatileAttributes = gMetatileAttributes_KinSteelB,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Round =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_Round,
+    .palettes = gTilesetPalettes_Round,
+    .metatiles = gMetatiles_Round,
+    .metatileAttributes = gMetatileAttributes_Round,
+    .callback = InitTilesetAnim_Round,
+};
+
+const struct Tileset gTileset_RoundB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_RoundB,
+    .palettes = gTilesetPalettes_Round,
+    .metatiles = gMetatiles_RoundB,
+    .metatileAttributes = gMetatileAttributes_RoundB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NuaKulaIn =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaKulaIn,
+    .palettes = gTilesetPalettes_NuaKulaIn,
+    .metatiles = gMetatiles_NuaKulaIn,
+    .metatileAttributes = gMetatileAttributes_NuaKulaIn,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NuaKulaInB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaKulaInB,
+    .palettes = gTilesetPalettes_NuaKulaIn,
+    .metatiles = gMetatiles_NuaKulaInB,
+    .metatileAttributes = gMetatileAttributes_NuaKulaInB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_NuaKula =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaKula,
+    .palettes = gTilesetPalettes_NuaKula,
+    .metatiles = gMetatiles_NuaKula,
+    .metatileAttributes = gMetatileAttributes_NuaKula,
+    .callback = InitTilesetAnim_NuaKula,
+};
+
+const struct Tileset gTileset_NuaKulaB =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .isHandLit = FALSE,
+    .tiles = gTilesetTiles_NuaKulaB,
+    .palettes = gTilesetPalettes_NuaKula,
+    .metatiles = gMetatiles_NuaKulaB,
+    .metatileAttributes = gMetatileAttributes_NuaKulaB,
+    .callback = NULL,
+};
 // [/chakra headers]
 // [chakra-end]

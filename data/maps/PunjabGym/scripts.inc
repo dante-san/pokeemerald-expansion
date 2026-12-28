@@ -6,7 +6,11 @@ PunjabGym_MapScripts::
 
 PunjabGym_OnTransition:
 	setflag FLAG_TEMP_12
-	call_if_set FLAG_CH_MET_JEET, PunjabGym_EventScript_Show_TEMP_12
+	call_if_unset FLAG_CH_HARPREETGONE, PunjabGym_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call PunjabGym_EventScript_Show_TEMP_13
+	setflag FLAG_TEMP_14
+	call_if_set FLAG_CH_HARPREETGONE, PunjabGym_EventScript_Show_TEMP_14
 	end
 
 PunjabGym_OnLoad:
@@ -17,8 +21,19 @@ PunjabGym_EventScript_Show_TEMP_12::
 	clearflag FLAG_TEMP_12
 	return
 
+PunjabGym_EventScript_Show_TEMP_13::
+	goto_if_unset FLAG_CH_MET_JEET, PunjabGym_EventScript_Show_TEMP_13No
+	goto_if_set FLAG_CH_HARPREETGONE, PunjabGym_EventScript_Show_TEMP_13No
+	clearflag FLAG_TEMP_13
+PunjabGym_EventScript_Show_TEMP_13No:
+	return
+
+PunjabGym_EventScript_Show_TEMP_14::
+	clearflag FLAG_TEMP_14
+	return
+
 PunjabGym_EventScript_Gate::
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL18, PunjabGym_EventScript_Gate_open
+	goto_if_set FLAG_CH_SEAL18, PunjabGym_EventScript_Gate_open
 	goto_if_set FLAG_CH_PLATES, PunjabGym_EventScript_Gate_open
 	return
 PunjabGym_EventScript_Gate_open::
@@ -113,7 +128,7 @@ PunjabGym_EventScript_Harpreet_no_LateAfter::
 	goto_if_set FLAG_CH_MET_JEET, PunjabGym_EventScript_Harpreet_no_Late
 	goto PunjabGym_EventScript_Late
 PunjabGym_EventScript_Harpreet_no_Late::
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL18, PunjabGym_EventScript_Harpreet_after
+	goto_if_set FLAG_CH_SEAL18, PunjabGym_EventScript_Harpreet_after
 	setspeaker NULL
 	msgbox PunjabGym_Text_15, MSGBOX_DEFAULT
 	setspeaker Name_Harpreet
@@ -152,57 +167,64 @@ PunjabGym_EventScript_Harpreet_no_Late::
 	delay 60
 	setspeaker NULL
 	msgbox PunjabGym_Text_27, MSGBOX_DEFAULT
-	setspeaker NULL
-	playfanfare MUS_OBTAIN_BADGE
-	message PunjabGym_Text_28
-	waitfanfare
-	waitmessage
-	waitbuttonpress
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_28, MSGBOX_DEFAULT
 	setflag FLAG_CH_SEAL18
-	setvar VAR_ACT1_STATE, ACT1_SEAL18
 	delay 20
 PunjabGym_EventScript_Harpreet_tm::
 	setspeaker NULL
 	giveitem ITEM_TM_BULK_UP
 	goto_if_eq VAR_RESULT, FALSE, PunjabGym_EventScript_Harpreet_bagfull
 	setflag FLAG_CH_TM_HARPREET
-	setspeaker NULL
+	goto_if_unset FLAG_CH_SEAL17, PunjabGym_EventScript_Harpreet_nocup
+	call PunjabGym_EventScript_Harpreet_millet
+PunjabGym_EventScript_Harpreet_nocup::
+	setspeaker Name_Harpreet
 	msgbox PunjabGym_Text_29, MSGBOX_DEFAULT
-	delay 20
-	setspeaker Name_Harpreet
-	msgbox PunjabGym_Text_30, MSGBOX_DEFAULT
-	setspeaker NULL
-	msgbox PunjabGym_Text_31, MSGBOX_DEFAULT
-	delay 30
-	setspeaker Name_Harpreet
-	msgbox PunjabGym_Text_32, MSGBOX_DEFAULT
-	setspeaker Name_Harpreet
-	msgbox PunjabGym_Text_33, MSGBOX_DEFAULT
 	release
 	end
 PunjabGym_EventScript_Harpreet_bagfull::
 	setspeaker Name_Harpreet
-	msgbox PunjabGym_Text_34, MSGBOX_DEFAULT
+	msgbox PunjabGym_Text_30, MSGBOX_DEFAULT
 	release
 	end
 PunjabGym_EventScript_Harpreet_after::
 	goto_if_unset FLAG_CH_TM_HARPREET, PunjabGym_EventScript_Harpreet_tm
+	goto_if_unset FLAG_CH_SEAL17, PunjabGym_EventScript_Harpreet_x
+	goto_if_set FLAG_CH_MILLET, PunjabGym_EventScript_Harpreet_x
+	call PunjabGym_EventScript_Harpreet_millet
+	release
+	end
+PunjabGym_EventScript_Harpreet_x::
 	goto_if_ge VAR_ACT1_STATE, ACT1_SAFE, PunjabGym_EventScript_Harpreet_green
 	setspeaker Name_Harpreet
-	msgbox PunjabGym_Text_35, MSGBOX_DEFAULT
+	msgbox PunjabGym_Text_31, MSGBOX_DEFAULT
 	release
 	end
 PunjabGym_EventScript_Harpreet_green::
 	setspeaker Name_Harpreet
-	msgbox PunjabGym_Text_36, MSGBOX_DEFAULT
+	msgbox PunjabGym_Text_32, MSGBOX_DEFAULT
 	delay 20
 	setspeaker Name_Harpreet
-	msgbox PunjabGym_Text_37, MSGBOX_DEFAULT
+	msgbox PunjabGym_Text_33, MSGBOX_DEFAULT
 	delay 40
 	setspeaker Name_Harpreet
-	msgbox PunjabGym_Text_38, MSGBOX_DEFAULT
+	msgbox PunjabGym_Text_34, MSGBOX_DEFAULT
 	release
 	end
+PunjabGym_EventScript_Harpreet_millet::
+	setflag FLAG_CH_MILLET
+	setspeaker NULL
+	msgbox PunjabGym_Text_35, MSGBOX_DEFAULT
+	delay 20
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_36, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox PunjabGym_Text_37, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_38, MSGBOX_DEFAULT
+	return
 
 PunjabGym_EventScript_Late::
 	setspeaker Name_Harpreet
@@ -229,6 +251,12 @@ PunjabGym_EventScript_Late_no::
 PunjabGym_EventScript_LateAfter::
 	setspeaker Name_Harpreet
 	msgbox PunjabGym_Text_43, MSGBOX_DEFAULT
+	delay 20
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_44, MSGBOX_DEFAULT
+	setspeaker Name_Harpreet
+	msgbox PunjabGym_Text_45, MSGBOX_DEFAULT
+	setflag FLAG_CH_HARPREETGONE
 	release
 	end
 
@@ -236,7 +264,15 @@ PunjabGym_EventScript_Jeet::
 	lock
 	faceplayer
 	setspeaker Name_Jeet
-	msgbox PunjabGym_Text_44, MSGBOX_DEFAULT
+	msgbox PunjabGym_Text_46, MSGBOX_DEFAULT
+	release
+	end
+
+PunjabGym_EventScript_Veeran7::
+	lock
+	faceplayer
+	setspeaker NULL
+	msgbox PunjabGym_Text_47, MSGBOX_DEFAULT
 	release
 	end
 
@@ -369,55 +405,56 @@ PunjabGym_Text_27:
 	.string "back.$"
 
 PunjabGym_Text_28:
-	.string "{PLAYER} received the Plough Seal from\n"
-	.string "Harpreet!$"
+	.string "I’ve got no seal for you. They sent two\n"
+	.string "men up for it, from the League. They\l"
+	.string "hadn’t had their breakfast. So they had\l"
+	.string "that, and THEN they took it. …I’ll make\l"
+	.string "you another.$"
 
 PunjabGym_Text_29:
-	.string "You give her Moomal’s cup.$"
+	.string "Nandini was in here last week, washing\n"
+	.string "up. From the metro, in Delhi. She never\l"
+	.string "SAID who she was. I only found out\l"
+	.string "because everybody says hello to her.$"
 
 PunjabGym_Text_30:
-	.string "What’s this? …It’s MILLET. Nobody’s\n"
-	.string "grown millet here since my grandmother.\l"
-	.string "She used to say, it only wants asking.$"
-
-PunjabGym_Text_31:
-	.string "She goes to the back door, in her apron.\n"
-	.string "She puts it in with her thumb, one at a\l"
-	.string "time, all along the side of the road.$"
-
-PunjabGym_Text_32:
-	.string "Tell Moomal it’s in.$"
-
-PunjabGym_Text_33:
-	.string "The League’s shut its doors. They say\n"
-	.string "it’s the lights. Go and see Nandini, at\l"
-	.string "the metro. She was in here last week,\l"
-	.string "washing up. She never SAID who she was.\l"
-	.string "I only found out because everybody\l"
-	.string "says hello to her.$"
-
-PunjabGym_Text_34:
 	.string "You can’t take this with your hands full\n"
 	.string "of THAT. Go and put something down. I’m\l"
 	.string "here till four. And then I’m here from\l"
 	.string "five.$"
 
-PunjabGym_Text_35:
+PunjabGym_Text_31:
 	.string "Have you eaten?$"
 
-PunjabGym_Text_36:
+PunjabGym_Text_32:
 	.string "It’s up to my KNEE. All along the road,\n"
 	.string "on both sides. Somebody’s cow’s been at\l"
 	.string "it, and I didn’t even shout.$"
 
-PunjabGym_Text_37:
+PunjabGym_Text_33:
 	.string "The phone went. On Sunday, at four in\n"
 	.string "the morning. There wasn’t anybody\l"
 	.string "there. You could just hear somebody\l"
 	.string "breathing.$"
 
-PunjabGym_Text_38:
+PunjabGym_Text_34:
 	.string "I said, “It’s all right. Take your time.”$"
+
+PunjabGym_Text_35:
+	.string "You give her Moomal’s cup.$"
+
+PunjabGym_Text_36:
+	.string "What’s this? …It’s MILLET. Nobody’s\n"
+	.string "grown millet here since my grandmother.\l"
+	.string "She used to say, it only wants asking.$"
+
+PunjabGym_Text_37:
+	.string "She goes to the back door, in her apron.\n"
+	.string "She puts it in with her thumb, one at a\l"
+	.string "time, all along the side of the road.$"
+
+PunjabGym_Text_38:
+	.string "Tell Moomal it’s in.$"
 
 PunjabGym_Text_39:
 	.string "It’s up to my KNEE, outside. Somebody’s\n"
@@ -441,7 +478,23 @@ PunjabGym_Text_43:
 	.string "don’t say a WORD.$"
 
 PunjabGym_Text_44:
+	.string "There’s people come to live by that lake\n"
+	.string "of yours. On new land. They’ve got\l"
+	.string "doors, and they’ve got no DINNER.$"
+
+PunjabGym_Text_45:
+	.string "So we’re going. Tonight. Eat something,\n"
+	.string "and come and find me. I owe you a seal.$"
+
+PunjabGym_Text_46:
 	.string "She makes me go out and come in again.\n"
 	.string "Three times a day. Everybody cheers.\p"
 	.string "…I don’t mind. I’d thought about it such\n"
 	.string "a lot. The coming in.$"
+
+PunjabGym_Text_47:
+	.string "She’s gone to the sea. She said, “Who’ll\n"
+	.string "do it here?” Well, I’ve done eleven\l"
+	.string "thousand rotis. I can stir a pot.\p"
+	.string "She’s cut her spoon in half. I’ve got the\n"
+	.string "long end.$"

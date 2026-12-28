@@ -11853,6 +11853,182 @@
       "border_filepath": "data/layouts/KoraputChairs/border.bin",
       "blockdata_filepath": "data/layouts/KoraputChairs/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUND_SEATS",
+      "name": "RoundSeats_Layout",
+      "width": 22,
+      "height": 11,
+      "primary_tileset": "gTileset_Round",
+      "secondary_tileset": "gTileset_RoundB",
+      "border_filepath": "data/layouts/RoundSeats/border.bin",
+      "blockdata_filepath": "data/layouts/RoundSeats/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUND_POST",
+      "name": "RoundPost_Layout",
+      "width": 22,
+      "height": 11,
+      "primary_tileset": "gTileset_Round",
+      "secondary_tileset": "gTileset_RoundB",
+      "border_filepath": "data/layouts/RoundPost/border.bin",
+      "blockdata_filepath": "data/layouts/RoundPost/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUND_TEA",
+      "name": "RoundTea_Layout",
+      "width": 22,
+      "height": 11,
+      "primary_tileset": "gTileset_Round",
+      "secondary_tileset": "gTileset_RoundB",
+      "border_filepath": "data/layouts/RoundTea/border.bin",
+      "blockdata_filepath": "data/layouts/RoundTea/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUND_BEDS",
+      "name": "RoundBeds_Layout",
+      "width": 22,
+      "height": 11,
+      "primary_tileset": "gTileset_Round",
+      "secondary_tileset": "gTileset_RoundB",
+      "border_filepath": "data/layouts/RoundBeds/border.bin",
+      "blockdata_filepath": "data/layouts/RoundBeds/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUND_CAB",
+      "name": "RoundCab_Layout",
+      "width": 15,
+      "height": 12,
+      "primary_tileset": "gTileset_Round",
+      "secondary_tileset": "gTileset_RoundB",
+      "border_filepath": "data/layouts/RoundCab/border.bin",
+      "blockdata_filepath": "data/layouts/RoundCab/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_CUPS",
+      "name": "KulaCups_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaCups/border.bin",
+      "blockdata_filepath": "data/layouts/KulaCups/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_WARM",
+      "name": "KulaWarm_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaWarm/border.bin",
+      "blockdata_filepath": "data/layouts/KulaWarm/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_PAINT",
+      "name": "KulaPaint_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaPaint/border.bin",
+      "blockdata_filepath": "data/layouts/KulaPaint/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_POST",
+      "name": "KulaPost_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaPost/border.bin",
+      "blockdata_filepath": "data/layouts/KulaPost/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_LOCK",
+      "name": "KulaLock_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaLock/border.bin",
+      "blockdata_filepath": "data/layouts/KulaLock/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_CAT",
+      "name": "KulaCat_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaCat/border.bin",
+      "blockdata_filepath": "data/layouts/KulaCat/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_SPLIT",
+      "name": "KulaSplit_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaSplit/border.bin",
+      "blockdata_filepath": "data/layouts/KulaSplit/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_OPEN",
+      "name": "KulaOpen_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaOpen/border.bin",
+      "blockdata_filepath": "data/layouts/KulaOpen/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_KITCHEN",
+      "name": "KulaKitchen_Layout",
+      "width": 15,
+      "height": 10,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaKitchen/border.bin",
+      "blockdata_filepath": "data/layouts/KulaKitchen/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_KULA_HALT",
+      "name": "KulaHalt_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_NuaKulaIn",
+      "secondary_tileset": "gTileset_NuaKulaInB",
+      "border_filepath": "data/layouts/KulaHalt/border.bin",
+      "blockdata_filepath": "data/layouts/KulaHalt/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NUA_KULA",
+      "name": "NuaKula_Layout",
+      "width": 62,
+      "height": 60,
+      "primary_tileset": "gTileset_NuaKula",
+      "secondary_tileset": "gTileset_NuaKulaB",
+      "border_filepath": "data/layouts/NuaKula/border.bin",
+      "blockdata_filepath": "data/layouts/NuaKula/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

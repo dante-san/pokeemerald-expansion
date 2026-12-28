@@ -1118,6 +1118,15 @@
 #define TRAINER_CH_SADHU2                    TRAINER_BRAWLY_4
 #define TRAINER_CH_KANAK2                    TRAINER_BRAWLY_5
 #define TRAINER_CH_MAKER2                    TRAINER_WATTSON_2
+#define TRAINER_CH_ABHIRAM8                  TRAINER_WATTSON_3
+#define TRAINER_CH_LAKSHMAN8                 TRAINER_WATTSON_4
+#define TRAINER_CH_SARADA8                   TRAINER_WATTSON_5
+#define TRAINER_CH_NIRUPAMA8                 TRAINER_FLANNERY_2
+#define TRAINER_CH_REBATI8                   TRAINER_FLANNERY_3
+#define TRAINER_CH_MOOMAL9                   TRAINER_FLANNERY_4
+#define TRAINER_CH_HARPREET9                 TRAINER_FLANNERY_5
+#define TRAINER_CH_SELVI9                    TRAINER_NORMAN_2
+#define TRAINER_CH_JOSEPH9                   TRAINER_NORMAN_3
 // [/chakra trainers]
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

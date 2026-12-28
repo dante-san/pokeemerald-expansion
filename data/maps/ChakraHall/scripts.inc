@@ -451,27 +451,29 @@ ChakraHall_EventScript_Come::
 	delay 20
 	setspeaker NULL
 	msgbox ChakraHall_Text_80, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox ChakraHall_Text_81, MSGBOX_DEFAULT
 	closemessage
 	delay 40
-	applymovement LOCALID_CHAKRA_HALL_ANANYA25, ChakraHall_Movement_81
+	applymovement LOCALID_CHAKRA_HALL_ANANYA25, ChakraHall_Movement_82
 	waitmovement 0
-	applymovement LOCALID_PLAYER, ChakraHall_Movement_82
+	applymovement LOCALID_PLAYER, ChakraHall_Movement_83
 	waitmovement 0
-	setspeaker Name_Ananya25
-	msgbox ChakraHall_Text_83, MSGBOX_DEFAULT
 	setspeaker Name_Ananya25
 	msgbox ChakraHall_Text_84, MSGBOX_DEFAULT
-	delay 30
 	setspeaker Name_Ananya25
 	msgbox ChakraHall_Text_85, MSGBOX_DEFAULT
-	applymovement LOCALID_PLAYER, ChakraHall_Movement_86
+	delay 30
+	setspeaker Name_Ananya25
+	msgbox ChakraHall_Text_86, MSGBOX_DEFAULT
+	applymovement LOCALID_PLAYER, ChakraHall_Movement_87
 	waitmovement 0
 	setspeaker Name_Ananya25
-	msgbox ChakraHall_Text_87, MSGBOX_DEFAULT
-	setspeaker Name_Ananya25
 	msgbox ChakraHall_Text_88, MSGBOX_DEFAULT
+	setspeaker Name_Ananya25
+	msgbox ChakraHall_Text_89, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_CHAKRA_HALL_ANANYA25, ChakraHall_Movement_89
+	applymovement LOCALID_CHAKRA_HALL_ANANYA25, ChakraHall_Movement_90
 	waitmovement 0
 	setvar VAR_ACT1_STATE, ACT1_CHAKRA
 ChakraHall_EventScript_Come_x::
@@ -824,49 +826,54 @@ ChakraHall_Movement_79:
 	step_end
 
 ChakraHall_Text_80:
-	.string "There are twenty-three doors. There’s\n"
-	.string "somebody standing at every one of\l"
-	.string "them. You know them all.$"
+	.string "There are twenty-three doors, and\n"
+	.string "there’s somebody standing at every one\l"
+	.string "of them. The League only ever counted\l"
+	.string "eighteen.$"
 
-ChakraHall_Movement_81:
+ChakraHall_Text_81:
+	.string "You know them. The ones that you don’t,\n"
+	.string "know YOU.$"
+
+ChakraHall_Movement_82:
 	walk_in_place_faster_left
 	step_end
 
-ChakraHall_Movement_82:
+ChakraHall_Movement_83:
 	walk_in_place_faster_right
 	step_end
 
-ChakraHall_Text_83:
+ChakraHall_Text_84:
 	.string "You came in by your own door. Did you\n"
 	.string "see? It’s been painted shut since the\l"
 	.string "day that they built the place. I had to\l"
 	.string "take a chisel to it. I ENJOYED it.$"
 
-ChakraHall_Text_84:
+ChakraHall_Text_85:
 	.string "They voted. In the end. Four, nil. It\n"
 	.string "came in through the roof, you see, right\l"
 	.string "on to the committee.$"
 
-ChakraHall_Text_85:
+ChakraHall_Text_86:
 	.string "You don’t have to fight anybody down\n"
 	.string "here. You’ve done that. They’ve only\l"
 	.string "come to stand at their doors. It isn’t a\l"
 	.string "wheel if there’s one missing.$"
 
-ChakraHall_Movement_86:
+ChakraHall_Movement_87:
 	walk_in_place_faster_up
 	step_end
 
-ChakraHall_Text_87:
+ChakraHall_Text_88:
 	.string "The stairs are in the middle. It’s the\n"
 	.string "same number of steps from every one of\l"
 	.string "us. Somebody measured.$"
 
-ChakraHall_Text_88:
+ChakraHall_Text_89:
 	.string "There’s four of them, up there. I’m not\n"
 	.string "supposed to say who. …You’re going to\l"
 	.string "laugh.$"
 
-ChakraHall_Movement_89:
+ChakraHall_Movement_90:
 	walk_in_place_faster_up
 	step_end
