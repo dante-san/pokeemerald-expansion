@@ -515,6 +515,22 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "DeltaRoad_EventScript_Sign5"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 14,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DeltaRoad_EventScript_ShrimpHut"
+    },
+    {
+      "type": "sign",
+      "x": 61,
+      "y": 10,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DeltaRoad_EventScript_LoneHut"
     }
   ]
 }

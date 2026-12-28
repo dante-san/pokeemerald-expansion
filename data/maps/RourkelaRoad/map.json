@@ -913,6 +913,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "RourkelaRoad_EventScript_Sign9"
+    },
+    {
+      "type": "sign",
+      "x": 33,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RourkelaRoad_EventScript_Sign7"
     }
   ]
 }

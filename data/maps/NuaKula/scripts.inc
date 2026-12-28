@@ -404,6 +404,8 @@ NuaKula_EventScript_Ananya9_after::
 	delay 30
 	setspeaker Name_Ananya9
 	msgbox NuaKula_Text_73, MSGBOX_DEFAULT
+	release
+	end
 
 NuaKula_EventScript_Alaka::
 	lock
@@ -774,8 +776,8 @@ NuaKula_Text_61:
 	.string "And you said no. Ever so politely.$"
 
 NuaKula_Text_62:
-	.string "She looks along the lane. There’s a light\n"
-	.string "on in every house.$"
+	.string "She looks along the lane. Every single\n"
+	.string "one of them’s open.$"
 
 NuaKula_Text_63:
 	.string "I’ve been meaning to say thank you.$"

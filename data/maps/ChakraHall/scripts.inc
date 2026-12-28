@@ -687,10 +687,14 @@ ChakraHall_Text_50:
 	.string "they’re holding it.$"
 
 ChakraHall_Text_51:
-	.string "A brass plate. THE THAR. “Well.”$"
+	.string "Four screw holes, and no plate.\n"
+	.string "Somebody’s written it on the wall, in\l"
+	.string "biro. THE THAR. “Well.”$"
 
 ChakraHall_Text_52:
-	.string "A brass plate. THE THAR. “Well.”$"
+	.string "Four screw holes, and no plate.\n"
+	.string "Somebody’s written it on the wall, in\l"
+	.string "biro. THE THAR. “Well.”$"
 
 ChakraHall_Text_53:
 	.string "Have you EATEN? There’s forty kilos of\n"
@@ -698,10 +702,14 @@ ChakraHall_Text_53:
 	.string "But you look like before.$"
 
 ChakraHall_Text_54:
-	.string "A brass plate. PUNJAB. “Plough.”$"
+	.string "Four screw holes, and no plate.\n"
+	.string "Somebody’s written it on the wall, in\l"
+	.string "biro. PUNJAB. “Plough.”$"
 
 ChakraHall_Text_55:
-	.string "A brass plate. PUNJAB. “Plough.”$"
+	.string "Four screw holes, and no plate.\n"
+	.string "Somebody’s written it on the wall, in\l"
+	.string "biro. PUNJAB. “Plough.”$"
 
 ChakraHall_Text_56:
 	.string "Hello. Hello, Ramji. Hello, Selvi. Hello,\n"
@@ -733,10 +741,14 @@ ChakraHall_Text_62:
 	.string "it.$"
 
 ChakraHall_Text_63:
-	.string "A brass plate. DHANUSHKODI. “Feather.”$"
+	.string "Four screw holes, and no plate.\n"
+	.string "Somebody’s written it on the wall, in\l"
+	.string "biro. DHANUSHKODI. “Feather.”$"
 
 ChakraHall_Text_64:
-	.string "A brass plate. DHANUSHKODI. “Feather.”$"
+	.string "Four screw holes, and no plate.\n"
+	.string "Somebody’s written it on the wall, in\l"
+	.string "biro. DHANUSHKODI. “Feather.”$"
 
 ChakraHall_Text_65:
 	.string "Shh. Put your ear on the floor. …There.\n"
@@ -745,10 +757,14 @@ ChakraHall_Text_65:
 	.string "pleased.$"
 
 ChakraHall_Text_66:
-	.string "A brass plate. THE ANDAMANS. “Ember.”$"
+	.string "Four screw holes, and no plate.\n"
+	.string "Somebody’s written it on the wall, in\l"
+	.string "biro. THE ANDAMANS. “Ember.”$"
 
 ChakraHall_Text_67:
-	.string "A brass plate. THE ANDAMANS. “Ember.”$"
+	.string "Four screw holes, and no plate.\n"
+	.string "Somebody’s written it on the wall, in\l"
+	.string "biro. THE ANDAMANS. “Ember.”$"
 
 ChakraHall_Text_68:
 	.string "I had to write a new form. For yours.\n"

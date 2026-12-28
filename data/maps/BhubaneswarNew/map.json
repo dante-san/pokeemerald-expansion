@@ -630,6 +630,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "BhubaneswarNew_EventScript_Sign17"
+    },
+    {
+      "type": "sign",
+      "x": 34,
+      "y": 42,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "BhubaneswarNew_EventScript_Sign13"
     }
   ]
 }

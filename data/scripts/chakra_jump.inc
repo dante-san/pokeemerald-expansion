@@ -34,6 +34,7 @@ Chakra_EventScript_Jump::
 	dynmultipush Chakra_Text_JumpTo27, 27
 	dynmultipush Chakra_Text_JumpTo28, 28
 	dynmultipush Chakra_Text_JumpTo29, 29
+	dynmultipush Chakra_Text_JumpTo30, 30
 	dynmultistack 0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Chakra_EventScript_JumpNo
 	copyvar VAR_0x8006, VAR_RESULT
@@ -110,6 +111,7 @@ Chakra_EventScript_JumpGo::
 	goto_if_eq VAR_0x8006, 27, Chakra_EventScript_JumpTo27
 	goto_if_eq VAR_0x8006, 28, Chakra_EventScript_JumpTo28
 	goto_if_eq VAR_0x8006, 29, Chakra_EventScript_JumpTo29
+	goto_if_eq VAR_0x8006, 30, Chakra_EventScript_JumpTo30
 Chakra_EventScript_JumpNo::
 	closemessage
 	release
@@ -166,6 +168,11 @@ Chakra_EventScript_JumpTo0::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setrespawn HEAL_LOCATION_KHORDHA
 	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam0
 	msgbox Chakra_Text_JumpNow0, MSGBOX_DEFAULT
@@ -198,6 +205,11 @@ Chakra_EventScript_JumpTo1::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setrespawn HEAL_LOCATION_BHUBANESWAR
@@ -234,6 +246,11 @@ Chakra_EventScript_JumpTo2::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setrespawn HEAL_LOCATION_CUTTACK
@@ -270,6 +287,11 @@ Chakra_EventScript_JumpTo3::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -308,6 +330,11 @@ Chakra_EventScript_JumpTo4::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -348,6 +375,11 @@ Chakra_EventScript_JumpTo5::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -390,6 +422,11 @@ Chakra_EventScript_JumpTo6::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -434,6 +471,11 @@ Chakra_EventScript_JumpTo7::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -479,6 +521,11 @@ Chakra_EventScript_JumpTo8::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -525,6 +572,11 @@ Chakra_EventScript_JumpTo9::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -572,6 +624,11 @@ Chakra_EventScript_JumpTo10::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -620,6 +677,11 @@ Chakra_EventScript_JumpTo11::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -669,6 +731,11 @@ Chakra_EventScript_JumpTo12::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -718,6 +785,11 @@ Chakra_EventScript_JumpTo13::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -767,6 +839,11 @@ Chakra_EventScript_JumpTo14::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -816,6 +893,11 @@ Chakra_EventScript_JumpTo15::
 	clearflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -865,6 +947,11 @@ Chakra_EventScript_JumpTo16::
 	setflag FLAG_CH_SEAL12
 	clearflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -914,6 +1001,11 @@ Chakra_EventScript_JumpTo17::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	clearflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -963,6 +1055,11 @@ Chakra_EventScript_JumpTo18::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	clearflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1012,6 +1109,11 @@ Chakra_EventScript_JumpTo19::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	clearflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1061,6 +1163,11 @@ Chakra_EventScript_JumpTo20::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1110,6 +1217,11 @@ Chakra_EventScript_JumpTo21::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1159,6 +1271,11 @@ Chakra_EventScript_JumpTo22::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1208,6 +1325,11 @@ Chakra_EventScript_JumpTo23::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	clearflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1257,6 +1379,11 @@ Chakra_EventScript_JumpTo24::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	setflag FLAG_CH_SEAL19
+	clearflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1306,6 +1433,11 @@ Chakra_EventScript_JumpTo25::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	setflag FLAG_CH_SEAL19
+	setflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1355,6 +1487,11 @@ Chakra_EventScript_JumpTo26::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	setflag FLAG_CH_SEAL19
+	setflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1404,6 +1541,11 @@ Chakra_EventScript_JumpTo27::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	setflag FLAG_CH_SEAL19
+	setflag FLAG_CH_SEAL20
+	clearflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1453,6 +1595,11 @@ Chakra_EventScript_JumpTo28::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	setflag FLAG_CH_SEAL19
+	setflag FLAG_CH_SEAL20
+	setflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1502,6 +1649,65 @@ Chakra_EventScript_JumpTo29::
 	setflag FLAG_CH_SEAL12
 	setflag FLAG_CH_SEAL13
 	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	setflag FLAG_CH_SEAL19
+	setflag FLAG_CH_SEAL20
+	setflag FLAG_CH_SEAL23
+	setflag FLAG_CH_SEEN_KHORDHA
+	setflag FLAG_CH_SEEN_BHUBANESWAR
+	setflag FLAG_CH_SEEN_CUTTACK
+	setflag FLAG_CH_SEEN_PARADIP
+	setflag FLAG_CH_SEEN_BALUGAON
+	setflag FLAG_CH_SEEN_SIMLIPAL
+	setflag FLAG_CH_SEEN_ROURKELA
+	setflag FLAG_CH_SEEN_SAMBALPUR
+	setflag FLAG_CH_SEEN_KORAPUT
+	setrespawn HEAL_LOCATION_KHORDHA
+	setflag FLAG_HIDE_OFFICE_PRASANTA
+	setflag FLAG_CH_RAFTED
+	setflag FLAG_CH_BAHA
+	setflag FLAG_CH_METBAHA
+	call_if_eq VAR_CH_GYMTYPE, 0, Chakra_EventScript_JumpType
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam29
+	msgbox Chakra_Text_JumpNow29, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_NUA_KULA, 12, 23
+	waitstate
+	release
+	end
+
+Chakra_EventScript_JumpTeam29::
+	givemon SPECIES_STARLY, 5
+	givemon SPECIES_RALTS, 5
+	givemon SPECIES_SANDILE, 5
+	givemon SPECIES_MAREEP, 5
+	givemon SPECIES_SWINUB, 5
+	setvar VAR_0x8004, 84
+	callnative ChakraTest_Level
+	return
+
+Chakra_EventScript_JumpTo30::
+	setvar VAR_ACT1_STATE, ACT1_SAFE
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_CH_SEAL9
+	setflag FLAG_CH_SEAL10
+	setflag FLAG_CH_SEAL11
+	setflag FLAG_CH_SEAL12
+	setflag FLAG_CH_SEAL13
+	setflag FLAG_CH_SEAL14
+	setflag FLAG_CH_SEAL15
+	setflag FLAG_CH_SEAL16
+	setflag FLAG_CH_SEAL19
+	setflag FLAG_CH_SEAL20
+	setflag FLAG_CH_SEAL23
 	setflag FLAG_CH_SEEN_KHORDHA
 	setflag FLAG_CH_SEEN_BHUBANESWAR
 	setflag FLAG_CH_SEEN_CUTTACK
@@ -1517,15 +1723,15 @@ Chakra_EventScript_JumpTo29::
 	setflag FLAG_CH_BAHA
 	setflag FLAG_CH_METBAHA
 	call_if_eq VAR_CH_GYMTYPE, 0, Chakra_EventScript_JumpType
-	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam29
-	msgbox Chakra_Text_JumpNow29, MSGBOX_DEFAULT
+	call_if_eq VAR_0x8007, 1, Chakra_EventScript_JumpTeam30
+	msgbox Chakra_Text_JumpNow30, MSGBOX_DEFAULT
 	closemessage
 	warp MAP_DELHI, 30, 21
 	waitstate
 	release
 	end
 
-Chakra_EventScript_JumpTeam29::
+Chakra_EventScript_JumpTeam30::
 	givemon SPECIES_STARLY, 5
 	givemon SPECIES_RALTS, 5
 	givemon SPECIES_SANDILE, 5
@@ -1660,6 +1866,10 @@ Chakra_Text_JumpNow28:
 	.string "the end of the third act.$"
 
 Chakra_Text_JumpNow29:
+	.string "Four people here owe you a seal. For\n"
+	.string "Harpreet, go to the Punjab first.$"
+
+Chakra_Text_JumpNow30:
 	.string "The big round hall is open. Go in by\n"
 	.string "either of the middle doors.$"
 
@@ -1751,6 +1961,9 @@ Chakra_Text_JumpTo28:
 	.string "The deep, and the count$"
 
 Chakra_Text_JumpTo29:
+	.string "Nua Kula$"
+
+Chakra_Text_JumpTo30:
 	.string "The Chakra$"
 
 Chakra_Text_JumpS0:
