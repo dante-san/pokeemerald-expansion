@@ -571,6 +571,11 @@ enum
     OBJ_EVENT_GFX_CH_ENGINEER_F,
     OBJ_EVENT_GFX_CH_RANGER_M,
     OBJ_EVENT_GFX_CH_JEET,
+    OBJ_EVENT_GFX_CH_ABHIRAM,
+    OBJ_EVENT_GFX_CH_LAKSHMAN,
+    OBJ_EVENT_GFX_CH_SARADA,
+    OBJ_EVENT_GFX_CH_NIRUPAMA,
+    OBJ_EVENT_GFX_CH_REBATI,
 // [/chakra cast]
 // [chakra sleepers] written by world/build.py
     OBJ_EVENT_GFX_CH_SLEEP_SNORLAX,
@@ -593,6 +598,7 @@ enum
     OBJ_EVENT_GFX_CH_CAR_ORE,
     OBJ_EVENT_GFX_CH_CAR_COACH,
     OBJ_EVENT_GFX_CH_CAR_MAIL,
+    OBJ_EVENT_GFX_CH_CAR_STEAM,
 // [/chakra trains]
 // [chakra ball] written by world/build.py
     OBJ_EVENT_GFX_CH_BALL,

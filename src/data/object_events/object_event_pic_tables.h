@@ -2763,6 +2763,10 @@ static const struct SpriteFrameImage sPicTable_ChCarMail[] = {
     overworld_frame(gObjectEventPic_ChCarMail, 8, 8, 0),
     overworld_frame(gObjectEventPic_ChCarMail, 8, 8, 1),
 };
+static const struct SpriteFrameImage sPicTable_ChCarSteam[] = {
+    overworld_frame(gObjectEventPic_ChCarSteam, 8, 8, 0),
+    overworld_frame(gObjectEventPic_ChCarSteam, 8, 8, 1),
+};
 // [/chakra trains]
 // [chakra lamp] written by world/build.py
 static const struct SpriteFrameImage sPicTable_ChLamp[] = {
@@ -3191,5 +3195,20 @@ static const struct SpriteFrameImage sPicTable_ChRangerM[] = {
 };
 static const struct SpriteFrameImage sPicTable_ChJeet[] = {
     overworld_ascending_frames(gObjectEventPic_ChJeet, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChAbhiram[] = {
+    overworld_ascending_frames(gObjectEventPic_ChAbhiram, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChLakshman[] = {
+    overworld_ascending_frames(gObjectEventPic_ChLakshman, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChSarada[] = {
+    overworld_ascending_frames(gObjectEventPic_ChSarada, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChNirupama[] = {
+    overworld_ascending_frames(gObjectEventPic_ChNirupama, 2, 4),
+};
+static const struct SpriteFrameImage sPicTable_ChRebati[] = {
+    overworld_ascending_frames(gObjectEventPic_ChRebati, 2, 4),
 };
 // [/chakra cast]

@@ -1,13 +1,34 @@
 @ Written by world/build.py. Edit world/, not this file.
 AndamansGym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, AndamansGym_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, AndamansGym_OnLoad
 	.byte 0
+
+AndamansGym_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_ge VAR_ACT1_STATE, ACT1_HOME, AndamansGym_EventScript_Show_TEMP_12
+	setflag FLAG_TEMP_13
+	call_if_ge VAR_ACT1_STATE, ACT1_SAFE, AndamansGym_EventScript_Show_TEMP_13
+	end
 
 AndamansGym_OnLoad:
 	setvar VAR_TEMP_2, 0
 	setvar VAR_TEMP_3, 0
-	call_if_ge VAR_ACT1_STATE, ACT1_SEAL22, AndamansGym_EventScript_Quiet
+	call_if_set FLAG_CH_SEAL22, AndamansGym_EventScript_Quiet
+	call_if_ge VAR_ACT1_STATE, ACT1_SAFE, AndamansGym_EventScript_Quiet
 	end
+
+AndamansGym_EventScript_Show_TEMP_12::
+	goto_if_ge VAR_ACT1_STATE, ACT1_COUNT, AndamansGym_EventScript_Show_TEMP_12No
+	clearflag FLAG_TEMP_12
+	return
+
+AndamansGym_EventScript_Show_TEMP_12No::
+	return
+
+AndamansGym_EventScript_Show_TEMP_13::
+	clearflag FLAG_TEMP_13
+	return
 
 AndamansGym_EventScript_Quiet::
 	setvar VAR_TEMP_F, 1
@@ -88,7 +109,7 @@ AndamansGym_EventScript_High_fall::
 AndamansGym_EventScript_Philip::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL22, AndamansGym_EventScript_Philip_c0
+	goto_if_set FLAG_CH_SEAL22, AndamansGym_EventScript_Philip_c0
 	setspeaker Name_Philip
 	msgbox AndamansGym_Text_3, MSGBOX_DEFAULT
 	release
@@ -123,7 +144,7 @@ AndamansGym_EventScript_Sunita7::
 AndamansGym_EventScript_Joseph7::
 	lock
 	faceplayer
-	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL22, AndamansGym_EventScript_Joseph7_after
+	goto_if_set FLAG_CH_SEAL22, AndamansGym_EventScript_Joseph7_after
 	setspeaker NULL
 	msgbox AndamansGym_Text_14, MSGBOX_DEFAULT
 	setspeaker Name_Joseph7
@@ -180,14 +201,9 @@ AndamansGym_EventScript_Joseph7::
 	delay 60
 	setspeaker Name_Joseph7
 	msgbox AndamansGym_Text_33, MSGBOX_DEFAULT
-	setspeaker NULL
-	playfanfare MUS_OBTAIN_BADGE
-	message AndamansGym_Text_34
-	waitfanfare
-	waitmessage
-	waitbuttonpress
+	setspeaker Name_Joseph7
+	msgbox AndamansGym_Text_34, MSGBOX_DEFAULT
 	setflag FLAG_CH_SEAL22
-	setvar VAR_ACT1_STATE, ACT1_SEAL22
 	delay 20
 AndamansGym_EventScript_Joseph7_tm::
 	setspeaker NULL
@@ -278,6 +294,18 @@ AndamansGym_EventScript_Moltres_today::
 AndamansGym_EventScript_Moltres_no::
 	closemessage
 	releaseall
+	end
+
+AndamansGym_EventScript_Note::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SLUGMA, CRY_MODE_NORMAL
+	setspeaker NULL
+	setspeaker NULL
+	msgbox AndamansGym_Text_51, MSGBOX_DEFAULT
+	waitmoncry
+	release
 	end
 
 AndamansGym_EventScript_Alt_warm::
@@ -788,8 +816,10 @@ AndamansGym_Text_33:
 	.string "Isn’t it? Sometimes it’s only quiet.$"
 
 AndamansGym_Text_34:
-	.string "{PLAYER} received the Ember Seal from\n"
-	.string "Agnimitra!$"
+	.string "…I haven’t got your seal. I’d a boat to\n"
+	.string "catch, and she sneezed, and it went in.\l"
+	.string "She’ll give it back. She gives\l"
+	.string "everything back.$"
 
 AndamansGym_Text_35:
 	.string "I’ll tell you what’s underneath. I’ve had\n"
@@ -802,15 +832,16 @@ AndamansGym_Text_35:
 AndamansGym_Text_36:
 	.string "There’s a road goes down to it. It isn’t\n"
 	.string "the sort you walk on. You’ll need every\l"
-	.string "one of us, I should think. All the seals\l"
-	.string "there are. You’ve got twenty-two.$"
+	.string "one of us, I should think. Even the ones\l"
+	.string "that they’ve crossed off.$"
 
 AndamansGym_Text_37:
-	.string "There’s one more. You know her. She came\n"
-	.string "to shut me down, in March. Unsafe. Well,\l"
-	.string "it IS unsafe. She’d got the form, and\l"
-	.string "she sat there, where you are, and she\l"
-	.string "didn’t get her pen out.$"
+	.string "There’s another one, that isn’t on their\n"
+	.string "list. You know her. She came to shut me\l"
+	.string "down, in March. Unsafe. Well, it IS\l"
+	.string "unsafe. She’d got the form, and she sat\l"
+	.string "there, where you are, and she didn’t get\l"
+	.string "her pen out.$"
 
 AndamansGym_Text_38:
 	.string "She said, “How do you know when it’s\n"
@@ -874,3 +905,10 @@ AndamansGym_Text_49:
 
 AndamansGym_Text_50:
 	.string "She’s got one eye shut. Tomorrow.$"
+
+AndamansGym_Text_51:
+	.string "It’s sitting in his tin plate. There’s a\n"
+	.string "note, and it’s a bit burnt.\p"
+	.string "“SHE’S ASLEEP. DON’T STAMP. I’ve gone\n"
+	.string "round to listen at the other end. NUA\l"
+	.string "KULA.”$"

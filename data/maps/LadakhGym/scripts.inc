@@ -320,29 +320,31 @@ LadakhGym_EventScript_Tsering_tm::
 	msgbox LadakhGym_Text_39, MSGBOX_DEFAULT
 	setspeaker Name_Tsering
 	msgbox LadakhGym_Text_40, MSGBOX_DEFAULT
-	delay 20
 	setspeaker Name_Tsering
 	msgbox LadakhGym_Text_41, MSGBOX_DEFAULT
+	delay 20
+	setspeaker Name_Tsering
+	msgbox LadakhGym_Text_42, MSGBOX_DEFAULT
 	release
 	end
 LadakhGym_EventScript_Tsering_bagfull::
 	setspeaker Name_Tsering
-	msgbox LadakhGym_Text_42, MSGBOX_DEFAULT
+	msgbox LadakhGym_Text_43, MSGBOX_DEFAULT
 	release
 	end
 LadakhGym_EventScript_Tsering_after::
 	goto_if_unset FLAG_CH_TM_TSERING, LadakhGym_EventScript_Tsering_tm
 	goto_if_ge VAR_ACT1_STATE, ACT1_SAFE, LadakhGym_EventScript_Tsering_green
 	setspeaker Name_Tsering
-	msgbox LadakhGym_Text_43, MSGBOX_DEFAULT
+	msgbox LadakhGym_Text_44, MSGBOX_DEFAULT
 	release
 	end
 LadakhGym_EventScript_Tsering_green::
 	setspeaker Name_Tsering
-	msgbox LadakhGym_Text_44, MSGBOX_DEFAULT
+	msgbox LadakhGym_Text_45, MSGBOX_DEFAULT
 	delay 20
 	setspeaker Name_Tsering
-	msgbox LadakhGym_Text_45, MSGBOX_DEFAULT
+	msgbox LadakhGym_Text_46, MSGBOX_DEFAULT
 	release
 	end
 
@@ -612,35 +614,43 @@ LadakhGym_Text_38:
 	.string "Tsering!$"
 
 LadakhGym_Text_39:
-	.string "The bay. Yes. You’ll need somebody who\n"
-	.string "knows that water. Selvi. She keeps a\l"
-	.string "railway station at the end of the land.\l"
-	.string "The end end.$"
+	.string "That’s eighteen. That’s the lot. That’s\n"
+	.string "everybody on the League’s list. …Ms\l"
+	.string "Mohanty rang me up, at nine o’clock, and\l"
+	.string "she said, there’s one more door, and it\l"
+	.string "isn’t on it. She’s gone home. Ersama.$"
 
 LadakhGym_Text_40:
+	.string "And then there’s the bay. If you want\n"
+	.string "somebody who knows that water, there’s\l"
+	.string "Selvi. She keeps a railway station, at\l"
+	.string "the end of the land. The end end.\l"
+	.string "They’ve crossed her off, too.$"
+
+LadakhGym_Text_41:
 	.string "This came down on my roof, in May, on\n"
 	.string "somebody’s leg. It’s one of her rings.\l"
 	.string "It’s got a number on. They fly over me\l"
 	.string "every autumn, and they get to her in\l"
 	.string "nine days.$"
 
-LadakhGym_Text_41:
+LadakhGym_Text_42:
 	.string "They came early. They were going the\n"
 	.string "wrong way. Tell her I counted them.$"
 
-LadakhGym_Text_42:
+LadakhGym_Text_43:
 	.string "You’ve got no room. Nor have I. It’s all\n"
 	.string "up there. Go and put something down.$"
 
-LadakhGym_Text_43:
+LadakhGym_Text_44:
 	.string "Nine o’clock. Don’t talk to me at nine\n"
 	.string "o’clock. …You can hold the torch.$"
 
-LadakhGym_Text_44:
+LadakhGym_Text_45:
 	.string "It’s GREEN. Come and look. You can see\n"
 	.string "it coming up from the bottom, like a\l"
 	.string "blush.$"
 
-LadakhGym_Text_45:
+LadakhGym_Text_46:
 	.string "He did three, last night. I nearly fell\n"
 	.string "off the stool.$"

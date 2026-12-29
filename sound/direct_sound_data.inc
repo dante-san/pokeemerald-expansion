@@ -571,13 +571,13 @@ Cry_Raticate::
 	.align 2
 Cry_Spearow::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/spearow.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/spearow.bin"
 .endif
 
 	.align 2
 Cry_Fearow::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/fearow.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/fearow.bin"
 .endif
 .endif @ P_FAMILY_SPEAROW
 
@@ -817,13 +817,13 @@ Cry_Parasect::
 	.align 2
 Cry_Venonat::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/venonat.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/venonat.bin"
 .endif
 
 	.align 2
 Cry_Venomoth::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/venomoth.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/venomoth.bin"
 .endif
 .endif @ P_FAMILY_VENONAT
 
@@ -1354,14 +1354,14 @@ Cry_Hitmontop::
 	.align 2
 Cry_Lickitung::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/lickitung.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/lickitung.bin"
 .endif
 
 .if P_GEN_4_CROSS_EVOS == TRUE
 	.align 2
 Cry_Lickilicky::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/lickilicky.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/lickilicky.bin"
 .endif
 .endif @ P_GEN_4_CROSS_EVOS
 .endif @ P_FAMILY_LICKITUNG
@@ -1430,14 +1430,14 @@ Cry_Blissey::
 	.align 2
 Cry_Tangela::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/tangela.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/tangela.bin"
 .endif
 
 .if P_GEN_4_CROSS_EVOS == TRUE
 	.align 2
 Cry_Tangrowth::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/tangrowth.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/tangrowth.bin"
 .endif
 .endif @ P_GEN_4_CROSS_EVOS
 .endif @ P_FAMILY_TANGELA
@@ -1577,14 +1577,14 @@ Cry_Kleavor::
 	.align 2
 Cry_Smoochum::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/smoochum.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/smoochum.bin"
 .endif
 .endif @ P_GEN_2_CROSS_EVOS
 
 	.align 2
 Cry_Jynx::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/jynx.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/jynx.bin"
 .endif
 .endif @ P_FAMILY_JYNX
 
@@ -1786,13 +1786,13 @@ Cry_PorygonZ::
 	.align 2
 Cry_Omanyte::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/omanyte.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/omanyte.bin"
 .endif
 
 	.align 2
 Cry_Omastar::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/omastar.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/omastar.bin"
 .endif
 .endif @ P_FAMILY_OMANYTE
 
@@ -1920,7 +1920,7 @@ Cry_MewtwoMegaY::
 	.align 2
 Cry_Mew::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/mew.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/mew.bin"
 .endif
 .endif @ P_FAMILY_MEW
 
@@ -2160,13 +2160,13 @@ Cry_Azumarill::
 	.align 2
 Cry_Bonsly::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/bonsly.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/bonsly.bin"
 .endif
 
 	.align 2
 Cry_Sudowoodo::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/sudowoodo.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/sudowoodo.bin"
 .endif
 .endif @ P_FAMILY_SUDOWOODO
 
@@ -2208,13 +2208,13 @@ Cry_Ambipom::
 	.align 2
 Cry_Sunkern::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/sunkern.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/sunkern.bin"
 .endif
 
 	.align 2
 Cry_Sunflora::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/sunflora.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/sunflora.bin"
 .endif
 .endif @ P_FAMILY_SUNKERN
 
@@ -2329,13 +2329,13 @@ Cry_Farigiraf::
 	.align 2
 Cry_Pineco::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pineco.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pineco.bin"
 .endif
 
 	.align 2
 Cry_Forretress::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/forretress.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/forretress.bin"
 .endif
 .endif @ P_FAMILY_PINECO
 
@@ -2406,7 +2406,7 @@ Cry_Overqwil::
 	.align 2
 Cry_Shuckle::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/shuckle.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/shuckle.bin"
 .endif
 .endif @ P_FAMILY_SHUCKLE
 
@@ -2665,7 +2665,7 @@ Cry_Raikou::
 	.align 2
 Cry_Entei::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/entei.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/entei.bin"
 .endif
 .endif @ P_FAMILY_ENTEI
 
@@ -2717,7 +2717,7 @@ Cry_Lugia::
 	.align 2
 Cry_HoOh::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/ho_oh.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/ho_oh.bin"
 .endif
 .endif @ P_FAMILY_HO_OH
 
@@ -3752,7 +3752,7 @@ Cry_Gorebyss::
 	.align 2
 Cry_Relicanth::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/relicanth.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/relicanth.bin"
 .endif
 .endif @ P_FAMILY_RELICANTH
 
@@ -3824,7 +3824,7 @@ Cry_MetagrossMega::
 	.align 2
 Cry_Regirock::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/regirock.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/regirock.bin"
 .endif
 .endif @ P_FAMILY_REGIROCK
 
@@ -3832,7 +3832,7 @@ Cry_Regirock::
 	.align 2
 Cry_Regice::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/regice.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/regice.bin"
 .endif
 .endif @ P_FAMILY_REGICE
 
@@ -3840,7 +3840,7 @@ Cry_Regice::
 	.align 2
 Cry_Registeel::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/registeel.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/registeel.bin"
 .endif
 .endif @ P_FAMILY_REGISTEEL
 
@@ -3930,7 +3930,7 @@ Cry_RayquazaMega::
 	.align 2
 Cry_Jirachi::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/jirachi.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/jirachi.bin"
 .endif
 .endif @ P_FAMILY_JIRACHI
 
@@ -3986,19 +3986,19 @@ Cry_Infernape::
 	.align 2
 Cry_Piplup::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/piplup.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/piplup.bin"
 .endif
 
 	.align 2
 Cry_Prinplup::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/prinplup.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/prinplup.bin"
 .endif
 
 	.align 2
 Cry_Empoleon::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/empoleon.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/empoleon.bin"
 .endif
 .endif @ P_FAMILY_PIPLUP
 
@@ -4082,13 +4082,13 @@ Cry_Luxray::
 	.align 2
 Cry_Cranidos::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/cranidos.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/cranidos.bin"
 .endif
 
 	.align 2
 Cry_Rampardos::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/rampardos.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/rampardos.bin"
 .endif
 .endif @ P_FAMILY_CRANIDOS
 
@@ -4230,13 +4230,13 @@ Cry_LopunnyMega::
 	.align 2
 Cry_Glameow::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/glameow.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/glameow.bin"
 .endif
 
 	.align 2
 Cry_Purugly::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/purugly.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/purugly.bin"
 .endif
 .endif @ P_FAMILY_GLAMEOW
 
@@ -4438,7 +4438,7 @@ Cry_Rotom::
 	.align 2
 Cry_Uxie::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/uxie.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/uxie.bin"
 .endif
 .endif @ P_FAMILY_UXIE
 
@@ -4446,7 +4446,7 @@ Cry_Uxie::
 	.align 2
 Cry_Mesprit::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/mesprit.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/mesprit.bin"
 .endif
 .endif @ P_FAMILY_MESPRIT
 
@@ -4454,7 +4454,7 @@ Cry_Mesprit::
 	.align 2
 Cry_Azelf::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/azelf.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/azelf.bin"
 .endif
 .endif @ P_FAMILY_AZELF
 
@@ -4494,7 +4494,7 @@ Cry_HeatranMega::
 	.align 2
 Cry_Regigigas::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/regigigas.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/regigigas.bin"
 .endif
 .endif @ P_FAMILY_REGIGIGAS
 
@@ -4510,7 +4510,7 @@ Cry_Giratina::
 	.align 2
 Cry_Cresselia::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/cresselia.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/cresselia.bin"
 .endif
 .endif @ P_FAMILY_CRESSELIA
 
@@ -4518,13 +4518,13 @@ Cry_Cresselia::
 	.align 2
 Cry_Phione::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/phione.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/phione.bin"
 .endif
 
 	.align 2
 Cry_Manaphy::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/manaphy.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/manaphy.bin"
 .endif
 .endif @ P_FAMILY_MANAPHY
 
@@ -4570,7 +4570,7 @@ Cry_Arceus::
 	.align 2
 Cry_Victini::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/victini.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/victini.bin"
 .endif
 .endif @ P_FAMILY_VICTINI
 
@@ -4578,19 +4578,19 @@ Cry_Victini::
 	.align 2
 Cry_Snivy::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/snivy.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/snivy.bin"
 .endif
 
 	.align 2
 Cry_Servine::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/servine.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/servine.bin"
 .endif
 
 	.align 2
 Cry_Serperior::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/serperior.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/serperior.bin"
 .endif
 .endif @ P_FAMILY_SNIVY
 
@@ -4646,13 +4646,13 @@ Cry_Samurott::
 	.align 2
 Cry_Patrat::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/patrat.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/patrat.bin"
 .endif
 
 	.align 2
 Cry_Watchog::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/watchog.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/watchog.bin"
 .endif
 .endif @ P_FAMILY_PATRAT
 
@@ -4694,13 +4694,13 @@ Cry_Liepard::
 	.align 2
 Cry_Pansage::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pansage.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pansage.bin"
 .endif
 
 	.align 2
 Cry_Simisage::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/simisage.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/simisage.bin"
 .endif
 .endif @ P_FAMILY_PANSAGE
 
@@ -4708,13 +4708,13 @@ Cry_Simisage::
 	.align 2
 Cry_Pansear::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pansear.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pansear.bin"
 .endif
 
 	.align 2
 Cry_Simisear::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/simisear.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/simisear.bin"
 .endif
 .endif @ P_FAMILY_PANSEAR
 
@@ -4722,13 +4722,13 @@ Cry_Simisear::
 	.align 2
 Cry_Panpour::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/panpour.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/panpour.bin"
 .endif
 
 	.align 2
 Cry_Simipour::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/simipour.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/simipour.bin"
 .endif
 .endif @ P_FAMILY_PANPOUR
 
@@ -4770,13 +4770,13 @@ Cry_Unfezant::
 	.align 2
 Cry_Blitzle::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/blitzle.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/blitzle.bin"
 .endif
 
 	.align 2
 Cry_Zebstrika::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/zebstrika.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/zebstrika.bin"
 .endif
 .endif @ P_FAMILY_BLITZLE
 
@@ -4896,7 +4896,7 @@ Cry_Seismitoad::
 	.align 2
 Cry_Throh::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/throh.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/throh.bin"
 .endif
 .endif @ P_FAMILY_THROH
 
@@ -4904,7 +4904,7 @@ Cry_Throh::
 	.align 2
 Cry_Sawk::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/sawk.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/sawk.bin"
 .endif
 .endif @ P_FAMILY_SAWK
 
@@ -5083,7 +5083,7 @@ Cry_ScraftyMega::
 	.align 2
 Cry_Sigilyph::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/sigilyph.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/sigilyph.bin"
 .endif
 .endif @ P_FAMILY_SIGILYPH
 
@@ -5128,13 +5128,13 @@ Cry_Carracosta::
 	.align 2
 Cry_Archen::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/archen.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/archen.bin"
 .endif
 
 	.align 2
 Cry_Archeops::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/archeops.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/archeops.bin"
 .endif
 .endif @ P_FAMILY_ARCHEN
 
@@ -5184,19 +5184,19 @@ Cry_Cinccino::
 	.align 2
 Cry_Gothita::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/gothita.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/gothita.bin"
 .endif
 
 	.align 2
 Cry_Gothorita::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/gothorita.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/gothorita.bin"
 .endif
 
 	.align 2
 Cry_Gothitelle::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/gothitelle.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/gothitelle.bin"
 .endif
 .endif @ P_FAMILY_GOTHITA
 
@@ -5280,13 +5280,13 @@ Cry_Emolga::
 	.align 2
 Cry_Karrablast::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/karrablast.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/karrablast.bin"
 .endif
 
 	.align 2
 Cry_Escavalier::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/escavalier.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/escavalier.bin"
 .endif
 .endif @ P_FAMILY_KARRABLAST
 
@@ -5294,13 +5294,13 @@ Cry_Escavalier::
 	.align 2
 Cry_Foongus::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/foongus.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/foongus.bin"
 .endif
 
 	.align 2
 Cry_Amoonguss::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/amoonguss.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/amoonguss.bin"
 .endif
 .endif @ P_FAMILY_FOONGUS
 
@@ -5322,7 +5322,7 @@ Cry_Jellicent::
 	.align 2
 Cry_Alomomola::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/alomomola.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/alomomola.bin"
 .endif
 .endif @ P_FAMILY_ALOMOMOLA
 
@@ -5490,13 +5490,13 @@ Cry_Cryogonal::
 	.align 2
 Cry_Shelmet::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/shelmet.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/shelmet.bin"
 .endif
 
 	.align 2
 Cry_Accelgor::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/accelgor.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/accelgor.bin"
 .endif
 .endif @ P_FAMILY_SHELMET
 
@@ -5600,13 +5600,13 @@ Cry_Braviary::
 	.align 2
 Cry_Vullaby::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/vullaby.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/vullaby.bin"
 .endif
 
 	.align 2
 Cry_Mandibuzz::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/mandibuzz.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/mandibuzz.bin"
 .endif
 .endif @ P_FAMILY_VULLABY
 
@@ -5614,7 +5614,7 @@ Cry_Mandibuzz::
 	.align 2
 Cry_Heatmor::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/heatmor.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/heatmor.bin"
 .endif
 .endif @ P_FAMILY_HEATMOR
 
@@ -5622,7 +5622,7 @@ Cry_Heatmor::
 	.align 2
 Cry_Durant::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/durant.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/durant.bin"
 .endif
 .endif @ P_FAMILY_DURANT
 
@@ -5664,7 +5664,7 @@ Cry_Volcarona::
 	.align 2
 Cry_Cobalion::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/cobalion.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/cobalion.bin"
 .endif
 .endif @ P_FAMILY_COBALION
 
@@ -5672,7 +5672,7 @@ Cry_Cobalion::
 	.align 2
 Cry_Terrakion::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/terrakion.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/terrakion.bin"
 .endif
 .endif @ P_FAMILY_TERRAKION
 
@@ -5680,7 +5680,7 @@ Cry_Terrakion::
 	.align 2
 Cry_Virizion::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/virizion.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/virizion.bin"
 .endif
 .endif @ P_FAMILY_VIRIZION
 
@@ -5716,7 +5716,7 @@ Cry_ThundurusTherian::
 	.align 2
 Cry_Reshiram::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/reshiram.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/reshiram.bin"
 .endif
 .endif @ P_FAMILY_RESHIRAM
 
@@ -5724,7 +5724,7 @@ Cry_Reshiram::
 	.align 2
 Cry_Zekrom::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/zekrom.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/zekrom.bin"
 .endif
 .endif @ P_FAMILY_ZEKROM
 
@@ -6065,13 +6065,13 @@ Cry_Aegislash::
 	.align 2
 Cry_Spritzee::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/spritzee.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/spritzee.bin"
 .endif
 
 	.align 2
 Cry_Aromatisse::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/aromatisse.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/aromatisse.bin"
 .endif
 .endif @ P_FAMILY_SPRITZEE
 
@@ -6173,13 +6173,13 @@ Cry_Clawitzer::
 	.align 2
 Cry_Helioptile::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/helioptile.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/helioptile.bin"
 .endif
 
 	.align 2
 Cry_Heliolisk::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/heliolisk.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/heliolisk.bin"
 .endif
 .endif @ P_FAMILY_HELIOPTILE
 
@@ -6201,13 +6201,13 @@ Cry_Tyrantrum::
 	.align 2
 Cry_Amaura::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/amaura.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/amaura.bin"
 .endif
 
 	.align 2
 Cry_Aurorus::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/aurorus.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/aurorus.bin"
 .endif
 .endif @ P_FAMILY_AMAURA
 
@@ -6351,7 +6351,7 @@ Cry_Xerneas::
 	.align 2
 Cry_Yveltal::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/yveltal.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/yveltal.bin"
 .endif
 .endif @ P_FAMILY_YVELTAL
 
@@ -6417,7 +6417,7 @@ Cry_HoopaUnbound::
 	.align 2
 Cry_Volcanion::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/volcanion.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/volcanion.bin"
 .endif
 .endif @ P_FAMILY_VOLCANION
 
@@ -6465,19 +6465,19 @@ Cry_Incineroar::
 	.align 2
 Cry_Popplio::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/popplio.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/popplio.bin"
 .endif
 
 	.align 2
 Cry_Brionne::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/brionne.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/brionne.bin"
 .endif
 
 	.align 2
 Cry_Primarina::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/primarina.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/primarina.bin"
 .endif
 .endif @ P_FAMILY_POPPLIO
 
@@ -6933,7 +6933,7 @@ Cry_KommoO::
 	.align 2
 Cry_TapuKoko::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/tapu_koko.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/tapu_koko.bin"
 .endif
 .endif @ P_FAMILY_TAPU_KOKO
 
@@ -6941,7 +6941,7 @@ Cry_TapuKoko::
 	.align 2
 Cry_TapuLele::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/tapu_lele.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/tapu_lele.bin"
 .endif
 .endif @ P_FAMILY_TAPU_LELE
 
@@ -6949,7 +6949,7 @@ Cry_TapuLele::
 	.align 2
 Cry_TapuBulu::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/tapu_bulu.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/tapu_bulu.bin"
 .endif
 .endif @ P_FAMILY_TAPU_BULU
 
@@ -6957,7 +6957,7 @@ Cry_TapuBulu::
 	.align 2
 Cry_TapuFini::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/tapu_fini.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/tapu_fini.bin"
 .endif
 .endif @ P_FAMILY_TAPU_FINI
 
@@ -6965,25 +6965,25 @@ Cry_TapuFini::
 	.align 2
 Cry_Cosmog::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/cosmog.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/cosmog.bin"
 .endif
 
 	.align 2
 Cry_Cosmoem::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/cosmoem.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/cosmoem.bin"
 .endif
 
 	.align 2
 Cry_Solgaleo::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/solgaleo.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/solgaleo.bin"
 .endif
 
 	.align 2
 Cry_Lunala::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/lunala.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/lunala.bin"
 .endif
 .endif @ P_FAMILY_COSMOG
 
@@ -6991,7 +6991,7 @@ Cry_Lunala::
 	.align 2
 Cry_Nihilego::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/nihilego.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/nihilego.bin"
 .endif
 .endif @ P_FAMILY_NIHILEGO
 
@@ -6999,7 +6999,7 @@ Cry_Nihilego::
 	.align 2
 Cry_Buzzwole::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/buzzwole.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/buzzwole.bin"
 .endif
 .endif @ P_FAMILY_BUZZWOLE
 
@@ -7007,7 +7007,7 @@ Cry_Buzzwole::
 	.align 2
 Cry_Pheromosa::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pheromosa.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pheromosa.bin"
 .endif
 .endif @ P_FAMILY_PHEROMOSA
 
@@ -7015,7 +7015,7 @@ Cry_Pheromosa::
 	.align 2
 Cry_Xurkitree::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/xurkitree.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/xurkitree.bin"
 .endif
 .endif @ P_FAMILY_XURKITREE
 
@@ -7023,7 +7023,7 @@ Cry_Xurkitree::
 	.align 2
 Cry_Celesteela::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/celesteela.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/celesteela.bin"
 .endif
 .endif @ P_FAMILY_CELESTEELA
 
@@ -7031,7 +7031,7 @@ Cry_Celesteela::
 	.align 2
 Cry_Kartana::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/kartana.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/kartana.bin"
 .endif
 .endif @ P_FAMILY_KARTANA
 
@@ -7039,7 +7039,7 @@ Cry_Kartana::
 	.align 2
 Cry_Guzzlord::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/guzzlord.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/guzzlord.bin"
 .endif
 .endif @ P_FAMILY_GUZZLORD
 
@@ -7094,7 +7094,7 @@ Cry_MagearnaMega::
 	.align 2
 Cry_Marshadow::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/marshadow.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/marshadow.bin"
 .endif
 .endif @ P_FAMILY_MARSHADOW
 
@@ -7102,13 +7102,13 @@ Cry_Marshadow::
 	.align 2
 Cry_Poipole::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/poipole.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/poipole.bin"
 .endif
 
 	.align 2
 Cry_Naganadel::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/naganadel.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/naganadel.bin"
 .endif
 .endif @ P_FAMILY_POIPOLE
 
@@ -7116,7 +7116,7 @@ Cry_Naganadel::
 	.align 2
 Cry_Stakataka::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/stakataka.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/stakataka.bin"
 .endif
 .endif @ P_FAMILY_STAKATAKA
 
@@ -7124,7 +7124,7 @@ Cry_Stakataka::
 	.align 2
 Cry_Blacephalon::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/blacephalon.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/blacephalon.bin"
 .endif
 .endif @ P_FAMILY_BLACEPHALON
 
@@ -7148,7 +7148,7 @@ Cry_ZeraoraMega::
 	.align 2
 Cry_Meltan::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/meltan.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/meltan.bin"
 .endif
 
 	.align 2
@@ -7276,13 +7276,13 @@ Cry_Orbeetle::
 	.align 2
 Cry_Nickit::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/nickit.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/nickit.bin"
 .endif
 
 	.align 2
 Cry_Thievul::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/thievul.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/thievul.bin"
 .endif
 .endif @ P_FAMILY_NICKIT
 
@@ -7290,13 +7290,13 @@ Cry_Thievul::
 	.align 2
 Cry_Gossifleur::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/gossifleur.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/gossifleur.bin"
 .endif
 
 	.align 2
 Cry_Eldegoss::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/eldegoss.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/eldegoss.bin"
 .endif
 .endif @ P_FAMILY_GOSSIFLEUR
 
@@ -7476,13 +7476,13 @@ Cry_Centiskorch::
 	.align 2
 Cry_Clobbopus::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/clobbopus.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/clobbopus.bin"
 .endif
 
 	.align 2
 Cry_Grapploct::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/grapploct.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/grapploct.bin"
 .endif
 .endif @ P_FAMILY_CLOBBOPUS
 
@@ -7574,7 +7574,7 @@ Cry_FalinksMega::
 	.align 2
 Cry_Pincurchin::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pincurchin.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pincurchin.bin"
 .endif
 .endif @ P_FAMILY_PINCURCHIN
 
@@ -7582,13 +7582,13 @@ Cry_Pincurchin::
 	.align 2
 Cry_Snom::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/snom.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/snom.bin"
 .endif
 
 	.align 2
 Cry_Frosmoth::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/frosmoth.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/frosmoth.bin"
 .endif
 .endif @ P_FAMILY_SNOM
 
@@ -7660,7 +7660,7 @@ Cry_Copperajah::
 	.align 2
 Cry_Dracozolt::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/dracozolt.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/dracozolt.bin"
 .endif
 .endif @ P_FAMILY_DRACOZOLT
 
@@ -7668,7 +7668,7 @@ Cry_Dracozolt::
 	.align 2
 Cry_Arctozolt::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/arctozolt.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/arctozolt.bin"
 .endif
 .endif @ P_FAMILY_ARCTOZOLT
 
@@ -7676,7 +7676,7 @@ Cry_Arctozolt::
 	.align 2
 Cry_Dracovish::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/dracovish.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/dracovish.bin"
 .endif
 .endif @ P_FAMILY_DRACOVISH
 
@@ -7684,7 +7684,7 @@ Cry_Dracovish::
 	.align 2
 Cry_Arctovish::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/arctovish.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/arctovish.bin"
 .endif
 .endif @ P_FAMILY_ARCTOVISH
 
@@ -7796,7 +7796,7 @@ Cry_Zarude::
 	.align 2
 Cry_Regieleki::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/regieleki.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/regieleki.bin"
 .endif
 .endif @ P_FAMILY_REGIELEKI
 
@@ -7804,7 +7804,7 @@ Cry_Regieleki::
 	.align 2
 Cry_Regidrago::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/regidrago.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/regidrago.bin"
 .endif
 .endif @ P_FAMILY_REGIDRAGO
 
@@ -7812,7 +7812,7 @@ Cry_Regidrago::
 	.align 2
 Cry_Glastrier::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/glastrier.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/glastrier.bin"
 .endif
 .endif @ P_FAMILY_GLASTRIER
 
@@ -7820,7 +7820,7 @@ Cry_Glastrier::
 	.align 2
 Cry_Spectrier::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/spectrier.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/spectrier.bin"
 .endif
 .endif @ P_FAMILY_SPECTRIER
 
@@ -7865,19 +7865,19 @@ Cry_EnamorusTherian::
 	.align 2
 Cry_Sprigatito::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/sprigatito.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/sprigatito.bin"
 .endif
 
 	.align 2
 Cry_Floragato::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/floragato.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/floragato.bin"
 .endif
 
 	.align 2
 Cry_Meowscarada::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/meowscarada.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/meowscarada.bin"
 .endif
 .endif @ P_FAMILY_SPRIGATITO
 
@@ -7885,19 +7885,19 @@ Cry_Meowscarada::
 	.align 2
 Cry_Fuecoco::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/fuecoco.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/fuecoco.bin"
 .endif
 
 	.align 2
 Cry_Crocalor::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/crocalor.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/crocalor.bin"
 .endif
 
 	.align 2
 Cry_Skeledirge::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/skeledirge.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/skeledirge.bin"
 .endif
 .endif @ P_FAMILY_FUECOCO
 
@@ -7945,13 +7945,13 @@ Cry_OinkologneF::
 	.align 2
 Cry_Tarountula::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/tarountula.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/tarountula.bin"
 .endif
 
 	.align 2
 Cry_Spidops::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/spidops.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/spidops.bin"
 .endif
 .endif @ P_FAMILY_TAROUNTULA
 
@@ -7973,19 +7973,19 @@ Cry_Lokix::
 	.align 2
 Cry_Pawmi::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pawmi.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pawmi.bin"
 .endif
 
 	.align 2
 Cry_Pawmo::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pawmo.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pawmo.bin"
 .endif
 
 	.align 2
 Cry_Pawmot::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pawmot.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pawmot.bin"
 .endif
 .endif @ P_FAMILY_PAWMI
 
@@ -8013,13 +8013,13 @@ Cry_MausholdFour::
 	.align 2
 Cry_Fidough::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/fidough.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/fidough.bin"
 .endif
 
 	.align 2
 Cry_Dachsbun::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/dachsbun.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/dachsbun.bin"
 .endif
 .endif @ P_FAMILY_FIDOUGH
 
@@ -8027,19 +8027,19 @@ Cry_Dachsbun::
 	.align 2
 Cry_Smoliv::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/smoliv.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/smoliv.bin"
 .endif
 
 	.align 2
 Cry_Dolliv::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/dolliv.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/dolliv.bin"
 .endif
 
 	.align 2
 Cry_Arboliva::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/arboliva.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/arboliva.bin"
 .endif
 .endif @ P_FAMILY_SMOLIV
 
@@ -8123,13 +8123,13 @@ Cry_Kilowattrel::
 	.align 2
 Cry_Maschiff::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/maschiff.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/maschiff.bin"
 .endif
 
 	.align 2
 Cry_Mabosstiff::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/mabosstiff.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/mabosstiff.bin"
 .endif
 .endif @ P_FAMILY_MASCHIFF
 
@@ -8137,13 +8137,13 @@ Cry_Mabosstiff::
 	.align 2
 Cry_Shroodle::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/shroodle.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/shroodle.bin"
 .endif
 
 	.align 2
 Cry_Grafaiai::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/grafaiai.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/grafaiai.bin"
 .endif
 .endif @ P_FAMILY_SHROODLE
 
@@ -8151,13 +8151,13 @@ Cry_Grafaiai::
 	.align 2
 Cry_Bramblin::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/bramblin.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/bramblin.bin"
 .endif
 
 	.align 2
 Cry_Brambleghast::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/brambleghast.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/brambleghast.bin"
 .endif
 .endif @ P_FAMILY_BRAMBLIN
 
@@ -8165,13 +8165,13 @@ Cry_Brambleghast::
 	.align 2
 Cry_Toedscool::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/toedscool.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/toedscool.bin"
 .endif
 
 	.align 2
 Cry_Toedscruel::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/toedscruel.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/toedscruel.bin"
 .endif
 .endif @ P_FAMILY_TOEDSCOOL
 
@@ -8179,7 +8179,7 @@ Cry_Toedscruel::
 	.align 2
 Cry_Klawf::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/klawf.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/klawf.bin"
 .endif
 .endif @ P_FAMILY_KLAWF
 
@@ -8209,13 +8209,13 @@ Cry_ScovillainMega::
 	.align 2
 Cry_Rellor::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/rellor.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/rellor.bin"
 .endif
 
 	.align 2
 Cry_Rabsca::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/rabsca.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/rabsca.bin"
 .endif
 .endif @ P_FAMILY_RELLOR
 
@@ -8223,13 +8223,13 @@ Cry_Rabsca::
 	.align 2
 Cry_Flittle::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/flittle.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/flittle.bin"
 .endif
 
 	.align 2
 Cry_Espathra::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/espathra.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/espathra.bin"
 .endif
 .endif @ P_FAMILY_FLITTLE
 
@@ -8315,7 +8315,7 @@ Cry_Cyclizar::
 	.align 2
 Cry_Orthworm::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/orthworm.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/orthworm.bin"
 .endif
 .endif @ P_FAMILY_ORTHWORM
 
@@ -8381,7 +8381,7 @@ Cry_Cetitan::
 	.align 2
 Cry_Veluza::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/veluza.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/veluza.bin"
 .endif
 .endif @ P_FAMILY_VELUZA
 
@@ -8389,7 +8389,7 @@ Cry_Veluza::
 	.align 2
 Cry_Dondozo::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/dondozo.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/dondozo.bin"
 .endif
 .endif @ P_FAMILY_DONDOZO
 
@@ -8425,7 +8425,7 @@ Cry_TatsugiriMega::
 	.align 2
 Cry_GreatTusk::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/great_tusk.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/great_tusk.bin"
 .endif
 .endif @ P_FAMILY_GREAT_TUSK
 
@@ -8433,7 +8433,7 @@ Cry_GreatTusk::
 	.align 2
 Cry_ScreamTail::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/scream_tail.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/scream_tail.bin"
 .endif
 .endif @ P_FAMILY_SCREAM_TAIL
 
@@ -8441,7 +8441,7 @@ Cry_ScreamTail::
 	.align 2
 Cry_BruteBonnet::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/brute_bonnet.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/brute_bonnet.bin"
 .endif
 .endif @ P_FAMILY_BRUTE_BONNET
 
@@ -8449,7 +8449,7 @@ Cry_BruteBonnet::
 	.align 2
 Cry_FlutterMane::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/flutter_mane.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/flutter_mane.bin"
 .endif
 .endif @ P_FAMILY_FLUTTER_MANE
 
@@ -8457,7 +8457,7 @@ Cry_FlutterMane::
 	.align 2
 Cry_SlitherWing::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/slither_wing.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/slither_wing.bin"
 .endif
 .endif @ P_FAMILY_SLITHER_WING
 
@@ -8465,7 +8465,7 @@ Cry_SlitherWing::
 	.align 2
 Cry_SandyShocks::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/sandy_shocks.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/sandy_shocks.bin"
 .endif
 .endif @ P_FAMILY_SANDY_SHOCKS
 
@@ -8473,7 +8473,7 @@ Cry_SandyShocks::
 	.align 2
 Cry_IronTreads::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_treads.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_treads.bin"
 .endif
 .endif @ P_FAMILY_IRON_TREADS
 
@@ -8481,7 +8481,7 @@ Cry_IronTreads::
 	.align 2
 Cry_IronBundle::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_bundle.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_bundle.bin"
 .endif
 .endif @ P_FAMILY_IRON_BUNDLE
 
@@ -8489,7 +8489,7 @@ Cry_IronBundle::
 	.align 2
 Cry_IronHands::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_hands.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_hands.bin"
 .endif
 .endif @ P_FAMILY_IRON_HANDS
 
@@ -8497,7 +8497,7 @@ Cry_IronHands::
 	.align 2
 Cry_IronJugulis::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_jugulis.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_jugulis.bin"
 .endif
 .endif @ P_FAMILY_IRON_JUGULIS
 
@@ -8505,7 +8505,7 @@ Cry_IronJugulis::
 	.align 2
 Cry_IronMoth::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_moth.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_moth.bin"
 .endif
 .endif @ P_FAMILY_IRON_MOTH
 
@@ -8513,7 +8513,7 @@ Cry_IronMoth::
 	.align 2
 Cry_IronThorns::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_thorns.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_thorns.bin"
 .endif
 .endif @ P_FAMILY_IRON_THORNS
 
@@ -8569,7 +8569,7 @@ Cry_Gholdengo::
 	.align 2
 Cry_WoChien::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/wo_chien.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/wo_chien.bin"
 .endif
 .endif @ P_FAMILY_WO_CHIEN
 
@@ -8577,7 +8577,7 @@ Cry_WoChien::
 	.align 2
 Cry_ChienPao::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/chien_pao.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/chien_pao.bin"
 .endif
 .endif @ P_FAMILY_CHIEN_PAO
 
@@ -8585,7 +8585,7 @@ Cry_ChienPao::
 	.align 2
 Cry_TingLu::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/ting_lu.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/ting_lu.bin"
 .endif
 .endif @ P_FAMILY_TING_LU
 
@@ -8593,7 +8593,7 @@ Cry_TingLu::
 	.align 2
 Cry_ChiYu::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/chi_yu.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/chi_yu.bin"
 .endif
 .endif @ P_FAMILY_CHI_YU
 
@@ -8601,7 +8601,7 @@ Cry_ChiYu::
 	.align 2
 Cry_RoaringMoon::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/roaring_moon.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/roaring_moon.bin"
 .endif
 .endif @ P_FAMILY_ROARING_MOON
 
@@ -8609,7 +8609,7 @@ Cry_RoaringMoon::
 	.align 2
 Cry_IronValiant::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_valiant.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_valiant.bin"
 .endif
 .endif @ P_FAMILY_IRON_VALIANT
 
@@ -8617,7 +8617,7 @@ Cry_IronValiant::
 	.align 2
 Cry_Koraidon::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/koraidon.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/koraidon.bin"
 .endif
 .endif @ P_FAMILY_KORAIDON
 
@@ -8625,7 +8625,7 @@ Cry_Koraidon::
 	.align 2
 Cry_Miraidon::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/miraidon.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/miraidon.bin"
 .endif
 .endif @ P_FAMILY_MIRAIDON
 
@@ -8633,7 +8633,7 @@ Cry_Miraidon::
 	.align 2
 Cry_WalkingWake::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/walking_wake.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/walking_wake.bin"
 .endif
 .endif @ P_FAMILY_WALKING_WAKE
 
@@ -8641,7 +8641,7 @@ Cry_WalkingWake::
 	.align 2
 Cry_IronLeaves::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_leaves.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_leaves.bin"
 .endif
 .endif @ P_FAMILY_IRON_LEAVES
 
@@ -8663,7 +8663,7 @@ Cry_Sinistcha::
 	.align 2
 Cry_Okidogi::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/okidogi.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/okidogi.bin"
 .endif
 .endif @ P_FAMILY_OKIDOGI
 
@@ -8671,7 +8671,7 @@ Cry_Okidogi::
 	.align 2
 Cry_Munkidori::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/munkidori.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/munkidori.bin"
 .endif
 .endif @ P_FAMILY_MUNKIDORI
 
@@ -8679,7 +8679,7 @@ Cry_Munkidori::
 	.align 2
 Cry_Fezandipiti::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/fezandipiti.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/fezandipiti.bin"
 .endif
 .endif @ P_FAMILY_FEZANDIPITI
 
@@ -8695,7 +8695,7 @@ Cry_Ogerpon::
 	.align 2
 Cry_GougingFire::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/gouging_fire.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/gouging_fire.bin"
 .endif
 .endif @ P_FAMILY_GOUGING_FIRE
 
@@ -8703,7 +8703,7 @@ Cry_GougingFire::
 	.align 2
 Cry_RagingBolt::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/raging_bolt.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/raging_bolt.bin"
 .endif
 .endif @ P_FAMILY_RAGING_BOLT
 
@@ -8711,7 +8711,7 @@ Cry_RagingBolt::
 	.align 2
 Cry_IronBoulder::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_boulder.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_boulder.bin"
 .endif
 .endif @ P_FAMILY_IRON_BOULDER
 
@@ -8719,7 +8719,7 @@ Cry_IronBoulder::
 	.align 2
 Cry_IronCrown::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/iron_crown.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/iron_crown.bin"
 .endif
 .endif @ P_FAMILY_IRON_CROWN
 
@@ -8735,7 +8735,7 @@ Cry_Terapagos::
 	.align 2
 Cry_Pecharunt::
 .if TESTING == FALSE
-	.incbin "sound/direct_sound_samples/cries/pecharunt.bin"
+@ never met: 	.incbin "sound/direct_sound_samples/cries/pecharunt.bin"
 .endif
 .endif @ P_FAMILY_PECHARUNT
 .endif @ P_CRIES_ENABLED

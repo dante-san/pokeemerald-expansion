@@ -180,10 +180,12 @@ BalugaonTenth_EventScript_Tenth_late::
 	delay 30
 	setspeaker NULL
 	msgbox BalugaonTenth_Text_50, MSGBOX_DEFAULT
-	setspeaker Name_Bapa
+	setspeaker Name_Aja
 	msgbox BalugaonTenth_Text_51, MSGBOX_DEFAULT
-	setspeaker Name_Ma
+	setspeaker Name_Bapa
 	msgbox BalugaonTenth_Text_52, MSGBOX_DEFAULT
+	setspeaker Name_Ma
+	msgbox BalugaonTenth_Text_53, MSGBOX_DEFAULT
 	closemessage
 	special HealPlayerParty
 	setrespawn HEAL_LOCATION_BALUGAON
@@ -195,32 +197,32 @@ BalugaonTenth_EventScript_Tenth_late::
 BalugaonTenth_EventScript_Rains::
 	lockall
 	setvar VAR_0x8009, 0
-	applymovement LOCALID_PLAYER, BalugaonTenth_Movement_53
+	applymovement LOCALID_PLAYER, BalugaonTenth_Movement_54
 	waitmovement 0
 	delay 60
 	setspeaker NULL
-	msgbox BalugaonTenth_Text_54, MSGBOX_DEFAULT
-	setspeaker Name_Ma
 	msgbox BalugaonTenth_Text_55, MSGBOX_DEFAULT
+	setspeaker Name_Ma
+	msgbox BalugaonTenth_Text_56, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	playse SE_PIN
-	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_56
+	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_57
 	waitmovement 0
 	setspeaker Name_Runu
-	msgbox BalugaonTenth_Text_57, MSGBOX_DEFAULT
-	applymovement LOCALID_BALUGAON_TENTH_KALIA_T, BalugaonTenth_Movement_58
+	msgbox BalugaonTenth_Text_58, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_TENTH_KALIA_T, BalugaonTenth_Movement_59
 	waitmovement 0
 	setspeaker Name_Kalia
-	msgbox BalugaonTenth_Text_59, MSGBOX_DEFAULT
+	msgbox BalugaonTenth_Text_60, MSGBOX_DEFAULT
 	closemessage
 	delay 70
 	playse SE_PIN
 	delay 50
-	applymovement LOCALID_BALUGAON_TENTH_AJA_T, BalugaonTenth_Movement_60
+	applymovement LOCALID_BALUGAON_TENTH_AJA_T, BalugaonTenth_Movement_61
 	waitmovement 0
 	setspeaker Name_Aja
-	msgbox BalugaonTenth_Text_61, MSGBOX_DEFAULT
+	msgbox BalugaonTenth_Text_62, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	playse SE_PIN
@@ -232,7 +234,7 @@ BalugaonTenth_EventScript_Rains::
 	doweather
 	delay 160
 	setspeaker NULL
-	msgbox BalugaonTenth_Text_62, MSGBOX_DEFAULT
+	msgbox BalugaonTenth_Text_63, MSGBOX_DEFAULT
 	playse SE_CLICK
 	delay 40
 	playse SE_CLICK
@@ -240,62 +242,62 @@ BalugaonTenth_EventScript_Rains::
 	playse SE_CLICK
 	delay 16
 	setspeaker NULL
-	msgbox BalugaonTenth_Text_63, MSGBOX_DEFAULT
-	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_64
-	waitmovement 0
+	msgbox BalugaonTenth_Text_64, MSGBOX_DEFAULT
 	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_65
 	waitmovement 0
+	applymovement LOCALID_BALUGAON_TENTH_RUNU_T, BalugaonTenth_Movement_66
+	waitmovement 0
 	setspeaker Name_Runu
-	msgbox BalugaonTenth_Text_66, MSGBOX_DEFAULT
-	applymovement LOCALID_BALUGAON_TENTH_MAUSI_T, BalugaonTenth_Movement_67
+	msgbox BalugaonTenth_Text_67, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_TENTH_MAUSI_T, BalugaonTenth_Movement_68
 	waitmovement 0
 	setspeaker Name_Mausi
-	msgbox BalugaonTenth_Text_68, MSGBOX_DEFAULT
+	msgbox BalugaonTenth_Text_69, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_BALUGAON_TENTH_KALIA_T, BalugaonTenth_Movement_69
+	applymovement LOCALID_BALUGAON_TENTH_KALIA_T, BalugaonTenth_Movement_70
 	waitmovement 0
 	setspeaker NULL
-	msgbox BalugaonTenth_Text_70, MSGBOX_DEFAULT
+	msgbox BalugaonTenth_Text_71, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	setspeaker NULL
-	msgbox BalugaonTenth_Text_71, MSGBOX_DEFAULT
-	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_72
+	msgbox BalugaonTenth_Text_72, MSGBOX_DEFAULT
+	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_73
 	waitmovement 0
 	delay 60
 	setspeaker Name_Ma
-	msgbox BalugaonTenth_Text_73, MSGBOX_DEFAULT
+	msgbox BalugaonTenth_Text_74, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_74
+	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_75
 	waitmovement 0
 	delay 20
-	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_75
+	applymovement LOCALID_BALUGAON_TENTH_MA_T, BalugaonTenth_Movement_76
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox BalugaonTenth_Text_76, MSGBOX_DEFAULT
-	setspeaker NULL
 	msgbox BalugaonTenth_Text_77, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_78, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	delay 60
 	setspeaker NULL
-	msgbox BalugaonTenth_Text_78, MSGBOX_DEFAULT
-	setspeaker NULL
 	msgbox BalugaonTenth_Text_79, MSGBOX_DEFAULT
+	setspeaker NULL
+	msgbox BalugaonTenth_Text_80, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	setspeaker NULL
-	msgbox BalugaonTenth_Text_80, MSGBOX_DEFAULT
+	msgbox BalugaonTenth_Text_81, MSGBOX_DEFAULT
 	delay 30
 	setspeaker Name_Barsha
-	msgbox BalugaonTenth_Text_81, MSGBOX_DEFAULT
-	setspeaker Name_Barsha
 	msgbox BalugaonTenth_Text_82, MSGBOX_DEFAULT
+	setspeaker Name_Barsha
+	msgbox BalugaonTenth_Text_83, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	setspeaker Name_Barsha
-	msgbox BalugaonTenth_Text_83, MSGBOX_DEFAULT
+	msgbox BalugaonTenth_Text_84, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_ACT1_STATE, ACT1_COUNT
 	setvar VAR_CH_HEADS, 361
@@ -308,378 +310,378 @@ BalugaonTenth_EventScript_Rains::
 	end
 
 BalugaonTenth_EventScript_Alt_whole::
-	setmetatile 36, 10, 717, 1
-	setmetatile 30, 11, 718, 1
-	setmetatile 31, 11, 719, 1
-	setmetatile 32, 11, 720, 1
-	setmetatile 36, 11, 721, 1
-	setmetatile 30, 12, 722, 1
-	setmetatile 31, 12, 723, 0
-	setmetatile 32, 12, 724, 1
-	setmetatile 36, 12, 725, 1
-	setmetatile 36, 13, 726, 1
-	setmetatile 7, 15, 727, 1
-	setmetatile 7, 16, 728, 0
-	setmetatile 7, 17, 729, 0
-	setmetatile 35, 17, 730, 0
-	setmetatile 21, 18, 731, 0
-	setmetatile 29, 18, 137, 0
-	setmetatile 30, 18, 116, 0
-	setmetatile 31, 18, 137, 0
-	setmetatile 32, 18, 732, 0
-	setmetatile 33, 18, 137, 0
-	setmetatile 34, 18, 116, 0
-	setmetatile 35, 18, 304, 1
-	setmetatile 36, 18, 733, 0
-	setmetatile 21, 19, 734, 1
-	setmetatile 22, 19, 377, 0
-	setmetatile 29, 19, 733, 0
-	setmetatile 30, 19, 735, 0
-	setmetatile 31, 19, 736, 0
-	setmetatile 32, 19, 737, 0
-	setmetatile 33, 19, 738, 0
-	setmetatile 34, 19, 739, 0
-	setmetatile 29, 20, 740, 0
-	setmetatile 30, 20, 741, 0
-	setmetatile 31, 20, 742, 0
-	setmetatile 32, 20, 743, 0
-	setmetatile 33, 20, 744, 0
-	setmetatile 34, 20, 745, 0
-	setmetatile 29, 21, 746, 1
-	setmetatile 30, 21, 747, 1
-	setmetatile 31, 21, 748, 1
-	setmetatile 32, 21, 749, 1
-	setmetatile 33, 21, 750, 1
-	setmetatile 34, 21, 751, 1
-	setmetatile 29, 22, 752, 1
-	setmetatile 30, 22, 753, 1
-	setmetatile 31, 22, 754, 1
-	setmetatile 32, 22, 755, 1
-	setmetatile 33, 22, 756, 1
-	setmetatile 34, 22, 757, 1
-	setmetatile 27, 23, 93, 0
-	setmetatile 28, 23, 186, 0
-	setmetatile 29, 23, 758, 1
-	setmetatile 30, 23, 759, 1
-	setmetatile 31, 23, 760, 1
-	setmetatile 32, 23, 761, 1
-	setmetatile 33, 23, 762, 1
-	setmetatile 34, 23, 225, 1
-	setmetatile 27, 24, 186, 0
-	setmetatile 28, 24, 186, 0
+	setmetatile 36, 10, 715, 1
+	setmetatile 30, 11, 716, 1
+	setmetatile 31, 11, 717, 1
+	setmetatile 32, 11, 718, 1
+	setmetatile 36, 11, 719, 1
+	setmetatile 30, 12, 720, 1
+	setmetatile 31, 12, 721, 0
+	setmetatile 32, 12, 722, 1
+	setmetatile 36, 12, 723, 1
+	setmetatile 36, 13, 724, 1
+	setmetatile 7, 15, 725, 1
+	setmetatile 7, 16, 726, 0
+	setmetatile 7, 17, 727, 0
+	setmetatile 35, 17, 728, 0
+	setmetatile 21, 18, 729, 0
+	setmetatile 29, 18, 135, 0
+	setmetatile 30, 18, 114, 0
+	setmetatile 31, 18, 135, 0
+	setmetatile 32, 18, 730, 0
+	setmetatile 33, 18, 135, 0
+	setmetatile 34, 18, 114, 0
+	setmetatile 35, 18, 302, 1
+	setmetatile 36, 18, 731, 0
+	setmetatile 21, 19, 732, 1
+	setmetatile 22, 19, 375, 0
+	setmetatile 29, 19, 731, 0
+	setmetatile 30, 19, 733, 0
+	setmetatile 31, 19, 734, 0
+	setmetatile 32, 19, 735, 0
+	setmetatile 33, 19, 736, 0
+	setmetatile 34, 19, 737, 0
+	setmetatile 29, 20, 738, 0
+	setmetatile 30, 20, 739, 0
+	setmetatile 31, 20, 740, 0
+	setmetatile 32, 20, 741, 0
+	setmetatile 33, 20, 742, 0
+	setmetatile 34, 20, 743, 0
+	setmetatile 29, 21, 744, 1
+	setmetatile 30, 21, 745, 1
+	setmetatile 31, 21, 746, 1
+	setmetatile 32, 21, 747, 1
+	setmetatile 33, 21, 748, 1
+	setmetatile 34, 21, 749, 1
+	setmetatile 29, 22, 750, 1
+	setmetatile 30, 22, 751, 1
+	setmetatile 31, 22, 752, 1
+	setmetatile 32, 22, 753, 1
+	setmetatile 33, 22, 754, 1
+	setmetatile 34, 22, 755, 1
+	setmetatile 27, 23, 91, 0
+	setmetatile 28, 23, 184, 0
+	setmetatile 29, 23, 756, 1
+	setmetatile 30, 23, 757, 1
+	setmetatile 31, 23, 758, 1
+	setmetatile 32, 23, 759, 1
+	setmetatile 33, 23, 760, 1
+	setmetatile 34, 23, 223, 1
+	setmetatile 27, 24, 184, 0
+	setmetatile 28, 24, 184, 0
 	return
 
 BalugaonTenth_EventScript_Alt_dry::
-	setmetatile 36, 10, 717, 1
-	setmetatile 30, 11, 718, 1
-	setmetatile 31, 11, 719, 1
-	setmetatile 32, 11, 720, 1
-	setmetatile 36, 11, 721, 1
-	setmetatile 30, 12, 722, 1
-	setmetatile 31, 12, 723, 0
-	setmetatile 32, 12, 724, 1
-	setmetatile 36, 12, 725, 1
-	setmetatile 36, 13, 726, 1
-	setmetatile 7, 15, 727, 1
-	setmetatile 7, 16, 728, 0
-	setmetatile 7, 17, 729, 0
-	setmetatile 35, 17, 730, 0
-	setmetatile 21, 18, 731, 0
-	setmetatile 29, 18, 137, 0
-	setmetatile 30, 18, 116, 0
-	setmetatile 31, 18, 137, 0
-	setmetatile 32, 18, 732, 0
-	setmetatile 33, 18, 137, 0
-	setmetatile 34, 18, 116, 0
-	setmetatile 35, 18, 304, 1
-	setmetatile 36, 18, 733, 0
-	setmetatile 21, 19, 734, 1
-	setmetatile 22, 19, 377, 0
-	setmetatile 29, 19, 733, 0
-	setmetatile 30, 19, 735, 0
-	setmetatile 31, 19, 736, 0
-	setmetatile 32, 19, 737, 0
-	setmetatile 33, 19, 738, 0
-	setmetatile 34, 19, 739, 0
-	setmetatile 29, 20, 740, 0
-	setmetatile 30, 20, 741, 0
-	setmetatile 31, 20, 742, 0
-	setmetatile 32, 20, 743, 0
-	setmetatile 33, 20, 744, 0
-	setmetatile 34, 20, 745, 0
-	setmetatile 1, 21, 588, 1
-	setmetatile 2, 21, 763, 1
-	setmetatile 3, 21, 764, 1
-	setmetatile 4, 21, 765, 1
-	setmetatile 5, 21, 765, 1
-	setmetatile 6, 21, 766, 1
-	setmetatile 7, 21, 767, 1
-	setmetatile 9, 21, 93, 0
-	setmetatile 29, 21, 746, 1
-	setmetatile 30, 21, 747, 1
-	setmetatile 31, 21, 748, 1
-	setmetatile 32, 21, 749, 1
-	setmetatile 33, 21, 750, 1
-	setmetatile 34, 21, 751, 1
-	setmetatile 1, 22, 404, 1
-	setmetatile 2, 22, 404, 1
-	setmetatile 3, 22, 768, 1
-	setmetatile 4, 22, 769, 1
-	setmetatile 5, 22, 663, 1
-	setmetatile 6, 22, 664, 1
-	setmetatile 7, 22, 770, 1
-	setmetatile 8, 22, 186, 0
-	setmetatile 29, 22, 752, 1
-	setmetatile 30, 22, 753, 1
-	setmetatile 31, 22, 754, 1
-	setmetatile 32, 22, 755, 1
-	setmetatile 33, 22, 756, 1
-	setmetatile 34, 22, 757, 1
-	setmetatile 1, 23, 404, 1
-	setmetatile 2, 23, 404, 1
-	setmetatile 3, 23, 771, 1
-	setmetatile 4, 23, 772, 1
-	setmetatile 5, 23, 773, 1
-	setmetatile 6, 23, 774, 1
-	setmetatile 7, 23, 775, 1
-	setmetatile 8, 23, 186, 0
-	setmetatile 27, 23, 93, 0
-	setmetatile 28, 23, 186, 0
-	setmetatile 29, 23, 758, 1
-	setmetatile 30, 23, 759, 1
-	setmetatile 31, 23, 760, 1
-	setmetatile 32, 23, 761, 1
-	setmetatile 33, 23, 762, 1
-	setmetatile 34, 23, 225, 1
-	setmetatile 1, 24, 404, 1
-	setmetatile 2, 24, 404, 1
-	setmetatile 3, 24, 776, 1
-	setmetatile 4, 24, 777, 1
-	setmetatile 5, 24, 777, 1
-	setmetatile 6, 24, 777, 1
-	setmetatile 7, 24, 778, 1
-	setmetatile 8, 24, 186, 0
-	setmetatile 27, 24, 186, 0
-	setmetatile 28, 24, 186, 0
-	setmetatile 2, 25, 404, 1
-	setmetatile 3, 25, 404, 1
-	setmetatile 4, 25, 404, 1
-	setmetatile 5, 25, 615, 1
-	setmetatile 6, 25, 587, 1
-	setmetatile 7, 25, 485, 1
-	setmetatile 0, 29, 404, 1
-	setmetatile 1, 29, 482, 1
-	setmetatile 2, 29, 483, 1
-	setmetatile 3, 29, 779, 1
-	setmetatile 4, 29, 557, 1
-	setmetatile 5, 29, 615, 1
-	setmetatile 6, 29, 587, 1
-	setmetatile 7, 29, 638, 1
-	setmetatile 18, 29, 624, 0
-	setmetatile 19, 29, 624, 0
-	setmetatile 20, 29, 624, 0
-	setmetatile 21, 29, 624, 0
-	setmetatile 22, 29, 624, 0
-	setmetatile 41, 29, 652, 1
-	setmetatile 42, 29, 404, 1
-	setmetatile 43, 29, 404, 1
-	setmetatile 44, 29, 598, 1
-	setmetatile 45, 29, 599, 1
-	setmetatile 46, 29, 404, 1
-	setmetatile 47, 29, 404, 1
-	setmetatile 0, 30, 404, 1
-	setmetatile 1, 30, 518, 1
-	setmetatile 2, 30, 519, 1
-	setmetatile 3, 30, 520, 1
-	setmetatile 4, 30, 404, 1
-	setmetatile 5, 30, 598, 1
-	setmetatile 6, 30, 599, 1
-	setmetatile 7, 30, 780, 1
-	setmetatile 16, 30, 624, 0
-	setmetatile 17, 30, 624, 0
-	setmetatile 18, 30, 624, 0
-	setmetatile 19, 30, 624, 0
-	setmetatile 20, 30, 624, 0
-	setmetatile 21, 30, 624, 0
-	setmetatile 22, 30, 624, 0
-	setmetatile 23, 30, 781, 0
-	setmetatile 24, 30, 782, 0
-	setmetatile 25, 30, 624, 0
-	setmetatile 26, 30, 624, 0
-	setmetatile 41, 30, 652, 1
-	setmetatile 42, 30, 404, 1
-	setmetatile 43, 30, 404, 1
-	setmetatile 44, 30, 404, 1
-	setmetatile 45, 30, 404, 1
-	setmetatile 46, 30, 404, 1
-	setmetatile 47, 30, 404, 1
-	setmetatile 0, 31, 404, 1
-	setmetatile 1, 31, 556, 1
-	setmetatile 2, 31, 557, 1
-	setmetatile 3, 31, 404, 1
-	setmetatile 4, 31, 404, 1
-	setmetatile 5, 31, 404, 1
-	setmetatile 6, 31, 404, 1
-	setmetatile 7, 31, 638, 1
-	setmetatile 8, 31, 624, 0
-	setmetatile 9, 31, 624, 0
-	setmetatile 10, 31, 624, 0
-	setmetatile 11, 31, 624, 0
-	setmetatile 12, 31, 624, 0
-	setmetatile 13, 31, 624, 0
-	setmetatile 14, 31, 624, 0
-	setmetatile 15, 31, 624, 0
-	setmetatile 16, 31, 624, 0
-	setmetatile 17, 31, 624, 0
-	setmetatile 18, 31, 624, 0
-	setmetatile 19, 31, 624, 0
-	setmetatile 20, 31, 624, 0
-	setmetatile 21, 31, 624, 0
-	setmetatile 22, 31, 624, 0
-	setmetatile 23, 31, 783, 0
-	setmetatile 24, 31, 784, 0
-	setmetatile 25, 31, 624, 0
-	setmetatile 26, 31, 624, 0
-	setmetatile 27, 31, 624, 0
-	setmetatile 28, 31, 624, 0
-	setmetatile 29, 31, 624, 0
-	setmetatile 30, 31, 624, 0
-	setmetatile 31, 31, 624, 0
-	setmetatile 32, 31, 624, 0
-	setmetatile 33, 31, 624, 0
-	setmetatile 34, 31, 624, 0
-	setmetatile 35, 31, 624, 0
-	setmetatile 36, 31, 624, 0
-	setmetatile 37, 31, 624, 0
-	setmetatile 38, 31, 624, 0
-	setmetatile 39, 31, 624, 0
-	setmetatile 40, 31, 624, 0
-	setmetatile 41, 31, 652, 1
-	setmetatile 42, 31, 404, 1
-	setmetatile 43, 31, 404, 1
-	setmetatile 44, 31, 404, 1
-	setmetatile 45, 31, 404, 1
-	setmetatile 46, 31, 404, 1
-	setmetatile 47, 31, 404, 1
-	setmetatile 0, 32, 654, 1
-	setmetatile 1, 32, 785, 1
-	setmetatile 2, 32, 786, 1
-	setmetatile 3, 32, 654, 1
-	setmetatile 4, 32, 654, 1
-	setmetatile 5, 32, 654, 1
-	setmetatile 6, 32, 654, 1
-	setmetatile 7, 32, 661, 1
-	setmetatile 8, 32, 624, 0
-	setmetatile 9, 32, 624, 0
-	setmetatile 10, 32, 624, 0
-	setmetatile 11, 32, 624, 0
-	setmetatile 12, 32, 624, 0
-	setmetatile 13, 32, 624, 0
-	setmetatile 14, 32, 624, 0
-	setmetatile 15, 32, 787, 1
-	setmetatile 16, 32, 621, 1
-	setmetatile 17, 32, 622, 1
-	setmetatile 18, 32, 788, 1
-	setmetatile 19, 32, 663, 1
-	setmetatile 20, 32, 663, 1
-	setmetatile 21, 32, 663, 1
-	setmetatile 22, 32, 664, 1
-	setmetatile 23, 32, 789, 0
-	setmetatile 24, 32, 790, 0
-	setmetatile 25, 32, 624, 0
-	setmetatile 26, 32, 624, 0
-	setmetatile 27, 32, 624, 0
-	setmetatile 28, 32, 624, 0
-	setmetatile 29, 32, 624, 0
-	setmetatile 30, 32, 624, 0
-	setmetatile 31, 32, 624, 0
-	setmetatile 32, 32, 624, 0
-	setmetatile 33, 32, 624, 0
-	setmetatile 34, 32, 624, 0
-	setmetatile 35, 32, 624, 0
-	setmetatile 36, 32, 624, 0
-	setmetatile 37, 32, 624, 0
-	setmetatile 38, 32, 624, 0
-	setmetatile 39, 32, 624, 0
-	setmetatile 40, 32, 624, 0
-	setmetatile 41, 32, 667, 1
-	setmetatile 42, 32, 654, 1
-	setmetatile 43, 32, 654, 1
-	setmetatile 44, 32, 654, 1
-	setmetatile 45, 32, 654, 1
-	setmetatile 46, 32, 654, 1
-	setmetatile 47, 32, 654, 1
-	setmetatile 0, 33, 663, 1
-	setmetatile 1, 33, 663, 1
-	setmetatile 2, 33, 663, 1
-	setmetatile 3, 33, 663, 1
-	setmetatile 4, 33, 663, 1
-	setmetatile 5, 33, 663, 1
-	setmetatile 6, 33, 663, 1
-	setmetatile 7, 33, 664, 1
-	setmetatile 8, 33, 624, 0
-	setmetatile 9, 33, 624, 0
-	setmetatile 10, 33, 624, 0
-	setmetatile 11, 33, 624, 0
-	setmetatile 12, 33, 624, 0
-	setmetatile 13, 33, 624, 0
-	setmetatile 14, 33, 624, 0
-	setmetatile 15, 33, 639, 1
-	setmetatile 16, 33, 791, 1
-	setmetatile 17, 33, 792, 1
-	setmetatile 18, 33, 793, 1
-	setmetatile 22, 33, 681, 1
-	setmetatile 23, 33, 794, 0
-	setmetatile 24, 33, 795, 0
-	setmetatile 25, 33, 663, 1
-	setmetatile 26, 33, 664, 1
-	setmetatile 27, 33, 624, 0
-	setmetatile 28, 33, 624, 0
-	setmetatile 29, 33, 624, 0
-	setmetatile 30, 33, 796, 1
-	setmetatile 31, 33, 797, 1
-	setmetatile 32, 33, 798, 1
-	setmetatile 33, 33, 799, 1
-	setmetatile 34, 33, 624, 0
-	setmetatile 35, 33, 624, 0
-	setmetatile 36, 33, 624, 0
-	setmetatile 37, 33, 624, 0
-	setmetatile 38, 33, 624, 0
-	setmetatile 39, 33, 624, 0
-	setmetatile 40, 33, 624, 0
-	setmetatile 41, 33, 662, 1
-	setmetatile 42, 33, 663, 1
-	setmetatile 43, 33, 663, 1
-	setmetatile 44, 33, 663, 1
-	setmetatile 45, 33, 663, 1
-	setmetatile 46, 33, 663, 1
-	setmetatile 47, 33, 663, 1
-	setmetatile 7, 34, 800, 1
-	setmetatile 8, 34, 801, 1
-	setmetatile 9, 34, 802, 1
-	setmetatile 10, 34, 803, 1
-	setmetatile 11, 34, 804, 1
-	setmetatile 12, 34, 801, 1
-	setmetatile 13, 34, 802, 1
-	setmetatile 14, 34, 803, 1
-	setmetatile 15, 34, 804, 1
-	setmetatile 16, 34, 805, 1
-	setmetatile 26, 34, 806, 1
-	setmetatile 27, 34, 804, 1
-	setmetatile 28, 34, 801, 1
-	setmetatile 29, 34, 802, 1
-	setmetatile 30, 34, 807, 1
-	setmetatile 31, 34, 808, 1
-	setmetatile 32, 34, 809, 1
-	setmetatile 33, 34, 810, 1
-	setmetatile 34, 34, 803, 1
-	setmetatile 35, 34, 804, 1
-	setmetatile 36, 34, 801, 1
-	setmetatile 37, 34, 802, 1
-	setmetatile 38, 34, 803, 1
-	setmetatile 39, 34, 804, 1
-	setmetatile 40, 34, 801, 1
-	setmetatile 41, 34, 811, 1
+	setmetatile 36, 10, 715, 1
+	setmetatile 30, 11, 716, 1
+	setmetatile 31, 11, 717, 1
+	setmetatile 32, 11, 718, 1
+	setmetatile 36, 11, 719, 1
+	setmetatile 30, 12, 720, 1
+	setmetatile 31, 12, 721, 0
+	setmetatile 32, 12, 722, 1
+	setmetatile 36, 12, 723, 1
+	setmetatile 36, 13, 724, 1
+	setmetatile 7, 15, 725, 1
+	setmetatile 7, 16, 726, 0
+	setmetatile 7, 17, 727, 0
+	setmetatile 35, 17, 728, 0
+	setmetatile 21, 18, 729, 0
+	setmetatile 29, 18, 135, 0
+	setmetatile 30, 18, 114, 0
+	setmetatile 31, 18, 135, 0
+	setmetatile 32, 18, 730, 0
+	setmetatile 33, 18, 135, 0
+	setmetatile 34, 18, 114, 0
+	setmetatile 35, 18, 302, 1
+	setmetatile 36, 18, 731, 0
+	setmetatile 21, 19, 732, 1
+	setmetatile 22, 19, 375, 0
+	setmetatile 29, 19, 731, 0
+	setmetatile 30, 19, 733, 0
+	setmetatile 31, 19, 734, 0
+	setmetatile 32, 19, 735, 0
+	setmetatile 33, 19, 736, 0
+	setmetatile 34, 19, 737, 0
+	setmetatile 29, 20, 738, 0
+	setmetatile 30, 20, 739, 0
+	setmetatile 31, 20, 740, 0
+	setmetatile 32, 20, 741, 0
+	setmetatile 33, 20, 742, 0
+	setmetatile 34, 20, 743, 0
+	setmetatile 1, 21, 586, 1
+	setmetatile 2, 21, 761, 1
+	setmetatile 3, 21, 762, 1
+	setmetatile 4, 21, 763, 1
+	setmetatile 5, 21, 763, 1
+	setmetatile 6, 21, 764, 1
+	setmetatile 7, 21, 765, 1
+	setmetatile 9, 21, 91, 0
+	setmetatile 29, 21, 744, 1
+	setmetatile 30, 21, 745, 1
+	setmetatile 31, 21, 746, 1
+	setmetatile 32, 21, 747, 1
+	setmetatile 33, 21, 748, 1
+	setmetatile 34, 21, 749, 1
+	setmetatile 1, 22, 402, 1
+	setmetatile 2, 22, 402, 1
+	setmetatile 3, 22, 766, 1
+	setmetatile 4, 22, 767, 1
+	setmetatile 5, 22, 661, 1
+	setmetatile 6, 22, 662, 1
+	setmetatile 7, 22, 768, 1
+	setmetatile 8, 22, 184, 0
+	setmetatile 29, 22, 750, 1
+	setmetatile 30, 22, 751, 1
+	setmetatile 31, 22, 752, 1
+	setmetatile 32, 22, 753, 1
+	setmetatile 33, 22, 754, 1
+	setmetatile 34, 22, 755, 1
+	setmetatile 1, 23, 402, 1
+	setmetatile 2, 23, 402, 1
+	setmetatile 3, 23, 769, 1
+	setmetatile 4, 23, 770, 1
+	setmetatile 5, 23, 771, 1
+	setmetatile 6, 23, 772, 1
+	setmetatile 7, 23, 773, 1
+	setmetatile 8, 23, 184, 0
+	setmetatile 27, 23, 91, 0
+	setmetatile 28, 23, 184, 0
+	setmetatile 29, 23, 756, 1
+	setmetatile 30, 23, 757, 1
+	setmetatile 31, 23, 758, 1
+	setmetatile 32, 23, 759, 1
+	setmetatile 33, 23, 760, 1
+	setmetatile 34, 23, 223, 1
+	setmetatile 1, 24, 402, 1
+	setmetatile 2, 24, 402, 1
+	setmetatile 3, 24, 774, 1
+	setmetatile 4, 24, 775, 1
+	setmetatile 5, 24, 775, 1
+	setmetatile 6, 24, 775, 1
+	setmetatile 7, 24, 776, 1
+	setmetatile 8, 24, 184, 0
+	setmetatile 27, 24, 184, 0
+	setmetatile 28, 24, 184, 0
+	setmetatile 2, 25, 402, 1
+	setmetatile 3, 25, 402, 1
+	setmetatile 4, 25, 402, 1
+	setmetatile 5, 25, 613, 1
+	setmetatile 6, 25, 585, 1
+	setmetatile 7, 25, 483, 1
+	setmetatile 0, 29, 402, 1
+	setmetatile 1, 29, 480, 1
+	setmetatile 2, 29, 481, 1
+	setmetatile 3, 29, 777, 1
+	setmetatile 4, 29, 555, 1
+	setmetatile 5, 29, 613, 1
+	setmetatile 6, 29, 585, 1
+	setmetatile 7, 29, 636, 1
+	setmetatile 18, 29, 622, 0
+	setmetatile 19, 29, 622, 0
+	setmetatile 20, 29, 622, 0
+	setmetatile 21, 29, 622, 0
+	setmetatile 22, 29, 622, 0
+	setmetatile 41, 29, 650, 1
+	setmetatile 42, 29, 402, 1
+	setmetatile 43, 29, 402, 1
+	setmetatile 44, 29, 596, 1
+	setmetatile 45, 29, 597, 1
+	setmetatile 46, 29, 402, 1
+	setmetatile 47, 29, 402, 1
+	setmetatile 0, 30, 402, 1
+	setmetatile 1, 30, 516, 1
+	setmetatile 2, 30, 517, 1
+	setmetatile 3, 30, 518, 1
+	setmetatile 4, 30, 402, 1
+	setmetatile 5, 30, 596, 1
+	setmetatile 6, 30, 597, 1
+	setmetatile 7, 30, 778, 1
+	setmetatile 16, 30, 622, 0
+	setmetatile 17, 30, 622, 0
+	setmetatile 18, 30, 622, 0
+	setmetatile 19, 30, 622, 0
+	setmetatile 20, 30, 622, 0
+	setmetatile 21, 30, 622, 0
+	setmetatile 22, 30, 622, 0
+	setmetatile 23, 30, 779, 0
+	setmetatile 24, 30, 780, 0
+	setmetatile 25, 30, 622, 0
+	setmetatile 26, 30, 622, 0
+	setmetatile 41, 30, 650, 1
+	setmetatile 42, 30, 402, 1
+	setmetatile 43, 30, 402, 1
+	setmetatile 44, 30, 402, 1
+	setmetatile 45, 30, 402, 1
+	setmetatile 46, 30, 402, 1
+	setmetatile 47, 30, 402, 1
+	setmetatile 0, 31, 402, 1
+	setmetatile 1, 31, 554, 1
+	setmetatile 2, 31, 555, 1
+	setmetatile 3, 31, 402, 1
+	setmetatile 4, 31, 402, 1
+	setmetatile 5, 31, 402, 1
+	setmetatile 6, 31, 402, 1
+	setmetatile 7, 31, 636, 1
+	setmetatile 8, 31, 622, 0
+	setmetatile 9, 31, 622, 0
+	setmetatile 10, 31, 622, 0
+	setmetatile 11, 31, 622, 0
+	setmetatile 12, 31, 622, 0
+	setmetatile 13, 31, 622, 0
+	setmetatile 14, 31, 622, 0
+	setmetatile 15, 31, 622, 0
+	setmetatile 16, 31, 622, 0
+	setmetatile 17, 31, 622, 0
+	setmetatile 18, 31, 622, 0
+	setmetatile 19, 31, 622, 0
+	setmetatile 20, 31, 622, 0
+	setmetatile 21, 31, 622, 0
+	setmetatile 22, 31, 622, 0
+	setmetatile 23, 31, 781, 0
+	setmetatile 24, 31, 782, 0
+	setmetatile 25, 31, 622, 0
+	setmetatile 26, 31, 622, 0
+	setmetatile 27, 31, 622, 0
+	setmetatile 28, 31, 622, 0
+	setmetatile 29, 31, 622, 0
+	setmetatile 30, 31, 622, 0
+	setmetatile 31, 31, 622, 0
+	setmetatile 32, 31, 622, 0
+	setmetatile 33, 31, 622, 0
+	setmetatile 34, 31, 622, 0
+	setmetatile 35, 31, 622, 0
+	setmetatile 36, 31, 622, 0
+	setmetatile 37, 31, 622, 0
+	setmetatile 38, 31, 622, 0
+	setmetatile 39, 31, 622, 0
+	setmetatile 40, 31, 622, 0
+	setmetatile 41, 31, 650, 1
+	setmetatile 42, 31, 402, 1
+	setmetatile 43, 31, 402, 1
+	setmetatile 44, 31, 402, 1
+	setmetatile 45, 31, 402, 1
+	setmetatile 46, 31, 402, 1
+	setmetatile 47, 31, 402, 1
+	setmetatile 0, 32, 652, 1
+	setmetatile 1, 32, 783, 1
+	setmetatile 2, 32, 784, 1
+	setmetatile 3, 32, 652, 1
+	setmetatile 4, 32, 652, 1
+	setmetatile 5, 32, 652, 1
+	setmetatile 6, 32, 652, 1
+	setmetatile 7, 32, 659, 1
+	setmetatile 8, 32, 622, 0
+	setmetatile 9, 32, 622, 0
+	setmetatile 10, 32, 622, 0
+	setmetatile 11, 32, 622, 0
+	setmetatile 12, 32, 622, 0
+	setmetatile 13, 32, 622, 0
+	setmetatile 14, 32, 622, 0
+	setmetatile 15, 32, 785, 1
+	setmetatile 16, 32, 619, 1
+	setmetatile 17, 32, 620, 1
+	setmetatile 18, 32, 786, 1
+	setmetatile 19, 32, 661, 1
+	setmetatile 20, 32, 661, 1
+	setmetatile 21, 32, 661, 1
+	setmetatile 22, 32, 662, 1
+	setmetatile 23, 32, 787, 0
+	setmetatile 24, 32, 788, 0
+	setmetatile 25, 32, 622, 0
+	setmetatile 26, 32, 622, 0
+	setmetatile 27, 32, 622, 0
+	setmetatile 28, 32, 622, 0
+	setmetatile 29, 32, 622, 0
+	setmetatile 30, 32, 622, 0
+	setmetatile 31, 32, 622, 0
+	setmetatile 32, 32, 622, 0
+	setmetatile 33, 32, 622, 0
+	setmetatile 34, 32, 622, 0
+	setmetatile 35, 32, 622, 0
+	setmetatile 36, 32, 622, 0
+	setmetatile 37, 32, 622, 0
+	setmetatile 38, 32, 622, 0
+	setmetatile 39, 32, 622, 0
+	setmetatile 40, 32, 622, 0
+	setmetatile 41, 32, 665, 1
+	setmetatile 42, 32, 652, 1
+	setmetatile 43, 32, 652, 1
+	setmetatile 44, 32, 652, 1
+	setmetatile 45, 32, 652, 1
+	setmetatile 46, 32, 652, 1
+	setmetatile 47, 32, 652, 1
+	setmetatile 0, 33, 661, 1
+	setmetatile 1, 33, 661, 1
+	setmetatile 2, 33, 661, 1
+	setmetatile 3, 33, 661, 1
+	setmetatile 4, 33, 661, 1
+	setmetatile 5, 33, 661, 1
+	setmetatile 6, 33, 661, 1
+	setmetatile 7, 33, 662, 1
+	setmetatile 8, 33, 622, 0
+	setmetatile 9, 33, 622, 0
+	setmetatile 10, 33, 622, 0
+	setmetatile 11, 33, 622, 0
+	setmetatile 12, 33, 622, 0
+	setmetatile 13, 33, 622, 0
+	setmetatile 14, 33, 622, 0
+	setmetatile 15, 33, 637, 1
+	setmetatile 16, 33, 789, 1
+	setmetatile 17, 33, 790, 1
+	setmetatile 18, 33, 791, 1
+	setmetatile 22, 33, 679, 1
+	setmetatile 23, 33, 792, 0
+	setmetatile 24, 33, 793, 0
+	setmetatile 25, 33, 661, 1
+	setmetatile 26, 33, 662, 1
+	setmetatile 27, 33, 622, 0
+	setmetatile 28, 33, 622, 0
+	setmetatile 29, 33, 622, 0
+	setmetatile 30, 33, 794, 1
+	setmetatile 31, 33, 795, 1
+	setmetatile 32, 33, 796, 1
+	setmetatile 33, 33, 797, 1
+	setmetatile 34, 33, 622, 0
+	setmetatile 35, 33, 622, 0
+	setmetatile 36, 33, 622, 0
+	setmetatile 37, 33, 622, 0
+	setmetatile 38, 33, 622, 0
+	setmetatile 39, 33, 622, 0
+	setmetatile 40, 33, 622, 0
+	setmetatile 41, 33, 660, 1
+	setmetatile 42, 33, 661, 1
+	setmetatile 43, 33, 661, 1
+	setmetatile 44, 33, 661, 1
+	setmetatile 45, 33, 661, 1
+	setmetatile 46, 33, 661, 1
+	setmetatile 47, 33, 661, 1
+	setmetatile 7, 34, 798, 1
+	setmetatile 8, 34, 799, 1
+	setmetatile 9, 34, 800, 1
+	setmetatile 10, 34, 801, 1
+	setmetatile 11, 34, 802, 1
+	setmetatile 12, 34, 799, 1
+	setmetatile 13, 34, 800, 1
+	setmetatile 14, 34, 801, 1
+	setmetatile 15, 34, 802, 1
+	setmetatile 16, 34, 803, 1
+	setmetatile 26, 34, 804, 1
+	setmetatile 27, 34, 802, 1
+	setmetatile 28, 34, 799, 1
+	setmetatile 29, 34, 800, 1
+	setmetatile 30, 34, 805, 1
+	setmetatile 31, 34, 806, 1
+	setmetatile 32, 34, 807, 1
+	setmetatile 33, 34, 808, 1
+	setmetatile 34, 34, 801, 1
+	setmetatile 35, 34, 802, 1
+	setmetatile 36, 34, 799, 1
+	setmetatile 37, 34, 800, 1
+	setmetatile 38, 34, 801, 1
+	setmetatile 39, 34, 802, 1
+	setmetatile 40, 34, 799, 1
+	setmetatile 41, 34, 809, 1
 	return
 
 BalugaonTenth_Movement_1:
@@ -896,119 +898,125 @@ BalugaonTenth_Text_50:
 	.string "It’s underlined, three times.$"
 
 BalugaonTenth_Text_51:
-	.string "Seven left, aren’t there. You’d have\n"
-	.string "been going anyway.$"
+	.string "She isn’t on the League’s list. They’ve\n"
+	.string "crossed her off. …I like THIS list\l"
+	.string "better.$"
 
 BalugaonTenth_Text_52:
+	.string "There’s only the two left, on theirs.\n"
+	.string "Delhi, and that one up at the top. Go\l"
+	.string "and see who you like, on the way.$"
+
+BalugaonTenth_Text_53:
 	.string "Take the big bottle.$"
 
-BalugaonTenth_Movement_53:
+BalugaonTenth_Movement_54:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonTenth_Text_54:
+BalugaonTenth_Text_55:
 	.string "Somebody rang from Puri. Then somebody\n"
 	.string "rang from Konark. They’ve all been out\l"
 	.string "in the road since then, with their\l"
 	.string "umbrellas up.$"
 
-BalugaonTenth_Text_55:
+BalugaonTenth_Text_56:
 	.string "Don’t look at it. You’re all LOOKING at\n"
 	.string "it.$"
 
-BalugaonTenth_Movement_56:
+BalugaonTenth_Movement_57:
 	walk_in_place_faster_up
 	step_end
 
-BalugaonTenth_Text_57:
+BalugaonTenth_Text_58:
 	.string "That was one!$"
 
-BalugaonTenth_Movement_58:
+BalugaonTenth_Movement_59:
 	walk_in_place_faster_right
 	step_end
 
-BalugaonTenth_Text_59:
+BalugaonTenth_Text_60:
 	.string "That was a bird.$"
 
-BalugaonTenth_Movement_60:
+BalugaonTenth_Movement_61:
 	walk_in_place_faster_left
 	step_end
 
-BalugaonTenth_Text_61:
+BalugaonTenth_Text_62:
 	.string "Nobody move.$"
 
-BalugaonTenth_Text_62:
+BalugaonTenth_Text_63:
 	.string "Aja puts his umbrella down.$"
 
-BalugaonTenth_Text_63:
+BalugaonTenth_Text_64:
 	.string "It goes all the way along the road, and\n"
 	.string "round the corner. It sounds like\l"
 	.string "somebody clapping, very slowly, who’s\l"
 	.string "got nothing else to do all day.$"
 
-BalugaonTenth_Movement_64:
-	jump_down
-	step_end
-
 BalugaonTenth_Movement_65:
 	jump_down
 	step_end
 
-BalugaonTenth_Text_66:
+BalugaonTenth_Movement_66:
+	jump_down
+	step_end
+
+BalugaonTenth_Text_67:
 	.string "IT’S IN MY MOUTH! IT’S IN MY MOUTH!$"
 
-BalugaonTenth_Movement_67:
+BalugaonTenth_Movement_68:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonTenth_Text_68:
+BalugaonTenth_Text_69:
 	.string "My HAIR! …Oh, who CARES!$"
 
-BalugaonTenth_Movement_69:
+BalugaonTenth_Movement_70:
 	walk_left
 	walk_left
 	step_end
 
-BalugaonTenth_Text_70:
+BalugaonTenth_Text_71:
 	.string "Kalia’s gone. He’s lying down in his\n"
 	.string "field, on his back, with his arms out. You\l"
 	.string "can only see his toes.$"
 
-BalugaonTenth_Text_71:
+BalugaonTenth_Text_72:
 	.string "There’s somebody at the end of the\n"
 	.string "pier. He’s got off the boat. He hasn’t\l"
 	.string "come any nearer.$"
 
-BalugaonTenth_Movement_72:
+BalugaonTenth_Movement_73:
 	walk_in_place_faster_down
 	step_end
 
-BalugaonTenth_Text_73:
+BalugaonTenth_Text_74:
 	.string "Hold that. No, hold it. Hold my bag.$"
-
-BalugaonTenth_Movement_74:
-	walk_down
-	walk_down
-	walk_down
-	step_end
 
 BalugaonTenth_Movement_75:
 	walk_down
 	walk_down
 	walk_down
+	step_end
+
+BalugaonTenth_Movement_76:
+	walk_down
+	walk_down
+	walk_down
 	walk_down
 	step_end
 
-BalugaonTenth_Text_76:
+BalugaonTenth_Text_77:
 	.string "She goes right down to the end. She’s\n"
 	.string "the only one in Odisha who’s still got\l"
 	.string "her umbrella up. She puts it over him.$"
 
-BalugaonTenth_Text_77:
+BalugaonTenth_Text_78:
 	.string "You can’t hear what she says. It looks\n"
 	.string "as if it’s about lunch.$"
 
-BalugaonTenth_Text_78:
+BalugaonTenth_Text_79:
 	.string "It rains for nine days. The well says\n"
 	.string "“plosh”. The bus goes by with its wipers\l"
 	.string "on, on purpose, backwards and forwards.\l"
@@ -1016,17 +1024,17 @@ BalugaonTenth_Text_78:
 	.string "round the fields in the mornings, and he\l"
 	.string "doesn’t talk, and nobody minds.$"
 
-BalugaonTenth_Text_79:
+BalugaonTenth_Text_80:
 	.string "Kalia went up to his door on the third\n"
 	.string "day. He stood there in his boots. He\l"
 	.string "said, “It’ll be late. It’s only late.” And\l"
 	.string "he gave him a bag of seed to hold.$"
 
-BalugaonTenth_Text_80:
+BalugaonTenth_Text_81:
 	.string "On the tenth, the telephone rings in\n"
 	.string "the hall. It’s Barsha.$"
 
-BalugaonTenth_Text_81:
+BalugaonTenth_Text_82:
 	.string "It’s all that warm water. A whole summer\n"
 	.string "of it, lying there, with nothing to stir\l"
 	.string "it up. It’s all coming at once. It’s…\l"
@@ -1034,10 +1042,10 @@ BalugaonTenth_Text_81:
 	.string "the wall, and I’ve laid this one on the\l"
 	.string "top of it.$"
 
-BalugaonTenth_Text_82:
+BalugaonTenth_Text_83:
 	.string "I can only see one line.$"
 
-BalugaonTenth_Text_83:
+BalugaonTenth_Text_84:
 	.string "It’s signal ten. It’s tonight. You’ve got\n"
 	.string "until dark. I’m telling you EARLY. Do you\l"
 	.string "hear me? This time, I’m telling you early.$"

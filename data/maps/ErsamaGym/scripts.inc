@@ -1,11 +1,25 @@
 @ Written by world/build.py. Edit world/, not this file.
 ErsamaGym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, ErsamaGym_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, ErsamaGym_OnLoad
 	.byte 0
+
+ErsamaGym_OnTransition:
+	setflag FLAG_TEMP_12
+	call_if_ge VAR_ACT1_STATE, ACT1_HOME, ErsamaGym_EventScript_Show_TEMP_12
+	end
 
 ErsamaGym_OnLoad:
 	call_if_ge VAR_ACT1_STATE, ACT1_SEAL23, ErsamaGym_EventScript_Alt_drawn
 	end
+
+ErsamaGym_EventScript_Show_TEMP_12::
+	goto_if_ge VAR_ACT1_STATE, ACT1_COUNT, ErsamaGym_EventScript_Show_TEMP_12No
+	clearflag FLAG_TEMP_12
+	return
+
+ErsamaGym_EventScript_Show_TEMP_12No::
+	return
 
 ErsamaGym_EventScript_Door0_0::
 	lockall
@@ -531,18 +545,45 @@ ErsamaGym_EventScript_Ananya::
 	setvar VAR_LAST_TALKED, LOCALID_ERSAMA_GYM_ANANYA
 	trainerbattle_no_intro TRAINER_CH_ANANYA2, ErsamaGym_Text_90
 	delay 30
+	goto_if_unset FLAG_CH_ANANYALETTER, ErsamaGym_EventScript_Ananya_chalk
 	setspeaker NULL
 	msgbox ErsamaGym_Text_91, MSGBOX_DEFAULT
-	delay 20
+	delay 40
 	setspeaker Name_Ananya
 	msgbox ErsamaGym_Text_92, MSGBOX_DEFAULT
+	closemessage
+	delay 80
 	setspeaker NULL
 	msgbox ErsamaGym_Text_93, MSGBOX_DEFAULT
 	delay 30
 	setspeaker Name_Ananya
 	msgbox ErsamaGym_Text_94, MSGBOX_DEFAULT
+	delay 60
+	setspeaker Name_Ananya
+	msgbox ErsamaGym_Text_95, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_ERSAMA_GYM_ANANYA, ErsamaGym_Movement_95
+	delay 80
+	setspeaker NULL
+	msgbox ErsamaGym_Text_96, MSGBOX_DEFAULT
+ErsamaGym_EventScript_Ananya_chalk::
+	goto_if_unset FLAG_CH_SEAL22, ErsamaGym_EventScript_Ananya_stub
+	setspeaker NULL
+	msgbox ErsamaGym_Text_97, MSGBOX_DEFAULT
+	delay 20
+	setspeaker Name_Ananya
+	msgbox ErsamaGym_Text_98, MSGBOX_DEFAULT
+	goto ErsamaGym_EventScript_Ananya_more
+ErsamaGym_EventScript_Ananya_stub::
+	setspeaker NULL
+	msgbox ErsamaGym_Text_99, MSGBOX_DEFAULT
+ErsamaGym_EventScript_Ananya_more::
+	setspeaker NULL
+	msgbox ErsamaGym_Text_100, MSGBOX_DEFAULT
+	delay 30
+	setspeaker Name_Ananya
+	msgbox ErsamaGym_Text_101, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ERSAMA_GYM_ANANYA, ErsamaGym_Movement_102
 	waitmovement 0
 	delay 60
 	playse SE_CLICK
@@ -554,10 +595,10 @@ ErsamaGym_EventScript_Ananya::
 	playse SE_CLICK
 	delay 80
 	setspeaker NULL
-	msgbox ErsamaGym_Text_96, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_103, MSGBOX_DEFAULT
 	delay 30
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_97, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_104, MSGBOX_DEFAULT
 	closemessage
 	delay 80
 	playse SE_BANG
@@ -565,24 +606,24 @@ ErsamaGym_EventScript_Ananya::
 	playse SE_BANG
 	delay 90
 	setspeaker NULL
-	msgbox ErsamaGym_Text_98, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_105, MSGBOX_DEFAULT
 	delay 60
 	setspeaker NULL
-	msgbox ErsamaGym_Text_99, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_106, MSGBOX_DEFAULT
 	closemessage
 	delay 120
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_100, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_107, MSGBOX_DEFAULT
 	delay 40
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_101, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_108, MSGBOX_DEFAULT
 	closemessage
 	delay 30
 	setspeaker NULL
-	msgbox ErsamaGym_Text_102, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_109, MSGBOX_DEFAULT
 	setspeaker NULL
 	playfanfare MUS_OBTAIN_BADGE
-	message ErsamaGym_Text_103
+	message ErsamaGym_Text_110
 	waitfanfare
 	waitmessage
 	waitbuttonpress
@@ -595,34 +636,34 @@ ErsamaGym_EventScript_Ananya_tm::
 	goto_if_eq VAR_RESULT, FALSE, ErsamaGym_EventScript_Ananya_bagfull
 	setflag FLAG_CH_TM_ANANYA
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_104, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_111, MSGBOX_DEFAULT
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_105, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_112, MSGBOX_DEFAULT
 	delay 20
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_106, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_113, MSGBOX_DEFAULT
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_107, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_114, MSGBOX_DEFAULT
 	release
 	end
 ErsamaGym_EventScript_Ananya_bagfull::
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_108, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_115, MSGBOX_DEFAULT
 	release
 	end
 ErsamaGym_EventScript_Ananya_after::
 	goto_if_unset FLAG_CH_TM_ANANYA, ErsamaGym_EventScript_Ananya_tm
 	goto_if_ge VAR_ACT1_STATE, ACT1_SAFE, ErsamaGym_EventScript_Ananya_after2
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_109, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_116, MSGBOX_DEFAULT
 	release
 	end
 ErsamaGym_EventScript_Ananya_after2::
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_110, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_117, MSGBOX_DEFAULT
 	delay 20
 	setspeaker Name_Ananya
-	msgbox ErsamaGym_Text_111, MSGBOX_DEFAULT
+	msgbox ErsamaGym_Text_118, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1111,60 +1152,88 @@ ErsamaGym_Text_90:
 	.string "Yes. …YES! Oh, I do beg your pardon.$"
 
 ErsamaGym_Text_91:
-	.string "You give her the chalk.$"
+	.string "There’s something else. It’s been in\n"
+	.string "your bag since the train. It only had to\l"
+	.string "come forty minutes.$"
 
 ErsamaGym_Text_92:
+	.string "That’s my writing. …I ruled the lines\n"
+	.string "first.$"
+
+ErsamaGym_Text_93:
+	.string "It isn’t very long. She reads it for a\n"
+	.string "while.$"
+
+ErsamaGym_Text_94:
+	.string "“Is there a test to be you?”$"
+
+ErsamaGym_Text_95:
+	.string "There is. I wrote it. I set it for YOU.$"
+
+ErsamaGym_Text_96:
+	.string "She folds it up, the way that it was\n"
+	.string "folded.$"
+
+ErsamaGym_Text_97:
+	.string "You give her the chalk.$"
+
+ErsamaGym_Text_98:
 	.string "Agnimitra’s. Is he…? Is she…? Good.\n"
 	.string "Good.$"
 
-ErsamaGym_Text_93:
+ErsamaGym_Text_99:
+	.string "She’s got a stub of chalk. It’s been up\n"
+	.string "her good sleeve the whole time.$"
+
+ErsamaGym_Text_100:
 	.string "There’s about enough for one more. She\n"
 	.string "turns it over, and over. It gets all down\l"
 	.string "her good sleeve.$"
 
-ErsamaGym_Text_94:
+ErsamaGym_Text_101:
 	.string "You do it so you’ll know that you’ve\n"
 	.string "been. That’s all it’s for.$"
 
-ErsamaGym_Movement_95:
+ErsamaGym_Movement_102:
 	walk_in_place_faster_up
 	step_end
 
-ErsamaGym_Text_96:
+ErsamaGym_Text_103:
 	.string "It’s not very straight. It’s got a\n"
 	.string "handle.$"
 
-ErsamaGym_Text_97:
+ErsamaGym_Text_104:
 	.string "There. …That’s silly. That’s a very silly\n"
 	.string "thing to have done. I’m thirty-two.$"
 
-ErsamaGym_Text_98:
+ErsamaGym_Text_105:
 	.string "Somebody’s knocked. On the other side.$"
 
-ErsamaGym_Text_99:
+ErsamaGym_Text_106:
 	.string "“IS IT OPEN?” It’s Tuku.$"
 
-ErsamaGym_Text_100:
+ErsamaGym_Text_107:
 	.string "…Yes.$"
 
-ErsamaGym_Text_101:
+ErsamaGym_Text_108:
 	.string "Yes. It’s open. Come in. Come IN! Mind\n"
 	.string "the step!$"
 
-ErsamaGym_Text_102:
+ErsamaGym_Text_109:
 	.string "You can hear him running, all the way\n"
 	.string "round the end of the wall.$"
 
-ErsamaGym_Text_103:
-	.string "{PLAYER} received the Door Seal from Ms\n"
-	.string "Mohanty!$"
+ErsamaGym_Text_110:
+	.string "{PLAYER} has been through the last\n"
+	.string "door!$"
 
-ErsamaGym_Text_104:
-	.string "Twenty-three. I’ve got to write that\n"
-	.string "down, and there isn’t a box for it. The\l"
-	.string "form stops at sixteen.$"
+ErsamaGym_Text_111:
+	.string "You’ve got eighteen. That’s all that\n"
+	.string "there are, on the list. I’ve got to write\l"
+	.string "this one down as well, and there isn’t a\l"
+	.string "box for it.$"
 
-ErsamaGym_Text_105:
+ErsamaGym_Text_112:
 	.string "Captain Tarangini’s sent word. She’s off\n"
 	.string "Paradip. She’s found where it’s lying,\l"
 	.string "and she can’t go down to it. She says\l"
@@ -1172,31 +1241,31 @@ ErsamaGym_Text_105:
 	.string "says, “Bring the one who’s got the\l"
 	.string "song.”$"
 
-ErsamaGym_Text_106:
+ErsamaGym_Text_113:
 	.string "They’re all there. All five of the ones\n"
 	.string "you took a cord from. They’ve got\l"
 	.string "something on their minds.$"
 
-ErsamaGym_Text_107:
+ErsamaGym_Text_114:
 	.string "I’ll stay here. Somebody has to sit up\n"
 	.string "with this one. …It’s OPEN, you know.$"
 
-ErsamaGym_Text_108:
+ErsamaGym_Text_115:
 	.string "You’ve no room in your bag. I do\n"
 	.string "understand. I’ve thirty-one doors.$"
 
-ErsamaGym_Text_109:
+ErsamaGym_Text_116:
 	.string "Go on. Paradip. It’s the crane end. I’ll\n"
 	.string "leave the lamp in the window. There isn’t\l"
 	.string "a window. I’ll leave it in the wall.$"
 
-ErsamaGym_Text_110:
+ErsamaGym_Text_117:
 	.string "There were ninety-four of them, on this\n"
 	.string "side. It came round the end, and we’d\l"
 	.string "put a door on it. A real one. Boudh’s. It\l"
 	.string "shut like a bank.$"
 
-ErsamaGym_Text_111:
+ErsamaGym_Text_118:
 	.string "I counted them in the morning. I kept on\n"
 	.string "counting them. They thought that it\l"
 	.string "was a game.$"

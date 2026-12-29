@@ -414,12 +414,12 @@ CoastRoad_EventScript_Sign11::
 	end
 
 CoastRoad_EventScript_Alt_gone::
-	setmetatile 55, 21, 308, 0
-	setmetatile 56, 21, 308, 0
-	setmetatile 55, 22, 308, 0
-	setmetatile 56, 22, 308, 0
-	setmetatile 55, 23, 308, 0
-	setmetatile 56, 23, 308, 0
+	setmetatile 55, 21, 306, 0
+	setmetatile 56, 21, 306, 0
+	setmetatile 55, 22, 306, 0
+	setmetatile 56, 22, 306, 0
+	setmetatile 55, 23, 306, 0
+	setmetatile 56, 23, 306, 0
 	return
 
 CoastRoad_Text_1:

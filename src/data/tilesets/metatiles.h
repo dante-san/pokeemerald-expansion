@@ -880,5 +880,17 @@ const u16 gMetatiles_KinSteel[] = INCBIN_U16("data/tilesets/primary/kin_steel/me
 const u16 gMetatileAttributes_KinSteel[] = INCBIN_U16("data/tilesets/primary/kin_steel/metatile_attributes.bin");
 const u16 gMetatiles_KinSteelB[] = INCBIN_U16("data/tilesets/secondary/kin_steel_b/metatiles.bin");
 const u16 gMetatileAttributes_KinSteelB[] = INCBIN_U16("data/tilesets/secondary/kin_steel_b/metatile_attributes.bin");
+const u16 gMetatiles_Round[] = INCBIN_U16("data/tilesets/primary/round/metatiles.bin");
+const u16 gMetatileAttributes_Round[] = INCBIN_U16("data/tilesets/primary/round/metatile_attributes.bin");
+const u16 gMetatiles_RoundB[] = INCBIN_U16("data/tilesets/secondary/round_b/metatiles.bin");
+const u16 gMetatileAttributes_RoundB[] = INCBIN_U16("data/tilesets/secondary/round_b/metatile_attributes.bin");
+const u16 gMetatiles_NuaKulaIn[] = INCBIN_U16("data/tilesets/primary/nua_kula_in/metatiles.bin");
+const u16 gMetatileAttributes_NuaKulaIn[] = INCBIN_U16("data/tilesets/primary/nua_kula_in/metatile_attributes.bin");
+const u16 gMetatiles_NuaKulaInB[] = INCBIN_U16("data/tilesets/secondary/nua_kula_in_b/metatiles.bin");
+const u16 gMetatileAttributes_NuaKulaInB[] = INCBIN_U16("data/tilesets/secondary/nua_kula_in_b/metatile_attributes.bin");
+const u16 gMetatiles_NuaKula[] = INCBIN_U16("data/tilesets/primary/nua_kula/metatiles.bin");
+const u16 gMetatileAttributes_NuaKula[] = INCBIN_U16("data/tilesets/primary/nua_kula/metatile_attributes.bin");
+const u16 gMetatiles_NuaKulaB[] = INCBIN_U16("data/tilesets/secondary/nua_kula_b/metatiles.bin");
+const u16 gMetatileAttributes_NuaKulaB[] = INCBIN_U16("data/tilesets/secondary/nua_kula_b/metatile_attributes.bin");
 // [/chakra metatiles]
 // [chakra-end]

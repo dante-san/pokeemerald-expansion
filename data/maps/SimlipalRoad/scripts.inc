@@ -913,10 +913,11 @@ SimlipalRoad_Text_69:
 	.string "it all. Know what this is, behind me?”$"
 
 SimlipalRoad_Text_70:
-	.string "It’s a TREE! With a STAIR in it! And\n"
-	.string "there’s a whole town on top, with a\l"
-	.string "school, and a market, and a man who’s\l"
-	.string "been cross about a goat since spring.$"
+	.string "It’s a TREE! ONE tree! With a STAIR in\n"
+	.string "it! And there’s a whole town in the top\l"
+	.string "of it, with a school, and a market, and a\l"
+	.string "man who’s been cross about a goat since\l"
+	.string "spring.$"
 
 SimlipalRoad_Text_71:
 	.string "Who TOLD you? Was it Haladhar? It was\n"
@@ -1070,10 +1071,10 @@ SimlipalRoad_Text_101:
 	.string "MAP.$"
 
 SimlipalRoad_Text_102:
-	.string "Three trees. One was the school. “It\n"
-	.string "was a Sunday, Baha.” Everybody told me\l"
-	.string "that. They came down all these stairs\l"
-	.string "to tell me that.$"
+	.string "Four trunks, she had. He took three. One\n"
+	.string "was the school. “It was a Sunday, Baha.”\l"
+	.string "Everybody told me that. They came down\l"
+	.string "all these stairs to tell me that.$"
 
 SimlipalRoad_Text_103:
 	.string "It was only a Sunday because he was a\n"

@@ -722,6 +722,16 @@ const u32 gTrainerFrontPic_ChakraPickerM[] = INCGFX_U32("graphics/trainers/front
 const u16 gTrainerPalette_ChakraPickerM[] = INCGFX_U16("graphics/trainers/front_pics/chakra_picker_m.png", ".gbapal");
 const u32 gTrainerFrontPic_ChakraEngineerF[] = INCGFX_U32("graphics/trainers/front_pics/chakra_engineer_f.png", ".4bpp.smol");
 const u16 gTrainerPalette_ChakraEngineerF[] = INCGFX_U16("graphics/trainers/front_pics/chakra_engineer_f.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraAbhiram[] = INCGFX_U32("graphics/trainers/front_pics/chakra_abhiram.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraAbhiram[] = INCGFX_U16("graphics/trainers/front_pics/chakra_abhiram.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraLakshman[] = INCGFX_U32("graphics/trainers/front_pics/chakra_lakshman.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraLakshman[] = INCGFX_U16("graphics/trainers/front_pics/chakra_lakshman.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraSarada[] = INCGFX_U32("graphics/trainers/front_pics/chakra_sarada.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraSarada[] = INCGFX_U16("graphics/trainers/front_pics/chakra_sarada.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraNirupama[] = INCGFX_U32("graphics/trainers/front_pics/chakra_nirupama.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraNirupama[] = INCGFX_U16("graphics/trainers/front_pics/chakra_nirupama.png", ".gbapal");
+const u32 gTrainerFrontPic_ChakraRebati[] = INCGFX_U32("graphics/trainers/front_pics/chakra_rebati.png", ".4bpp.smol");
+const u16 gTrainerPalette_ChakraRebati[] = INCGFX_U16("graphics/trainers/front_pics/chakra_rebati.png", ".gbapal");
 // [/chakra pics]
 
 // The first two parameters invoke a front pic and palette by
@@ -1701,6 +1711,26 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_CHAKRA_ENGINEER_F] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraEngineerF, gTrainerPalette_ChakraEngineerF),
+    },
+    [TRAINER_PIC_CHAKRA_ABHIRAM] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraAbhiram, gTrainerPalette_ChakraAbhiram),
+    },
+    [TRAINER_PIC_CHAKRA_LAKSHMAN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraLakshman, gTrainerPalette_ChakraLakshman),
+    },
+    [TRAINER_PIC_CHAKRA_SARADA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraSarada, gTrainerPalette_ChakraSarada),
+    },
+    [TRAINER_PIC_CHAKRA_NIRUPAMA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraNirupama, gTrainerPalette_ChakraNirupama),
+    },
+    [TRAINER_PIC_CHAKRA_REBATI] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_ChakraRebati, gTrainerPalette_ChakraRebati),
     },
 // [/chakra pictable]
 };

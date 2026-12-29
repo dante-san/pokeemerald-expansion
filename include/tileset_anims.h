@@ -101,6 +101,8 @@ void InitTilesetAnim_Ladakh(void);
 void InitTilesetAnim_Dhanushkodi(void);
 void InitTilesetAnim_Andamans(void);
 void InitTilesetAnim_Ersama(void);
+void InitTilesetAnim_Round(void);
+void InitTilesetAnim_NuaKula(void);
 // [/chakra anims]
 
 #endif // GUARD_TILESET_ANIMS_H

@@ -1603,28 +1603,37 @@ Paradip_EventScript_Board::
 	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL23, Paradip_EventScript_Quay
 Paradip_EventScript_Board_old::
 	goto_if_set FLAG_CH_ABOARD, Paradip_EventScript_Board_again
+	goto_if_ge VAR_ACT1_STATE, ACT1_SEAL9, Paradip_EventScript_Board_round
+	goto_if_set FLAG_CH_ROUND, Paradip_EventScript_Board_round
 	setspeaker Name_Rukmini
 	msgbox Paradip_Text_255, MSGBOX_DEFAULT
+	setspeaker Name_Rukmini
+	msgbox Paradip_Text_256, MSGBOX_DEFAULT
+	release
+	end
+Paradip_EventScript_Board_round::
+	setspeaker Name_Rukmini
+	msgbox Paradip_Text_257, MSGBOX_DEFAULT
 	closemessage
 	playse SE_PC_ON
 	delay 60
 	setspeaker NULL
-	msgbox Paradip_Text_256, MSGBOX_DEFAULT
+	msgbox Paradip_Text_258, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Paradip_Text_257, MSGBOX_DEFAULT
+	msgbox Paradip_Text_259, MSGBOX_DEFAULT
 	closemessage
 	delay 30
 	setspeaker Name_Rukmini
-	msgbox Paradip_Text_258, MSGBOX_DEFAULT
+	msgbox Paradip_Text_260, MSGBOX_DEFAULT
 	setspeaker Name_Rukmini
-	msgbox Paradip_Text_259, MSGBOX_DEFAULT
+	msgbox Paradip_Text_261, MSGBOX_DEFAULT
 Paradip_EventScript_Board_again::
 	setspeaker NULL
-	msgbox Paradip_Text_260, MSGBOX_YESNO
+	msgbox Paradip_Text_262, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Board_no
 	setflag FLAG_CH_ABOARD
 	setspeaker Name_Rukmini
-	msgbox Paradip_Text_261, MSGBOX_DEFAULT
+	msgbox Paradip_Text_263, MSGBOX_DEFAULT
 	closemessage
 	fadeoutbgm 4
 	fadescreen FADE_TO_BLACK
@@ -1642,7 +1651,7 @@ Paradip_EventScript_Board_again::
 	end
 Paradip_EventScript_Board_no::
 	setspeaker Name_Rukmini
-	msgbox Paradip_Text_262, MSGBOX_DEFAULT
+	msgbox Paradip_Text_264, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1651,19 +1660,19 @@ Paradip_EventScript_Quay::
 	goto_if_set FLAG_CH_QUAY, Paradip_EventScript_Quay_again
 	setflag FLAG_CH_QUAY
 	setspeaker Name_Rukmini
-	msgbox Paradip_Text_263, MSGBOX_DEFAULT
-	setspeaker Name_Rukmini
-	msgbox Paradip_Text_264, MSGBOX_DEFAULT
-	setspeaker Name_Rukmini
 	msgbox Paradip_Text_265, MSGBOX_DEFAULT
+	setspeaker Name_Rukmini
+	msgbox Paradip_Text_266, MSGBOX_DEFAULT
+	setspeaker Name_Rukmini
+	msgbox Paradip_Text_267, MSGBOX_DEFAULT
 Paradip_EventScript_Quay_again::
 	setspeaker NULL
-	msgbox Paradip_Text_266, MSGBOX_YESNO
+	msgbox Paradip_Text_268, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Quay_no
 	setflag FLAG_CH_ABOARD
 	setflag FLAG_CH_JWATCH
 	setspeaker Name_Rukmini
-	msgbox Paradip_Text_267, MSGBOX_DEFAULT
+	msgbox Paradip_Text_269, MSGBOX_DEFAULT
 	closemessage
 	fadeoutbgm 4
 	fadescreen FADE_TO_BLACK
@@ -1678,7 +1687,7 @@ Paradip_EventScript_Quay_again::
 	end
 Paradip_EventScript_Quay_down::
 	setspeaker NULL
-	msgbox Paradip_Text_268, MSGBOX_YESNO
+	msgbox Paradip_Text_270, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Quay_no
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -1691,15 +1700,15 @@ Paradip_EventScript_Quay_down::
 	end
 Paradip_EventScript_Quay_no::
 	setspeaker Name_Rukmini
-	msgbox Paradip_Text_269, MSGBOX_DEFAULT
+	msgbox Paradip_Text_271, MSGBOX_DEFAULT
 	release
 	end
 
 Paradip_EventScript_SongAsk::
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_270, MSGBOX_DEFAULT
+	msgbox Paradip_Text_272, MSGBOX_DEFAULT
 	setspeaker NULL
-	msgbox Paradip_Text_271, MSGBOX_YESNO
+	msgbox Paradip_Text_273, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Basanti_no_SongAsk
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -1712,13 +1721,13 @@ Paradip_EventScript_SongAsk::
 
 Paradip_EventScript_SongAfter::
 	setspeaker Name_Basanti
-	msgbox Paradip_Text_272, MSGBOX_DEFAULT
+	msgbox Paradip_Text_274, MSGBOX_DEFAULT
 	release
 	end
 
 Paradip_EventScript_SongAfter2::
 	setspeaker Name_Biswa
-	msgbox Paradip_Text_273, MSGBOX_DEFAULT
+	msgbox Paradip_Text_275, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1726,28 +1735,28 @@ Paradip_EventScript_Sit::
 	lockall
 	fadeoutbgm 4
 	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, Paradip_Movement_274
+	applymovement LOCALID_CAMERA, Paradip_Movement_276
 	waitmovement 0
 	delay 90
 	setspeaker NULL
-	msgbox Paradip_Text_275, MSGBOX_DEFAULT
+	msgbox Paradip_Text_277, MSGBOX_DEFAULT
 	closemessage
 	delay 60
 	random 3
 	goto_if_ne VAR_RESULT, 0, Paradip_EventScript_Sit_alone
 	addobject LOCALID_PARADIP_GUEST
-	applymovement LOCALID_PARADIP_GUEST, Paradip_Movement_276
+	applymovement LOCALID_PARADIP_GUEST, Paradip_Movement_278
 	waitmovement 0
 	waitse
 	playmoncry SPECIES_FRILLISH, CRY_MODE_FAINT
 	waitmoncry
 	delay 40
 	setspeaker NULL
-	msgbox Paradip_Text_277, MSGBOX_YESNO
+	msgbox Paradip_Text_279, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Paradip_EventScript_Sit_still
 	closemessage
 	removeobject LOCALID_PARADIP_GUEST
-	applymovement LOCALID_CAMERA, Paradip_Movement_278
+	applymovement LOCALID_CAMERA, Paradip_Movement_280
 	waitmovement 0
 	special RemoveCameraObject
 	fadeinbgm 4
@@ -1757,12 +1766,12 @@ Paradip_EventScript_Sit::
 	end
 Paradip_EventScript_Sit_still::
 	setspeaker NULL
-	msgbox Paradip_Text_279, MSGBOX_DEFAULT
+	msgbox Paradip_Text_281, MSGBOX_DEFAULT
 	closemessage
 	delay 90
 	removeobject LOCALID_PARADIP_GUEST
 Paradip_EventScript_Sit_alone::
-	applymovement LOCALID_CAMERA, Paradip_Movement_280
+	applymovement LOCALID_CAMERA, Paradip_Movement_282
 	waitmovement 0
 	special RemoveCameraObject
 	special HealPlayerParty
@@ -3011,126 +3020,138 @@ Paradip_Text_254:
 	.string "breakfast.$"
 
 Paradip_Text_255:
+	.string "Shh. She’s out there. I can hear\n"
+	.string "somebody breathing. …I said, d’you want\l"
+	.string "them now? And she said, “Have they been\l"
+	.string "round?”$"
+
+Paradip_Text_256:
+	.string "I said, round WHAT? She only laughed.\n"
+	.string "It’s a train, isn’t it? It’ll be that\l"
+	.string "train. Ten past two, Palashdunguri Halt.\l"
+	.string "Go and get on it. I’ll keep her talking.$"
+
+Paradip_Text_257:
 	.string "You came. Come here. Listen to this. I’ve\n"
 	.string "got sixteen on.$"
 
-Paradip_Text_256:
+Paradip_Text_258:
 	.string "A long hiss. Then a spoon, going round in\n"
 	.string "a cup. Then somebody puts the cup down.$"
 
-Paradip_Text_257:
+Paradip_Text_259:
 	.string "“Paradip crane, this is Jonaki. We’re\n"
 	.string "coming alongside. We’d like to see the\l"
 	.string "one who’s got the lamp seal.”$"
 
-Paradip_Text_258:
+Paradip_Text_260:
 	.string "Eleven months I’ve called her. ELEVEN\n"
 	.string "MONTHS. And she’s got a lovely voice.$"
 
-Paradip_Text_259:
+Paradip_Text_261:
 	.string "She’s on the list, you know. I looked.\n"
 	.string "The League’s list. Number nine. “M.V.\l"
 	.string "Jonaki. No fixed address.” Somebody\l"
 	.string "sends the forms in every single year, on\l"
 	.string "time. The ink’s always wet.$"
 
-Paradip_Text_260:
+Paradip_Text_262:
 	.string "“I can put you down on her. In the cage.\n"
 	.string "I’ve only ever done it with fridges. Do\l"
 	.string "you want to go?”$"
 
-Paradip_Text_261:
+Paradip_Text_263:
 	.string "Hold the bar. Not that bar. That bar.$"
 
-Paradip_Text_262:
+Paradip_Text_264:
 	.string "No. All right. I’ll tell her you’re washing\n"
 	.string "your hair.$"
 
-Paradip_Text_263:
+Paradip_Text_265:
 	.string "There’s five gone down to her already.\n"
 	.string "One at a time. I’ve only ever done it\l"
 	.string "with fridges.$"
 
-Paradip_Text_264:
+Paradip_Text_266:
 	.string "They’ve come from the five corners of\n"
 	.string "the map, and they’ve each got one bag.\l"
 	.string "They stood here in a row, the way people\l"
 	.string "do when they’ve broken something.$"
 
-Paradip_Text_265:
+Paradip_Text_267:
 	.string "I asked the doctor what it was. She\n"
 	.string "said, “It’s not one of us. It’s all of\l"
 	.string "us.” And she got in, and she held the\l"
 	.string "bar.$"
 
-Paradip_Text_266:
+Paradip_Text_268:
 	.string "“She’s on sixteen. She says, have you\n"
 	.string "got the drum? She says, now, or not at\l"
 	.string "all. Are you ready?”$"
 
-Paradip_Text_267:
+Paradip_Text_269:
 	.string "I’ve got my glasses. I’ll be watching.\n"
 	.string "I’ll be up there till you come back, do\l"
 	.string "you hear me? Hold the BAR.$"
 
-Paradip_Text_268:
+Paradip_Text_270:
 	.string "“She’s still out there. She’s not moved.\n"
 	.string "Shall I put you down again?”$"
 
-Paradip_Text_269:
+Paradip_Text_271:
 	.string "All right. Go and do your laces up. It’s\n"
 	.string "not a thing to do with your laces\l"
 	.string "undone.$"
 
-Paradip_Text_270:
+Paradip_Text_272:
 	.string "You’ve got good arms. Come down to the\n"
 	.string "sand with me tomorrow, before it’s light.\l"
 	.string "Jhuna’s coming. She says it’s only for\l"
 	.string "the walk.$"
 
-Paradip_Text_271:
+Paradip_Text_273:
 	.string "Sleep here, and go down with them?$"
 
-Paradip_Text_272:
+Paradip_Text_274:
 	.string "Four baskets. It’s always four, now. I\n"
 	.string "leave the last one at the end of the\l"
 	.string "sand. It’s gone by six, and the basket\l"
 	.string "comes back clean.$"
 
-Paradip_Text_273:
+Paradip_Text_275:
 	.string "There isn’t a gap, any more. It’s a\n"
 	.string "dreadful noise, where the gap was. I\l"
 	.string "wouldn’t change it.$"
 
-Paradip_Movement_274:
-	walk_slow_down
-	walk_slow_down
-	walk_slow_down
-	step_end
-
-Paradip_Text_275:
-	.string "The light goes round. You don’t notice\n"
-	.string "you’re breathing with it till you stop.$"
-
 Paradip_Movement_276:
-	walk_slow_left
-	walk_slow_left
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
 	step_end
 
 Paradip_Text_277:
-	.string "Frillish. It hasn’t seen you. Move?$"
+	.string "The light goes round. You don’t notice\n"
+	.string "you’re breathing with it till you stop.$"
 
 Paradip_Movement_278:
+	walk_slow_left
+	walk_slow_left
+	step_end
+
+Paradip_Text_279:
+	.string "Frillish. It hasn’t seen you. Move?$"
+
+Paradip_Movement_280:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up
 	step_end
 
-Paradip_Text_279:
+Paradip_Text_281:
 	.string "You keep still. So does it. For a while\n"
 	.string "there are two of you.$"
 
-Paradip_Movement_280:
+Paradip_Movement_282:
 	walk_slow_up
 	walk_slow_up
 	walk_slow_up

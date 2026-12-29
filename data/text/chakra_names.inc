@@ -1037,6 +1037,30 @@ Name_Anand8::
 	.string "Anand$"
 Name_Ananya8::
 	.string "Ananya$"
+Name_Abhiram8::
+	.string "Abhiram$"
+Name_Lakshman8::
+	.string "Lakshman$"
+Name_Sarada8::
+	.string "Sarada$"
+Name_Nirupama8::
+	.string "Nirupama$"
+Name_Rebati8::
+	.string "Rebati$"
+Name_Udhab::
+	.string "Udhab$"
+Name_Malati7::
+	.string "Malati$"
+Name_Chitta::
+	.string "Chitta$"
+Name_Abhiram9::
+	.string "Abhiram$"
+Name_Lakshman9::
+	.string "Lakshman$"
+Name_Sarada9::
+	.string "Sarada$"
+Name_Nirupama9::
+	.string "Nirupama$"
 Name_Ismat::
 	.string "Tarangini$"
 Name_Nazir::
@@ -1739,3 +1763,37 @@ Name_Budhan8::
 	.string "Budhan$"
 Name_Baha8::
 	.string "Baha$"
+Name_Veeran7::
+	.string "Veeran$"
+Name_Moomal9::
+	.string "Moomal$"
+Name_Harpreet9::
+	.string "Harpreet$"
+Name_Selvi9::
+	.string "Selvi$"
+Name_Joseph9::
+	.string "Agnimitra$"
+Name_Ananya9::
+	.string "Ms Mohanty$"
+Name_Jeet9::
+	.string "Jeet$"
+Name_Lambodar9::
+	.string "Lambodar$"
+Name_Sukadev::
+	.string "Sukadev$"
+Name_Pranati::
+	.string "Pranati$"
+Name_Alaka::
+	.string "Alaka$"
+Name_Jogesh::
+	.string "Jogesh$"
+Name_Haramani::
+	.string "Haramani$"
+Name_Golak::
+	.string "Golak$"
+Name_Rebati9::
+	.string "Rebati$"
+Name_Punaram9::
+	.string "Punaram$"
+Name_Simran9::
+	.string "Simran$"

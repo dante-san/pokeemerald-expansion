@@ -590,6 +590,62 @@
       "flag": "FLAG_CH_NOPLANT"
     },
     {
+      "local_id": "LOCALID_ROURKELA_ROAD_STEAM",
+      "graphics_id": "OBJ_EVENT_GFX_CH_CAR_STEAM",
+      "x": 20,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOTRAIN"
+    },
+    {
+      "local_id": "LOCALID_ROURKELA_ROAD_COACH1",
+      "graphics_id": "OBJ_EVENT_GFX_CH_CAR_COACH",
+      "x": 20,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOTRAIN"
+    },
+    {
+      "local_id": "LOCALID_ROURKELA_ROAD_COACH2",
+      "graphics_id": "OBJ_EVENT_GFX_CH_CAR_COACH",
+      "x": 20,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOTRAIN"
+    },
+    {
+      "local_id": "LOCALID_ROURKELA_ROAD_COACH3",
+      "graphics_id": "OBJ_EVENT_GFX_CH_CAR_COACH",
+      "x": 20,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0",
+      "flag": "FLAG_CH_NOTRAIN"
+    },
+    {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 36,
       "y": 22,
@@ -857,6 +913,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "RourkelaRoad_EventScript_Sign9"
+    },
+    {
+      "type": "sign",
+      "x": 33,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RourkelaRoad_EventScript_Sign7"
     }
   ]
 }

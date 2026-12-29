@@ -708,6 +708,9 @@ static const u8 sSteps_BalugaonWhole_Gull[] = {31, 23, 29, 27, 27, 27, 27, 27, 2
 static const u8 sSteps_BalugaonWhole_Prasanta7[] = {13, 21, 20, 20, 22, 1, 21, 14, 14, 15, 21, 10, 10, 0};
 static const u8 sSteps_BalugaonWhole_Iravati7[] = {13, 21, 30, 30, 22, 1, 21, 16, 16, 0};
 static const u8 sSteps_BalugaonWhole_Vamsi7[] = {13, 21, 16, 16, 22, 0, 21, 10, 10, 15, 21, 8, 8, 0};
+static const u8 sSteps_RoundSeats_Malati7[] = {14, 21, 24, 24, 22, 6, 21, 8, 8, 0};
+static const u8 sSteps_RoundSeats_Moth[] = {14, 21, 12, 12, 15, 21, 8, 8, 18, 21, 6, 6, 0};
+static const u8 sSteps_RoundPost_Clerk[] = {15, 21, 12, 12, 22, 5, 21, 8, 8, 13, 21, 8, 8, 0};
 static const u8 sSteps_JonakiDeck_Nazir[] = {15, 21, 12, 12, 13, 21, 8, 8, 22, 1, 21, 8, 8, 0};
 static const u8 sSteps_JonakiDeck_Pel[] = {15, 21, 14, 14, 22, 5, 21, 10, 10, 0};
 static const u8 sSteps_JonakiBelow_Peter[] = {14, 21, 20, 20, 22, 0, 21, 8, 8, 14, 21, 12, 12, 0};
@@ -874,6 +877,20 @@ static const u8 sSteps_ChandiBells_Extra[] = {16, 21, 10, 10, 22, 9, 21, 8, 8, 2
 static const u8 sSteps_FourBoat_Duck[] = {16, 21, 14, 14, 13, 21, 12, 12, 0};
 static const u8 sSteps_FourBell_Crab[] = {4, 4, 21, 6, 6, 3, 3, 21, 10, 10, 0};
 static const u8 sSteps_FourBus_Bikash25[] = {14, 21, 20, 20, 13, 21, 8, 8, 0};
+static const u8 sSteps_NuaKula_Moomal9[] = {14, 21, 20, 20, 22, 1, 21, 16, 16, 15, 21, 10, 10, 0};
+static const u8 sSteps_NuaKula_Harpreet9[] = {13, 21, 16, 16, 22, 0, 21, 12, 12, 15, 21, 8, 8, 0};
+static const u8 sSteps_NuaKula_Jeet9[] = {15, 21, 14, 14, 13, 21, 10, 10, 22, 1, 21, 12, 12, 0};
+static const u8 sSteps_NuaKula_Selvi9[] = {15, 21, 16, 16, 22, 9, 21, 12, 12, 16, 21, 12, 12, 0};
+static const u8 sSteps_NuaKula_Joseph9[] = {16, 21, 24, 24, 22, 1, 21, 20, 20, 0};
+static const u8 sSteps_NuaKula_Ananya9[] = {13, 21, 16, 16, 15, 21, 10, 10, 22, 1, 21, 14, 14, 0};
+static const u8 sSteps_NuaKula_Alaka[] = {13, 21, 20, 20, 22, 1, 21, 16, 16, 0};
+static const u8 sSteps_NuaKula_Sukadev[] = {16, 21, 14, 14, 13, 21, 10, 10, 22, 5, 21, 14, 14, 0};
+static const u8 sSteps_NuaKula_Pranati[] = {13, 21, 10, 10, 18, 21, 10, 10, 14, 21, 8, 8, 13, 21, 14, 14, 0};
+static const u8 sSteps_NuaKula_Jogesh[] = {15, 21, 16, 16, 22, 5, 21, 14, 14, 0};
+static const u8 sSteps_NuaKula_Golak[] = {18, 21, 4, 4, 4, 4, 21, 4, 4, 3, 3, 21, 8, 8, 18, 21, 10, 10, 0};
+static const u8 sSteps_NuaKula_Cat[] = {21, 16, 16, 22, 1, 21, 24, 24, 0};
+static const u8 sSteps_NuaKula_NineOneFour[] = {21, 10, 10, 22, 9, 21, 14, 14, 18, 21, 8, 8, 0};
+static const u8 sSteps_KulaCups_Punaram9[] = {15, 21, 16, 16, 22, 1, 21, 16, 16, 0};
 
 static const struct Life sLives[] =
 {
@@ -1597,6 +1614,9 @@ static const struct Life sLives[] =
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_PRASANTA7, 0, 0, 1, sSteps_BalugaonWhole_Prasanta7},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_IRAVATI7, 0, 0, 1, sSteps_BalugaonWhole_Iravati7},
     {MAP_BALUGAON_WHOLE, LOCALID_BALUGAON_WHOLE_VAMSI7, 0, 0, 3, sSteps_BalugaonWhole_Vamsi7},
+    {MAP_ROUND_SEATS, LOCALID_ROUND_SEATS_MALATI7, 0, 0, 2, sSteps_RoundSeats_Malati7},
+    {MAP_ROUND_SEATS, LOCALID_ROUND_SEATS_MOTH, 0, 0, 2, sSteps_RoundSeats_Moth},
+    {MAP_ROUND_POST, LOCALID_ROUND_POST_CLERK, 0, 0, 3, sSteps_RoundPost_Clerk},
     {MAP_JONAKI_DECK, LOCALID_JONAKI_DECK_NAZIR, 0, 0, 3, sSteps_JonakiDeck_Nazir},
     {MAP_JONAKI_DECK, LOCALID_JONAKI_DECK_PEL, 0, 0, 3, sSteps_JonakiDeck_Pel},
     {MAP_JONAKI_BELOW, LOCALID_JONAKI_BELOW_PETER, 0, 0, 2, sSteps_JonakiBelow_Peter},
@@ -1763,4 +1783,18 @@ static const struct Life sLives[] =
     {MAP_FOUR_BOAT, LOCALID_FOUR_BOAT_DUCK, 0, 0, 4, sSteps_FourBoat_Duck},
     {MAP_FOUR_BELL, LOCALID_FOUR_BELL_CRAB, 0, 0, 4, sSteps_FourBell_Crab},
     {MAP_FOUR_BUS, LOCALID_FOUR_BUS_BIKASH25, 0, 0, 2, sSteps_FourBus_Bikash25},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_MOOMAL9, 0, 0, 2, sSteps_NuaKula_Moomal9},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_HARPREET9, 0, 0, 1, sSteps_NuaKula_Harpreet9},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_JEET9, 0, 0, 3, sSteps_NuaKula_Jeet9},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_SELVI9, 0, 0, 3, sSteps_NuaKula_Selvi9},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_JOSEPH9, 0, 0, 4, sSteps_NuaKula_Joseph9},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_ANANYA9, 0, 0, 1, sSteps_NuaKula_Ananya9},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_ALAKA, 0, 0, 1, sSteps_NuaKula_Alaka},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_SUKADEV, 0, 0, 4, sSteps_NuaKula_Sukadev},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_PRANATI, 0, 0, 1, sSteps_NuaKula_Pranati},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_JOGESH, 0, 0, 3, sSteps_NuaKula_Jogesh},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_GOLAK, 0, 0, 1, sSteps_NuaKula_Golak},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_CAT, 0, 0, 2, sSteps_NuaKula_Cat},
+    {MAP_NUA_KULA, LOCALID_NUA_KULA_NINE_ONE_FOUR, 0, 0, 4, sSteps_NuaKula_NineOneFour},
+    {MAP_KULA_CUPS, LOCALID_KULA_CUPS_PUNARAM9, 0, 0, 3, sSteps_KulaCups_Punaram9},
 };

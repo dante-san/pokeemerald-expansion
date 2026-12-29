@@ -502,18 +502,17 @@ BalugaonTen_EventScript_Alt_ten1::
 	setmetatile 43, 26, 626, 1
 	setmetatile 44, 26, 619, 1
 	setmetatile 45, 26, 627, 1
-	setmetatile 46, 26, 628, 1
-	setmetatile 47, 26, 629, 1
+	setmetatile 47, 26, 628, 1
 	setmetatile 0, 27, 565, 1
 	setmetatile 1, 27, 565, 1
 	setmetatile 2, 27, 565, 1
 	setmetatile 3, 27, 577, 1
-	setmetatile 5, 27, 630, 1
-	setmetatile 6, 27, 631, 1
-	setmetatile 7, 27, 583, 1
-	setmetatile 8, 27, 459, 1
-	setmetatile 9, 27, 584, 1
-	setmetatile 10, 27, 585, 1
+	setmetatile 5, 27, 629, 1
+	setmetatile 6, 27, 630, 1
+	setmetatile 7, 27, 582, 1
+	setmetatile 8, 27, 457, 1
+	setmetatile 9, 27, 583, 1
+	setmetatile 10, 27, 584, 1
 	setmetatile 11, 27, 565, 1
 	setmetatile 12, 27, 565, 1
 	setmetatile 13, 27, 565, 1
@@ -521,10 +520,10 @@ BalugaonTen_EventScript_Alt_ten1::
 	setmetatile 15, 27, 565, 1
 	setmetatile 16, 27, 565, 1
 	setmetatile 17, 27, 565, 1
-	setmetatile 18, 27, 583, 1
-	setmetatile 19, 27, 462, 1
-	setmetatile 20, 27, 459, 1
-	setmetatile 21, 27, 585, 1
+	setmetatile 18, 27, 582, 1
+	setmetatile 19, 27, 460, 1
+	setmetatile 20, 27, 457, 1
+	setmetatile 21, 27, 584, 1
 	setmetatile 22, 27, 565, 1
 	setmetatile 23, 27, 565, 1
 	setmetatile 24, 27, 565, 1
@@ -532,113 +531,112 @@ BalugaonTen_EventScript_Alt_ten1::
 	setmetatile 26, 27, 565, 1
 	setmetatile 27, 27, 565, 1
 	setmetatile 28, 27, 565, 1
-	setmetatile 29, 27, 583, 1
-	setmetatile 30, 27, 588, 1
-	setmetatile 31, 27, 462, 1
-	setmetatile 32, 27, 585, 1
+	setmetatile 29, 27, 582, 1
+	setmetatile 30, 27, 587, 1
+	setmetatile 31, 27, 460, 1
+	setmetatile 32, 27, 584, 1
 	setmetatile 33, 27, 565, 1
 	setmetatile 34, 27, 565, 1
 	setmetatile 35, 27, 565, 1
 	setmetatile 36, 27, 565, 1
 	setmetatile 37, 27, 565, 1
-	setmetatile 38, 27, 632, 1
-	setmetatile 39, 27, 580, 1
-	setmetatile 40, 27, 583, 1
-	setmetatile 41, 27, 584, 1
+	setmetatile 38, 27, 631, 1
+	setmetatile 39, 27, 579, 1
+	setmetatile 40, 27, 632, 1
+	setmetatile 41, 27, 583, 1
 	setmetatile 42, 27, 633, 1
 	setmetatile 43, 27, 634, 1
 	setmetatile 44, 27, 635, 1
 	setmetatile 45, 27, 636, 1
 	setmetatile 46, 27, 637, 1
 	setmetatile 47, 27, 638, 1
-	setmetatile 0, 28, 592, 1
+	setmetatile 0, 28, 591, 1
 	setmetatile 1, 28, 639, 1
 	setmetatile 2, 28, 640, 1
 	setmetatile 3, 28, 641, 1
 	setmetatile 4, 28, 642, 1
 	setmetatile 5, 28, 643, 1
-	setmetatile 6, 28, 600, 1
-	setmetatile 7, 28, 601, 1
-	setmetatile 8, 28, 592, 1
-	setmetatile 9, 28, 426, 1
-	setmetatile 10, 28, 600, 1
-	setmetatile 11, 28, 601, 1
-	setmetatile 12, 28, 592, 1
-	setmetatile 13, 28, 426, 1
-	setmetatile 14, 28, 600, 1
-	setmetatile 15, 28, 601, 1
-	setmetatile 16, 28, 592, 1
-	setmetatile 17, 28, 426, 1
-	setmetatile 18, 28, 600, 1
-	setmetatile 19, 28, 601, 1
-	setmetatile 20, 28, 592, 1
-	setmetatile 21, 28, 426, 1
-	setmetatile 22, 28, 600, 1
-	setmetatile 23, 28, 601, 1
-	setmetatile 24, 28, 592, 1
-	setmetatile 25, 28, 426, 1
+	setmetatile 6, 28, 599, 1
+	setmetatile 7, 28, 600, 1
+	setmetatile 8, 28, 591, 1
+	setmetatile 9, 28, 424, 1
+	setmetatile 10, 28, 599, 1
+	setmetatile 11, 28, 600, 1
+	setmetatile 12, 28, 591, 1
+	setmetatile 13, 28, 424, 1
+	setmetatile 14, 28, 599, 1
+	setmetatile 15, 28, 600, 1
+	setmetatile 16, 28, 591, 1
+	setmetatile 17, 28, 424, 1
+	setmetatile 18, 28, 599, 1
+	setmetatile 19, 28, 600, 1
+	setmetatile 20, 28, 591, 1
+	setmetatile 21, 28, 424, 1
+	setmetatile 22, 28, 599, 1
+	setmetatile 23, 28, 600, 1
+	setmetatile 24, 28, 591, 1
+	setmetatile 25, 28, 424, 1
 	setmetatile 26, 28, 644, 1
-	setmetatile 27, 28, 601, 1
+	setmetatile 27, 28, 600, 1
 	setmetatile 28, 28, 645, 1
-	setmetatile 29, 28, 426, 1
+	setmetatile 29, 28, 424, 1
 	setmetatile 30, 28, 646, 1
-	setmetatile 31, 28, 601, 1
+	setmetatile 31, 28, 600, 1
 	setmetatile 32, 28, 647, 1
-	setmetatile 33, 28, 426, 1
+	setmetatile 33, 28, 424, 1
 	setmetatile 34, 28, 644, 1
-	setmetatile 35, 28, 601, 1
+	setmetatile 35, 28, 600, 1
 	setmetatile 36, 28, 645, 1
-	setmetatile 37, 28, 426, 1
+	setmetatile 37, 28, 424, 1
 	setmetatile 38, 28, 648, 1
 	setmetatile 39, 28, 649, 1
-	setmetatile 40, 28, 592, 1
-	setmetatile 41, 28, 426, 1
-	setmetatile 42, 28, 600, 1
+	setmetatile 40, 28, 591, 1
+	setmetatile 41, 28, 424, 1
+	setmetatile 42, 28, 599, 1
 	setmetatile 43, 28, 649, 1
 	setmetatile 44, 28, 650, 1
 	setmetatile 45, 28, 651, 1
 	setmetatile 46, 28, 652, 1
-	setmetatile 47, 28, 601, 1
-	setmetatile 0, 29, 459, 1
-	setmetatile 1, 29, 653, 1
-	setmetatile 2, 29, 654, 1
+	setmetatile 47, 28, 653, 1
+	setmetatile 0, 29, 457, 1
+	setmetatile 1, 29, 654, 1
 	setmetatile 3, 29, 655, 1
 	setmetatile 4, 29, 656, 1
 	setmetatile 5, 29, 657, 1
 	setmetatile 6, 29, 658, 1
-	setmetatile 7, 29, 462, 1
-	setmetatile 10, 29, 588, 1
-	setmetatile 11, 29, 462, 1
-	setmetatile 12, 29, 459, 1
-	setmetatile 13, 29, 584, 1
-	setmetatile 14, 29, 588, 1
-	setmetatile 15, 29, 462, 1
-	setmetatile 16, 29, 459, 1
-	setmetatile 17, 29, 584, 1
-	setmetatile 18, 29, 588, 1
-	setmetatile 21, 29, 584, 1
-	setmetatile 22, 29, 588, 1
+	setmetatile 7, 29, 460, 1
+	setmetatile 10, 29, 587, 1
+	setmetatile 11, 29, 460, 1
+	setmetatile 12, 29, 457, 1
+	setmetatile 13, 29, 583, 1
+	setmetatile 14, 29, 587, 1
+	setmetatile 15, 29, 460, 1
+	setmetatile 16, 29, 457, 1
+	setmetatile 17, 29, 583, 1
+	setmetatile 18, 29, 587, 1
+	setmetatile 21, 29, 583, 1
+	setmetatile 22, 29, 587, 1
 	setmetatile 23, 29, 615, 0
 	setmetatile 24, 29, 611, 0
-	setmetatile 25, 29, 584, 1
-	setmetatile 26, 29, 588, 1
-	setmetatile 27, 29, 462, 1
-	setmetatile 28, 29, 459, 1
-	setmetatile 29, 29, 584, 1
-	setmetatile 32, 29, 459, 1
-	setmetatile 33, 29, 584, 1
-	setmetatile 34, 29, 588, 1
-	setmetatile 35, 29, 462, 1
-	setmetatile 36, 29, 459, 1
-	setmetatile 37, 29, 584, 1
-	setmetatile 38, 29, 588, 1
-	setmetatile 39, 29, 462, 1
-	setmetatile 40, 29, 459, 1
-	setmetatile 43, 29, 462, 1
+	setmetatile 25, 29, 583, 1
+	setmetatile 26, 29, 587, 1
+	setmetatile 27, 29, 460, 1
+	setmetatile 28, 29, 457, 1
+	setmetatile 29, 29, 583, 1
+	setmetatile 32, 29, 457, 1
+	setmetatile 33, 29, 583, 1
+	setmetatile 34, 29, 587, 1
+	setmetatile 35, 29, 460, 1
+	setmetatile 36, 29, 457, 1
+	setmetatile 37, 29, 583, 1
+	setmetatile 38, 29, 587, 1
+	setmetatile 39, 29, 460, 1
+	setmetatile 40, 29, 457, 1
+	setmetatile 43, 29, 460, 1
 	setmetatile 44, 29, 659, 1
 	setmetatile 45, 29, 660, 1
 	setmetatile 46, 29, 661, 1
-	setmetatile 47, 29, 462, 1
+	setmetatile 47, 29, 460, 1
 	return
 
 BalugaonTen_EventScript_Alt_ten2::
@@ -682,7 +680,7 @@ BalugaonTen_EventScript_Alt_ten2::
 	setmetatile 39, 21, 689, 1
 	setmetatile 40, 21, 687, 1
 	setmetatile 41, 21, 690, 1
-	setmetatile 42, 21, 528, 1
+	setmetatile 42, 21, 529, 1
 	setmetatile 8, 22, 691, 1
 	setmetatile 9, 22, 692, 0
 	setmetatile 17, 22, 693, 1
@@ -704,7 +702,7 @@ BalugaonTen_EventScript_Alt_ten2::
 	setmetatile 39, 22, 708, 1
 	setmetatile 40, 22, 709, 1
 	setmetatile 41, 22, 710, 1
-	setmetatile 8, 23, 459, 1
+	setmetatile 8, 23, 457, 1
 	setmetatile 9, 23, 711, 0
 	setmetatile 17, 23, 712, 1
 	setmetatile 18, 23, 713, 1
@@ -730,20 +728,20 @@ BalugaonTen_EventScript_Alt_ten2::
 	setmetatile 0, 24, 620, 1
 	setmetatile 1, 24, 730, 1
 	setmetatile 2, 24, 618, 1
-	setmetatile 3, 24, 423, 1
-	setmetatile 4, 24, 592, 1
-	setmetatile 5, 24, 426, 1
-	setmetatile 6, 24, 600, 1
-	setmetatile 7, 24, 601, 1
-	setmetatile 8, 24, 592, 1
-	setmetatile 9, 24, 427, 1
+	setmetatile 3, 24, 421, 1
+	setmetatile 4, 24, 591, 1
+	setmetatile 5, 24, 424, 1
+	setmetatile 6, 24, 599, 1
+	setmetatile 7, 24, 600, 1
+	setmetatile 8, 24, 591, 1
+	setmetatile 9, 24, 425, 1
 	setmetatile 10, 24, 392, 1
 	setmetatile 11, 24, 256, 0
 	setmetatile 16, 24, 258, 0
 	setmetatile 17, 24, 731, 0
-	setmetatile 18, 24, 600, 1
-	setmetatile 19, 24, 601, 1
-	setmetatile 20, 24, 604, 1
+	setmetatile 18, 24, 599, 1
+	setmetatile 19, 24, 600, 1
+	setmetatile 20, 24, 603, 1
 	setmetatile 21, 24, 732, 1
 	setmetatile 22, 24, 733, 0
 	setmetatile 23, 24, 734, 0
@@ -774,13 +772,13 @@ BalugaonTen_EventScript_Alt_ten2::
 	setmetatile 1, 25, 391, 1
 	setmetatile 2, 25, 391, 1
 	setmetatile 3, 25, 691, 1
-	setmetatile 4, 25, 459, 1
-	setmetatile 5, 25, 657, 1
+	setmetatile 4, 25, 457, 1
+	setmetatile 5, 25, 751, 1
 	setmetatile 6, 25, 658, 1
-	setmetatile 7, 25, 462, 1
-	setmetatile 8, 25, 459, 1
-	setmetatile 9, 25, 584, 1
-	setmetatile 10, 25, 427, 1
+	setmetatile 7, 25, 460, 1
+	setmetatile 8, 25, 457, 1
+	setmetatile 9, 25, 583, 1
+	setmetatile 10, 25, 425, 1
 	setmetatile 11, 25, 391, 1
 	setmetatile 12, 25, 391, 1
 	setmetatile 13, 25, 391, 1
@@ -788,219 +786,217 @@ BalugaonTen_EventScript_Alt_ten2::
 	setmetatile 15, 25, 391, 1
 	setmetatile 16, 25, 391, 1
 	setmetatile 17, 25, 691, 1
-	setmetatile 18, 25, 751, 1
-	setmetatile 19, 25, 752, 1
-	setmetatile 20, 25, 753, 1
-	setmetatile 21, 25, 584, 1
-	setmetatile 22, 25, 588, 1
-	setmetatile 23, 25, 462, 1
-	setmetatile 24, 25, 459, 1
-	setmetatile 25, 25, 584, 1
-	setmetatile 26, 25, 588, 1
-	setmetatile 27, 25, 462, 1
-	setmetatile 28, 25, 459, 1
-	setmetatile 29, 25, 754, 1
-	setmetatile 30, 25, 755, 1
-	setmetatile 31, 25, 756, 1
-	setmetatile 32, 25, 757, 1
-	setmetatile 33, 25, 758, 1
-	setmetatile 34, 25, 759, 1
-	setmetatile 35, 25, 462, 1
-	setmetatile 36, 25, 760, 1
-	setmetatile 37, 25, 761, 1
-	setmetatile 38, 25, 762, 1
-	setmetatile 39, 25, 763, 1
+	setmetatile 18, 25, 752, 1
+	setmetatile 19, 25, 753, 1
+	setmetatile 20, 25, 754, 1
+	setmetatile 21, 25, 583, 1
+	setmetatile 22, 25, 587, 1
+	setmetatile 23, 25, 460, 1
+	setmetatile 24, 25, 457, 1
+	setmetatile 25, 25, 583, 1
+	setmetatile 26, 25, 587, 1
+	setmetatile 27, 25, 460, 1
+	setmetatile 28, 25, 457, 1
+	setmetatile 29, 25, 755, 1
+	setmetatile 30, 25, 756, 1
+	setmetatile 31, 25, 757, 1
+	setmetatile 32, 25, 758, 1
+	setmetatile 33, 25, 759, 1
+	setmetatile 34, 25, 760, 1
+	setmetatile 35, 25, 460, 1
+	setmetatile 36, 25, 761, 1
+	setmetatile 37, 25, 762, 1
+	setmetatile 38, 25, 763, 1
+	setmetatile 39, 25, 406, 1
 	setmetatile 40, 25, 764, 1
-	setmetatile 41, 25, 584, 1
-	setmetatile 42, 25, 588, 1
+	setmetatile 41, 25, 583, 1
+	setmetatile 42, 25, 587, 1
 	setmetatile 43, 25, 765, 1
 	setmetatile 44, 25, 766, 1
 	setmetatile 45, 25, 767, 1
 	setmetatile 46, 25, 768, 1
 	setmetatile 47, 25, 769, 1
-	setmetatile 0, 26, 592, 1
-	setmetatile 1, 26, 426, 1
-	setmetatile 2, 26, 600, 1
+	setmetatile 0, 26, 591, 1
+	setmetatile 1, 26, 424, 1
+	setmetatile 2, 26, 599, 1
 	setmetatile 3, 26, 770, 1
 	setmetatile 4, 26, 771, 1
 	setmetatile 5, 26, 772, 1
-	setmetatile 6, 26, 598, 1
-	setmetatile 7, 26, 599, 1
-	setmetatile 8, 26, 592, 1
-	setmetatile 9, 26, 426, 1
-	setmetatile 10, 26, 600, 1
-	setmetatile 11, 26, 601, 1
-	setmetatile 12, 26, 592, 1
-	setmetatile 13, 26, 426, 1
-	setmetatile 14, 26, 600, 1
-	setmetatile 15, 26, 601, 1
-	setmetatile 16, 26, 592, 1
-	setmetatile 17, 26, 426, 1
-	setmetatile 18, 26, 600, 1
-	setmetatile 19, 26, 601, 1
-	setmetatile 20, 26, 592, 1
-	setmetatile 21, 26, 426, 1
-	setmetatile 22, 26, 600, 1
-	setmetatile 23, 26, 601, 1
-	setmetatile 24, 26, 592, 1
+	setmetatile 6, 26, 597, 1
+	setmetatile 7, 26, 598, 1
+	setmetatile 8, 26, 591, 1
+	setmetatile 9, 26, 424, 1
+	setmetatile 10, 26, 599, 1
+	setmetatile 11, 26, 600, 1
+	setmetatile 12, 26, 591, 1
+	setmetatile 13, 26, 424, 1
+	setmetatile 14, 26, 599, 1
+	setmetatile 15, 26, 600, 1
+	setmetatile 16, 26, 591, 1
+	setmetatile 17, 26, 424, 1
+	setmetatile 18, 26, 599, 1
+	setmetatile 19, 26, 600, 1
+	setmetatile 20, 26, 591, 1
+	setmetatile 21, 26, 424, 1
+	setmetatile 22, 26, 599, 1
+	setmetatile 23, 26, 600, 1
+	setmetatile 24, 26, 591, 1
 	setmetatile 25, 26, 773, 1
 	setmetatile 26, 26, 774, 1
 	setmetatile 27, 26, 775, 1
 	setmetatile 28, 26, 776, 1
 	setmetatile 29, 26, 777, 1
 	setmetatile 30, 26, 778, 1
-	setmetatile 31, 26, 601, 1
-	setmetatile 32, 26, 592, 1
-	setmetatile 33, 26, 426, 1
-	setmetatile 34, 26, 600, 1
-	setmetatile 35, 26, 601, 1
-	setmetatile 36, 26, 592, 1
-	setmetatile 37, 26, 426, 1
+	setmetatile 31, 26, 600, 1
+	setmetatile 32, 26, 591, 1
+	setmetatile 33, 26, 424, 1
+	setmetatile 34, 26, 599, 1
+	setmetatile 35, 26, 600, 1
+	setmetatile 36, 26, 591, 1
+	setmetatile 37, 26, 424, 1
 	setmetatile 38, 26, 779, 1
 	setmetatile 39, 26, 780, 1
 	setmetatile 40, 26, 781, 1
-	setmetatile 41, 26, 426, 1
+	setmetatile 41, 26, 424, 1
 	setmetatile 42, 26, 782, 1
 	setmetatile 43, 26, 783, 1
-	setmetatile 44, 26, 596, 1
+	setmetatile 44, 26, 595, 1
 	setmetatile 45, 26, 784, 1
-	setmetatile 46, 26, 785, 1
-	setmetatile 47, 26, 786, 1
-	setmetatile 0, 27, 459, 1
-	setmetatile 1, 27, 584, 1
-	setmetatile 2, 27, 588, 1
-	setmetatile 3, 27, 787, 1
-	setmetatile 5, 27, 788, 1
+	setmetatile 47, 26, 785, 1
+	setmetatile 0, 27, 457, 1
+	setmetatile 1, 27, 583, 1
+	setmetatile 2, 27, 587, 1
+	setmetatile 3, 27, 786, 1
+	setmetatile 5, 27, 787, 1
 	setmetatile 6, 27, 609, 1
-	setmetatile 7, 27, 462, 1
-	setmetatile 8, 27, 459, 1
-	setmetatile 9, 27, 584, 1
-	setmetatile 10, 27, 588, 1
-	setmetatile 11, 27, 462, 1
-	setmetatile 12, 27, 459, 1
-	setmetatile 13, 27, 584, 1
-	setmetatile 14, 27, 588, 1
-	setmetatile 15, 27, 462, 1
-	setmetatile 16, 27, 459, 1
-	setmetatile 17, 27, 584, 1
-	setmetatile 18, 27, 588, 1
-	setmetatile 19, 27, 462, 1
-	setmetatile 20, 27, 459, 1
-	setmetatile 21, 27, 584, 1
-	setmetatile 22, 27, 588, 1
-	setmetatile 23, 27, 462, 1
-	setmetatile 24, 27, 459, 1
-	setmetatile 25, 27, 584, 1
-	setmetatile 26, 27, 588, 1
-	setmetatile 27, 27, 462, 1
-	setmetatile 28, 27, 459, 1
-	setmetatile 29, 27, 584, 1
-	setmetatile 30, 27, 588, 1
-	setmetatile 31, 27, 462, 1
-	setmetatile 32, 27, 459, 1
-	setmetatile 33, 27, 584, 1
-	setmetatile 34, 27, 588, 1
-	setmetatile 35, 27, 462, 1
-	setmetatile 36, 27, 459, 1
-	setmetatile 37, 27, 584, 1
-	setmetatile 38, 27, 789, 1
-	setmetatile 39, 27, 790, 1
-	setmetatile 40, 27, 459, 1
-	setmetatile 41, 27, 584, 1
+	setmetatile 7, 27, 460, 1
+	setmetatile 8, 27, 457, 1
+	setmetatile 9, 27, 583, 1
+	setmetatile 10, 27, 587, 1
+	setmetatile 11, 27, 460, 1
+	setmetatile 12, 27, 457, 1
+	setmetatile 13, 27, 583, 1
+	setmetatile 14, 27, 587, 1
+	setmetatile 15, 27, 460, 1
+	setmetatile 16, 27, 457, 1
+	setmetatile 17, 27, 583, 1
+	setmetatile 18, 27, 587, 1
+	setmetatile 19, 27, 460, 1
+	setmetatile 20, 27, 457, 1
+	setmetatile 21, 27, 583, 1
+	setmetatile 22, 27, 587, 1
+	setmetatile 23, 27, 460, 1
+	setmetatile 24, 27, 457, 1
+	setmetatile 25, 27, 583, 1
+	setmetatile 26, 27, 587, 1
+	setmetatile 27, 27, 460, 1
+	setmetatile 28, 27, 457, 1
+	setmetatile 29, 27, 583, 1
+	setmetatile 30, 27, 587, 1
+	setmetatile 31, 27, 460, 1
+	setmetatile 32, 27, 457, 1
+	setmetatile 33, 27, 583, 1
+	setmetatile 34, 27, 587, 1
+	setmetatile 35, 27, 460, 1
+	setmetatile 36, 27, 457, 1
+	setmetatile 37, 27, 583, 1
+	setmetatile 38, 27, 788, 1
+	setmetatile 39, 27, 789, 1
+	setmetatile 40, 27, 790, 1
+	setmetatile 41, 27, 583, 1
 	setmetatile 42, 27, 633, 1
 	setmetatile 43, 27, 791, 1
-	setmetatile 44, 27, 459, 1
+	setmetatile 44, 27, 457, 1
 	setmetatile 45, 27, 792, 1
 	setmetatile 46, 27, 793, 1
 	setmetatile 47, 27, 794, 1
-	setmetatile 0, 28, 592, 1
+	setmetatile 0, 28, 591, 1
 	setmetatile 1, 28, 639, 1
 	setmetatile 2, 28, 640, 1
 	setmetatile 3, 28, 641, 1
 	setmetatile 4, 28, 642, 1
 	setmetatile 5, 28, 643, 1
-	setmetatile 6, 28, 600, 1
-	setmetatile 7, 28, 601, 1
-	setmetatile 8, 28, 592, 1
-	setmetatile 9, 28, 426, 1
-	setmetatile 10, 28, 600, 1
-	setmetatile 11, 28, 601, 1
-	setmetatile 12, 28, 592, 1
-	setmetatile 13, 28, 426, 1
-	setmetatile 14, 28, 600, 1
-	setmetatile 15, 28, 601, 1
-	setmetatile 16, 28, 592, 1
-	setmetatile 17, 28, 426, 1
-	setmetatile 18, 28, 600, 1
-	setmetatile 19, 28, 601, 1
-	setmetatile 20, 28, 592, 1
-	setmetatile 21, 28, 426, 1
-	setmetatile 22, 28, 600, 1
-	setmetatile 23, 28, 601, 1
-	setmetatile 24, 28, 592, 1
-	setmetatile 25, 28, 426, 1
+	setmetatile 6, 28, 599, 1
+	setmetatile 7, 28, 600, 1
+	setmetatile 8, 28, 591, 1
+	setmetatile 9, 28, 424, 1
+	setmetatile 10, 28, 599, 1
+	setmetatile 11, 28, 600, 1
+	setmetatile 12, 28, 591, 1
+	setmetatile 13, 28, 424, 1
+	setmetatile 14, 28, 599, 1
+	setmetatile 15, 28, 600, 1
+	setmetatile 16, 28, 591, 1
+	setmetatile 17, 28, 424, 1
+	setmetatile 18, 28, 599, 1
+	setmetatile 19, 28, 600, 1
+	setmetatile 20, 28, 591, 1
+	setmetatile 21, 28, 424, 1
+	setmetatile 22, 28, 599, 1
+	setmetatile 23, 28, 600, 1
+	setmetatile 24, 28, 591, 1
+	setmetatile 25, 28, 424, 1
 	setmetatile 26, 28, 644, 1
-	setmetatile 27, 28, 601, 1
+	setmetatile 27, 28, 600, 1
 	setmetatile 28, 28, 645, 1
-	setmetatile 29, 28, 426, 1
+	setmetatile 29, 28, 424, 1
 	setmetatile 30, 28, 646, 1
-	setmetatile 31, 28, 601, 1
+	setmetatile 31, 28, 600, 1
 	setmetatile 32, 28, 647, 1
-	setmetatile 33, 28, 426, 1
+	setmetatile 33, 28, 424, 1
 	setmetatile 34, 28, 644, 1
-	setmetatile 35, 28, 601, 1
+	setmetatile 35, 28, 600, 1
 	setmetatile 36, 28, 645, 1
-	setmetatile 37, 28, 426, 1
+	setmetatile 37, 28, 424, 1
 	setmetatile 38, 28, 648, 1
 	setmetatile 39, 28, 649, 1
-	setmetatile 40, 28, 592, 1
-	setmetatile 41, 28, 426, 1
-	setmetatile 42, 28, 600, 1
+	setmetatile 40, 28, 591, 1
+	setmetatile 41, 28, 424, 1
+	setmetatile 42, 28, 599, 1
 	setmetatile 43, 28, 649, 1
 	setmetatile 44, 28, 650, 1
 	setmetatile 45, 28, 651, 1
 	setmetatile 46, 28, 652, 1
-	setmetatile 47, 28, 601, 1
-	setmetatile 0, 29, 459, 1
-	setmetatile 1, 29, 653, 1
-	setmetatile 2, 29, 654, 1
+	setmetatile 47, 28, 653, 1
+	setmetatile 0, 29, 457, 1
+	setmetatile 1, 29, 654, 1
 	setmetatile 3, 29, 655, 1
 	setmetatile 4, 29, 656, 1
 	setmetatile 5, 29, 657, 1
 	setmetatile 6, 29, 658, 1
-	setmetatile 7, 29, 462, 1
-	setmetatile 10, 29, 588, 1
-	setmetatile 11, 29, 462, 1
-	setmetatile 12, 29, 459, 1
-	setmetatile 13, 29, 584, 1
-	setmetatile 14, 29, 588, 1
-	setmetatile 15, 29, 462, 1
-	setmetatile 16, 29, 459, 1
-	setmetatile 17, 29, 584, 1
-	setmetatile 18, 29, 588, 1
-	setmetatile 21, 29, 584, 1
-	setmetatile 22, 29, 588, 1
+	setmetatile 7, 29, 460, 1
+	setmetatile 10, 29, 587, 1
+	setmetatile 11, 29, 460, 1
+	setmetatile 12, 29, 457, 1
+	setmetatile 13, 29, 583, 1
+	setmetatile 14, 29, 587, 1
+	setmetatile 15, 29, 460, 1
+	setmetatile 16, 29, 457, 1
+	setmetatile 17, 29, 583, 1
+	setmetatile 18, 29, 587, 1
+	setmetatile 21, 29, 583, 1
+	setmetatile 22, 29, 587, 1
 	setmetatile 23, 29, 615, 0
 	setmetatile 24, 29, 611, 0
-	setmetatile 25, 29, 584, 1
-	setmetatile 26, 29, 588, 1
-	setmetatile 27, 29, 462, 1
-	setmetatile 28, 29, 459, 1
-	setmetatile 29, 29, 584, 1
-	setmetatile 32, 29, 459, 1
-	setmetatile 33, 29, 584, 1
-	setmetatile 34, 29, 588, 1
-	setmetatile 35, 29, 462, 1
-	setmetatile 36, 29, 459, 1
-	setmetatile 37, 29, 584, 1
-	setmetatile 38, 29, 588, 1
-	setmetatile 39, 29, 462, 1
-	setmetatile 40, 29, 459, 1
-	setmetatile 43, 29, 462, 1
+	setmetatile 25, 29, 583, 1
+	setmetatile 26, 29, 587, 1
+	setmetatile 27, 29, 460, 1
+	setmetatile 28, 29, 457, 1
+	setmetatile 29, 29, 583, 1
+	setmetatile 32, 29, 457, 1
+	setmetatile 33, 29, 583, 1
+	setmetatile 34, 29, 587, 1
+	setmetatile 35, 29, 460, 1
+	setmetatile 36, 29, 457, 1
+	setmetatile 37, 29, 583, 1
+	setmetatile 38, 29, 587, 1
+	setmetatile 39, 29, 460, 1
+	setmetatile 40, 29, 457, 1
+	setmetatile 43, 29, 460, 1
 	setmetatile 44, 29, 659, 1
 	setmetatile 45, 29, 660, 1
 	setmetatile 46, 29, 661, 1
-	setmetatile 47, 29, 462, 1
+	setmetatile 47, 29, 460, 1
 	return
 
 BalugaonTen_Movement_1:

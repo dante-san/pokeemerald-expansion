@@ -9,7 +9,7 @@ Dhanushkodi_OnTransition:
 	end
 
 Dhanushkodi_OnLoad:
-	call_if_ge VAR_ACT1_STATE, ACT1_SEAL21, Dhanushkodi_EventScript_Alt_green
+	call_if_set FLAG_CH_SEAL21, Dhanushkodi_EventScript_Alt_green
 	end
 
 Dhanushkodi_EventScript_Sign1::

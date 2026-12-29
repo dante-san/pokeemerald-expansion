@@ -364,5 +364,6 @@
 #define VAR_CH_CLIMB                             0x4076
 #define VAR_CH_ENDING                            0x4077
 #define VAR_CH_BUSTOLD                           0x4078
+#define VAR_CH_ROUND                             0x4079
 // [/chakra saved numbers]
 #endif // GUARD_CONSTANTS_VARS_H
